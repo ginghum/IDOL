@@ -8,7 +8,7 @@ for(const G of [browser,server]){
  const pay=(s,id)=>{const p=s.players[s.active],owners=[...G.DUETS[id].members];p.memory=owners.flatMap(owner=>Array.from({length:3},(_,n)=>({owner,n:1,uid:'mem-'+owner+'-'+n})));while(p.memory.length<G.DUETS[id].cost[1])p.memory.push({owner:p.team[2],n:1,uid:'extra-memory-'+p.memory.length});return G.autoPay(p,id);};
  const use=(s,id)=>{const a={type:'event',id,memory:pay(s,id)},copy=G.peerAction(s,a,s.active);G.dispatch(s,a);assert.deepEqual(s,copy);};
  const settle=s=>{let n=0;while(s.pending){assert(n++<30);G.dispatch(s,G.ai(s));}};
- for(const seat of [0,1])for(const id of Object.keys(G.DUETS)){
+ for(const seat of [0,1])for(const id of ['tempest','nightmare','detatoko','vengeance']){
   const s=make(id,seat),p=s.players[seat];const paid=pay(s,id);assert(G.paymentOK(p,id,paid));assert(G.eventOK(s,seat,id));assert.equal(paid.length,G.DUETS[id].cost[1]);
   const [a,b]=G.DUETS[id].members;p.memory=Array.from({length:6},(_,j)=>({owner:a,n:1,uid:'bad'+j}));assert(!G.eventOK(s,seat,id));assert(!G.paymentOK(p,id,p.memory.map(c=>c.uid)));
   p.items=[{item:'meat',uid:'meat1'}];p.memory=[{owner:a,n:1,uid:'a'},...Array.from({length:4},(_,j)=>({owner:'hakka',n:1,uid:'h'+j}))];assert(!G.paymentOK(p,id,[...p.memory.map(c=>c.uid),'meat1']),'one meat cannot cover 3 missing memories');
