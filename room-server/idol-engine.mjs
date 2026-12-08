@@ -41,7 +41,7 @@ kagami:{"name": "蒼社鑑", "reading": "あおやしかがみ", "short": "鑑",
 nitro:{"name": "橙木にとろ", "reading": "とうのきにとろ", "short": "にとろ", "color": "#e5b63e", "vol": 40, "hand": 5, "skillName": "過去を償い、現在を進める", "skill": "改造した楽曲を使用するたび、カードを1枚引く。", "songs": ["逆説機関", "魔改造タイム", "絶望希望プロトコル"], "event": "廃墟ニ灯ル人造ノ太陽", "cost": [2, 5], "effect": "カードを2枚引く。その後、2回まで、手札の未改造楽曲1枚をランダムに改造してもよい。"},
 shion:{name:'雲居時音',reading:'くもいしおん',short:'時音',color:'#849b55',vol:30,hand:5,skillName:'世界でいちばん大きな家族',skill:'相手ターン終了時、相手の獲得済み観客に家族チップを1枚置くか移動してもよい。最大2枚、観客1人につき1枚。対象観客の現在の得点を自分にも加算し、相手の獲得済みエリアから離れたら解除。',songs:['Hello, Familia!','無血縁主義','全人類家族計画'],event:'Familia∞',cost:[3,7],effect:'家族チップの合計上限を撤廃し、ゲーム外から時音の通常3人用楽曲3枚を手札に加える。観客1人につき1枚の制限は維持。'},
 madoka:{name:'不破円',reading:'ふわまどか',short:'円',color:'#3677c4',vol:40,hand:5,skillName:'効いてて草',skill:'自分の楽曲クイズで相手が正解したら、1枚ドローし声援1枚を得る。',songs:['WWW','煽情エンターテインメント','GRAND SLAM!!'],event:'RES: BATTLE',cost:[2,5],effect:'相手が人数を回答し、自分の山札の上から最大3枚を公開。一致ごとに相手ファンチップ1枚、不一致ごとに自分ファンチップ1枚。公開カードを山札の下へ。'},
-urumi:{name:'橘潤美',reading:'たちばなうるみ',short:'潤美',color:'#34343e',vol:40,hand:6,skillName:'別に効いてませんので。',skill:'実際にVOLが10％低下するごとに刺激チップ0.5枚を得る（最大8枚）。',songs:['アイロニー','冷笑カタルシス','痛覚エクスタシー'],event:'TRAGIC♡HEROINE',cost:[2,5],effect:'全刺激チップを消費し、端数切り捨て分の一時ポイントを得る。その後VOL－40％。'}
+urumi:{name:'橘潤美',reading:'たちばなうるみ',short:'潤美',color:'#34343e',vol:40,hand:6,skillName:'別に効いてませんので。',skill:'自分のVOLが下げられると刺激チップを1枚得る（最大8枚）。',songs:['アイロニー','冷笑カタルシス','痛覚エクスタシー'],event:'TRAGIC♡HEROINE',cost:[2,5],effect:'全刺激チップを消費し、端数切り捨て分の一時ポイントを得る。その後VOL－40％。'}
 };
 const COMMON = {
 request:{event:'リクエスト募集',short:'共通',color:'#5b9cb0',cost:[0,2],effect:'自分の山札の上から4枚を見る（4枚未満なら残り全部）。その中から1枚まで手札に加え、残りを戻して山札全体をシャッフルする。'},
@@ -136,7 +136,7 @@ function songPeople(p,c){return p.soloSpot&&c.n===3&&c.special!=='painted'?1:c.n
 function changeLeader(s,i,id){const p=s.players[i];s.row.forEach(f=>{if(f.lock===i)f.lock=null;});p.buff=0;p.leader=id;p.extraLeaders=[];voltage(p,0);log(s,'リーダー変更：'+CHAR[id].name);}
 function maxVoltage(p){return hasLeader(p,'hibiki')?400:200;}
 function stimulus(p,n){p.stimulus=Math.min(8,(p.stimulus||0)+n);}
-function voltage(p,n){const before=p.vol;p.vol=Math.max(0,Math.min(maxVoltage(p),p.vol+n));if(hasLeader(p,'urumi')&&p.vol<before)stimulus(p,Math.floor((before-p.vol)/10)*0.5);}
+function voltage(p,n){const before=p.vol;p.vol=Math.max(0,Math.min(maxVoltage(p),p.vol+n));if(hasLeader(p,'urumi')&&p.vol<before)stimulus(p,1);}
 function normalVoltage(p,c){return Math.max(0,song(c).need-(hasLeader(p,'miyabi')?20:0));}
 function requiredVoltage(p,c){return Math.max(0,normalVoltage(p,c)-(c.owner==='yuu'&&!p.songSeal?20:0));}
 function canMiyabiDebuff(c,mode){return c.owner==='miyabi'&&!c.special&&(mode==='fan'&&[2,3].includes(c.n)||mode==='vol'&&c.n===3);}

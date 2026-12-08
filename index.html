@@ -371,7 +371,7 @@ kagami:{"name": "蒼社鑑", "reading": "あおやしかがみ", "short": "鑑",
 nitro:{"name": "橙木にとろ", "reading": "とうのきにとろ", "short": "にとろ", "color": "#e5b63e", "vol": 40, "hand": 5, "skillName": "過去を償い、現在を進める", "skill": "改造した楽曲を使用するたび、カードを1枚引く。", "songs": ["逆説機関", "魔改造タイム", "絶望希望プロトコル"], "event": "廃墟ニ灯ル人造ノ太陽", "cost": [2, 5], "effect": "カードを2枚引く。その後、2回まで、手札の未改造楽曲1枚をランダムに改造してもよい。"},
 shion:{name:'雲居時音',reading:'くもいしおん',short:'時音',color:'#849b55',vol:30,hand:5,skillName:'世界でいちばん大きな家族',skill:'相手ターン終了時、相手の獲得済み観客に家族チップを1枚置くか移動してもよい。最大2枚、観客1人につき1枚。対象観客の現在の得点を自分にも加算し、相手の獲得済みエリアから離れたら解除。',songs:['Hello, Familia!','無血縁主義','全人類家族計画'],event:'Familia∞',cost:[3,7],effect:'家族チップの合計上限を撤廃し、ゲーム外から時音の通常3人用楽曲3枚を手札に加える。観客1人につき1枚の制限は維持。'},
 madoka:{name:'不破円',reading:'ふわまどか',short:'円',color:'#3677c4',vol:40,hand:5,skillName:'効いてて草',skill:'自分の楽曲クイズで相手が正解したら、1枚ドローし声援1枚を得る。',songs:['WWW','煽情エンターテインメント','GRAND SLAM!!'],event:'RES: BATTLE',cost:[2,5],effect:'相手が人数を回答し、自分の山札の上から最大3枚を公開。一致ごとに相手ファンチップ1枚、不一致ごとに自分ファンチップ1枚。公開カードを山札の下へ。'},
-urumi:{name:'橘潤美',reading:'たちばなうるみ',short:'潤美',color:'#34343e',vol:40,hand:6,skillName:'別に効いてませんので。',skill:'実際にVOLが10％低下するごとに刺激チップ0.5枚を得る（最大8枚）。',songs:['アイロニー','冷笑カタルシス','痛覚エクスタシー'],event:'TRAGIC♡HEROINE',cost:[2,5],effect:'全刺激チップを消費し、端数切り捨て分の一時ポイントを得る。その後VOL－40％。'}
+urumi:{name:'橘潤美',reading:'たちばなうるみ',short:'潤美',color:'#34343e',vol:40,hand:6,skillName:'別に効いてませんので。',skill:'自分のVOLが下げられると刺激チップを1枚得る（最大8枚）。',songs:['アイロニー','冷笑カタルシス','痛覚エクスタシー'],event:'TRAGIC♡HEROINE',cost:[2,5],effect:'全刺激チップを消費し、端数切り捨て分の一時ポイントを得る。その後VOL－40％。'}
 };
 const COMMON = {
 request:{event:'リクエスト募集',short:'共通',color:'#5b9cb0',cost:[0,2],effect:'自分の山札の上から4枚を見る（4枚未満なら残り全部）。その中から1枚まで手札に加え、残りを戻して山札全体をシャッフルする。'},
@@ -466,7 +466,7 @@ function songPeople(p,c){return p.soloSpot&&c.n===3&&c.special!=='painted'?1:c.n
 function changeLeader(s,i,id){const p=s.players[i];s.row.forEach(f=>{if(f.lock===i)f.lock=null;});p.buff=0;p.leader=id;p.extraLeaders=[];voltage(p,0);log(s,'リーダー変更：'+CHAR[id].name);}
 function maxVoltage(p){return hasLeader(p,'hibiki')?400:200;}
 function stimulus(p,n){p.stimulus=Math.min(8,(p.stimulus||0)+n);}
-function voltage(p,n){const before=p.vol;p.vol=Math.max(0,Math.min(maxVoltage(p),p.vol+n));if(hasLeader(p,'urumi')&&p.vol<before)stimulus(p,Math.floor((before-p.vol)/10)*0.5);}
+function voltage(p,n){const before=p.vol;p.vol=Math.max(0,Math.min(maxVoltage(p),p.vol+n));if(hasLeader(p,'urumi')&&p.vol<before)stimulus(p,1);}
 function normalVoltage(p,c){return Math.max(0,song(c).need-(hasLeader(p,'miyabi')?20:0));}
 function requiredVoltage(p,c){return Math.max(0,normalVoltage(p,c)-(c.owner==='yuu'&&!p.songSeal?20:0));}
 function canMiyabiDebuff(c,mode){return c.owner==='miyabi'&&!c.special&&(mode==='fan'&&[2,3].includes(c.n)||mode==='vol'&&c.n===3);}
@@ -1267,10 +1267,10 @@ const REHEARSAL_RULE='自分のターン開始時、リハーサルの楽曲を�
 const SAVE='idol-live-duel-v1';
 let state=null,team=[],leader=null,firstMode='random',timeLimitEnabled=true,chosenEvents=[],screen='setup',modal=null,selection={},busy=false,aiTimer=null,resultShown=false,aiSteps=0;
 // Presentation only: authoritative scores and the winner are never changed by counting.
-const SCORE_STEP_MS=100,SCORE_FINISH_MS=200;
-let scoreDisplay={key:null,values:null,observed:null,queue:[],active:false,timer:null,hold:null,epoch:0};
+const SCORE_STEP_MS=250,SCORE_FINISH_MS=300;
+let scoreDisplay={key:null,values:null,observed:null,queue:[],active:false,timer:null,hold:null,motions:0,epoch:0};
 function scoreDisplayKey(){return state?JSON.stringify([net?.mode||'cpu',net?.code||'',net?.round||0,state.first,state.players.map(p=>p.team)]):null;}
-function resetScoreDisplay(){clearTimeout(scoreDisplay.timer);clearTimeout(scoreDisplay.hold);scoreDisplay={key:null,values:null,observed:null,queue:[],active:false,timer:null,hold:null,epoch:scoreDisplay.epoch+1};}
+function resetScoreDisplay(){clearTimeout(scoreDisplay.timer);clearTimeout(scoreDisplay.hold);scoreDisplay={key:null,values:null,observed:null,queue:[],active:false,timer:null,hold:null,motions:0,epoch:scoreDisplay.epoch+1};}
 function scoreCountsBusy(){return screen==='match'&&scoreDisplay.active&&scoreDisplay.key===scoreDisplayKey();}
 function displayedScore(p,i){return scoreDisplay.values&&scoreDisplay.key===scoreDisplayKey()?scoreDisplay.values[i]:IDOL.score(p);}
 function scoreNumberHTML(p,i){return '<span class="score-value" data-score-player="'+i+'">'+displayedScore(p,i)+'</span>';}
@@ -1281,6 +1281,27 @@ function paintScoreDisplay(directions=[0,0]){
  }
 }
 function queueScoreTick(){const epoch=scoreDisplay.epoch;scoreDisplay.timer=setTimeout(()=>tickScoreDisplay(epoch),SCORE_STEP_MS);}
+function holdScoreForMotion(){
+ const epoch=scoreDisplay.epoch;scoreDisplay.motions++;
+ clearTimeout(scoreDisplay.timer);clearTimeout(scoreDisplay.hold);scoreDisplay.timer=null;scoreDisplay.hold=null;
+ let released=false;
+ return ()=>{
+  if(released||epoch!==scoreDisplay.epoch)return;released=true;scoreDisplay.motions--;
+  if(scoreDisplay.motions||!scoreDisplay.active)return;
+  if(scoreDisplay.queue.length)queueScoreTick();else settleScoreDisplay(epoch);
+ };
+}
+function settleScoreDisplay(epoch){
+ scoreDisplay.hold=setTimeout(()=>{
+  if(epoch!==scoreDisplay.epoch)return;
+  scoreDisplay.hold=null;
+  if(screen!=='match'||!state||scoreDisplay.key!==scoreDisplayKey()){resetScoreDisplay();return;}
+  scoreDisplay.active=false;paintScoreDisplay();
+  // Keep the existing board nodes: rebuilding them here interrupted spectator animations.
+  const indicator=$('.turn-indicator');if(indicator&&state.winner!==null)indicator.textContent='LIVE END · TURN '+state.turn;
+  renderModal();updateClockLabel();schedule();
+ },SCORE_FINISH_MS);
+}
 function tickScoreDisplay(epoch){
  if(epoch!==scoreDisplay.epoch)return;
  scoreDisplay.timer=null;
@@ -1291,12 +1312,7 @@ function tickScoreDisplay(epoch){
  if(scoreDisplay.values.every((n,i)=>n===target[i]))scoreDisplay.queue.shift();
  if(scoreDisplay.queue.length){queueScoreTick();return;}
  // Let the final number be visible before opening the result (including 20+ overshoots).
- scoreDisplay.hold=setTimeout(()=>{
-  if(epoch!==scoreDisplay.epoch)return;
-  scoreDisplay.hold=null;
-  if(screen!=='match'||!state||scoreDisplay.key!==scoreDisplayKey()){resetScoreDisplay();return;}
-  scoreDisplay.active=false;paintScoreDisplay();render();schedule();
- },SCORE_FINISH_MS);
+ settleScoreDisplay(epoch);
 }
 function syncScoreDisplay(){
  if(screen!=='match'||!state){if(scoreDisplay.key!==null)resetScoreDisplay();return;}
@@ -1305,7 +1321,7 @@ function syncScoreDisplay(){
  if(scores.every((n,i)=>n===scoreDisplay.observed[i]))return;
  scoreDisplay.observed=[...scores];scoreDisplay.queue.push([...scores]);scoreDisplay.active=true;
  clearTimeout(scoreDisplay.hold);scoreDisplay.hold=null;
- if(scoreDisplay.timer===null)queueScoreTick();
+ if(scoreDisplay.timer===null&&!scoreDisplay.motions)queueScoreTick();
 }
 let saved=null;try{saved=JSON.parse(localStorage.getItem(SAVE)||'null');if(saved?.version!==1||saved?.winner!==null)saved=null;}catch{}
 // Local artwork: six members, eighteen songs and ten events.
@@ -1772,12 +1788,12 @@ function captureMotion(a){if(!document.body)return null;const rect=el=>{if(!el)r
 // Match spectators by UID so surviving cards visibly slide forward before refill.
 function audienceMotionPlan(before,after,deck){const old=new Map(before.map(f=>[f.id,f.rect])),survivors=after.filter(f=>old.has(f.id)),removed=before.some(f=>!after.some(x=>x.id===f.id));const slides=survivors.flatMap(f=>{const r=old.get(f.id),x=r.left-f.rect.left,y=r.top-f.rect.top;return Math.abs(x)+Math.abs(y)>1?[{id:f.id,kind:'slide',x,y,delay:removed?180:0,duration:480}]:[];});if(deck)for(const f of after)if(!old.has(f.id))slides.push({id:f.id,kind:'refill',x:deck.left+deck.width/2-f.rect.left-f.rect.width/2,y:deck.top+deck.height/2-f.rect.top-f.rect.height/2,delay:slides.some(x=>x.kind==='slide')?700:removed?300:0,duration:460});return slides;}
 let motionVersion=0;
-function animateMotion(m){if(!m||typeof requestAnimationFrame==='undefined')return;if(typeof matchMedia==='function'&&matchMedia('(prefers-reduced-motion: reduce)').matches)return;const version=++motionVersion;requestAnimationFrame(()=>{if(version!==motionVersion)return;document.querySelectorAll('.motion-sprite').forEach(el=>el.remove());const at=el=>el?.getBoundingClientRect();const fly=(html,from,to,duration=850)=>{if(!from||!to)return;const el=document.createElement('div');el.className='motion-sprite';el.innerHTML=html;Object.assign(el.style,{position:'fixed',left:from.left+'px',top:from.top+'px',width:from.width+'px',height:from.height+'px',pointerEvents:'none',zIndex:50});document.body.append(el);const motion=el.animate([{transform:'translate(0,0) scale(1)',opacity:1},{transform:`translate(${(to.left-from.left)*.5}px,${(to.top-from.top)*.5}px) scale(.95)`,opacity:1,offset:.4},{transform:`translate(${to.left-from.left}px,${to.top-from.top}px) scale(.3)`,opacity:0}],{duration,easing:'ease-in-out'});motion.onfinish=()=>el.remove();};const zones=document.querySelectorAll('.unit-zone');if(m.art){const center=at(document.querySelector('.center-zone')),target=at(zones[m.p===1?0:1]?.querySelector('.memory'));if(center&&target){const from=m.card||{left:center.left+center.width/2-45,top:40,width:90,height:115};fly('<img src="'+ARTWORK[m.art]+'" style="width:100%;height:100%;object-fit:contain;border:2px solid #ebc8a4;border-radius:6px;background:#f2e7db">',from,target,1100);}}
+function animateMotion(m){if(!m||typeof requestAnimationFrame==='undefined')return;if(typeof matchMedia==='function'&&matchMedia('(prefers-reduced-motion: reduce)').matches)return;const release=holdScoreForMotion(),animations=[],track=animation=>{animations.push(animation.finished);return animation;},version=++motionVersion;requestAnimationFrame(()=>{if(version!==motionVersion){release();return;}try{document.querySelectorAll('.motion-sprite').forEach(el=>el.remove());const at=el=>el?.getBoundingClientRect();const fly=(html,from,to,duration=850)=>{if(!from||!to)return;const el=document.createElement('div');el.className='motion-sprite';el.innerHTML=html;Object.assign(el.style,{position:'fixed',left:from.left+'px',top:from.top+'px',width:from.width+'px',height:from.height+'px',pointerEvents:'none',zIndex:50});document.body.append(el);const motion=track(el.animate([{transform:'translate(0,0) scale(1)',opacity:1},{transform:`translate(${(to.left-from.left)*.5}px,${(to.top-from.top)*.5}px) scale(.95)`,opacity:1,offset:.4},{transform:`translate(${to.left-from.left}px,${to.top-from.top}px) scale(.3)`,opacity:0}],{duration,easing:'ease-in-out'}));motion.onfinish=()=>el.remove();};const zones=document.querySelectorAll('.unit-zone');if(m.art){const center=at(document.querySelector('.center-zone')),target=at(zones[m.p===1?0:1]?.querySelector('.memory'));if(center&&target){const from=m.card||{left:center.left+center.width/2-45,top:40,width:90,height:115};fly('<img src="'+ARTWORK[m.art]+'" style="width:100%;height:100%;object-fit:contain;border:2px solid #ebc8a4;border-radius:6px;background:#f2e7db">',from,target,1100);}}
  const cards=[...document.querySelectorAll('.audience-line > .audience-card')],audienceDeck=at(document.querySelector('.audience-deck > span'));
  for(const f of m.row){if(cards.some(el=>el.dataset.id===f.id))continue;const owner=state.players.findIndex(p=>p.fans.some(x=>x.uid===f.id));fly(f.html,f.rect,owner>=0?at(zones[owner===1?0:1]?.querySelector('.table-hud')):audienceDeck,500);}
- const after=cards.map(el=>({id:el.dataset.id,rect:at(el)}));for(const plan of audienceMotionPlan(m.row,after,audienceDeck)){const el=cards.find(x=>x.dataset.id===plan.id),refill=plan.kind==='refill';el.animate([{transform:`translate(${plan.x}px,${plan.y}px) scale(${refill?0.25:1})`,opacity:refill?0:1},{transform:'translate(0,0) scale(1)',opacity:1}],{duration:plan.duration,delay:plan.delay,easing:'cubic-bezier(.22,.75,.25,1)',fill:'backwards'});}
- for(const el of document.querySelectorAll('.hand-track > .playing-card'))if(!m.handIds.includes(el.dataset.id))el.animate([{opacity:0,transform:'translateY(-70px) rotate(8deg)'},{opacity:1,transform:'translateY(0) rotate(0)'}],{duration:600});
- });}
+ const after=cards.map(el=>({id:el.dataset.id,rect:at(el)}));for(const plan of audienceMotionPlan(m.row,after,audienceDeck)){const el=cards.find(x=>x.dataset.id===plan.id),refill=plan.kind==='refill';track(el.animate([{transform:`translate(${plan.x}px,${plan.y}px) scale(${refill?0.25:1})`,opacity:refill?0:1},{transform:'translate(0,0) scale(1)',opacity:1}],{duration:plan.duration,delay:plan.delay,easing:'cubic-bezier(.22,.75,.25,1)',fill:'backwards'}));}
+ for(const el of document.querySelectorAll('.hand-track > .playing-card'))if(!m.handIds.includes(el.dataset.id))track(el.animate([{opacity:0,transform:'translateY(-70px) rotate(8deg)'},{opacity:1,transform:'translateY(0) rotate(0)'}],{duration:600}));
+ }finally{Promise.allSettled(animations).then(release);}});}
 
 function recordMove(a,before){const i=before.pending?.p??before.active,p=before.players[i],c=p.hand.find(c=>c.uid===a.card);let title='',key='';if(a.type==='ticket'){title='くじ：'+IDOL.LOTTERY[state.lotteryLast.result].name;key='lottery-'+state.lotteryLast.result;}else if(c){title=IDOL.song(c).name;key=IDOL.songArt(c);}else if(a.type==='event'){title=EVENTS[a.id].event;key='event-'+a.id;}else title={end:'ターン交代',service:'ファンサービス',support:'声援チップ効果',buy:'買い物',leaderSkill:'怖いからこそ、全速力！',choose:'効果を選択'}[a.type]||'';const gained=state.players[i].fans.length-p.fans.length;lastMove={who:i?rival():'YOU',title,art:key,detail:(a.mode==='vol'?'VOL +'+IDOL.song(c).vol+'%':a.mode==='fan'?'FANモード':'')+(gained>0?' · 観客 +'+gained:'')};moveSerial++;}
 

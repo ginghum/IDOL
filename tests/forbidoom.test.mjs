@@ -170,7 +170,7 @@ for (const G of [browser, server]) {
       assert.equal(p.vol, 130);
       G.dispatch(s, choose('use'));
       assert.equal(p.vol, 120);
-      assert.equal(p.stimulus, 2);
+      assert.equal(p.stimulus, 2.5);
       p.ready.fill(true);
       p.stimulus = 3.5;
       s.row = [fan('trouble', 'trouble'), fan('light', 'lightA'), fan('light', 'lightB')];
@@ -187,7 +187,22 @@ for (const G of [browser, server]) {
       event(s, 'urumi');
       assert.equal(p.temp, 7);
       assert.equal(p.vol, 0);
-      assert.equal(p.stimulus, 1, 'Only actual reductions of ten count');
+      assert.equal(p.stimulus, 1, 'One actual VOL reduction grants one chip regardless of its amount');
+    }
+    for (const vol of [0, 1, 5, 10, 25, 100]) {
+      const s = setup('urumi', seat), p = s.players[seat];
+      p.vol = vol;
+      event(s, 'urumi');
+      assert.equal(p.vol, Math.max(0, vol - 40));
+      assert.equal(p.stimulus, vol > 0 ? 1 : 0, 'One chip for any actual reduction, none at zero');
+    }
+    {
+      const s = setup('urumi', seat), p = s.players[seat];
+      p.vol = 100;
+      s.row = [fan('heavy', 'heavy-a'), fan('heavy', 'heavy-b'), fan('heavy', 'heavy-c')];
+      play(s, 'urumi', 3, 'fan');
+      assert.equal(p.vol, 70);
+      assert.equal(p.stimulus, 3, 'Each separate heavy-fan decrease grants one chip');
     }
     for (const n of [1, 2, 3]) {
       const s = setup('urumi', seat, 'madoka'), p = s.players[seat];
@@ -209,7 +224,7 @@ for (const G of [browser, server]) {
       assert.equal(s.pending.text, 'VOLを10％下げて刺激を得ますか？');
       G.dispatch(s, choose(use ? 'use' : 'skip'));
       assert.equal(p.vol, raised - (use ? 10 : 0), 'All three VOL skills pay exactly ten');
-      assert.equal(p.stimulus, use ? n*0.5 + (leader === 'urumi' ? 0.5 : 0) : 0);
+      assert.equal(p.stimulus, use ? n*0.5 + (leader === 'urumi' ? 1 : 0) : 0);
       assert(G.detail({owner:'urumi', n}).volText.includes('VOLを10％下げ'));
     }
     const s = setup('madoka', seat), p = s.players[seat], q = s.players[1-seat];

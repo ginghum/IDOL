@@ -33,15 +33,15 @@ modal={kind:'opening'};renderModal();assert.match($('#modal').innerHTML,/data-ac
 modal={kind:'member-info',p:0,j:0};renderModal();assert.match($('#modal').innerHTML,/member-detail-portrait/);
 // Existing hand items must not replay the draw animation on unrelated state updates.
 modal=null;state.players[0].items=[{uid:'meat-existing',item:'meat'}];state.players[0].fanChips=2;
-document.body={};const animated=[],displayed=[...state.players[0].hand,...IDOL.items(state.players[0]),{uid:'fan-chips'}].map(c=>({dataset:{id:c.uid},animate(){animated.push(c.uid);}}));
-document.querySelectorAll=selector=>selector==='.hand-track > .playing-card'?displayed:selector==='.playing-card'?[...displayed,{dataset:{id:'dialog-item'},animate(){animated.push('dialog-item');}}]:[];
+document.body={};const animated=[],displayed=[...state.players[0].hand,...IDOL.items(state.players[0]),{uid:'fan-chips'}].map(c=>({dataset:{id:c.uid},animate(){animated.push(c.uid);return {finished:Promise.resolve()};}}));
+document.querySelectorAll=selector=>selector==='.hand-track > .playing-card'?displayed:selector==='.playing-card'?[...displayed,{dataset:{id:'dialog-item'},animate(){animated.push('dialog-item');return {finished:Promise.resolve()};}}]:[];
 $('.audience-deck > span').getBoundingClientRect=()=>null;
 const beforeOpponent=captureMotion({});
 
 animateMotion(beforeOpponent);assert.deepEqual(animated,[],'Opponent updates must not animate existing meat or fan chips');
-displayed.push({dataset:{id:'meat-new'},animate(){animated.push('meat-new');}});animateMotion(beforeOpponent);assert.deepEqual(animated,['meat-new'],'Only a newly acquired item animates');
+displayed.push({dataset:{id:'meat-new'},animate(){animated.push('meat-new');return {finished:Promise.resolve()};}});animateMotion(beforeOpponent);assert.deepEqual(animated,['meat-new'],'Only a newly acquired item animates');
 animated.length=0;const beforeDraw=captureMotion({});state.players[0].items.push({uid:'meat-new',item:'meat'});
-const beforeNextDraw=captureMotion({});displayed.push({dataset:{id:'song-new'},animate(){animated.push('song-new');}});animateMotion(beforeNextDraw);assert.deepEqual(animated,['song-new'],'New songs retain their draw animation');
+const beforeNextDraw=captureMotion({});displayed.push({dataset:{id:'song-new'},animate(){animated.push('song-new');return {finished:Promise.resolve()};}});animateMotion(beforeNextDraw);assert.deepEqual(animated,['song-new'],'New songs retain their draw animation');
 delete document.body;
 screen='setup';modal=null;render();assert.match($('#app').innerHTML,/casting-grid/);assert.equal(($('#app').innerHTML.match(/class="casting-card /g)||[]).length,ROSTER_PAGE_SIZE);
 `) (document,{getItem:()=>null,setItem(){}},()=>0,()=>{},assert);
