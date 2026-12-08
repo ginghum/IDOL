@@ -16,13 +16,6 @@ ChatGPT・Codexや別の担当が、`ginghum/IDOL` のGitHubリポジトリか�
 
 ## 進行中の作業
 
-### forbidoom! の3人追加
-
-- 仕様確定　雲居時音、不破円、橘潤美の設定・楽曲・イベント・素材の詳細は[forbidoom! 確定仕様](forbidoom.md)を参照。
-- 実装状況（2026-12-08確認）　[`forbidoom-implementation` の `fc07e3e`](https://github.com/ginghum/IDOL/tree/fc07e3e4f72b5b7b9af8a73ba1066fabdebf3225)で、両エンジンのキャラ定義、円のクイズ、潤美の刺激、時音のイベントの一部を確認。時音の家族チップ処理と得点連動には未実装部分があり、編成フィルターのメンバー欄は空。専用テスト・素材ファイルの追加はこのブランチの差分に含まれていない。PRとマージ・公開は確認できていない。
-- 素材状況　立ち絵3枚、楽曲9枚、イベント3枚は `assets/art/` に保存済み。[確定仕様の画像素材欄](forbidoom.md#画像素材)に対応パスと `ARTWORK` キーを記載。
-- 再開手順　ブランチの最新差分と関連する自動作業を確認する。下記の秋奈テストの失敗を切り分け、時音の処理、3人のCPU・UI・対人戦対応、専用テストを完成させる。素材コミットを取り込み、`ARTWORK` に登録して表示を確認する。最後に新規・回帰テストと両公開先を確認する。
-
 ### 既存アイドル17人の性能調整
 
 [PR #33](https://github.com/ginghum/IDOL/pull/33)はこのうち鑑・河奈・釉・千登勢に関わる別件。2026-12-08の確認時点で未マージ。確認したheadは `4a5913a` で、[GitHub Actionsのrulesテスト](https://github.com/ginghum/IDOL/actions/runs/48021641711)は成功。マージできない理由と、Pages・対人戦サーバーの公開状況は未確認。河奈の無料権や参照範囲など、PRに含まれる詳細はPR本文と差分を確認する。
@@ -58,6 +51,13 @@ ChatGPT・Codexや別の担当が、`ginghum/IDOL` のGitHubリポジトリか�
 ## 作業記録
 
 新しい記録をこの節の先頭に追加する。日付と作業名を見出しにし、変更内容、テストのコマンドと結果（未実施や失敗を含む）、残作業と次の一手、作業を参照できるブランチ・PR等を記録する。仕様や素材を既存資料で更新した場合は、その箇所へのリンクを記載する。
+
+### 2026-12-08 forbidoom! の3人追加
+
+- 変更　時音の家族チップ、円の対戦相手クイズ、潤美の刺激をブラウザと対人戦サーバーに実装。エクストラ編成、CPU、選択と結果表示、カード案内、画像15枚を追加。詳しい仕様は[forbidoom! 確定仕様](forbidoom.md)を参照。
+- テスト　GitHub Actionsと同じ手順で既存・専用の94ファイルと `node room-server/rooms.test.mjs` が成功。専用テストでは両エンジン・両席、非公開カード、回答権、得点、160試合のCPU対戦を確認。対人戦サーバーの既存テストと `npm run build` も成功した。
+- 参照　作業ブランチ `complete-forbidoom`。対人戦サイトの更新ソースは `fa194f5b7862bf19030fadbed8d15cacd8c0ca30`。
+- 公開確認　ゲームは[GitHub Pages](https://ginghum.github.io/IDOL/)、対人戦は[既存Sitesの対人戦ルーム](https://idol-four-digit-rooms.ginnosukeginno.chatgpt.site/)が対象。既存17人の調整の確認先は、上の進行中の項目を参照。
 
 ### 2026-12-08 forbidoom! 採用画像の保存
 
