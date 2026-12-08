@@ -79,6 +79,8 @@
 | 不破円 | [`idol-madoka`](../assets/art/idol-madoka.webp) | [`song-madoka-1`](../assets/art/song-madoka-1.webp) | [`song-madoka-2`](../assets/art/song-madoka-2.webp) | [`song-madoka-3`](../assets/art/song-madoka-3.webp) | [`event-madoka`](../assets/art/event-madoka.webp) |
 | 橘潤美 | [`idol-urumi`](../assets/art/idol-urumi.webp) | [`song-urumi-1`](../assets/art/song-urumi-1.webp) | [`song-urumi-2`](../assets/art/song-urumi-2.webp) | [`song-urumi-3`](../assets/art/song-urumi-3.webp) | [`event-urumi`](../assets/art/event-urumi.webp) |
 
+立ち絵3枚は2026-12-08に採用された暗紫〜黒背景版へ差し替え済み。人物デザインを引き継ぎ、既存IDOL立ち絵の背景に合わせた。`ARTWORK` の3キーには `?v=20261208-dark` を付け、旧白背景のキャッシュを更新する。楽曲・イベント画像の対応は従来通り。
+
 ## 実装・確認範囲
 
 - キャラ選択、ユニット別フィルター、リーダー選択、ランダム・おすすめ編成、イベント選択、カード一覧、遊び方、ギャラリー、対戦画面、勝負履歴、CPU戦、オンライン対人戦。既存のスマホ表示、紫系の配色、ページ操作とスワイプを維持する。
