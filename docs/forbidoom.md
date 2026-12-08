@@ -71,11 +71,13 @@
 
 ## 画像素材
 
-立ち絵3枚、楽曲9枚、イベント3枚の計15枚。各人につき立ち絵1枚とアルバム画像4枚。
+採用済みの立ち絵3枚、楽曲9枚、イベント3枚を `assets/art/` に保存済み。リンクのラベルは実装時に使う `ARTWORK` キー。`index.html` への登録は新キャラクターの実装時に行う。
 
-- 採用済みの素材は別チャットにあり、引き継ぎ資料に画像実ファイルは含まれていない。取得とカード対応が確認できた素材から `assets/art/` と `ARTWORK` に登録する。
-- 記録のある添付名は `1000038353.png`、`1000038354.png`、`1000038355.png`、`1000038356.png`、`1000038357.png`、`1000038358.png`、`1000038359.png`。カードとの対応は画像を見て確定する。
-- 円の技2・技3・イベントは短髪の修正版、潤美の技3は技2と雰囲気が異なる再生成版を優先する。取得できない素材は不足として記録し、採用済み素材を使う。画像の取得とコード実装は並行して進められる。
+| メンバー | 立ち絵 | 技1 | 技2 | 技3 | 専用イベント |
+| --- | --- | --- | --- | --- | --- |
+| 雲居時音 | [`idol-shion`](../assets/art/idol-shion.webp) | [`song-shion-1`](../assets/art/song-shion-1.webp) | [`song-shion-2`](../assets/art/song-shion-2.webp) | [`song-shion-3`](../assets/art/song-shion-3.webp) | [`event-shion`](../assets/art/event-shion.webp) |
+| 不破円 | [`idol-madoka`](../assets/art/idol-madoka.webp) | [`song-madoka-1`](../assets/art/song-madoka-1.webp) | [`song-madoka-2`](../assets/art/song-madoka-2.webp) | [`song-madoka-3`](../assets/art/song-madoka-3.webp) | [`event-madoka`](../assets/art/event-madoka.webp) |
+| 橘潤美 | [`idol-urumi`](../assets/art/idol-urumi.webp) | [`song-urumi-1`](../assets/art/song-urumi-1.webp) | [`song-urumi-2`](../assets/art/song-urumi-2.webp) | [`song-urumi-3`](../assets/art/song-urumi-3.webp) | [`event-urumi`](../assets/art/event-urumi.webp) |
 
 ## 実装・確認範囲
 
