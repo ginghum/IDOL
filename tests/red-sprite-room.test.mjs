@@ -11,6 +11,7 @@ for(const leader of ['riri','chitose','kokone'])for(const seat of [0,1]){
  for(const who of [0,1])assert.equal((await req('/'+code+'/prepare',{round:1,config},who)).status,200);
  for(const who of [0,1])assert.equal((await req('/'+code+'/ready',{},who)).status,200);
  let d=await req('/'+code,undefined,seat);assert.equal(d.state.active,0);assert.equal(d.state.players[0].leader,leader);assert(d.state.players[1].hand.every(c=>!c.owner));
+ if(leader==='chitose'&&d.state.pending){assert.equal(d.state.pending.kind,'chitoseStart');d=await action(code,{type:'choose',value:'skip'},seat);assert.equal(d.status,200);}
  const card=d.state.players[0].hand[0],p=d.state.players[0],own=p.team.indexOf(card.owner),actors=[own,...p.team.map((_,j)=>j).filter(j=>j!==own)].slice(0,card.n);
  const rev=d.rev;assert.equal((await action(code,{type:'play',card:card.uid,actors,mode:'vol'},1-seat)).status,400);assert.equal((await req('/'+code)).rev,rev);
  d=await action(code,{type:'play',card:card.uid,actors,mode:'vol'},seat);assert.equal(d.status,200);assert(d.state.players[0].memory.some(c=>c.uid===card.uid));
