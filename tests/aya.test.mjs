@@ -47,7 +47,7 @@ const nodes=new Map(),document={querySelector(k){if(!nodes.has(k))nodes.set(k,{i
 new Function('document','localStorage','setTimeout','clearTimeout','assert',code+`
 assert.equal(cardSeries('character','aya'),'extra');assert.equal(cardSeries('event','aya'),'extra');rosterQuery='ほうつきあや';assert.deepEqual(rosterIDs(),['aya']);
 state=IDOL.create(['aya','hikari','hana'],'aya',['shio','rai','homura'],'shio',0,9);screen='match';modal=null;state.players[0].songsPlayed=3;assert.match(tableHUD(state.players[0],0),/終了時★2/);
-state.pending={kind:'ayaReady',p:0,options:['skip','1'],cost:20,all:false,text:'彩の追加効果'};renderModal();assert.match($('#modal').innerHTML,/今回は使わない/);assert.match($('#modal').innerHTML,/轍光を未行動に/);assert.match($('#modal').innerHTML,/補充後の観客ゾーン/);assert.match($('#modal').innerHTML,/現在の手札/);for(const f of state.row)assert($('#modal').innerHTML.includes(FAN[f.type].name));
+state.pending={kind:'ayaReady',p:0,options:['skip','1'],cost:20,all:false,text:'彩の追加効果'};renderModal();assert.match($('#modal').innerHTML,/今回は使わない/);assert.match($('#modal').innerHTML,/轍光を未行動に/);assert.match($('#modal').innerHTML,/補充後の観客ゾーン/);assert(!$('#modal').innerHTML.includes('現在の手札'));assert(!$('#modal').innerHTML.includes('choice-hand-reference'));for(const f of state.row)assert($('#modal').innerHTML.includes(FAN[f.type].name));
 state.pending={kind:'ayaReady',p:0,options:['skip','all'],cost:30,all:true,text:'彩の追加効果'};renderModal();assert.match($('#modal').innerHTML,/仲間全員を未行動に/);
 modal={kind:'rules',section:'characters',character:'aya'};renderModal();assert.match($('#modal').innerHTML,/名もなき才に、喝采を。/);assert.match($('#modal').innerHTML,/私にできること、全部/);
 `)(document,{getItem:()=>null,setItem(){}},()=>0,()=>{},assert);
