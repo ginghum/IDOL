@@ -4,7 +4,7 @@ const code=readFileSync(new URL('../index.html',import.meta.url),'utf8').match(/
 function test(meatPayment=false){const nodes=new Map(),listeners={},document={querySelectorAll:()=>[],querySelector(k){if(!nodes.has(k))nodes.set(k,{innerHTML:'',querySelector:()=>null});return nodes.get(k);},addEventListener(k,fn){listeners[k]=fn;}};
 new Function('document','localStorage','setTimeout','clearTimeout','assert','listeners','meatPayment',code+String.raw`
 const click=(action,id)=>listeners.click({target:{closest:()=>({dataset:{action,id},disabled:false})}});
-state=IDOL.create(['chitose','hakka','kayo'],'chitose',['rai','hana','shio'],'rai',0,1839,['chitose','switch','mc']);screen='match';modal=null;
+state=IDOL.create(['chitose','hakka','kayo'],'chitose',['rai','hana','shio'],'rai',0,1839,['chitose','switch','mc']);screen='match';modal=null;assert.equal(state.pending.kind,'chitoseStart');IDOL.dispatch(state,{type:'choose',value:'skip'});
 const p=state.players[0],q=state.players[1],all=[...p.hand,...p.deck],own=all.filter(c=>c.owner==='chitose').slice(0,3),cards=meatPayment?all.filter(c=>c.owner!=='chitose').slice(0,7):[...own,...all.filter(c=>!own.includes(c)).slice(0,7)],ids=new Set(cards.map(c=>c.uid));p.hand=p.hand.filter(c=>!ids.has(c.uid));p.deck=p.deck.filter(c=>!ids.has(c.uid));p.memory.push(...cards);if(meatPayment)for(let i=0;i<3;i++)p.items.push({uid:'payment-meat-'+i,item:'meat'});
 assert(IDOL.eventOK(state,0,'chitose'));click('event','chitose');assert.equal(selection.memory.length,10);assert.match($('#modal').innerHTML,/data-action="event-confirm" disabled/);
 assert(!$('#modal').innerHTML.includes('data-action="event-target" data-id="rai"'));
