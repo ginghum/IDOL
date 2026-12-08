@@ -45,7 +45,8 @@ for (const G of [browser, server]) {
         const song = G.song({owner: id, n});
         assert.deepEqual([song.need, song.vol, song.fan], [40 + n * 20, n * 10, n]);
         for (const key of [G.songArt({owner: id, n}), 'idol-' + id, 'event-' + id]) {
-          assert(html.includes('"' + key + '": "assets/art/' + key + '.webp"'));
+          const version = key === 'idol-' + id ? '?v=20261208-dark' : '';
+          assert(html.includes('"' + key + '": "assets/art/' + key + '.webp' + version + '"'));
           assert(existsSync(new URL('../assets/art/' + key + '.webp', import.meta.url)));
         }
       }
