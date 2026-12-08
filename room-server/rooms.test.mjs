@@ -70,3 +70,56 @@ try{
  await req('/'+room+'/leave',{},guest);assert.equal((await req('/'+room)).data.opponentLeft,true);assert.equal((await req('/'+room+'/rematch',{round:2})).status,409);
 }finally{Date.now=originalNow;}
 console.log('99-second turns, opponent 30-second decisions, paused time restoration, first-option timeout, both result views and mutual idempotent rematches passed');
+
+// New characters share the same authorization, hidden-card and timeout rules.
+const forbidoom = {team:['madoka','shion','urumi'],leader:'madoka',events:['madoka','shion','urumi'],first:'0'};
+const shion = {...forbidoom,leader:'shion'};
+const quizRoom = (await req('',{ticket:host,config:forbidoom,protocol:PROTOCOL})).data.code;
+await req('/'+quizRoom+'/join',{ticket:guest,config:shion,protocol:PROTOCOL},guest);
+await req('/'+quizRoom+'/ready',{});
+await req('/'+quizRoom+'/ready',{},guest);
+const quizKey = 'rooms/'+quizRoom+'.json';
+let quizClock = Date.now();
+Date.now = () => quizClock;
+try {
+ const entry = bucket.map.get(quizKey), record = JSON.parse(entry.value), p = record.state.players[0];
+ let song = p.hand.find(c=>c.owner==='madoka'&&c.n===1);
+ if(!song){
+  song = p.deck.splice(p.deck.findIndex(c=>c.owner==='madoka'&&c.n===1),1)[0];
+  p.hand.push(song);
+ }
+ p.deck.unshift({uid:'private-quiz-top',owner:'urumi',n:2});
+ p.fans.push({uid:'quiz-room-fan',type:'light',lock:null});
+ record.deadline = quizClock+51000;
+ entry.value = JSON.stringify(record);
+ const action = await req('/'+quizRoom+'/action',{rev:record.rev,requestId:'quiz-room-play',action:{type:'play',card:song.uid,mode:'vol',actors:[0]}});
+ assert.equal(action.status,200);
+ assert.equal(action.data.clockMode,'choice');
+ assert.equal(action.data.turnRemaining,51000);
+ assert.equal(action.data.deadline-quizClock,30000);
+ const opponent = await req('/'+quizRoom,undefined,guest);
+ assert.deepEqual(opponent.data.state.pending.options,['1','2','3']);
+ assert(!JSON.stringify(opponent.data.state).includes('private-quiz-top'));
+ assert(!JSON.stringify(opponent.data.state).includes('冷笑カタルシス'));
+ const payload = {rev:action.data.rev,requestId:'quiz-room-guess',action:{type:'choose',value:'2'}};
+ assert.equal((await req('/'+quizRoom+'/action',payload)).status,400);
+ const answered = await req('/'+quizRoom+'/action',payload,guest);
+ assert.equal(answered.status,200);
+ assert.equal(answered.data.clockMode,'turn');
+ assert.equal(answered.data.deadline-quizClock,51000);
+ assert.equal(answered.data.state.quizLast.cards[0].name,'冷笑カタルシス');
+ assert.equal((await req('/'+quizRoom+'/action',payload,guest)).data.rev,answered.data.rev);
+ const ending = await req('/'+quizRoom+'/action',{rev:answered.data.rev,requestId:'quiz-room-end',action:{type:'end'}});
+ assert.equal(ending.data.clockMode,'choice');
+ const place = await req('/'+quizRoom+'/action',{rev:ending.data.rev,requestId:'quiz-room-family',action:{type:'choose',value:'place'}},guest);
+ assert.equal(place.data.state.pending.kind,'familyTarget');
+ quizClock = place.data.deadline;
+ const timed = await req('/'+quizRoom,undefined,guest);
+ assert.equal(timed.data.state.turn,2);
+ assert.equal(timed.data.clockMode,'turn');
+ assert.equal(timed.data.deadline-quizClock,99000);
+ assert.equal(timed.data.state.players[1].fans[0].family,undefined);
+} finally {
+ Date.now = originalNow;
+}
+console.log('forbidoom! room: opponent authority, private quiz, reveal, retry, resumed clock, and family timeout passed.');
