@@ -4,7 +4,7 @@ import {IDOL as server} from '../room-server/idol-engine.mjs';
 const html=readFileSync(new URL('../index.html',import.meta.url),'utf8');
 const browser=new Function(html.slice(html.indexOf('const IDOL = (() => {'),html.indexOf('const $=s=>'))+';return IDOL;')();
 for(const G of [browser,server])for(const seat of [0,1]){
- const make=()=>{const a=['chitose','kana','kokone'],b=['chitose','kayo','hana'];return seat?G.create(b,'kayo',a,'chitose',seat,1831):G.create(a,'chitose',b,'kayo',seat,1831);};
+ const make=()=>{const a=['chitose','kana','kokone'],b=['chitose','kayo','hana'];const s=seat?G.create(b,'kayo',a,'chitose',seat,1831):G.create(a,'chitose',b,'kayo',seat,1831);assert.equal(s.pending.kind,'chitoseStart');G.dispatch(s,{type:'choose',value:'skip'});return s;};
  function give(p,owner,n,zone='hand'){for(const z of ['hand','deck','memory','discard']){const at=p[z].findIndex(c=>c.owner===owner&&c.n===n);if(at>=0){const c=p[z].splice(at,1)[0];p[zone].push(c);return c;}}throw Error('fixture card');}
  function target(s){const q=s.players[1-seat],at=s.audience.findIndex(f=>f.type==='light'),f=s.audience.splice(at,1)[0];q.fans.push(f);return f;}
  const settle=s=>{while(s.pending)G.dispatch(s,G.ai(s));};
