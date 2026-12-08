@@ -30,7 +30,7 @@ function run(team, leader, enemy, firstSeed, seat, focus, policy = 'default') {
     const z = s.pending, p = s.players[seat];
     // Sensitivity only: use the player's own hand and public VOL/board, never hidden opponent data.
     if (policy !== 'default' && z?.p === seat && z.kind === 'urumiVol') {
-      a = {type: 'choose', value: p.stimulus < 8 && p.vol - z.n * 10 >= 60 ? 'use' : 'skip'};
+      a = {type: 'choose', value: p.stimulus < 8 && p.vol - 10 >= 60 ? 'use' : 'skip'};
     }
     if (policy === 'bank' && !z && s.active === seat && p.stimulus < 1 && p.vol >= 60 && G.score(p) < 17) {
       const c = p.hand.filter(c => c.owner === 'urumi' && c.n >= 2 && G.actors(p, c)).sort((a, b) => b.n - a.n)[0];
@@ -90,5 +90,5 @@ for (const id of sensitivity ? ['urumi'] : trio) for (const role of ['leader', '
   summaries.push(result);
   console.log(JSON.stringify(result));
 }
-const result = {seed, engineRevision: 'b5bcf2d', conditions: sensitivity ? 'Same 400 contexts and both seats; 3200 Urumi games. floor60: accept own VOL sacrifice if remaining VOL >= 60. bank: same plus prefer 2/3-person Urumi VOL when stimulus < 1, VOL >= 60 and score < 17. Other decisions unchanged; policy experiments only, shipped CPU unchanged.' : '400 shared seeded random contexts per character/role, both seats, existing 37-character partners/opponents/replacement; own dedicated event + request + lastOrder, heuristic CPU unchanged, 2200-action limit; 9600 total games; no human win-rate claim', summaries};
-fs.writeFileSync(new URL(sensitivity ? './forbidoom-urumi-sensitivity.json' : './forbidoom-balance.json', import.meta.url), JSON.stringify(result, null, 2) + '\n');
+const result = {seed, engineRevision: process.argv.find(a => a.startsWith('--revision='))?.slice(11) || 'forbidoom-dec8-adjustment', conditions: sensitivity ? 'Same 400 contexts and both seats; 3200 Urumi games. floor60: accept own VOL sacrifice if remaining VOL >= 60. bank: same plus prefer 2/3-person Urumi VOL when stimulus < 1, VOL >= 60 and score < 17. Other decisions unchanged; policy experiments only, shipped CPU unchanged.' : '400 shared seeded random contexts per character/role, both seats, existing 37-character partners/opponents/replacement; own dedicated event + request + lastOrder, heuristic CPU unchanged, 2200-action limit; 9600 total games; no human win-rate claim', summaries};
+fs.writeFileSync(new URL(process.argv.find(a => a.startsWith('--output='))?.slice(9) || (sensitivity ? './forbidoom-urumi-sensitivity.json' : './forbidoom-balance.json'), import.meta.url), JSON.stringify(result, null, 2) + '\n');
