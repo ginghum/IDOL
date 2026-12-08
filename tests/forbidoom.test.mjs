@@ -81,12 +81,11 @@ for (const G of [browser, server]) {
       assert.equal(p.familyPoints, G.fanPoints(q, q.fans[1]));
 
       q.fans[2].family = true;
-      q.fans[3].family = true;
       s.active = 1 - seat;
       q.items = [];
       G.dispatch(s, {type: 'end'});
       assert.equal(s.pending.kind, 'familyEnd');
-      assert(!s.pending.options.includes('place'), 'Only moves are allowed at the three-chip cap');
+      assert(!s.pending.options.includes('place'), 'Only moves are allowed at the two-chip cap');
       G.dispatch(s, choose('skip'));
       const previous = p.hand.length;
       event(s, 'shion');
@@ -98,9 +97,9 @@ for (const G of [browser, server]) {
       G.dispatch(s, {type: 'end'});
       assert(s.pending.options.includes('place'));
       G.dispatch(s, choose('place'));
-      assert.deepEqual(s.pending.options, ['skip', 'negative', 'fifth']);
+      assert.deepEqual(s.pending.options, ['skip', 'negative', 'fourth', 'fifth']);
       G.dispatch(s, choose('fifth'));
-      assert.equal(q.fans.filter(f => f.family).length, 4);
+      assert.equal(q.fans.filter(f => f.family).length, 3);
 
       // A marked spectator returning to the audience deck loses its chip.
       s.active = 1 - seat;
@@ -157,7 +156,7 @@ for (const G of [browser, server]) {
         G.dispatch(s, choose('1'));
         const shown = Math.min(count, 3);
         assert.equal(s.quizLast.cards.length, shown);
-        assert.equal(p.fanChips, (shown-1)*2);
+        assert.equal(p.fanChips, shown-1);
         assert.equal(q.fanChips, 1);
         assert.equal(p.chips, chips);
         assert.equal(p.hand.length, before);
@@ -170,8 +169,8 @@ for (const G of [browser, server]) {
       play(s, 'urumi', 3, 'vol');
       assert.equal(p.vol, 130);
       G.dispatch(s, choose('use'));
-      assert.equal(p.vol, 100);
-      assert.equal(p.stimulus, 3);
+      assert.equal(p.vol, 120);
+      assert.equal(p.stimulus, 2);
       p.ready.fill(true);
       p.stimulus = 3.5;
       s.row = [fan('trouble', 'trouble'), fan('light', 'lightA'), fan('light', 'lightB')];
@@ -196,9 +195,29 @@ for (const G of [browser, server]) {
       p.vol = 100;
       play(s, 'urumi', n, 'vol');
       G.dispatch(s, choose('use'));
-      assert.equal(p.vol, 100);
+      assert.equal(p.vol, 100 + n*10 - 10);
       assert.equal(p.stimulus, 8);
     }
+  }
+  for (const seat of [0, 1]) {
+    for (const leader of ['urumi', 'madoka']) for (const n of [1, 2, 3]) for (const start of [0, 100, 200]) for (const use of [false, true]) {
+      const s = setup('urumi', seat, leader), p = s.players[seat];
+      p.vol = start;
+      play(s, 'urumi', n, 'vol');
+      const raised = Math.min(200, start + n*10);
+      assert.equal(p.vol, raised);
+      assert.equal(s.pending.text, 'VOLを10％下げて刺激を得ますか？');
+      G.dispatch(s, choose(use ? 'use' : 'skip'));
+      assert.equal(p.vol, raised - (use ? 10 : 0), 'All three VOL skills pay exactly ten');
+      assert.equal(p.stimulus, use ? n*0.5 + (leader === 'urumi' ? 0.5 : 0) : 0);
+      assert(G.detail({owner:'urumi', n}).volText.includes('VOLを10％下げ'));
+    }
+    const s = setup('madoka', seat), p = s.players[seat], q = s.players[1-seat];
+    p.deck = [1, 2, 3].map((n, j) => card('madoka', n, 'all-wrong-' + j));
+    event(s, 'madoka');
+    G.dispatch(s, choose('3'));
+    assert.equal(p.fanChips, 2, 'Two incorrect cards give two points, not four');
+    assert.equal(q.fanChips, 1);
   }
   for (let seed = 1; seed <= 80; seed++) {
     const s = G.create(unit, unit[seed%3], unit, unit[(seed+1)%3], seed%2, seed);
