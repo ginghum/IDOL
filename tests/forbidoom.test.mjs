@@ -52,71 +52,49 @@ for (const G of [browser, server]) {
       }
     }
     {
-      const s = setup('shion', seat), p = s.players[seat], q = s.players[1 - seat];
-      q.fans = [fan('anti', 'negative'), fan('light', 'bonus', {plusOne: 2}), fan('light', 'third'), fan('core', 'fourth'), fan('light', 'fifth')];
-      p.vol = 100;
-      s.row = [fan('light', 'r0'), fan('light', 'r1'), fan('light', 'r2')];
-      play(s, 'shion', 2, 'fan');
-      assert.equal(s.pending.kind, 'familyTarget');
-      assert.equal(s.pending.p, seat);
-      G.dispatch(s, choose('negative'));
-      assert.equal(q.fans[0].family, true);
-      assert.equal(p.familyPoints, G.fanPoints(q, q.fans[0]));
-      assert.equal(G.score(p), p.fans.reduce((n, f) => n + G.fanPoints(p, f), 0) + p.familyPoints);
-
-      // An opponent's turn end offers both placing and moving, with no double mark.
-      s.active = 1 - seat;
-      G.dispatch(s, {type: 'end'});
-      assert.equal(s.pending.kind, 'familyEnd');
-      assert.deepEqual(s.pending.options, ['skip', 'place', 'negative']);
-      assert.throws(() => G.peerAction(s, choose('negative'), 1 - seat), /手番/);
-      G.dispatch(s, choose('negative'));
-      assert(!s.pending.options.includes('negative'));
-      G.dispatch(s, choose('bonus'));
-      assert.equal(s.active, seat);
-      assert.equal(q.fans[0].family, undefined);
-      assert.equal(p.familyPoints, G.fanPoints(q, q.fans[1]));
-      q.fans[1].plusOne++;
-      G.dispatch(s, {type: 'service', actor: 0});
-      assert.equal(p.familyPoints, G.fanPoints(q, q.fans[1]));
-
-      q.fans[2].family = true;
-      s.active = 1 - seat;
-      q.items = [];
-      G.dispatch(s, {type: 'end'});
-      assert.equal(s.pending.kind, 'familyEnd');
-      assert(!s.pending.options.includes('place'), 'Only moves are allowed at the two-chip cap');
-      G.dispatch(s, choose('skip'));
-      const previous = p.hand.length;
-      event(s, 'shion');
-      assert.equal(p.familyUnlimited, true);
-      assert.equal(p.hand.length, previous + 3);
-      assert(p.hand.slice(-3).every(c => c.owner === 'shion' && c.n === 3 && c.generatedBy === 'familia'));
-      assert.equal(new Set(p.hand.map(c => c.uid)).size, p.hand.length);
-      s.active = 1 - seat;
-      G.dispatch(s, {type: 'end'});
-      assert(s.pending.options.includes('place'));
-      G.dispatch(s, choose('place'));
-      assert.deepEqual(s.pending.options, ['skip', 'negative', 'fourth', 'fifth']);
-      G.dispatch(s, choose('fifth'));
-      assert.equal(q.fans.filter(f => f.family).length, 3);
-
-      // A marked spectator returning to the audience deck loses its chip.
-      s.active = 1 - seat;
-      s.pending = {p: 1 - seat, kind: 'trouble', options: ['bonus']};
-      G.dispatch(s, choose('bonus'));
-      assert.equal(s.audience.at(-1).family, undefined);
-      assert.equal(p.familyPoints, q.fans.filter(f => f.family).reduce((n, f) => n + G.fanPoints(q, f), 0));
+      const s = setup('shion', seat), p = s.players[seat], q = s.players[1-seat];
+      q.fans = [fan('anti','negative'), fan('light','bonus',{plusOne:2}), fan('core','core'),fan('light','last')];
+      p.vol=100;p.chips=12;s.row=[fan('light','r0'),fan('light','r1'),fan('light','r2')];
+      play(s,'shion',2,'fan');assert.equal(s.pending,null,'Songs no longer place family chips');assert.equal(p.chips,12);
+      assert.equal(G.familyLimit(p),1);
+      const action={type:'support',effect:'family',target:'negative'};
+      assert.throws(()=>G.peerAction(s,action,1-seat),/手番/);
+      G.dispatch(s,action);assert(q.fans[0].family);assert.equal(p.chips,9);assert.equal(p.familyPoints,G.fanPoints(q,q.fans[0]));
+      const snapshot=JSON.stringify(s);assert.throws(()=>G.dispatch(s,{...action,target:'core'}));assert.equal(JSON.stringify(s),snapshot,'Repeated use cannot spend chips');
+      G.dispatch(s,{type:'end'});assert.equal(s.pending,null,'No opposing turn-end family choice');
+      G.dispatch(s,{type:'end'});assert.equal(s.active,seat);
+      assert.throws(()=>G.dispatch(s,{...action,target:'core'}),'Cannot place a second chip at initial capacity');
+      G.dispatch(s,{...action,target:'bonus',from:'negative'});assert.equal(q.fans[0].family,undefined);assert(q.fans[1].family);assert.equal(p.familyPoints,3);
+      q.fans[1].plusOne++;G.dispatch(s,{type:'service',actor:0});assert.equal(p.familyPoints,4,'Family copies the live modified points');
+      const previous=p.hand.length,beforeEventChips=p.chips;event(s,'shion');assert.equal(G.familyLimit(p),2);assert.equal(p.hand.length,previous,'Event neither draws nor generates songs');
+      assert.equal(s.pending.kind,'familyTarget');G.dispatch(s,choose('last'));assert.equal(q.fans.filter(f=>f.family).length,2);
+      assert.equal(p.familyPoints,5);assert.equal(p.chips,beforeEventChips,'Event placement is free and separate from paid support');
+      p.events.find(e=>e.id==='shion').used=false;event(s,'shion');assert.equal(s.pending,null,'Event reuse cannot increase capacity or place again');assert.equal(G.familyLimit(p),2);
+      s.pending={p:1-seat,kind:'trouble',options:['bonus']};G.dispatch(s,choose('bonus'));assert.equal(s.audience.at(-1).family,undefined);assert.equal(p.familyPoints,1);assert.equal(G.familyLimit(p),2,'Departing spectators return the chip to reserve');
     }
     {
-      const s = setup('shion', seat), p = s.players[seat], q = s.players[1-seat];
-      q.fans = [fan('core', 'winning', {plusOne: 3})];
-      p.fanChips = 16;
-      s.active = 1-seat;
-      G.dispatch(s, {type:'end'});
-      G.dispatch(s, choose('place'));
-      G.dispatch(s, choose('winning'));
-      assert.equal(s.winner, seat, 'Family scoring can win at the opposing turn end');
+      const s=setup('shion',seat),p=s.players[seat],q=s.players[1-seat];q.fans=[fan('core','winning')];p.fanChips=17;p.chips=3;
+      G.dispatch(s,{type:'support',effect:'family',target:'winning'});assert.equal(s.winner,seat,'Paid family scoring can win');
+    }
+    for(const n of [1,2,3])for(const mode of ['vol','fan'])for(const spectators of [0,3,4])for(const sealed of [false,true]){
+      const s=setup('shion',seat),p=s.players[seat],q=s.players[1-seat];p.vol=100;p.songSeal=sealed;p.chips=0;
+      q.fans=Array.from({length:spectators},(_,j)=>fan('light','enemy-'+j));s.row=[0,1,2].map(j=>fan('light','row-'+j));
+      play(s,'shion',n,mode);assert.equal(s.pending,null);
+      assert.equal(p.chips,mode==='fan'&&!sealed&&spectators<=3?(n===3?2:1):0,'Only FAN rewards one/one/two after the <=3 spectator condition');
+      assert.equal(G.familyLimit(p),1);
+    }
+    {
+      const s=setup('shion',seat,'madoka'),p=s.players[seat],q=s.players[1-seat];q.fans=[fan('core','event-target')];
+      event(s,'shion');G.dispatch(s,choose('event-target'));assert.equal(p.familyPoints,3,'Non-leader event can place its added chip');
+      p.chips=10;assert.throws(()=>G.dispatch(s,{type:'support',effect:'family',target:'event-target'}));assert.equal(p.chips,10);
+    }
+    {
+      const s=setup('shion',seat),p=s.players[seat],q=s.players[1-seat];q.fans=[fan('core','target')];p.chips=2;
+      assert.throws(()=>G.dispatch(s,{type:'support',effect:'family',target:'target'}));assert.equal(p.chips,2);
+      p.chips=3;p.supportSealTurn=s.turn;assert.throws(()=>G.dispatch(s,{type:'support',effect:'family',target:'target'}));delete p.supportSealTurn;
+      q.fanShield=true;assert.throws(()=>G.dispatch(s,{type:'support',effect:'family',target:'target'}));q.fanShield=false;
+      p.chips=0;p.moeFreeSupport=2;G.dispatch(s,{type:'support',effect:'family',target:'target',free:true});assert.equal(p.moeFreeSupport,1);assert.equal(p.chips,0);
+      assert.throws(()=>G.dispatch(s,{type:'support',effect:'family',target:'target',free:true}));assert.equal(p.moeFreeSupport,1);
     }
     for (const mode of ['vol', 'fan']) {
       const s = setup('madoka', seat), p = s.players[seat], q = s.players[1-seat];

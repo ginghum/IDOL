@@ -110,16 +110,16 @@ try {
  assert.equal(answered.data.state.quizLast.cards[0].name,'冷笑カタルシス');
  assert.equal((await req('/'+quizRoom+'/action',payload,guest)).data.rev,answered.data.rev);
  const ending = await req('/'+quizRoom+'/action',{rev:answered.data.rev,requestId:'quiz-room-end',action:{type:'end'}});
- assert.equal(ending.data.clockMode,'choice');
- const place = await req('/'+quizRoom+'/action',{rev:ending.data.rev,requestId:'quiz-room-family',action:{type:'choose',value:'place'}},guest);
- assert.equal(place.data.state.pending.kind,'familyTarget');
- quizClock = place.data.deadline;
- const timed = await req('/'+quizRoom,undefined,guest);
- assert.equal(timed.data.state.turn,2);
- assert.equal(timed.data.clockMode,'turn');
- assert.equal(timed.data.deadline-quizClock,99000);
- assert.equal(timed.data.state.players[1].fans[0].family,undefined);
+ assert.equal(ending.data.clockMode,'turn');assert.equal(ending.data.state.pending,null,'No free family choice at turn end');
+ // New support is seat-authorized, atomic and idempotent.
+ const supportRecord=JSON.parse(bucket.map.get(quizKey).value);supportRecord.state.players[1].chips=6;supportRecord.state.players[0].fans.push({uid:'family-support-core',type:'core',lock:null});bucket.map.get(quizKey).value=JSON.stringify(supportRecord);
+ const support={rev:ending.data.rev,requestId:'paid-family-support',action:{type:'support',effect:'family',target:'family-support-core'}};
+ assert.equal((await req('/'+quizRoom+'/action',support)).status,400);
+ const placed=await req('/'+quizRoom+'/action',support,guest);assert.equal(placed.status,200);assert.equal(placed.data.state.players[0].familyPoints,3);assert.equal(placed.data.state.players[0].chips,3);
+ assert.equal((await req('/'+quizRoom+'/action',support,guest)).data.rev,placed.data.rev);
+ const duplicate=await req('/'+quizRoom+'/action',{...support,rev:placed.data.rev,requestId:'paid-family-twice'},guest);assert.equal(duplicate.status,400);
+
 } finally {
  Date.now = originalNow;
 }
-console.log('forbidoom! room: opponent authority, private quiz, reveal, retry, resumed clock, and family timeout passed.');
+console.log('forbidoom! room: opponent authority, private quiz, reveal, retry, resumed clock, and paid family support passed.');
