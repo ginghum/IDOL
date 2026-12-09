@@ -39,7 +39,7 @@ yuu:{"name": "宝槻釉", "reading": "ほうつきゆう", "short": "釉", "colo
 chris:{"name": "クリスティアーナ・ジョンソン", "reading": "くりすてぃあーなじょんそん くりす", "short": "クリス", "color": "#bbc4db", "vol": 30, "hand": 5, "skillName": "積もる雪、白い夜", "skill": "自分のターン終了時、声援チップを2枚支払ってもよい。支払ったら愛情チップを1枚得て、カードを1枚引く。", "songs": ["てのひらの灯", "足跡のぶんだけ、ぬくもりを", "エン・ティスト・ヴァルメ"], "event": "Hiljainen turva", "cost": [2, 6], "effect": "愛情チップをすべて声援チップに戻す。戻した枚数2枚につき、ファンチップを1枚得る（端数切り捨て）。"},
 kagami:{"name": "蒼社鑑", "reading": "あおやしかがみ", "short": "鑑", "color": "#3874bb", "vol": 30, "hand": 5, "skillName": "裁くヤツと裁かれるヤツ", "skill": "自分のターン終了時、自分の声援チップが相手以下なら、声援チップを2枚得る。", "songs": ["掟", "凍る鉄柵", "牢獄サンクチュアリ"], "event": "第二独房", "cost": [2, 5], "effect": "次の相手ターン終了時まで、相手は自身の効果でファンチップとイベントによる一時ポイントを得られない。"},
 nitro:{"name": "橙木にとろ", "reading": "とうのきにとろ", "short": "にとろ", "color": "#e5b63e", "vol": 40, "hand": 5, "skillName": "過去を償い、現在を進める", "skill": "改造した楽曲を使用するたび、カードを1枚引く。", "songs": ["逆説機関", "魔改造タイム", "絶望希望プロトコル"], "event": "廃墟ニ灯ル人造ノ太陽", "cost": [2, 5], "effect": "カードを2枚引く。その後、2回まで、手札の未改造楽曲1枚をランダムに改造してもよい。"},
-shion:{name:'雲居時音',reading:'くもいしおん',short:'時音',color:'#849b55',vol:30,hand:5,skillName:'世界でいちばん大きな家族',skill:'相手ターン終了時、相手の獲得済み観客に家族チップを1枚置くか移動してもよい。最大2枚、観客1人につき1枚。対象観客の現在の得点を自分にも加算し、相手の獲得済みエリアから離れたら解除。',songs:['Hello, Familia!','無血縁主義','全人類家族計画'],event:'Familia∞',cost:[3,7],effect:'家族チップの合計上限を撤廃し、ゲーム外から時音の通常3人用楽曲3枚を手札に加える。観客1人につき1枚の制限は維持。'},
+shion:{name:'雲居時音',reading:'くもいしおん',short:'時音',color:'#849b55',vol:30,hand:5,skillName:'世界でいちばん大きな家族',skill:'声援効果を追加：自分の各ターンに1回、声援3枚で家族チップを1枚配置または移動する。通常1枚、観客1人につき1枚。対象観客の実得点を自分にも加算し、相手の獲得済みエリアを離れたら未配置に戻る。',songs:['Hello, Familia!','無血縁主義','全人類家族計画'],event:'Familia∞',cost:[3,6],effect:'使用可能な家族チップを1枚増やす（合計最大2枚）。増やした1枚を相手の獲得済み観客に無料で置いてもよい。リーダーでなくても配置できる。'},
 madoka:{name:'不破円',reading:'ふわまどか',short:'円',color:'#3677c4',vol:40,hand:5,skillName:'効いてて草',skill:'自分の楽曲クイズで相手が正解したら、1枚ドローし声援1枚を得る。',songs:['WWW','煽情エンターテインメント','GRAND SLAM!!'],event:'RES: BATTLE',cost:[2,5],effect:'相手が人数を回答し、自分の山札の上から最大3枚を公開。一致ごとに相手ファンチップ1枚、不一致ごとに自分ファンチップ1枚。公開カードを山札の下へ。'},
 urumi:{name:'橘潤美',reading:'たちばなうるみ',short:'潤美',color:'#34343e',vol:40,hand:6,skillName:'別に効いてませんので。',skill:'自分のVOLが下げられると刺激チップを1枚得る（最大8枚）。',songs:['アイロニー','冷笑カタルシス','痛覚エクスタシー'],event:'TRAGIC♡HEROINE',cost:[2,5],effect:'全刺激チップを消費し、端数切り捨て分の一時ポイントを得る。その後VOL－40％。'}
 };
@@ -125,7 +125,7 @@ if(c.owner==='akina')d.fanText='使用後、この楽曲をメモリーから手
 if(c.owner==='emi'){d.volText='観客席のカード1枚を選び、観客山札の下に戻してもよい。戻した後、補充する。';d.fanText='ファン獲得前に、観客席のカード1枚を選び、観客山札の下に戻してもよい。戻した後、補充する。';}
 if(c.owner==='aya'&&c.n>1)d.fanText='使用後、VOLを'+(c.n===2?30:40)+'％下げてもよい。そうした場合、彩以外の行動済みメンバー'+(c.n===2?'1人':'全員')+'を未行動にする。';
 if(c.owner==='hikari'){const text='手札を'+(c.n===3?2:1)+'枚選んで捨ててもよい。そうした場合、'+(c.n===3?2:1)+'枚引く。';d.fanText=text;if(c.n===3)d.volText=text;}
-if(c.owner==='homura')d.fanText='観客席のカードを'+(c.n===3?2:1)+'枚まで選び、ターン終了時まで効果を無効にする。';if(c.owner==='kazuna')d.volText=d.fanText='このカードで目標を達成したら声援1枚。その後、このカードを目標に置く。';if(c.owner==='mio')d.volText=d.fanText='経験チップを2枚得る（4枚ごとに本人のFAN＋1、最大＋2。今回の使用には適用しない）。';if(c.owner==='chris')d.volText=d.fanText='愛情チップを1枚得る。';if(c.owner==='yuu')d.fanText='必要VOLに20％まで足りなくても使用可。前借りした次の自分のターン開始時VOL－10％（同ターンの前借りは合計－10％）。';if(p&&c.owner==='mio')d.fan+=Math.floor((p.experience||0)/4);if(c.owner==='kagami'){d.volText=['カードを1枚引く。','声援チップを1枚得る。','相手のVOL－20％。'][c.n-1];d.fanText=['相手の楽曲手札が4枚以上なら、相手は楽曲1枚を選んで捨てる。','次の相手ターン中、カード効果で再行動するたび処理後VOL－10％（重複しない）。','次の相手ターン中、記載の必要VOL未満でFAN使用するたび処理後VOL－10％（重複しない）。'][c.n-1];}if(c.owner==='nitro'){d.volText=c.n===3?'使用後、手札の未改造楽曲1枚をランダムに改造してもよい（VOL消費なし）。':'';d.fanText='使用後、手札の未改造楽曲1枚をランダムに改造してもよい（VOL消費なし）。';}if(c.owner==='shion'&&c.n>1)d.fanText='相手の獲得済み観客に家族チップ1枚を置いてもよい。';if(c.owner==='madoka')d.volText=d.fanText='相手が人数を回答後、山札先頭を公開。一致なら相手声援1、不一致なら自分ファンチップ1。公開カードを山札の下へ。';if(c.owner==='urumi'){d.volText='任意で自分のVOLを10％下げ、刺激'+(c.n*0.5)+'枚を得る。';d.fanText='任意で全刺激を消費し、端数切り捨て分だけ同時獲得枚数を増やす。';}if(p?.songSeal){d.volText=d.fanText='追加効果は無効です。';}return d;}
+if(c.owner==='homura')d.fanText='観客席のカードを'+(c.n===3?2:1)+'枚まで選び、ターン終了時まで効果を無効にする。';if(c.owner==='kazuna')d.volText=d.fanText='このカードで目標を達成したら声援1枚。その後、このカードを目標に置く。';if(c.owner==='mio')d.volText=d.fanText='経験チップを2枚得る（4枚ごとに本人のFAN＋1、最大＋2。今回の使用には適用しない）。';if(c.owner==='chris')d.volText=d.fanText='愛情チップを1枚得る。';if(c.owner==='yuu')d.fanText='必要VOLに20％まで足りなくても使用可。前借りした次の自分のターン開始時VOL－10％（同ターンの前借りは合計－10％）。';if(p&&c.owner==='mio')d.fan+=Math.floor((p.experience||0)/4);if(c.owner==='kagami'){d.volText=['カードを1枚引く。','声援チップを1枚得る。','相手のVOL－20％。'][c.n-1];d.fanText=['相手の楽曲手札が4枚以上なら、相手は楽曲1枚を選んで捨てる。','次の相手ターン中、カード効果で再行動するたび処理後VOL－10％（重複しない）。','次の相手ターン中、記載の必要VOL未満でFAN使用するたび処理後VOL－10％（重複しない）。'][c.n-1];}if(c.owner==='nitro'){d.volText=c.n===3?'使用後、手札の未改造楽曲1枚をランダムに改造してもよい（VOL消費なし）。':'';d.fanText='使用後、手札の未改造楽曲1枚をランダムに改造してもよい（VOL消費なし）。';}if(c.owner==='shion')d.fanText='観客獲得の処理後、相手の獲得済み観客が3人以下なら、声援チップを'+(c.n===3?2:1)+'枚得る。';if(c.owner==='madoka')d.volText=d.fanText='相手が人数を回答後、山札先頭を公開。一致なら相手声援1、不一致なら自分ファンチップ1。公開カードを山札の下へ。';if(c.owner==='urumi'){d.volText='任意で自分のVOLを10％下げ、刺激'+(c.n*0.5)+'枚を得る。';d.fanText='任意で全刺激を消費し、端数切り捨て分だけ同時獲得枚数を増やす。';}if(p?.songSeal){d.volText=d.fanText='追加効果は無効です。';}return d;}
 function rng(s){s.seed=(Math.imul(s.seed,1664525)+1013904223)>>>0;return s.seed/4294967296;}
 function shuffle(s,a){for(let i=a.length-1;i>0;i--){let j=Math.floor(rng(s)*(i+1));[a[i],a[j]]=[a[j],a[i]];}return a;}
 function uid(s){return 'c'+s.serial++;}
@@ -162,10 +162,12 @@ function syncFamilyPoints(s){
   s.players[i].familyPoints=opponent.fans.reduce((n,f)=>n+(f.family?fanPoints(opponent,f):0),0);
  }
 }
+function familyLimit(p){return p.familyCapacity??(p.familyUnlimited?2:1);}
+function familySupportOK(s,i){const p=s.players[i],o=familyOptions(s,i);return hasLeader(p,'shion')&&p.familySupportTurn!==s.turn&&!supportSealed(s,i)&&o.targets.length>0&&(o.canPlace||o.marked.length>0);}
 function familyOptions(s,i){
  const p=s.players[i],q=s.players[1-i],marked=q.fans.filter(f=>f.family);
  const targets=fansProtected(s,1-i,i)?[]:q.fans.filter(f=>!f.family);
- return {marked,targets,canPlace:p.familyUnlimited||marked.length<2};
+ return {marked,targets,canPlace:marked.length<familyLimit(p)};
 }
 function familyChoice(s,i,atEnd=false){
  const {marked,targets,canPlace}=familyOptions(s,i);
@@ -255,7 +257,7 @@ function gain(s,i,list,effects=true,countAdjusted=false,ririPass=false){
 function normal(s,i,n,ririPass=false){n=acquisitionCount(s.players[i],n);const list=unlocked(s,i).slice(0,n);let left=n-list.length;for(let j=0;j<left&&j<s.audience.length;j++)list.push(s.audience[j]);gain(s,i,list,true,true,ririPass);}
 function choice(s,kind,p,options,text,extra={}){s.pending={kind,p,options,text,...extra};}
 function moeTargets(s,i){const q=s.players[1-i];return q.team.filter((id,j)=>!q.ready[j]&&!(q.moeHeld||[]).includes(id));}
-function supportFree(p,effect){return (p.moeFreeSupport||0)>0&&['draw','lock','hold'].includes(effect);}
+function supportFree(p,effect){return (p.moeFreeSupport||0)>0&&['draw','lock','hold','family'].includes(effect);}
 function service(s,i,j){const p=s.players[i];if(!Number.isInteger(j)||j<0||j>=p.team.length||p.service>=2||!p.ready[j])throw Error('ファンサービスは未行動の1人で各ターン2回までです');const count=p.moeDouble?3:1;p.moeDouble=false;p.ready[j]=false;p.service++;if(p.liveViewing){fanChips(s,i,count);log(s,'ライブビューイング：ファンチップ＋'+count);}else for(let n=0;n<count;n++)s.queue.unshift({kind:'chip',p:i});log(s,'ファンサービス：'+CHAR[p.team[j]].short+(count===3?'（効果3倍）':''));}
 function awardChips(s,i,n){if(hasLeader(s.players[i],'shio'))s.queue.push(...Array.from({length:n},()=>({kind:'chip',p:i})));else s.players[i].chips+=n;}
 function chipEffect(s,p){if(hasLeader(s.players[p],'hana')){s.players[p].buff++;log(s,'華：次のファン獲得＋'+s.players[p].buff);}}
@@ -269,6 +271,7 @@ function process(s){
  const e=s.queue.shift(),p=s.players[e.p];
  if(e.kind==='startOrder'||e.kind==='endOrder'){const effects=e.effects||[];if(effects.length>1)choice(s,e.kind,e.p,effects,'同時に発動する効果：次に処理するものを選択',{effects});else if(effects.length)s.queue.unshift({kind:e.kind==='startOrder'?'startEffect':'endEffect',p:e.p,id:effects[0]},...(e.kind==='endOrder'?[{kind:'endOrder',p:e.p,effects:[]}]:[]));else if(e.kind==='endOrder'){finish(s);if(s.pending)s.queue.push(e);else if(s.winner===null)endDrinks(s);}continue;}
  if(e.kind==='familySong'){familyChoice(s,e.p);continue;}
+ if(e.kind==='shionChips'){if(s.players[1-e.p].fans.length<=3)for(let j=0;j<e.n;j++)s.queue.push({kind:'chip',p:e.p});continue;}
  if(e.kind==='familyAdvance'){
   finish(s);
   if(s.pending)s.queue.push(e);
@@ -353,7 +356,7 @@ function create(team,leader,cpuTeam,cpuLeader,first=0,seed=Date.now(),playerEven
  for(const [t,l,eventIds] of [[team,leader,playerEvents],[cpuTeam,cpuLeader,cpuEvents]]){
  if(eventIds.length!==3||new Set(eventIds).size!==3||eventIds.some(id=>typeof id!=='string'||!Object.hasOwn(EVENTS,id)))throw Error('イベントを異なる3枚選んでください');
  if(t.length!==3||new Set(t).size!==3||!t.includes(l)||t.some(x=>typeof x!=='string'||!Object.hasOwn(CHAR,x)))throw Error('編成を確認してください');
- const p={team:t,leader:l,vol:CHAR[l].vol,hand:[],deck:[],memory:[],discard:[],fans:[],events:eventIds.map(id=>({id,used:false,lastTurn:null})),experience:0,wealth:0,stimulus:0,familyUnlimited:false,goal:null,goalTurn:0,borrowDue:false,goalEvent:false,tomorrowEvent:false,ready:[true,true,true],chips:0,buff:0,eventBuff:0,cardBuff:0,temp:0,service:0,items:[],fanChips:0,liveViewing:false,fanShield:false,songsPlayed:0};
+ const p={team:t,leader:l,vol:CHAR[l].vol,hand:[],deck:[],memory:[],discard:[],fans:[],events:eventIds.map(id=>({id,used:false,lastTurn:null})),experience:0,wealth:0,stimulus:0,familyCapacity:1,familySupportTurn:null,goal:null,goalTurn:0,borrowDue:false,goalEvent:false,tomorrowEvent:false,ready:[true,true,true],chips:0,buff:0,eventBuff:0,cardBuff:0,temp:0,service:0,items:[],fanChips:0,liveViewing:false,fanShield:false,songsPlayed:0};
  if(l==='kono')cash(s,p,3);
  t.forEach(owner=>{for(let n=1;n<=3;n++)for(let k=0;k<3;k++)p.deck.push({uid:uid(s),owner,n});});shuffle(s,p.deck);p.modDeck=t.includes('nitro')?shuffle(s,Object.keys(MODS).flatMap(id=>Array(3).fill(id))):[];p.modDiscard=[];s.players.push(p);
  }
@@ -389,7 +392,6 @@ function next(s,afterFamily=false){
  s.players[chooser].springGuard=false;
  if(hasLeader(p,'kagami')&&p.chips<=s.players[1-s.active].chips){awardChips(s,s.active,2);log(s,'鑑：声援＋2');}if(hasLeader(p,'mio')){p.experience=Math.min(8,(p.experience||0)+1);log(s,'澪：経験＋1（'+p.experience+'/8）');}
  if(hasLeader(p,'aya')&&p.ayaEndDone!==s.turn&&(p.songsPlayed||0)>=3){fanChips(s,s.active,2);log(s,'彩：私にできること、全部 ファンチップ＋2');finish(s);if(s.winner!==null)return;}
- if(hasLeader(s.players[chooser],'shion')&&familyChoice(s,chooser,true)){s.ending=true;return;}
  }
  delete s.ending;
  delete p.kagamiReadyUntil;delete p.kagamiLowUntil;delete p.kagamiScoreUntil;p.soloSpot=false;p.moeDouble=false;p.moeFreeSupport=0;p.songsPlayed=0;p.temp=0;p.buff=0;p.eventBuff=0;p.cardBuff=0;s.deckMuteTurn=null;
@@ -509,19 +511,21 @@ function dispatch(s,a){
  if(a.type==='wealth')throw Error('愛情チップを取り崩せるのは専用イベントのみです');
  if(a.type==='support'){
  if(supportSealed(s,i))throw Error('このターン、声援効果は封印されています');
- const cost={draw:2,refresh:6,lock:2,hold:3}[a.effect],free=a.free===true;
+ const cost={draw:2,refresh:6,lock:2,hold:3,family:3}[a.effect],free=a.free===true;
  if(free&&!supportFree(p,a.effect))throw Error('無料で使用できる声援効果がありません');
  if(cost===undefined||!free&&p.chips<cost)throw Error('声援チップが足りません');
  if(a.effect==='refresh'&&p.ready.every(Boolean))throw Error('全員が未行動です');
  if(a.effect==='draw'&&!p.deck.length)throw Error('山札にカードがありません');
  if(a.effect==='lock'&&(!hasLeader(p,'rai')||s.row.some(f=>f.lock===i)||!s.row.some(f=>f.uid===a.target&&f.lock===null)))throw Error('独占チップを置けません');
  if(a.effect==='hold'&&(!hasLeader(p,'moe')||!moeTargets(s,i).includes(a.target)))throw Error('相手の行動済みで、まだ行動封じがないアイドルを選んでください');
+ if(a.effect==='family'){const o=familyOptions(s,i);if(!familySupportOK(s,i)||!o.targets.some(f=>f.uid===a.target)||(a.from?!o.marked.some(f=>f.uid===a.from):!o.canPlace))throw Error('家族チップの使用回数・対象・移動元を確認してください');}
  if(free)p.moeFreeSupport--;else p.chips-=cost;chipEffect(s,i);
  if(a.effect==='draw')draw(s,i);
  if(a.effect==='hold'){const q=s.players[1-i];q.moeHeld=[...(q.moeHeld||[]),a.target];log(s,CHAR[a.target].short+'は次のターン開始時に未行動に戻らない');}
  if(a.effect==='refresh')p.ready=[true,true,true];
  if(a.effect==='lock')s.row.find(f=>f.uid===a.target).lock=i;
- log(s,'声援チップ効果：'+({draw:'1枚ドロー',refresh:'全員を未行動に',lock:'独占チップを配置',hold:'相手の行動封じ'}[a.effect])+(free?'（無料・残り'+p.moeFreeSupport+'回）':''));finish(s);return s;
+ if(a.effect==='family'){const q=s.players[1-i];if(a.from)delete q.fans.find(f=>f.uid===a.from).family;q.fans.find(f=>f.uid===a.target).family=true;p.familySupportTurn=s.turn;log(s,'時音：家族チップを'+(a.from?'移動':'配置'));}
+ log(s,'声援チップ効果：'+({draw:'1枚ドロー',refresh:'全員を未行動に',lock:'独占チップを配置',hold:'相手の行動封じ',family:'家族チップを配置・移動'}[a.effect])+(free?'（無料・残り'+p.moeFreeSupport+'回）':''));finish(s);return s;
  }
  if(a.type==='play'){
  const at=p.hand.findIndex(c=>c.uid===a.card);if(at<0)throw Error('カードがありません');
@@ -612,7 +616,7 @@ function dispatch(s,a){
  if(id==='chitose'){const q=s.players[1-i];q.startLocked=[...(q.startLocked||[]),a.target];log(s,'千登勢：'+CHAR[a.target].short+'は残りのゲーム中、ターン開始時に未行動に戻らない');}
  if(id==='kokone'){if(p.rehearsal)s.queue.push({kind:'kokoneEcho',p:i,times:2});else choice(s,'kokoneEventSet',i,p.hand.filter(c=>c.special!=='painted').map(c=>c.uid),'イベント：リハーサルに置いてFANを発動する楽曲を選択');}
  if(id==='kono')cash(s,p,6);
- if(id==='shion'){p.familyUnlimited=true;for(let j=0;j<3;j++)p.hand.push({uid:uid(s),owner:'shion',n:3,generatedBy:'familia'});}
+ if(id==='shion'&&familyLimit(p)<2){p.familyCapacity=2;log(s,'Familia∞：家族チップを1枚追加（上限2枚）');s.queue.push({kind:'familySong',p:i});}
  if(id==='urumi'){eventPoints(s,i,Math.floor(p.stimulus||0));p.stimulus=0;voltage(p,-40);}
  if(id==='madoka'&&p.deck.length)s.queue.push({kind:'madokaQuiz',p:i,event:true});
  resetEvent(s,i,id);
@@ -679,7 +683,7 @@ function resolveSong(s,i,c,a,ec=c){
  if(effects&&['hana','hibiki'].includes(ec.owner)&&ec.n===3)s.queue.push({kind:'chip',p:i});
  if(a.pick)s.queue.push({kind:'raiPick',p:i,peek:ec.n===3,count:ec.n===3?2:1});else if(effects&&ec.owner==='urumi')s.queue.push({kind:'urumiFan',p:i,n});else s.queue.push({kind:'normal',p:i,n,ririPass:effects&&ec.owner==='riri'&&ec.n>1});
  }
- if(effects&&ec.owner==='shion'&&ec.n>1&&a.mode==='fan')s.queue.push({kind:'familySong',p:i});
+ if(effects&&ec.owner==='shion'&&a.mode==='fan')s.queue.push({kind:'shionChips',p:i,n:ec.n===3?2:1});
  if(effects&&ec.owner==='madoka')s.queue.push({kind:'madokaQuiz',p:i});
  if(effects&&ec.owner==='kokone'&&a.mode==='fan')s.queue.push({kind:'draw',p:i});
  if(effects&&ec.owner==='moe'&&a.mode==='fan'){if(ec.n<3)p.moeDouble=true;else for(let j=0;j<2;j++)s.queue.push({kind:'chip',p:i});}
@@ -783,7 +787,8 @@ function ai(s){
  if(canSupport&&hasLeader(p,'hana')&&p.chips>=2&&p.deck.length&&p.hand.some(c=>actors(p,c)&&p.vol>=requiredVoltage(p,c)))return {type:'support',effect:'draw'};
  if(canSupport&&hasLeader(s.players[1-i],'fukurou')&&p.chips>=2&&p.deck.length&&p.hand.length<4&&ready)return {type:'support',effect:'draw'};
  const ev=(id,extra={})=>({type:'event',id,memory:autoPay(p,id),...extra});
- if(eventOK(s,i,'shion'))return ev('shion');
+ if(canSupport&&familySupportOK(s,i)&&(p.chips>=3||free('family'))){const o=familyOptions(s,i),q=s.players[1-i],target=[...o.targets].sort((a,b)=>fanPoints(q,b)-fanPoints(q,a))[0],lowest=[...o.marked].sort((a,b)=>fanPoints(q,a)-fanPoints(q,b))[0],from=(!o.canPlace||lowest&&fanPoints(q,lowest)<0)?lowest:null;if(target&&fanPoints(q,target)>(from?fanPoints(q,from):0))return {type:'support',effect:'family',target:target.uid,...(from?{from:from.uid}:{}),free:free('family')};}
+ if(eventOK(s,i,'shion')&&familyLimit(p)<2&&familyOptions(s,i).targets.some(f=>fanPoints(s.players[1-i],f)>0))return ev('shion');
  if(eventOK(s,i,'madoka')&&p.deck.length>=2)return ev('madoka');
  if(eventOK(s,i,'urumi')&&Math.floor(p.stimulus||0)>0&&score(p)+Math.floor(p.stimulus)>=20&&!p.kagamiScoreUntil)return ev('urumi');
  if(eventOK(s,i,'nitro')&&p.modDeck?.length&&(modTargets(p).length||p.deck.length))return ev('nitro');if(eventOK(s,i,'kagami')&&s.players[1-i].events.some(e=>!e.used))return ev('kagami');
@@ -868,12 +873,7 @@ function ai(s){
  if(p.vol>=requiredVoltage(p,c)&&c.special!=='painted'){
  const n=fanCount(p,c)+(!p.songSeal&&c.owner==='urumi'?Math.floor(p.stimulus||0):0),boost=!p.songSeal&&c.owner==='natsume'&&c.n<3&&p.vol>=d.need+10;
  let value=(!p.songSeal&&c.owner==='kokone'&&p.deck.length?.8/d.n:0)+(!p.songSeal&&c.owner==='chitose'&&c.n>1&&!fansProtected(s,1-i,i)&&s.players[1-i].fans.some(f=>fanPoints(s.players[1-i],f)===1)?.9/d.n:0)+(c.owner==='mimizuku'&&s.row[0]&&fanPoints(p,s.row[0])===1?(c.n===3?2:1)*.3/d.n:0)+(!p.songSeal&&c.owner==='fukurou'&&(items(s.players[1-i]).length+(s.players[1-i].fanChips||0))>0?.6/d.n:0)+(!p.songSeal&&c.owner==='akina'?.6/d.n:0)+estimate(s,i,n+(boost?1:0))/d.n+(c.owner==='ayame'&&c.n===3?1/d.n:0)+(c.owner==='machi'&&c.n>1&&s.players[1-i].fans.length?.8/d.n:0)+(c.owner==='hana'&&c.n===3?.2:0)+(c.owner==='moe'&&(c.n===3||!p.moeDouble&&p.service<2)?.4:0);
- if(!p.songSeal&&c.owner==='shion'&&c.n>1){
-  const {targets,canPlace}=familyOptions(s,i);
-  const bonus=canPlace?Math.max(0,...targets.map(f=>fanPoints(s.players[1-i],f))):0;
-  value+=bonus/c.n;
-  if(bonus+estimate(s,i,n)+score(p)>=20&&bonus>0)value+=50;
- }
+ if(!p.songSeal&&c.owner==='shion'&&s.players[1-i].fans.length<=3)value+=(c.n===3?2:1)*.3/c.n;
  if(!p.songSeal&&c.owner==='kagami'){const q=s.players[1-i];value+=(c.n===1&&q.hand.length>=4?.7:c.n===2&&q.team.some(id=>['aya','hana','hakka','moe'].includes(id))?.35:c.n===3&&(hasLeader(q,'miyabi')||q.team.includes('yuu')||q.team.includes('nitro'))?.35:0)/c.n;}if(c.mod==='encore')value+=.65/c.n;if(estimate(s,i,n+(boost?1:0))+score(p)>=20)value+=50;
  let pick=false;
  if(!p.songSeal&&c.owner==='rai'&&(c.n!==1||p.chips>=1)){
@@ -909,7 +909,7 @@ function validateAction(a){if(!a||typeof a!=='object'||Array.isArray(a))throw Er
  if(a.type==='leaderSkill'&&ids(a.discard)&&a.discard.length===3)return {...out,discard:[...a.discard]};
  if(a.type==='choose'&&str(a.value))return {...out,value:a.value};
  if(a.type==='service'&&actor(a.actor))return {...out,actor:a.actor};
- if(a.type==='support'&&['draw','refresh','lock','hold'].includes(a.effect)&&(!['lock','hold'].includes(a.effect)||str(a.target))&&(a.free===undefined||typeof a.free==='boolean'))return {...out,effect:a.effect,...(a.target?{target:a.target}:{}),...(a.free!==undefined?{free:a.free}:{})};
+ if(a.type==='support'&&['draw','refresh','lock','hold','family'].includes(a.effect)&&(!['lock','hold','family'].includes(a.effect)||str(a.target))&&(a.from===undefined||a.effect==='family'&&str(a.from))&&(a.free===undefined||typeof a.free==='boolean'))return {...out,effect:a.effect,...(a.target?{target:a.target}:{}),...(a.from?{from:a.from}:{}),...(a.free!==undefined?{free:a.free}:{})};
  if(a.type==='play'&&str(a.card)&&['vol','fan'].includes(a.mode)&&Array.isArray(a.actors)&&a.actors.length<=3&&a.actors.every(actor)&&[a.boost,a.pick,a.debuff,a.modify].every(x=>x===undefined||typeof x==='boolean'))return {...out,card:a.card,mode:a.mode,actors:[...a.actors],boost:!!a.boost,pick:!!a.pick,modify:!!a.modify,...(a.debuff!==undefined?{debuff:a.debuff}:{})};
  if(a.type==='event'&&typeof a.id==='string'&&Object.hasOwn(EVENTS,a.id)&&ids(a.memory)&&[a.discard,a.targets].every(x=>x===undefined||ids(x))&&[a.target,a.hand,a.leader].every(x=>x===undefined||x===null||str(x))&&(a.actor===undefined||a.actor===null||actor(a.actor))&&(a.amount===undefined||Number.isInteger(a.amount)&&(a.id==='lastOrder'?[3,6,9].includes(a.amount):a.amount>=1&&a.amount<=5)))return {...out,id:a.id,memory:[...a.memory],discard:a.discard||[],targets:a.targets||[],target:a.target,hand:a.hand,leader:a.leader,actor:a.actor,...(a.amount!==undefined?{amount:a.amount}:{})};
  throw Error('操作が不正です');}
@@ -919,7 +919,7 @@ function publicView(s,i){const v=JSON.parse(JSON.stringify(s)),remap=x=>x===null
  v.players=[i,1-i].map((who,j)=>{const p=JSON.parse(JSON.stringify(s.players[who]));p.modDeck=(p.modDeck||[]).map(()=>null);p.deck=p.deck.map((c,k)=>j===0&&s.pending?.p===i&&s.pending.kind==='akinaDraw'&&k<3?{...c}:{uid:'hidden-d-'+j+'-'+k});if(j){p.hand=p.hand.map((_,k)=>({uid:'hidden-h-'+k}));p.events=p.events.map(e=>e.used?e:{id:null,used:false,lastTurn:null});}for(const f of p.fans)f.lock=remap(f.lock);return p;});
  v.row.forEach(f=>f.lock=remap(f.lock));v.active=remap(s.active);v.first=remap(s.first);v.winner=remap(s.winner);if(v.pending){v.pending.p=remap(s.pending.p);if(s.pending.p!==i){v.pending.options=[];if(v.pending.selected)v.pending.selected=[];if(v.pending.cards)delete v.pending.cards;if(v.pending.kind==='familyTarget')delete v.pending.from;v.pending.text='相手が効果を選択しています';}}
  v.log=v.log.map(t=>t.replace(/あなた|CPU/g,x=>(x==='あなた'?0:1)===i?'あなた':'相手'));return v;}
-return {MODS,canModify,modTargets,leaders,hasLeader,songPeople,driftExtraCost,driftSources,canMitsuhaSwap,CHAR,COMMON,DUETS,EVENTS,FAN,LOTTERY,DRINKS,SHOP,cashCount,canMiyabiDebuff,requiredVoltage,drinkItems,maxVoltage,acquisitionCount,discardable,memoryable,songArt,ticketCount,song,detail,create,dispatch,playOK,score,fanPoints,fanCount,items,teddyCount,fansProtected,ayaEventCount,moeTargets,supportFree,supportSealed,paymentCards,paymentOK,eventOK,actors,autoPay,ai,estimate,timeout,validateAction,peerAction,publicView};
+return {familyLimit,familyOptions,familySupportOK,MODS,canModify,modTargets,leaders,hasLeader,songPeople,driftExtraCost,driftSources,canMitsuhaSwap,CHAR,COMMON,DUETS,EVENTS,FAN,LOTTERY,DRINKS,SHOP,cashCount,canMiyabiDebuff,requiredVoltage,drinkItems,maxVoltage,acquisitionCount,discardable,memoryable,songArt,ticketCount,song,detail,create,dispatch,playOK,score,fanPoints,fanCount,items,teddyCount,fansProtected,ayaEventCount,moeTargets,supportFree,supportSealed,paymentCards,paymentOK,eventOK,actors,autoPay,ai,estimate,timeout,validateAction,peerAction,publicView};
 })();
 
 export {IDOL};
