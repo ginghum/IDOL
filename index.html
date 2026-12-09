@@ -13,6 +13,9 @@
 .art.has-art{border:0;overflow:hidden;isolation:isolate;background:#f2f0ec;min-height:0}
 .art.has-art:before,.art.has-art:after{display:none}
 .art.has-art img{display:block;width:100%;height:100%;object-fit:contain;position:absolute;inset:0;background:transparent}
+/* These 3:4 originals need the same full-body height as the older 2:3 portraits.
+   Widen only their image box; contain still preserves the head and feet. */
+.art.has-art.portrait:is([data-art="idol-shion"],[data-art="idol-madoka"],[data-art="idol-urumi"]) img{width:112.5%;left:-6.25%;right:auto}
 .art.has-art.album{height:auto;min-height:0;aspect-ratio:1}
 .char-card{display:flex;flex-direction:column}.char-card .char-content{flex:1}.char-card .art{width:100%;flex:none}
 .char-card .art.has-art.portrait{height:300px;background:#19171d}
