@@ -55,7 +55,7 @@ function compare(trial,contexts,holdout=false){
  return out;
 }
 for(const trial of trials){if(results.trials.some(t=>t.id===trial.id))continue;const entry={id:trial.id,focus:trial.focus,text:trial.text,results:compare(trial,ctxs)};results.trials.push(entry);console.log(JSON.stringify({id:entry.id,rates:entry.results.map(r=>[r.role,r.oldRate,r.winRate])}));}
-const selected=['chie-vol40','madoka-vol30','urumi-need10-hand5','urumi-need10-vol30-hand5','urumi-volbonus10-vol30-hand5','urumi-volbonus10-vol20-hand5','urumi-volbonus10-vol20','shion-copymax1','madoka-hand4','akina-vol40-hand6','hibiki-hand4','chie-vol50','urumi-bonus1-vol20','hakka-vol20'];
+const selected=['shion-cap1','chie-vol40','madoka-vol30','urumi-need10-hand5','urumi-need10-vol30-hand5','urumi-volbonus10-vol30-hand5','urumi-volbonus10-vol20-hand5','urumi-volbonus10-vol20','shion-copymax1','madoka-hand4','akina-vol40-hand6','hibiki-hand4','chie-vol50','urumi-bonus1-vol20','hakka-vol20'];
 const holdout=contexts(128,0x9dec2026);
 for(const id of selected){const trial=trials.find(t=>t.id===id),entry=results.trials.find(t=>t.id===id);if(entry.holdout)continue;entry.holdout=compare(trial,holdout,true);console.log(JSON.stringify({holdout:id,rates:entry.holdout.map(r=>[r.role,r.oldRate,r.winRate])}));}
 // Global initiative proposals are kept separate from character changes.
