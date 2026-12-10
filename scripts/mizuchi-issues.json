@@ -1,0 +1,220 @@
+{
+  "revision": "1a5b1f62edab931811d5ea373efe01e350a12547",
+  "beforeRevision": "59153cbea6c56546f07c2935e3ba2d8b3f935de1",
+  "engineHash": "0dc023aee78e23e78f5d14242aad6791cf429a835c75c557b3ddae80e624f789",
+  "beforeHash": "b388072febc8f66019562043a4fd8296adc1baaa0df5225f9a70c02846b6f243",
+  "probeResults": [
+    {
+      "probe": "shiro-deletes-curtain",
+      "engine": "server",
+      "seat": 0,
+      "painted": false,
+      "retained": false,
+      "grantedRemains": true,
+      "reissued": false
+    },
+    {
+      "probe": "shiro-deletes-curtain",
+      "engine": "server",
+      "seat": 0,
+      "painted": true,
+      "retained": false,
+      "grantedRemains": true,
+      "reissued": false
+    },
+    {
+      "probe": "refresh-then-curtain-same-turn",
+      "engine": "server",
+      "seat": 0,
+      "verified": true
+    },
+    {
+      "probe": "cpu-chooses-one-before-needed-three",
+      "engine": "server",
+      "seat": 0,
+      "chosen": 1
+    },
+    {
+      "probe": "rehearsal-log-says-memory-for-archive",
+      "engine": "server",
+      "seat": 0,
+      "verified": true
+    },
+    {
+      "probe": "shiro-deletes-curtain",
+      "engine": "server",
+      "seat": 1,
+      "painted": false,
+      "retained": false,
+      "grantedRemains": true,
+      "reissued": false
+    },
+    {
+      "probe": "shiro-deletes-curtain",
+      "engine": "server",
+      "seat": 1,
+      "painted": true,
+      "retained": false,
+      "grantedRemains": true,
+      "reissued": false
+    },
+    {
+      "probe": "refresh-then-curtain-same-turn",
+      "engine": "server",
+      "seat": 1,
+      "verified": true
+    },
+    {
+      "probe": "cpu-chooses-one-before-needed-three",
+      "engine": "server",
+      "seat": 1,
+      "chosen": 1
+    },
+    {
+      "probe": "rehearsal-log-says-memory-for-archive",
+      "engine": "server",
+      "seat": 1,
+      "verified": true
+    },
+    {
+      "probe": "shiro-deletes-curtain",
+      "engine": "browser",
+      "seat": 0,
+      "painted": false,
+      "retained": false,
+      "grantedRemains": true,
+      "reissued": false
+    },
+    {
+      "probe": "shiro-deletes-curtain",
+      "engine": "browser",
+      "seat": 0,
+      "painted": true,
+      "retained": false,
+      "grantedRemains": true,
+      "reissued": false
+    },
+    {
+      "probe": "refresh-then-curtain-same-turn",
+      "engine": "browser",
+      "seat": 0,
+      "verified": true
+    },
+    {
+      "probe": "cpu-chooses-one-before-needed-three",
+      "engine": "browser",
+      "seat": 0,
+      "chosen": 1
+    },
+    {
+      "probe": "rehearsal-log-says-memory-for-archive",
+      "engine": "browser",
+      "seat": 0,
+      "verified": true
+    },
+    {
+      "probe": "shiro-deletes-curtain",
+      "engine": "browser",
+      "seat": 1,
+      "painted": false,
+      "retained": false,
+      "grantedRemains": true,
+      "reissued": false
+    },
+    {
+      "probe": "shiro-deletes-curtain",
+      "engine": "browser",
+      "seat": 1,
+      "painted": true,
+      "retained": false,
+      "grantedRemains": true,
+      "reissued": false
+    },
+    {
+      "probe": "refresh-then-curtain-same-turn",
+      "engine": "browser",
+      "seat": 1,
+      "verified": true
+    },
+    {
+      "probe": "cpu-chooses-one-before-needed-three",
+      "engine": "browser",
+      "seat": 1,
+      "chosen": 1
+    },
+    {
+      "probe": "rehearsal-log-says-memory-for-archive",
+      "engine": "browser",
+      "seat": 1,
+      "verified": true
+    }
+  ],
+  "results": [
+    {
+      "id": "akina-hana",
+      "version": "before",
+      "games": 800,
+      "wins": 742,
+      "specialWins": 742,
+      "unfinished": 0,
+      "completion": 742,
+      "completionDelayed": 0,
+      "sameTurnFinish": 742,
+      "firstWins": 373,
+      "secondWins": 369,
+      "winRate": 92.75,
+      "specialRate": 92.75,
+      "meanSuccessOwnTurns": 6.32
+    },
+    {
+      "id": "akina-hana",
+      "version": "current",
+      "games": 800,
+      "wins": 678,
+      "specialWins": 678,
+      "unfinished": 0,
+      "completion": 742,
+      "completionDelayed": 574,
+      "sameTurnFinish": 104,
+      "firstWins": 356,
+      "secondWins": 322,
+      "winRate": 84.75,
+      "specialRate": 84.75,
+      "meanSuccessOwnTurns": 7.15
+    },
+    {
+      "id": "kayo-hana",
+      "version": "before",
+      "games": 800,
+      "wins": 676,
+      "specialWins": 676,
+      "unfinished": 0,
+      "completion": 676,
+      "completionDelayed": 0,
+      "sameTurnFinish": 676,
+      "firstWins": 370,
+      "secondWins": 306,
+      "winRate": 84.5,
+      "specialRate": 84.5,
+      "meanSuccessOwnTurns": 7.16
+    },
+    {
+      "id": "kayo-hana",
+      "version": "current",
+      "games": 800,
+      "wins": 546,
+      "specialWins": 546,
+      "unfinished": 0,
+      "completion": 676,
+      "completionDelayed": 426,
+      "sameTurnFinish": 120,
+      "firstWins": 315,
+      "secondWins": 231,
+      "winRate": 68.25,
+      "specialRate": 68.25,
+      "meanSuccessOwnTurns": 7.92
+    }
+  ],
+  "totalGames": 3200,
+  "conditions": "Same two builds, events, own/opponent random seeds and strict archive policy as previous independent 400-context holdout; both seats; shipped enemy CPU. Current policy only adapts legal Curtain readiness/recovery. No card/CPU changes. This is not human win rate."
+}
