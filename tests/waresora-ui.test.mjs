@@ -6,6 +6,16 @@ new Function('document','localStorage','setTimeout','clearTimeout','assert','lis
 const click=(action,id,seat)=>listeners.click({target:{closest:()=>({dataset:{action,id,p:seat},disabled:false})}});
 rosterQuery='ワレソラ';assert.deepEqual(rosterIDs(),['mizuchi','juliet','minerva']);rosterQuery='ジュリエット';assert.deepEqual(rosterIDs(),['juliet']);rosterQuery='';
 assert.equal(cardSeries('character','mizuchi'),'extra');assert.equal(cardSeries('event','minerva'),'extra');
+// Dedicated event candidates must follow the selected team in both setup layouts.
+eventFilter='available';team=['kayo','hana','natsume'];chosenEvents=[];
+assert(!compactEventIDs().includes('mizuchi'));assert(!eventChoicesHTML().includes('data-id=\"mizuchi\"'));
+team=['mizuchi','juliet','minerva'];assert(compactEventIDs().includes('mizuchi'));assert(eventChoicesHTML().includes('data-id=\"mizuchi\"'));
+eventFilter='common';assert(!compactEventIDs().includes('mizuchi'));assert(!eventChoicesHTML().includes('data-id=\"mizuchi\"'));
+eventFilter='all';team=['kayo','hana','natsume'];assert(compactEventIDs().includes('mizuchi'));
+eventFilter='available';chosenEvents=['mizuchi'];assert(compactEventIDs().includes('mizuchi'),'selected off-team event stays removable');
+assert(!cpuEventPool(team).includes('mizuchi'));assert(cpuEventPool(['mizuchi','juliet','minerva']).includes('mizuchi'));
+assert.equal(CHAR.mizuchi.vol,30);assert.equal(CHAR.mizuchi.hand,6);assert.match(CHAR.mizuchi.skill,/声援チップ1枚/);
+chosenEvents=[];eventFilter='available';
 state=IDOL.create(['mizuchi','juliet','minerva'],'mizuchi',['kayo','hana','natsume'],'kayo',0,37);screen='match';modal=null;renderModal();assert.match($('#modal').innerHTML,/主役を1人指定/);assert.match($('#modal').innerHTML,/data-id="minerva"/);
 click('choose','juliet');assert.equal(state.players[0].star,'juliet');assert.match(tableHUD(state.players[0],0),/代表作 0\/3/);
 click('masterpieces',null,'0');assert.equal(modal.kind,'masterpieces');assert.match($('#modal').innerHTML,/主役：在部友里恵/);
