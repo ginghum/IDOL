@@ -1,0 +1,4663 @@
+{
+  "revision": "1a5b1f62edab931811d5ea373efe01e350a12547",
+  "engineSHA256": "0dc023aee78e23e78f5d14242aad6791cf429a835c75c557b3ddae80e624f789",
+  "seed": 1910644774,
+  "contexts": 256,
+  "games": 88064,
+  "characterCount": 43,
+  "failures": [],
+  "thresholds": {
+    "S": "delta >= +15pp",
+    "A": "+5pp <= delta < +15pp",
+    "B": "-5pp <= delta < +5pp",
+    "C": "-15pp <= delta < -5pp",
+    "D": "delta < -15pp"
+  },
+  "conditions": "Unchanged shipped CPU. Same seeded contexts and paired seats. Focus vs one random replacement, leaders changed only in leader role. Half contexts use all 3 team dedicated events; half use leader dedicated + request + lastOrder. Dedicated-event package is included when available. Tiers from paired difference point estimate only; boundary uncertainty is material. Not human win rates, not optimized decks.",
+  "rows": [
+    {
+      "id": "kayo",
+      "name": "小鳥遊佳代",
+      "short": "佳代",
+      "role": "leader",
+      "tier": "B",
+      "target": {
+        "games": 512,
+        "wins": 263,
+        "firstWins": 149,
+        "secondWins": 114,
+        "errors": 0,
+        "limits": 0,
+        "winRate": 51.367,
+        "firstWinRate": 58.203,
+        "secondWinRate": 44.531
+      },
+      "control": {
+        "games": 512,
+        "wins": 244,
+        "firstWins": 137,
+        "secondWins": 107,
+        "errors": 0,
+        "limits": 0,
+        "winRate": 47.656,
+        "firstWinRate": 53.516,
+        "secondWinRate": 41.797
+      },
+      "difference": {
+        "estimate": 3.7109375,
+        "low": -2.100884961268772,
+        "high": 9.522759961268772,
+        "clusters": 256
+      },
+      "winCI": {
+        "estimate": 51.3671875,
+        "low": 46.75153429493563,
+        "high": 55.98284070506437,
+        "clusters": 256
+      },
+      "boundary": true,
+      "schemes": {
+        "team": {
+          "wins": 133,
+          "games": 256,
+          "winRate": 51.953
+        },
+        "leader-common": {
+          "wins": 130,
+          "games": 256,
+          "winRate": 50.781
+        }
+      }
+    },
+    {
+      "id": "kayo",
+      "name": "小鳥遊佳代",
+      "short": "佳代",
+      "role": "member",
+      "tier": "A",
+      "target": {
+        "games": 512,
+        "wins": 274,
+        "firstWins": 159,
+        "secondWins": 115,
+        "errors": 0,
+        "limits": 0,
+        "winRate": 53.516,
+        "firstWinRate": 62.109,
+        "secondWinRate": 44.922
+      },
+      "control": {
+        "games": 512,
+        "wins": 244,
+        "firstWins": 135,
+        "secondWins": 109,
+        "errors": 0,
+        "limits": 0,
+        "winRate": 47.656,
+        "firstWinRate": 52.734,
+        "secondWinRate": 42.578
+      },
+      "difference": {
+        "estimate": 5.859375,
+        "low": 0.6214747019051732,
+        "high": 11.097275298094827,
+        "clusters": 256
+      },
+      "winCI": {
+        "estimate": 53.515625,
+        "low": 49.13000599385097,
+        "high": 57.90124400614903,
+        "clusters": 256
+      },
+      "boundary": true,
+      "schemes": {
+        "team": {
+          "wins": 132,
+          "games": 256,
+          "winRate": 51.563
+        },
+        "leader-common": {
+          "wins": 142,
+          "games": 256,
+          "winRate": 55.469
+        }
+      }
+    },
+    {
+      "id": "machi",
+      "name": "芥川麻智",
+      "short": "麻智",
+      "role": "leader",
+      "tier": "B",
+      "target": {
+        "games": 512,
+        "wins": 270,
+        "firstWins": 165,
+        "secondWins": 105,
+        "errors": 0,
+        "limits": 0,
+        "winRate": 52.734,
+        "firstWinRate": 64.453,
+        "secondWinRate": 41.016
+      },
+      "control": {
+        "games": 512,
+        "wins": 247,
+        "firstWins": 136,
+        "secondWins": 111,
+        "errors": 0,
+        "limits": 0,
+        "winRate": 48.242,
+        "firstWinRate": 53.125,
+        "secondWinRate": 43.359
+      },
+      "difference": {
+        "estimate": 4.4921875,
+        "low": -1.0785010563872692,
+        "high": 10.06287605638727,
+        "clusters": 256
+      },
+      "winCI": {
+        "estimate": 52.734375,
+        "low": 48.1760403154351,
+        "high": 57.2927096845649,
+        "clusters": 256
+      },
+      "boundary": true,
+      "schemes": {
+        "team": {
+          "wins": 131,
+          "games": 256,
+          "winRate": 51.172
+        },
+        "leader-common": {
+          "wins": 139,
+          "games": 256,
+          "winRate": 54.297
+        }
+      }
+    },
+    {
+      "id": "machi",
+      "name": "芥川麻智",
+      "short": "麻智",
+      "role": "member",
+      "tier": "B",
+      "target": {
+        "games": 512,
+        "wins": 249,
+        "firstWins": 148,
+        "secondWins": 101,
+        "errors": 0,
+        "limits": 0,
+        "winRate": 48.633,
+        "firstWinRate": 57.813,
+        "secondWinRate": 39.453
+      },
+      "control": {
+        "games": 512,
+        "wins": 247,
+        "firstWins": 137,
+        "secondWins": 110,
+        "errors": 0,
+        "limits": 0,
+        "winRate": 48.242,
+        "firstWinRate": 53.516,
+        "secondWinRate": 42.969
+      },
+      "difference": {
+        "estimate": 0.390625,
+        "low": -5.006363110069619,
+        "high": 5.787613110069619,
+        "clusters": 256
+      },
+      "winCI": {
+        "estimate": 48.6328125,
+        "low": 44.11379336735787,
+        "high": 53.15183163264213,
+        "clusters": 256
+      },
+      "boundary": false,
+      "schemes": {
+        "team": {
+          "wins": 108,
+          "games": 256,
+          "winRate": 42.188
+        },
+        "leader-common": {
+          "wins": 141,
+          "games": 256,
+          "winRate": 55.078
+        }
+      }
+    },
+    {
+      "id": "natsume",
+      "name": "険崎夏芽",
+      "short": "夏芽",
+      "role": "leader",
+      "tier": "B",
+      "target": {
+        "games": 512,
+        "wins": 251,
+        "firstWins": 148,
+        "secondWins": 103,
+        "errors": 0,
+        "limits": 0,
+        "winRate": 49.023,
+        "firstWinRate": 57.813,
+        "secondWinRate": 40.234
+      },
+      "control": {
+        "games": 512,
+        "wins": 249,
+        "firstWins": 137,
+        "secondWins": 112,
+        "errors": 0,
+        "limits": 0,
+        "winRate": 48.633,
+        "firstWinRate": 53.516,
+        "secondWinRate": 43.75
+      },
+      "difference": {
+        "estimate": 0.390625,
+        "low": -5.349810803077364,
+        "high": 6.131060803077364,
+        "clusters": 256
+      },
+      "winCI": {
+        "estimate": 49.0234375,
+        "low": 44.8409831404651,
+        "high": 53.2058918595349,
+        "clusters": 256
+      },
+      "boundary": false,
+      "schemes": {
+        "team": {
+          "wins": 123,
+          "games": 256,
+          "winRate": 48.047
+        },
+        "leader-common": {
+          "wins": 128,
+          "games": 256,
+          "winRate": 50
+        }
+      }
+    },
+    {
+      "id": "natsume",
+      "name": "険崎夏芽",
+      "short": "夏芽",
+      "role": "member",
+      "tier": "B",
+      "target": {
+        "games": 512,
+        "wins": 234,
+        "firstWins": 141,
+        "secondWins": 93,
+        "errors": 0,
+        "limits": 0,
+        "winRate": 45.703,
+        "firstWinRate": 55.078,
+        "secondWinRate": 36.328
+      },
+      "control": {
+        "games": 512,
+        "wins": 248,
+        "firstWins": 135,
+        "secondWins": 113,
+        "errors": 0,
+        "limits": 0,
+        "winRate": 48.438,
+        "firstWinRate": 52.734,
+        "secondWinRate": 44.141
+      },
+      "difference": {
+        "estimate": -2.734375,
+        "low": -8.175479757203291,
+        "high": 2.7067297572032913,
+        "clusters": 256
+      },
+      "winCI": {
+        "estimate": 45.703125,
+        "low": 41.43007182719887,
+        "high": 49.97617817280113,
+        "clusters": 256
+      },
+      "boundary": true,
+      "schemes": {
+        "team": {
+          "wins": 114,
+          "games": 256,
+          "winRate": 44.531
+        },
+        "leader-common": {
+          "wins": 120,
+          "games": 256,
+          "winRate": 46.875
+        }
+      }
+    },
+    {
+      "id": "shio",
+      "name": "雲居時尾",
+      "short": "時尾",
+      "role": "leader",
+      "tier": "B",
+      "target": {
+        "games": 512,
+        "wins": 243,
+        "firstWins": 147,
+        "secondWins": 96,
+        "errors": 0,
+        "limits": 0,
+        "winRate": 47.461,
+        "firstWinRate": 57.422,
+        "secondWinRate": 37.5
+      },
+      "control": {
+        "games": 512,
+        "wins": 248,
+        "firstWins": 141,
+        "secondWins": 107,
+        "errors": 0,
+        "limits": 0,
+        "winRate": 48.438,
+        "firstWinRate": 55.078,
+        "secondWinRate": 41.797
+      },
+      "difference": {
+        "estimate": -0.9765625,
+        "low": -6.440170529945655,
+        "high": 4.487045529945655,
+        "clusters": 256
+      },
+      "winCI": {
+        "estimate": 47.4609375,
+        "low": 43.048472113507486,
+        "high": 51.873402886492514,
+        "clusters": 256
+      },
+      "boundary": false,
+      "schemes": {
+        "team": {
+          "wins": 123,
+          "games": 256,
+          "winRate": 48.047
+        },
+        "leader-common": {
+          "wins": 120,
+          "games": 256,
+          "winRate": 46.875
+        }
+      }
+    },
+    {
+      "id": "shio",
+      "name": "雲居時尾",
+      "short": "時尾",
+      "role": "member",
+      "tier": "B",
+      "target": {
+        "games": 512,
+        "wins": 267,
+        "firstWins": 151,
+        "secondWins": 116,
+        "errors": 0,
+        "limits": 0,
+        "winRate": 52.148,
+        "firstWinRate": 58.984,
+        "secondWinRate": 45.313
+      },
+      "control": {
+        "games": 512,
+        "wins": 253,
+        "firstWins": 139,
+        "secondWins": 114,
+        "errors": 0,
+        "limits": 0,
+        "winRate": 49.414,
+        "firstWinRate": 54.297,
+        "secondWinRate": 44.531
+      },
+      "difference": {
+        "estimate": 2.734375,
+        "low": -2.429268967013602,
+        "high": 7.898018967013602,
+        "clusters": 256
+      },
+      "winCI": {
+        "estimate": 52.1484375,
+        "low": 47.799994627750216,
+        "high": 56.496880372249784,
+        "clusters": 256
+      },
+      "boundary": true,
+      "schemes": {
+        "team": {
+          "wins": 137,
+          "games": 256,
+          "winRate": 53.516
+        },
+        "leader-common": {
+          "wins": 130,
+          "games": 256,
+          "winRate": 50.781
+        }
+      }
+    },
+    {
+      "id": "rai",
+      "name": "赤兎雷",
+      "short": "雷",
+      "role": "leader",
+      "tier": "B",
+      "target": {
+        "games": 512,
+        "wins": 240,
+        "firstWins": 136,
+        "secondWins": 104,
+        "errors": 0,
+        "limits": 0,
+        "winRate": 46.875,
+        "firstWinRate": 53.125,
+        "secondWinRate": 40.625
+      },
+      "control": {
+        "games": 512,
+        "wins": 254,
+        "firstWins": 143,
+        "secondWins": 111,
+        "errors": 0,
+        "limits": 0,
+        "winRate": 49.609,
+        "firstWinRate": 55.859,
+        "secondWinRate": 43.359
+      },
+      "difference": {
+        "estimate": -2.734375,
+        "low": -8.255999902788634,
+        "high": 2.787249902788634,
+        "clusters": 256
+      },
+      "winCI": {
+        "estimate": 46.875,
+        "low": 42.45154286341376,
+        "high": 51.29845713658624,
+        "clusters": 256
+      },
+      "boundary": true,
+      "schemes": {
+        "team": {
+          "wins": 121,
+          "games": 256,
+          "winRate": 47.266
+        },
+        "leader-common": {
+          "wins": 119,
+          "games": 256,
+          "winRate": 46.484
+        }
+      }
+    },
+    {
+      "id": "rai",
+      "name": "赤兎雷",
+      "short": "雷",
+      "role": "member",
+      "tier": "B",
+      "target": {
+        "games": 512,
+        "wins": 260,
+        "firstWins": 151,
+        "secondWins": 109,
+        "errors": 0,
+        "limits": 0,
+        "winRate": 50.781,
+        "firstWinRate": 58.984,
+        "secondWinRate": 42.578
+      },
+      "control": {
+        "games": 512,
+        "wins": 250,
+        "firstWins": 141,
+        "secondWins": 109,
+        "errors": 0,
+        "limits": 0,
+        "winRate": 48.828,
+        "firstWinRate": 55.078,
+        "secondWinRate": 42.578
+      },
+      "difference": {
+        "estimate": 1.953125,
+        "low": -3.300550822038888,
+        "high": 7.206800822038888,
+        "clusters": 256
+      },
+      "winCI": {
+        "estimate": 50.78125,
+        "low": 46.47684094104502,
+        "high": 55.08565905895498,
+        "clusters": 256
+      },
+      "boundary": false,
+      "schemes": {
+        "team": {
+          "wins": 120,
+          "games": 256,
+          "winRate": 46.875
+        },
+        "leader-common": {
+          "wins": 140,
+          "games": 256,
+          "winRate": 54.688
+        }
+      }
+    },
+    {
+      "id": "hana",
+      "name": "入間華",
+      "short": "華",
+      "role": "leader",
+      "tier": "B",
+      "target": {
+        "games": 512,
+        "wins": 244,
+        "firstWins": 147,
+        "secondWins": 97,
+        "errors": 0,
+        "limits": 0,
+        "winRate": 47.656,
+        "firstWinRate": 57.422,
+        "secondWinRate": 37.891
+      },
+      "control": {
+        "games": 512,
+        "wins": 255,
+        "firstWins": 144,
+        "secondWins": 111,
+        "errors": 0,
+        "limits": 0,
+        "winRate": 49.805,
+        "firstWinRate": 56.25,
+        "secondWinRate": 43.359
+      },
+      "difference": {
+        "estimate": -2.1484375,
+        "low": -7.633880313866568,
+        "high": 3.337005313866568,
+        "clusters": 256
+      },
+      "winCI": {
+        "estimate": 47.65625,
+        "low": 43.29243771142124,
+        "high": 52.02006228857876,
+        "clusters": 256
+      },
+      "boundary": true,
+      "schemes": {
+        "team": {
+          "wins": 120,
+          "games": 256,
+          "winRate": 46.875
+        },
+        "leader-common": {
+          "wins": 124,
+          "games": 256,
+          "winRate": 48.438
+        }
+      }
+    },
+    {
+      "id": "hana",
+      "name": "入間華",
+      "short": "華",
+      "role": "member",
+      "tier": "B",
+      "target": {
+        "games": 512,
+        "wins": 243,
+        "firstWins": 135,
+        "secondWins": 108,
+        "errors": 0,
+        "limits": 0,
+        "winRate": 47.461,
+        "firstWinRate": 52.734,
+        "secondWinRate": 42.188
+      },
+      "control": {
+        "games": 512,
+        "wins": 248,
+        "firstWins": 140,
+        "secondWins": 108,
+        "errors": 0,
+        "limits": 0,
+        "winRate": 48.438,
+        "firstWinRate": 54.688,
+        "secondWinRate": 42.188
+      },
+      "difference": {
+        "estimate": -0.9765625,
+        "low": -6.163913533437234,
+        "high": 4.210788533437234,
+        "clusters": 256
+      },
+      "winCI": {
+        "estimate": 47.4609375,
+        "low": 43.11566761254334,
+        "high": 51.80620738745666,
+        "clusters": 256
+      },
+      "boundary": false,
+      "schemes": {
+        "team": {
+          "wins": 110,
+          "games": 256,
+          "winRate": 42.969
+        },
+        "leader-common": {
+          "wins": 133,
+          "games": 256,
+          "winRate": 51.953
+        }
+      }
+    },
+    {
+      "id": "haru",
+      "name": "福園春",
+      "short": "春",
+      "role": "leader",
+      "tier": "B",
+      "target": {
+        "games": 512,
+        "wins": 263,
+        "firstWins": 153,
+        "secondWins": 110,
+        "errors": 0,
+        "limits": 0,
+        "winRate": 51.367,
+        "firstWinRate": 59.766,
+        "secondWinRate": 42.969
+      },
+      "control": {
+        "games": 512,
+        "wins": 246,
+        "firstWins": 135,
+        "secondWins": 111,
+        "errors": 0,
+        "limits": 0,
+        "winRate": 48.047,
+        "firstWinRate": 52.734,
+        "secondWinRate": 43.359
+      },
+      "difference": {
+        "estimate": 3.3203125,
+        "low": -2.5953969784307542,
+        "high": 9.236021978430754,
+        "clusters": 256
+      },
+      "winCI": {
+        "estimate": 51.3671875,
+        "low": 46.9137558423871,
+        "high": 55.8206191576129,
+        "clusters": 256
+      },
+      "boundary": true,
+      "schemes": {
+        "team": {
+          "wins": 127,
+          "games": 256,
+          "winRate": 49.609
+        },
+        "leader-common": {
+          "wins": 136,
+          "games": 256,
+          "winRate": 53.125
+        }
+      }
+    },
+    {
+      "id": "haru",
+      "name": "福園春",
+      "short": "春",
+      "role": "member",
+      "tier": "A",
+      "target": {
+        "games": 512,
+        "wins": 280,
+        "firstWins": 157,
+        "secondWins": 123,
+        "errors": 0,
+        "limits": 0,
+        "winRate": 54.688,
+        "firstWinRate": 61.328,
+        "secondWinRate": 48.047
+      },
+      "control": {
+        "games": 512,
+        "wins": 242,
+        "firstWins": 135,
+        "secondWins": 107,
+        "errors": 0,
+        "limits": 0,
+        "winRate": 47.266,
+        "firstWinRate": 52.734,
+        "secondWinRate": 41.797
+      },
+      "difference": {
+        "estimate": 7.421875,
+        "low": 2.074523290523552,
+        "high": 12.769226709476449,
+        "clusters": 256
+      },
+      "winCI": {
+        "estimate": 54.6875,
+        "low": 50.3522269377224,
+        "high": 59.0227730622776,
+        "clusters": 256
+      },
+      "boundary": true,
+      "schemes": {
+        "team": {
+          "wins": 126,
+          "games": 256,
+          "winRate": 49.219
+        },
+        "leader-common": {
+          "wins": 154,
+          "games": 256,
+          "winRate": 60.156
+        }
+      }
+    },
+    {
+      "id": "hakka",
+      "name": "一条白花",
+      "short": "白花",
+      "role": "leader",
+      "tier": "A",
+      "target": {
+        "games": 512,
+        "wins": 288,
+        "firstWins": 162,
+        "secondWins": 126,
+        "errors": 0,
+        "limits": 0,
+        "winRate": 56.25,
+        "firstWinRate": 63.281,
+        "secondWinRate": 49.219
+      },
+      "control": {
+        "games": 512,
+        "wins": 248,
+        "firstWins": 138,
+        "secondWins": 110,
+        "errors": 0,
+        "limits": 0,
+        "winRate": 48.438,
+        "firstWinRate": 53.906,
+        "secondWinRate": 42.969
+      },
+      "difference": {
+        "estimate": 7.8125,
+        "low": 1.998650799641445,
+        "high": 13.626349200358554,
+        "clusters": 256
+      },
+      "winCI": {
+        "estimate": 56.25,
+        "low": 51.809944466872636,
+        "high": 60.690055533127364,
+        "clusters": 256
+      },
+      "boundary": true,
+      "schemes": {
+        "team": {
+          "wins": 135,
+          "games": 256,
+          "winRate": 52.734
+        },
+        "leader-common": {
+          "wins": 153,
+          "games": 256,
+          "winRate": 59.766
+        }
+      }
+    },
+    {
+      "id": "hakka",
+      "name": "一条白花",
+      "short": "白花",
+      "role": "member",
+      "tier": "B",
+      "target": {
+        "games": 512,
+        "wins": 246,
+        "firstWins": 138,
+        "secondWins": 108,
+        "errors": 0,
+        "limits": 0,
+        "winRate": 48.047,
+        "firstWinRate": 53.906,
+        "secondWinRate": 42.188
+      },
+      "control": {
+        "games": 512,
+        "wins": 251,
+        "firstWins": 142,
+        "secondWins": 109,
+        "errors": 0,
+        "limits": 0,
+        "winRate": 49.023,
+        "firstWinRate": 55.469,
+        "secondWinRate": 42.578
+      },
+      "difference": {
+        "estimate": -0.9765625,
+        "low": -6.020113804756418,
+        "high": 4.066988804756418,
+        "clusters": 256
+      },
+      "winCI": {
+        "estimate": 48.046875,
+        "low": 43.61329581959075,
+        "high": 52.48045418040925,
+        "clusters": 256
+      },
+      "boundary": false,
+      "schemes": {
+        "team": {
+          "wins": 116,
+          "games": 256,
+          "winRate": 45.313
+        },
+        "leader-common": {
+          "wins": 130,
+          "games": 256,
+          "winRate": 50.781
+        }
+      }
+    },
+    {
+      "id": "homura",
+      "name": "紅松焔",
+      "short": "焔",
+      "role": "leader",
+      "tier": "B",
+      "target": {
+        "games": 512,
+        "wins": 262,
+        "firstWins": 149,
+        "secondWins": 113,
+        "errors": 0,
+        "limits": 0,
+        "winRate": 51.172,
+        "firstWinRate": 58.203,
+        "secondWinRate": 44.141
+      },
+      "control": {
+        "games": 512,
+        "wins": 250,
+        "firstWins": 136,
+        "secondWins": 114,
+        "errors": 0,
+        "limits": 0,
+        "winRate": 48.828,
+        "firstWinRate": 53.125,
+        "secondWinRate": 44.531
+      },
+      "difference": {
+        "estimate": 2.34375,
+        "low": -3.4407661679948767,
+        "high": 8.128266167994877,
+        "clusters": 256
+      },
+      "winCI": {
+        "estimate": 51.171875,
+        "low": 46.701120637529776,
+        "high": 55.642629362470224,
+        "clusters": 256
+      },
+      "boundary": true,
+      "schemes": {
+        "team": {
+          "wins": 127,
+          "games": 256,
+          "winRate": 49.609
+        },
+        "leader-common": {
+          "wins": 135,
+          "games": 256,
+          "winRate": 52.734
+        }
+      }
+    },
+    {
+      "id": "homura",
+      "name": "紅松焔",
+      "short": "焔",
+      "role": "member",
+      "tier": "B",
+      "target": {
+        "games": 512,
+        "wins": 242,
+        "firstWins": 131,
+        "secondWins": 111,
+        "errors": 0,
+        "limits": 0,
+        "winRate": 47.266,
+        "firstWinRate": 51.172,
+        "secondWinRate": 43.359
+      },
+      "control": {
+        "games": 512,
+        "wins": 248,
+        "firstWins": 140,
+        "secondWins": 108,
+        "errors": 0,
+        "limits": 0,
+        "winRate": 48.438,
+        "firstWinRate": 54.688,
+        "secondWinRate": 42.188
+      },
+      "difference": {
+        "estimate": -1.171875,
+        "low": -6.081763727318024,
+        "high": 3.738013727318024,
+        "clusters": 256
+      },
+      "winCI": {
+        "estimate": 47.265625,
+        "low": 43.18407476125378,
+        "high": 51.34717523874622,
+        "clusters": 256
+      },
+      "boundary": false,
+      "schemes": {
+        "team": {
+          "wins": 110,
+          "games": 256,
+          "winRate": 42.969
+        },
+        "leader-common": {
+          "wins": 132,
+          "games": 256,
+          "winRate": 51.563
+        }
+      }
+    },
+    {
+      "id": "hikari",
+      "name": "轍光",
+      "short": "光",
+      "role": "leader",
+      "tier": "B",
+      "target": {
+        "games": 512,
+        "wins": 256,
+        "firstWins": 146,
+        "secondWins": 110,
+        "errors": 0,
+        "limits": 0,
+        "winRate": 50,
+        "firstWinRate": 57.031,
+        "secondWinRate": 42.969
+      },
+      "control": {
+        "games": 512,
+        "wins": 243,
+        "firstWins": 136,
+        "secondWins": 107,
+        "errors": 0,
+        "limits": 0,
+        "winRate": 47.461,
+        "firstWinRate": 53.125,
+        "secondWinRate": 41.797
+      },
+      "difference": {
+        "estimate": 2.5390625,
+        "low": -3.0764249077153947,
+        "high": 8.154549907715396,
+        "clusters": 256
+      },
+      "winCI": {
+        "estimate": 50,
+        "low": 45.494162283280524,
+        "high": 54.505837716719476,
+        "clusters": 256
+      },
+      "boundary": true,
+      "schemes": {
+        "team": {
+          "wins": 127,
+          "games": 256,
+          "winRate": 49.609
+        },
+        "leader-common": {
+          "wins": 129,
+          "games": 256,
+          "winRate": 50.391
+        }
+      }
+    },
+    {
+      "id": "hikari",
+      "name": "轍光",
+      "short": "光",
+      "role": "member",
+      "tier": "B",
+      "target": {
+        "games": 512,
+        "wins": 255,
+        "firstWins": 143,
+        "secondWins": 112,
+        "errors": 0,
+        "limits": 0,
+        "winRate": 49.805,
+        "firstWinRate": 55.859,
+        "secondWinRate": 43.75
+      },
+      "control": {
+        "games": 512,
+        "wins": 240,
+        "firstWins": 133,
+        "secondWins": 107,
+        "errors": 0,
+        "limits": 0,
+        "winRate": 46.875,
+        "firstWinRate": 51.953,
+        "secondWinRate": 41.797
+      },
+      "difference": {
+        "estimate": 2.9296875,
+        "low": -2.160592706361326,
+        "high": 8.019967706361326,
+        "clusters": 256
+      },
+      "winCI": {
+        "estimate": 49.8046875,
+        "low": 45.315268969333744,
+        "high": 54.294106030666256,
+        "clusters": 256
+      },
+      "boundary": true,
+      "schemes": {
+        "team": {
+          "wins": 119,
+          "games": 256,
+          "winRate": 46.484
+        },
+        "leader-common": {
+          "wins": 136,
+          "games": 256,
+          "winRate": 53.125
+        }
+      }
+    },
+    {
+      "id": "aya",
+      "name": "宝槻彩",
+      "short": "彩",
+      "role": "leader",
+      "tier": "A",
+      "target": {
+        "games": 512,
+        "wins": 280,
+        "firstWins": 152,
+        "secondWins": 128,
+        "errors": 0,
+        "limits": 0,
+        "winRate": 54.688,
+        "firstWinRate": 59.375,
+        "secondWinRate": 50
+      },
+      "control": {
+        "games": 512,
+        "wins": 247,
+        "firstWins": 138,
+        "secondWins": 109,
+        "errors": 0,
+        "limits": 0,
+        "winRate": 48.242,
+        "firstWinRate": 53.906,
+        "secondWinRate": 42.578
+      },
+      "difference": {
+        "estimate": 6.4453125,
+        "low": 0.8507413663061794,
+        "high": 12.03988363369382,
+        "clusters": 256
+      },
+      "winCI": {
+        "estimate": 54.6875,
+        "low": 50.251588243354576,
+        "high": 59.123411756645424,
+        "clusters": 256
+      },
+      "boundary": true,
+      "schemes": {
+        "team": {
+          "wins": 133,
+          "games": 256,
+          "winRate": 51.953
+        },
+        "leader-common": {
+          "wins": 147,
+          "games": 256,
+          "winRate": 57.422
+        }
+      }
+    },
+    {
+      "id": "aya",
+      "name": "宝槻彩",
+      "short": "彩",
+      "role": "member",
+      "tier": "B",
+      "target": {
+        "games": 512,
+        "wins": 230,
+        "firstWins": 129,
+        "secondWins": 101,
+        "errors": 0,
+        "limits": 0,
+        "winRate": 44.922,
+        "firstWinRate": 50.391,
+        "secondWinRate": 39.453
+      },
+      "control": {
+        "games": 512,
+        "wins": 243,
+        "firstWins": 133,
+        "secondWins": 110,
+        "errors": 0,
+        "limits": 0,
+        "winRate": 47.461,
+        "firstWinRate": 51.953,
+        "secondWinRate": 42.969
+      },
+      "difference": {
+        "estimate": -2.5390625,
+        "low": -7.774932636005298,
+        "high": 2.696807636005298,
+        "clusters": 256
+      },
+      "winCI": {
+        "estimate": 44.921875,
+        "low": 40.393899192568625,
+        "high": 49.449850807431375,
+        "clusters": 256
+      },
+      "boundary": true,
+      "schemes": {
+        "team": {
+          "wins": 128,
+          "games": 256,
+          "winRate": 50
+        },
+        "leader-common": {
+          "wins": 102,
+          "games": 256,
+          "winRate": 39.844
+        }
+      }
+    },
+    {
+      "id": "emi",
+      "name": "黒曜恵美",
+      "short": "恵美",
+      "role": "leader",
+      "tier": "B",
+      "target": {
+        "games": 512,
+        "wins": 269,
+        "firstWins": 144,
+        "secondWins": 125,
+        "errors": 0,
+        "limits": 0,
+        "winRate": 52.539,
+        "firstWinRate": 56.25,
+        "secondWinRate": 48.828
+      },
+      "control": {
+        "games": 512,
+        "wins": 245,
+        "firstWins": 138,
+        "secondWins": 107,
+        "errors": 0,
+        "limits": 0,
+        "winRate": 47.852,
+        "firstWinRate": 53.906,
+        "secondWinRate": 41.797
+      },
+      "difference": {
+        "estimate": 4.6875,
+        "low": -0.8143142618202432,
+        "high": 10.189314261820243,
+        "clusters": 256
+      },
+      "winCI": {
+        "estimate": 52.5390625,
+        "low": 48.12659711350749,
+        "high": 56.95152788649251,
+        "clusters": 256
+      },
+      "boundary": true,
+      "schemes": {
+        "team": {
+          "wins": 141,
+          "games": 256,
+          "winRate": 55.078
+        },
+        "leader-common": {
+          "wins": 128,
+          "games": 256,
+          "winRate": 50
+        }
+      }
+    },
+    {
+      "id": "emi",
+      "name": "黒曜恵美",
+      "short": "恵美",
+      "role": "member",
+      "tier": "B",
+      "target": {
+        "games": 512,
+        "wins": 247,
+        "firstWins": 148,
+        "secondWins": 99,
+        "errors": 0,
+        "limits": 0,
+        "winRate": 48.242,
+        "firstWinRate": 57.813,
+        "secondWinRate": 38.672
+      },
+      "control": {
+        "games": 512,
+        "wins": 250,
+        "firstWins": 136,
+        "secondWins": 114,
+        "errors": 0,
+        "limits": 0,
+        "winRate": 48.828,
+        "firstWinRate": 53.125,
+        "secondWinRate": 44.531
+      },
+      "difference": {
+        "estimate": -0.5859375,
+        "low": -5.886387153995734,
+        "high": 4.714512153995734,
+        "clusters": 256
+      },
+      "winCI": {
+        "estimate": 48.2421875,
+        "low": 43.72520356058525,
+        "high": 52.75917143941475,
+        "clusters": 256
+      },
+      "boundary": false,
+      "schemes": {
+        "team": {
+          "wins": 120,
+          "games": 256,
+          "winRate": 46.875
+        },
+        "leader-common": {
+          "wins": 127,
+          "games": 256,
+          "winRate": 49.609
+        }
+      }
+    },
+    {
+      "id": "akina",
+      "name": "弓城秋奈",
+      "short": "秋奈",
+      "role": "leader",
+      "tier": "C",
+      "target": {
+        "games": 512,
+        "wins": 192,
+        "firstWins": 113,
+        "secondWins": 79,
+        "errors": 0,
+        "limits": 0,
+        "winRate": 37.5,
+        "firstWinRate": 44.141,
+        "secondWinRate": 30.859
+      },
+      "control": {
+        "games": 512,
+        "wins": 253,
+        "firstWins": 140,
+        "secondWins": 113,
+        "errors": 0,
+        "limits": 0,
+        "winRate": 49.414,
+        "firstWinRate": 54.688,
+        "secondWinRate": 44.141
+      },
+      "difference": {
+        "estimate": -11.9140625,
+        "low": -17.557317680704088,
+        "high": -6.270807319295913,
+        "clusters": 256
+      },
+      "winCI": {
+        "estimate": 37.5,
+        "low": 33.12671602281557,
+        "high": 41.87328397718443,
+        "clusters": 256
+      },
+      "boundary": false,
+      "schemes": {
+        "team": {
+          "wins": 103,
+          "games": 256,
+          "winRate": 40.234
+        },
+        "leader-common": {
+          "wins": 89,
+          "games": 256,
+          "winRate": 34.766
+        }
+      }
+    },
+    {
+      "id": "akina",
+      "name": "弓城秋奈",
+      "short": "秋奈",
+      "role": "member",
+      "tier": "B",
+      "target": {
+        "games": 512,
+        "wins": 224,
+        "firstWins": 129,
+        "secondWins": 95,
+        "errors": 0,
+        "limits": 0,
+        "winRate": 43.75,
+        "firstWinRate": 50.391,
+        "secondWinRate": 37.109
+      },
+      "control": {
+        "games": 512,
+        "wins": 247,
+        "firstWins": 138,
+        "secondWins": 109,
+        "errors": 0,
+        "limits": 0,
+        "winRate": 48.242,
+        "firstWinRate": 53.906,
+        "secondWinRate": 42.578
+      },
+      "difference": {
+        "estimate": -4.4921875,
+        "low": -9.764371946261468,
+        "high": 0.779996946261468,
+        "clusters": 256
+      },
+      "winCI": {
+        "estimate": 43.75,
+        "low": 39.37671602281557,
+        "high": 48.12328397718443,
+        "clusters": 256
+      },
+      "boundary": true,
+      "schemes": {
+        "team": {
+          "wins": 111,
+          "games": 256,
+          "winRate": 43.359
+        },
+        "leader-common": {
+          "wins": 113,
+          "games": 256,
+          "winRate": 44.141
+        }
+      }
+    },
+    {
+      "id": "moe",
+      "name": "西藤萌",
+      "short": "萌",
+      "role": "leader",
+      "tier": "B",
+      "target": {
+        "games": 512,
+        "wins": 269,
+        "firstWins": 151,
+        "secondWins": 118,
+        "errors": 0,
+        "limits": 0,
+        "winRate": 52.539,
+        "firstWinRate": 58.984,
+        "secondWinRate": 46.094
+      },
+      "control": {
+        "games": 512,
+        "wins": 250,
+        "firstWins": 138,
+        "secondWins": 112,
+        "errors": 0,
+        "limits": 0,
+        "winRate": 48.828,
+        "firstWinRate": 53.906,
+        "secondWinRate": 43.75
+      },
+      "difference": {
+        "estimate": 3.7109375,
+        "low": -1.9729062118657694,
+        "high": 9.39478121186577,
+        "clusters": 256
+      },
+      "winCI": {
+        "estimate": 52.5390625,
+        "low": 48.093380214560234,
+        "high": 56.984744785439766,
+        "clusters": 256
+      },
+      "boundary": true,
+      "schemes": {
+        "team": {
+          "wins": 142,
+          "games": 256,
+          "winRate": 55.469
+        },
+        "leader-common": {
+          "wins": 127,
+          "games": 256,
+          "winRate": 49.609
+        }
+      }
+    },
+    {
+      "id": "moe",
+      "name": "西藤萌",
+      "short": "萌",
+      "role": "member",
+      "tier": "B",
+      "target": {
+        "games": 512,
+        "wins": 254,
+        "firstWins": 142,
+        "secondWins": 112,
+        "errors": 0,
+        "limits": 0,
+        "winRate": 49.609,
+        "firstWinRate": 55.469,
+        "secondWinRate": 43.75
+      },
+      "control": {
+        "games": 512,
+        "wins": 246,
+        "firstWins": 139,
+        "secondWins": 107,
+        "errors": 0,
+        "limits": 0,
+        "winRate": 48.047,
+        "firstWinRate": 54.297,
+        "secondWinRate": 41.797
+      },
+      "difference": {
+        "estimate": 1.5625,
+        "low": -3.776462351908658,
+        "high": 6.901462351908658,
+        "clusters": 256
+      },
+      "winCI": {
+        "estimate": 49.609375,
+        "low": 45.0068761823885,
+        "high": 54.2118738176115,
+        "clusters": 256
+      },
+      "boundary": false,
+      "schemes": {
+        "team": {
+          "wins": 118,
+          "games": 256,
+          "winRate": 46.094
+        },
+        "leader-common": {
+          "wins": 136,
+          "games": 256,
+          "winRate": 53.125
+        }
+      }
+    },
+    {
+      "id": "nina",
+      "name": "街角仁奈",
+      "short": "仁奈",
+      "role": "leader",
+      "tier": "B",
+      "target": {
+        "games": 512,
+        "wins": 274,
+        "firstWins": 146,
+        "secondWins": 128,
+        "errors": 0,
+        "limits": 0,
+        "winRate": 53.516,
+        "firstWinRate": 57.031,
+        "secondWinRate": 50
+      },
+      "control": {
+        "games": 512,
+        "wins": 251,
+        "firstWins": 139,
+        "secondWins": 112,
+        "errors": 0,
+        "limits": 0,
+        "winRate": 49.023,
+        "firstWinRate": 54.297,
+        "secondWinRate": 43.75
+      },
+      "difference": {
+        "estimate": 4.4921875,
+        "low": -1.1048484288057567,
+        "high": 10.089223428805756,
+        "clusters": 256
+      },
+      "winCI": {
+        "estimate": 53.515625,
+        "low": 49.13000599385097,
+        "high": 57.90124400614903,
+        "clusters": 256
+      },
+      "boundary": true,
+      "schemes": {
+        "team": {
+          "wins": 142,
+          "games": 256,
+          "winRate": 55.469
+        },
+        "leader-common": {
+          "wins": 132,
+          "games": 256,
+          "winRate": 51.563
+        }
+      }
+    },
+    {
+      "id": "nina",
+      "name": "街角仁奈",
+      "short": "仁奈",
+      "role": "member",
+      "tier": "A",
+      "target": {
+        "games": 512,
+        "wins": 279,
+        "firstWins": 155,
+        "secondWins": 124,
+        "errors": 0,
+        "limits": 0,
+        "winRate": 54.492,
+        "firstWinRate": 60.547,
+        "secondWinRate": 48.438
+      },
+      "control": {
+        "games": 512,
+        "wins": 240,
+        "firstWins": 132,
+        "secondWins": 108,
+        "errors": 0,
+        "limits": 0,
+        "winRate": 46.875,
+        "firstWinRate": 51.563,
+        "secondWinRate": 42.188
+      },
+      "difference": {
+        "estimate": 7.6171875,
+        "low": 2.260225727139235,
+        "high": 12.974149272860764,
+        "clusters": 256
+      },
+      "winCI": {
+        "estimate": 54.4921875,
+        "low": 50.13687775750769,
+        "high": 58.84749724249231,
+        "clusters": 256
+      },
+      "boundary": true,
+      "schemes": {
+        "team": {
+          "wins": 130,
+          "games": 256,
+          "winRate": 50.781
+        },
+        "leader-common": {
+          "wins": 149,
+          "games": 256,
+          "winRate": 58.203
+        }
+      }
+    },
+    {
+      "id": "fukurou",
+      "name": "月田フクロウ",
+      "short": "フクロウ",
+      "role": "leader",
+      "tier": "B",
+      "target": {
+        "games": 512,
+        "wins": 260,
+        "firstWins": 143,
+        "secondWins": 117,
+        "errors": 0,
+        "limits": 0,
+        "winRate": 50.781,
+        "firstWinRate": 55.859,
+        "secondWinRate": 45.703
+      },
+      "control": {
+        "games": 512,
+        "wins": 253,
+        "firstWins": 140,
+        "secondWins": 113,
+        "errors": 0,
+        "limits": 0,
+        "winRate": 49.414,
+        "firstWinRate": 54.688,
+        "secondWinRate": 44.141
+      },
+      "difference": {
+        "estimate": 1.3671875,
+        "low": -4.535295327508166,
+        "high": 7.269670327508166,
+        "clusters": 256
+      },
+      "winCI": {
+        "estimate": 50.78125,
+        "low": 46.34223004835218,
+        "high": 55.22026995164782,
+        "clusters": 256
+      },
+      "boundary": false,
+      "schemes": {
+        "team": {
+          "wins": 130,
+          "games": 256,
+          "winRate": 50.781
+        },
+        "leader-common": {
+          "wins": 130,
+          "games": 256,
+          "winRate": 50.781
+        }
+      }
+    },
+    {
+      "id": "fukurou",
+      "name": "月田フクロウ",
+      "short": "フクロウ",
+      "role": "member",
+      "tier": "B",
+      "target": {
+        "games": 512,
+        "wins": 268,
+        "firstWins": 141,
+        "secondWins": 127,
+        "errors": 0,
+        "limits": 0,
+        "winRate": 52.344,
+        "firstWinRate": 55.078,
+        "secondWinRate": 49.609
+      },
+      "control": {
+        "games": 512,
+        "wins": 250,
+        "firstWins": 140,
+        "secondWins": 110,
+        "errors": 0,
+        "limits": 0,
+        "winRate": 48.828,
+        "firstWinRate": 54.688,
+        "secondWinRate": 42.969
+      },
+      "difference": {
+        "estimate": 3.515625,
+        "low": -1.5835100812563807,
+        "high": 8.614760081256382,
+        "clusters": 256
+      },
+      "winCI": {
+        "estimate": 52.34375,
+        "low": 47.814505176594764,
+        "high": 56.872994823405236,
+        "clusters": 256
+      },
+      "boundary": true,
+      "schemes": {
+        "team": {
+          "wins": 132,
+          "games": 256,
+          "winRate": 51.563
+        },
+        "leader-common": {
+          "wins": 136,
+          "games": 256,
+          "winRate": 53.125
+        }
+      }
+    },
+    {
+      "id": "ayame",
+      "name": "美澄あやめ",
+      "short": "あやめ",
+      "role": "leader",
+      "tier": "B",
+      "target": {
+        "games": 512,
+        "wins": 247,
+        "firstWins": 139,
+        "secondWins": 108,
+        "errors": 0,
+        "limits": 0,
+        "winRate": 48.242,
+        "firstWinRate": 54.297,
+        "secondWinRate": 42.188
+      },
+      "control": {
+        "games": 512,
+        "wins": 245,
+        "firstWins": 137,
+        "secondWins": 108,
+        "errors": 0,
+        "limits": 0,
+        "winRate": 47.852,
+        "firstWinRate": 53.516,
+        "secondWinRate": 42.188
+      },
+      "difference": {
+        "estimate": 0.390625,
+        "low": -5.526492928671142,
+        "high": 6.307742928671142,
+        "clusters": 256
+      },
+      "winCI": {
+        "estimate": 48.2421875,
+        "low": 43.79082102252661,
+        "high": 52.69355397747339,
+        "clusters": 256
+      },
+      "boundary": false,
+      "schemes": {
+        "team": {
+          "wins": 113,
+          "games": 256,
+          "winRate": 44.141
+        },
+        "leader-common": {
+          "wins": 134,
+          "games": 256,
+          "winRate": 52.344
+        }
+      }
+    },
+    {
+      "id": "ayame",
+      "name": "美澄あやめ",
+      "short": "あやめ",
+      "role": "member",
+      "tier": "B",
+      "target": {
+        "games": 512,
+        "wins": 271,
+        "firstWins": 152,
+        "secondWins": 119,
+        "errors": 0,
+        "limits": 0,
+        "winRate": 52.93,
+        "firstWinRate": 59.375,
+        "secondWinRate": 46.484
+      },
+      "control": {
+        "games": 512,
+        "wins": 248,
+        "firstWins": 139,
+        "secondWins": 109,
+        "errors": 0,
+        "limits": 0,
+        "winRate": 48.438,
+        "firstWinRate": 54.297,
+        "secondWinRate": 42.578
+      },
+      "difference": {
+        "estimate": 4.4921875,
+        "low": -1.3113228822574463,
+        "high": 10.295697882257446,
+        "clusters": 256
+      },
+      "winCI": {
+        "estimate": 52.9296875,
+        "low": 48.5543671609311,
+        "high": 57.3050078390689,
+        "clusters": 256
+      },
+      "boundary": true,
+      "schemes": {
+        "team": {
+          "wins": 125,
+          "games": 256,
+          "winRate": 48.828
+        },
+        "leader-common": {
+          "wins": 146,
+          "games": 256,
+          "winRate": 57.031
+        }
+      }
+    },
+    {
+      "id": "mimizuku",
+      "name": "月田ミミズク",
+      "short": "ミミズク",
+      "role": "leader",
+      "tier": "B",
+      "target": {
+        "games": 512,
+        "wins": 238,
+        "firstWins": 133,
+        "secondWins": 105,
+        "errors": 0,
+        "limits": 0,
+        "winRate": 46.484,
+        "firstWinRate": 51.953,
+        "secondWinRate": 41.016
+      },
+      "control": {
+        "games": 512,
+        "wins": 249,
+        "firstWins": 145,
+        "secondWins": 104,
+        "errors": 0,
+        "limits": 0,
+        "winRate": 48.633,
+        "firstWinRate": 56.641,
+        "secondWinRate": 40.625
+      },
+      "difference": {
+        "estimate": -2.1484375,
+        "low": -7.844401372149104,
+        "high": 3.547526372149104,
+        "clusters": 256
+      },
+      "winCI": {
+        "estimate": 46.484375,
+        "low": 42.09875599385097,
+        "high": 50.86999400614903,
+        "clusters": 256
+      },
+      "boundary": true,
+      "schemes": {
+        "team": {
+          "wins": 120,
+          "games": 256,
+          "winRate": 46.875
+        },
+        "leader-common": {
+          "wins": 118,
+          "games": 256,
+          "winRate": 46.094
+        }
+      }
+    },
+    {
+      "id": "mimizuku",
+      "name": "月田ミミズク",
+      "short": "ミミズク",
+      "role": "member",
+      "tier": "B",
+      "target": {
+        "games": 512,
+        "wins": 231,
+        "firstWins": 127,
+        "secondWins": 104,
+        "errors": 0,
+        "limits": 0,
+        "winRate": 45.117,
+        "firstWinRate": 49.609,
+        "secondWinRate": 40.625
+      },
+      "control": {
+        "games": 512,
+        "wins": 239,
+        "firstWins": 134,
+        "secondWins": 105,
+        "errors": 0,
+        "limits": 0,
+        "winRate": 46.68,
+        "firstWinRate": 52.344,
+        "secondWinRate": 41.016
+      },
+      "difference": {
+        "estimate": -1.5625,
+        "low": -6.704954435631785,
+        "high": 3.5799544356317847,
+        "clusters": 256
+      },
+      "winCI": {
+        "estimate": 45.1171875,
+        "low": 40.768216022019985,
+        "high": 49.466158977980015,
+        "clusters": 256
+      },
+      "boundary": false,
+      "schemes": {
+        "team": {
+          "wins": 122,
+          "games": 256,
+          "winRate": 47.656
+        },
+        "leader-common": {
+          "wins": 109,
+          "games": 256,
+          "winRate": 42.578
+        }
+      }
+    },
+    {
+      "id": "shiro",
+      "name": "五百瀬しろ",
+      "short": "しろ",
+      "role": "leader",
+      "tier": "B",
+      "target": {
+        "games": 512,
+        "wins": 243,
+        "firstWins": 141,
+        "secondWins": 102,
+        "errors": 0,
+        "limits": 0,
+        "winRate": 47.461,
+        "firstWinRate": 55.078,
+        "secondWinRate": 39.844
+      },
+      "control": {
+        "games": 512,
+        "wins": 255,
+        "firstWins": 142,
+        "secondWins": 113,
+        "errors": 0,
+        "limits": 0,
+        "winRate": 49.805,
+        "firstWinRate": 55.469,
+        "secondWinRate": 44.141
+      },
+      "difference": {
+        "estimate": -2.34375,
+        "low": -8.37724229373656,
+        "high": 3.6897422937365594,
+        "clusters": 256
+      },
+      "winCI": {
+        "estimate": 47.4609375,
+        "low": 42.917061228433155,
+        "high": 52.004813771566845,
+        "clusters": 256
+      },
+      "boundary": true,
+      "schemes": {
+        "team": {
+          "wins": 122,
+          "games": 256,
+          "winRate": 47.656
+        },
+        "leader-common": {
+          "wins": 121,
+          "games": 256,
+          "winRate": 47.266
+        }
+      }
+    },
+    {
+      "id": "shiro",
+      "name": "五百瀬しろ",
+      "short": "しろ",
+      "role": "member",
+      "tier": "B",
+      "target": {
+        "games": 512,
+        "wins": 263,
+        "firstWins": 161,
+        "secondWins": 102,
+        "errors": 0,
+        "limits": 0,
+        "winRate": 51.367,
+        "firstWinRate": 62.891,
+        "secondWinRate": 39.844
+      },
+      "control": {
+        "games": 512,
+        "wins": 246,
+        "firstWins": 140,
+        "secondWins": 106,
+        "errors": 0,
+        "limits": 0,
+        "winRate": 48.047,
+        "firstWinRate": 54.688,
+        "secondWinRate": 41.406
+      },
+      "difference": {
+        "estimate": 3.3203125,
+        "low": -2.5454473178785504,
+        "high": 9.186072317878551,
+        "clusters": 256
+      },
+      "winCI": {
+        "estimate": 51.3671875,
+        "low": 46.815729039543164,
+        "high": 55.918645960456836,
+        "clusters": 256
+      },
+      "boundary": true,
+      "schemes": {
+        "team": {
+          "wins": 138,
+          "games": 256,
+          "winRate": 53.906
+        },
+        "leader-common": {
+          "wins": 125,
+          "games": 256,
+          "winRate": 48.828
+        }
+      }
+    },
+    {
+      "id": "hibiki",
+      "name": "足立響",
+      "short": "響",
+      "role": "leader",
+      "tier": "C",
+      "target": {
+        "games": 512,
+        "wins": 210,
+        "firstWins": 119,
+        "secondWins": 91,
+        "errors": 0,
+        "limits": 0,
+        "winRate": 41.016,
+        "firstWinRate": 46.484,
+        "secondWinRate": 35.547
+      },
+      "control": {
+        "games": 512,
+        "wins": 249,
+        "firstWins": 139,
+        "secondWins": 110,
+        "errors": 0,
+        "limits": 0,
+        "winRate": 48.633,
+        "firstWinRate": 54.297,
+        "secondWinRate": 42.969
+      },
+      "difference": {
+        "estimate": -7.6171875,
+        "low": -13.472749228936152,
+        "high": -1.7616257710638479,
+        "clusters": 256
+      },
+      "winCI": {
+        "estimate": 41.015625,
+        "low": 36.81856257627264,
+        "high": 45.21268742372736,
+        "clusters": 256
+      },
+      "boundary": true,
+      "schemes": {
+        "team": {
+          "wins": 106,
+          "games": 256,
+          "winRate": 41.406
+        },
+        "leader-common": {
+          "wins": 104,
+          "games": 256,
+          "winRate": 40.625
+        }
+      }
+    },
+    {
+      "id": "hibiki",
+      "name": "足立響",
+      "short": "響",
+      "role": "member",
+      "tier": "B",
+      "target": {
+        "games": 512,
+        "wins": 254,
+        "firstWins": 146,
+        "secondWins": 108,
+        "errors": 0,
+        "limits": 0,
+        "winRate": 49.609,
+        "firstWinRate": 57.031,
+        "secondWinRate": 42.188
+      },
+      "control": {
+        "games": 512,
+        "wins": 243,
+        "firstWins": 137,
+        "secondWins": 106,
+        "errors": 0,
+        "limits": 0,
+        "winRate": 47.461,
+        "firstWinRate": 53.516,
+        "secondWinRate": 41.406
+      },
+      "difference": {
+        "estimate": 2.1484375,
+        "low": -2.9764976522902957,
+        "high": 7.273372652290296,
+        "clusters": 256
+      },
+      "winCI": {
+        "estimate": 49.609375,
+        "low": 45.27012693178729,
+        "high": 53.94862306821271,
+        "clusters": 256
+      },
+      "boundary": true,
+      "schemes": {
+        "team": {
+          "wins": 127,
+          "games": 256,
+          "winRate": 49.609
+        },
+        "leader-common": {
+          "wins": 127,
+          "games": 256,
+          "winRate": 49.609
+        }
+      }
+    },
+    {
+      "id": "misa",
+      "name": "大谷美沙",
+      "short": "美沙",
+      "role": "leader",
+      "tier": "A",
+      "target": {
+        "games": 512,
+        "wins": 274,
+        "firstWins": 145,
+        "secondWins": 129,
+        "errors": 0,
+        "limits": 0,
+        "winRate": 53.516,
+        "firstWinRate": 56.641,
+        "secondWinRate": 50.391
+      },
+      "control": {
+        "games": 512,
+        "wins": 246,
+        "firstWins": 136,
+        "secondWins": 110,
+        "errors": 0,
+        "limits": 0,
+        "winRate": 48.047,
+        "firstWinRate": 53.125,
+        "secondWinRate": 42.969
+      },
+      "difference": {
+        "estimate": 5.46875,
+        "low": -0.048918464849097454,
+        "high": 10.986418464849098,
+        "clusters": 256
+      },
+      "winCI": {
+        "estimate": 53.515625,
+        "low": 49.13000599385097,
+        "high": 57.90124400614903,
+        "clusters": 256
+      },
+      "boundary": true,
+      "schemes": {
+        "team": {
+          "wins": 120,
+          "games": 256,
+          "winRate": 46.875
+        },
+        "leader-common": {
+          "wins": 154,
+          "games": 256,
+          "winRate": 60.156
+        }
+      }
+    },
+    {
+      "id": "misa",
+      "name": "大谷美沙",
+      "short": "美沙",
+      "role": "member",
+      "tier": "B",
+      "target": {
+        "games": 512,
+        "wins": 269,
+        "firstWins": 158,
+        "secondWins": 111,
+        "errors": 0,
+        "limits": 0,
+        "winRate": 52.539,
+        "firstWinRate": 61.719,
+        "secondWinRate": 43.359
+      },
+      "control": {
+        "games": 512,
+        "wins": 247,
+        "firstWins": 140,
+        "secondWins": 107,
+        "errors": 0,
+        "limits": 0,
+        "winRate": 48.242,
+        "firstWinRate": 54.688,
+        "secondWinRate": 41.797
+      },
+      "difference": {
+        "estimate": 4.296875,
+        "low": -0.9637969810396445,
+        "high": 9.557546981039645,
+        "clusters": 256
+      },
+      "winCI": {
+        "estimate": 52.5390625,
+        "low": 48.093380214560234,
+        "high": 56.984744785439766,
+        "clusters": 256
+      },
+      "boundary": true,
+      "schemes": {
+        "team": {
+          "wins": 141,
+          "games": 256,
+          "winRate": 55.078
+        },
+        "leader-common": {
+          "wins": 128,
+          "games": 256,
+          "winRate": 50
+        }
+      }
+    },
+    {
+      "id": "miyabi",
+      "name": "不破雅",
+      "short": "雅",
+      "role": "leader",
+      "tier": "B",
+      "target": {
+        "games": 512,
+        "wins": 277,
+        "firstWins": 158,
+        "secondWins": 119,
+        "errors": 0,
+        "limits": 0,
+        "winRate": 54.102,
+        "firstWinRate": 61.719,
+        "secondWinRate": 46.484
+      },
+      "control": {
+        "games": 512,
+        "wins": 252,
+        "firstWins": 139,
+        "secondWins": 113,
+        "errors": 0,
+        "limits": 0,
+        "winRate": 49.219,
+        "firstWinRate": 54.297,
+        "secondWinRate": 44.141
+      },
+      "difference": {
+        "estimate": 4.8828125,
+        "low": -0.9915626419568495,
+        "high": 10.75718764195685,
+        "clusters": 256
+      },
+      "winCI": {
+        "estimate": 54.1015625,
+        "low": 49.4467308970894,
+        "high": 58.7563941029106,
+        "clusters": 256
+      },
+      "boundary": true,
+      "schemes": {
+        "team": {
+          "wins": 133,
+          "games": 256,
+          "winRate": 51.953
+        },
+        "leader-common": {
+          "wins": 144,
+          "games": 256,
+          "winRate": 56.25
+        }
+      }
+    },
+    {
+      "id": "miyabi",
+      "name": "不破雅",
+      "short": "雅",
+      "role": "member",
+      "tier": "B",
+      "target": {
+        "games": 512,
+        "wins": 260,
+        "firstWins": 149,
+        "secondWins": 111,
+        "errors": 0,
+        "limits": 0,
+        "winRate": 50.781,
+        "firstWinRate": 58.203,
+        "secondWinRate": 43.359
+      },
+      "control": {
+        "games": 512,
+        "wins": 250,
+        "firstWins": 142,
+        "secondWins": 108,
+        "errors": 0,
+        "limits": 0,
+        "winRate": 48.828,
+        "firstWinRate": 55.469,
+        "secondWinRate": 42.188
+      },
+      "difference": {
+        "estimate": 1.953125,
+        "low": -3.1586172335915794,
+        "high": 7.064867233591579,
+        "clusters": 256
+      },
+      "winCI": {
+        "estimate": 50.78125,
+        "low": 46.44279664161384,
+        "high": 55.11970335838616,
+        "clusters": 256
+      },
+      "boundary": false,
+      "schemes": {
+        "team": {
+          "wins": 126,
+          "games": 256,
+          "winRate": 49.219
+        },
+        "leader-common": {
+          "wins": 134,
+          "games": 256,
+          "winRate": 52.344
+        }
+      }
+    },
+    {
+      "id": "kono",
+      "name": "橘湖乃",
+      "short": "湖乃",
+      "role": "leader",
+      "tier": "B",
+      "target": {
+        "games": 512,
+        "wins": 241,
+        "firstWins": 140,
+        "secondWins": 101,
+        "errors": 0,
+        "limits": 0,
+        "winRate": 47.07,
+        "firstWinRate": 54.688,
+        "secondWinRate": 39.453
+      },
+      "control": {
+        "games": 512,
+        "wins": 252,
+        "firstWins": 145,
+        "secondWins": 107,
+        "errors": 0,
+        "limits": 0,
+        "winRate": 49.219,
+        "firstWinRate": 56.641,
+        "secondWinRate": 41.797
+      },
+      "difference": {
+        "estimate": -2.1484375,
+        "low": -7.606994330163257,
+        "high": 3.310119330163257,
+        "clusters": 256
+      },
+      "winCI": {
+        "estimate": 47.0703125,
+        "low": 42.72874735901783,
+        "high": 51.41187764098217,
+        "clusters": 256
+      },
+      "boundary": true,
+      "schemes": {
+        "team": {
+          "wins": 117,
+          "games": 256,
+          "winRate": 45.703
+        },
+        "leader-common": {
+          "wins": 124,
+          "games": 256,
+          "winRate": 48.438
+        }
+      }
+    },
+    {
+      "id": "kono",
+      "name": "橘湖乃",
+      "short": "湖乃",
+      "role": "member",
+      "tier": "B",
+      "target": {
+        "games": 512,
+        "wins": 232,
+        "firstWins": 130,
+        "secondWins": 102,
+        "errors": 0,
+        "limits": 0,
+        "winRate": 45.313,
+        "firstWinRate": 50.781,
+        "secondWinRate": 39.844
+      },
+      "control": {
+        "games": 512,
+        "wins": 251,
+        "firstWins": 142,
+        "secondWins": 109,
+        "errors": 0,
+        "limits": 0,
+        "winRate": 49.023,
+        "firstWinRate": 55.469,
+        "secondWinRate": 42.578
+      },
+      "difference": {
+        "estimate": -3.7109375,
+        "low": -8.525979894671586,
+        "high": 1.1041048946715861,
+        "clusters": 256
+      },
+      "winCI": {
+        "estimate": 45.3125,
+        "low": 41.15036214258614,
+        "high": 49.47463785741386,
+        "clusters": 256
+      },
+      "boundary": true,
+      "schemes": {
+        "team": {
+          "wins": 113,
+          "games": 256,
+          "winRate": 44.141
+        },
+        "leader-common": {
+          "wins": 119,
+          "games": 256,
+          "winRate": 46.484
+        }
+      }
+    },
+    {
+      "id": "chie",
+      "name": "弥生千詠",
+      "short": "千詠",
+      "role": "leader",
+      "tier": "C",
+      "target": {
+        "games": 512,
+        "wins": 210,
+        "firstWins": 124,
+        "secondWins": 86,
+        "errors": 0,
+        "limits": 0,
+        "winRate": 41.016,
+        "firstWinRate": 48.438,
+        "secondWinRate": 33.594
+      },
+      "control": {
+        "games": 512,
+        "wins": 253,
+        "firstWins": 143,
+        "secondWins": 110,
+        "errors": 0,
+        "limits": 0,
+        "winRate": 49.414,
+        "firstWinRate": 55.859,
+        "secondWinRate": 42.969
+      },
+      "difference": {
+        "estimate": -8.3984375,
+        "low": -13.71015112313523,
+        "high": -3.086723876864771,
+        "clusters": 256
+      },
+      "winCI": {
+        "estimate": 41.015625,
+        "low": 36.646811205723985,
+        "high": 45.384438794276015,
+        "clusters": 256
+      },
+      "boundary": false,
+      "schemes": {
+        "team": {
+          "wins": 103,
+          "games": 256,
+          "winRate": 40.234
+        },
+        "leader-common": {
+          "wins": 107,
+          "games": 256,
+          "winRate": 41.797
+        }
+      }
+    },
+    {
+      "id": "chie",
+      "name": "弥生千詠",
+      "short": "千詠",
+      "role": "member",
+      "tier": "B",
+      "target": {
+        "games": 512,
+        "wins": 227,
+        "firstWins": 124,
+        "secondWins": 103,
+        "errors": 0,
+        "limits": 0,
+        "winRate": 44.336,
+        "firstWinRate": 48.438,
+        "secondWinRate": 40.234
+      },
+      "control": {
+        "games": 512,
+        "wins": 251,
+        "firstWins": 141,
+        "secondWins": 110,
+        "errors": 0,
+        "limits": 0,
+        "winRate": 49.023,
+        "firstWinRate": 55.078,
+        "secondWinRate": 42.969
+      },
+      "difference": {
+        "estimate": -4.6875,
+        "low": -9.56568366380799,
+        "high": 0.19068366380798984,
+        "clusters": 256
+      },
+      "winCI": {
+        "estimate": 44.3359375,
+        "low": 39.96745257618012,
+        "high": 48.70442242381988,
+        "clusters": 256
+      },
+      "boundary": true,
+      "schemes": {
+        "team": {
+          "wins": 120,
+          "games": 256,
+          "winRate": 46.875
+        },
+        "leader-common": {
+          "wins": 107,
+          "games": 256,
+          "winRate": 41.797
+        }
+      }
+    },
+    {
+      "id": "kana",
+      "name": "佐護河奈",
+      "short": "河奈",
+      "role": "leader",
+      "tier": "B",
+      "target": {
+        "games": 512,
+        "wins": 231,
+        "firstWins": 133,
+        "secondWins": 98,
+        "errors": 0,
+        "limits": 0,
+        "winRate": 45.117,
+        "firstWinRate": 51.953,
+        "secondWinRate": 38.281
+      },
+      "control": {
+        "games": 512,
+        "wins": 248,
+        "firstWins": 139,
+        "secondWins": 109,
+        "errors": 0,
+        "limits": 0,
+        "winRate": 48.438,
+        "firstWinRate": 54.297,
+        "secondWinRate": 42.578
+      },
+      "difference": {
+        "estimate": -3.3203125,
+        "low": -8.876953201727748,
+        "high": 2.2363282017277486,
+        "clusters": 256
+      },
+      "winCI": {
+        "estimate": 45.1171875,
+        "low": 40.80217733544589,
+        "high": 49.43219766455411,
+        "clusters": 256
+      },
+      "boundary": true,
+      "schemes": {
+        "team": {
+          "wins": 116,
+          "games": 256,
+          "winRate": 45.313
+        },
+        "leader-common": {
+          "wins": 115,
+          "games": 256,
+          "winRate": 44.922
+        }
+      }
+    },
+    {
+      "id": "kana",
+      "name": "佐護河奈",
+      "short": "河奈",
+      "role": "member",
+      "tier": "C",
+      "target": {
+        "games": 512,
+        "wins": 222,
+        "firstWins": 128,
+        "secondWins": 94,
+        "errors": 0,
+        "limits": 0,
+        "winRate": 43.359,
+        "firstWinRate": 50,
+        "secondWinRate": 36.719
+      },
+      "control": {
+        "games": 512,
+        "wins": 248,
+        "firstWins": 133,
+        "secondWins": 115,
+        "errors": 0,
+        "limits": 0,
+        "winRate": 48.438,
+        "firstWinRate": 51.953,
+        "secondWinRate": 44.922
+      },
+      "difference": {
+        "estimate": -5.078125,
+        "low": -9.980516994284525,
+        "high": -0.17573300571547446,
+        "clusters": 256
+      },
+      "winCI": {
+        "estimate": 43.359375,
+        "low": 38.994772618963836,
+        "high": 47.723977381036164,
+        "clusters": 256
+      },
+      "boundary": true,
+      "schemes": {
+        "team": {
+          "wins": 103,
+          "games": 256,
+          "winRate": 40.234
+        },
+        "leader-common": {
+          "wins": 119,
+          "games": 256,
+          "winRate": 46.484
+        }
+      }
+    },
+    {
+      "id": "tenko",
+      "name": "尊国天子",
+      "short": "天子",
+      "role": "leader",
+      "tier": "B",
+      "target": {
+        "games": 512,
+        "wins": 266,
+        "firstWins": 139,
+        "secondWins": 127,
+        "errors": 0,
+        "limits": 0,
+        "winRate": 51.953,
+        "firstWinRate": 54.297,
+        "secondWinRate": 49.609
+      },
+      "control": {
+        "games": 512,
+        "wins": 246,
+        "firstWins": 136,
+        "secondWins": 110,
+        "errors": 0,
+        "limits": 0,
+        "winRate": 48.047,
+        "firstWinRate": 53.125,
+        "secondWinRate": 42.969
+      },
+      "difference": {
+        "estimate": 3.90625,
+        "low": -1.52407086075356,
+        "high": 9.336570860753561,
+        "clusters": 256
+      },
+      "winCI": {
+        "estimate": 51.953125,
+        "low": 47.32472727233777,
+        "high": 56.58152272766223,
+        "clusters": 256
+      },
+      "boundary": true,
+      "schemes": {
+        "team": {
+          "wins": 123,
+          "games": 256,
+          "winRate": 48.047
+        },
+        "leader-common": {
+          "wins": 143,
+          "games": 256,
+          "winRate": 55.859
+        }
+      }
+    },
+    {
+      "id": "tenko",
+      "name": "尊国天子",
+      "short": "天子",
+      "role": "member",
+      "tier": "B",
+      "target": {
+        "games": 512,
+        "wins": 238,
+        "firstWins": 132,
+        "secondWins": 106,
+        "errors": 0,
+        "limits": 0,
+        "winRate": 46.484,
+        "firstWinRate": 51.563,
+        "secondWinRate": 41.406
+      },
+      "control": {
+        "games": 512,
+        "wins": 238,
+        "firstWins": 132,
+        "secondWins": 106,
+        "errors": 0,
+        "limits": 0,
+        "winRate": 46.484,
+        "firstWinRate": 51.563,
+        "secondWinRate": 41.406
+      },
+      "difference": {
+        "estimate": 0,
+        "low": -4.7598839374546955,
+        "high": 4.7598839374546955,
+        "clusters": 256
+      },
+      "winCI": {
+        "estimate": 46.484375,
+        "low": 42.235058198115034,
+        "high": 50.733691801884966,
+        "clusters": 256
+      },
+      "boundary": false,
+      "schemes": {
+        "team": {
+          "wins": 113,
+          "games": 256,
+          "winRate": 44.141
+        },
+        "leader-common": {
+          "wins": 125,
+          "games": 256,
+          "winRate": 48.828
+        }
+      }
+    },
+    {
+      "id": "mitsuha",
+      "name": "法師三葉",
+      "short": "三葉",
+      "role": "leader",
+      "tier": "B",
+      "target": {
+        "games": 512,
+        "wins": 248,
+        "firstWins": 145,
+        "secondWins": 103,
+        "errors": 0,
+        "limits": 0,
+        "winRate": 48.438,
+        "firstWinRate": 56.641,
+        "secondWinRate": 40.234
+      },
+      "control": {
+        "games": 512,
+        "wins": 247,
+        "firstWins": 141,
+        "secondWins": 106,
+        "errors": 0,
+        "limits": 0,
+        "winRate": 48.242,
+        "firstWinRate": 55.078,
+        "secondWinRate": 41.406
+      },
+      "difference": {
+        "estimate": 0.1953125,
+        "low": -5.832795787663992,
+        "high": 6.223420787663992,
+        "clusters": 256
+      },
+      "winCI": {
+        "estimate": 48.4375,
+        "low": 44.001588243354576,
+        "high": 52.873411756645424,
+        "clusters": 256
+      },
+      "boundary": false,
+      "schemes": {
+        "team": {
+          "wins": 133,
+          "games": 256,
+          "winRate": 51.953
+        },
+        "leader-common": {
+          "wins": 115,
+          "games": 256,
+          "winRate": 44.922
+        }
+      }
+    },
+    {
+      "id": "mitsuha",
+      "name": "法師三葉",
+      "short": "三葉",
+      "role": "member",
+      "tier": "B",
+      "target": {
+        "games": 512,
+        "wins": 251,
+        "firstWins": 135,
+        "secondWins": 116,
+        "errors": 0,
+        "limits": 0,
+        "winRate": 49.023,
+        "firstWinRate": 52.734,
+        "secondWinRate": 45.313
+      },
+      "control": {
+        "games": 512,
+        "wins": 246,
+        "firstWins": 135,
+        "secondWins": 111,
+        "errors": 0,
+        "limits": 0,
+        "winRate": 48.047,
+        "firstWinRate": 52.734,
+        "secondWinRate": 43.359
+      },
+      "difference": {
+        "estimate": 0.9765625,
+        "low": -3.7663277372842083,
+        "high": 5.719452737284208,
+        "clusters": 256
+      },
+      "winCI": {
+        "estimate": 49.0234375,
+        "low": 44.60160463995864,
+        "high": 53.44527036004136,
+        "clusters": 256
+      },
+      "boundary": false,
+      "schemes": {
+        "team": {
+          "wins": 128,
+          "games": 256,
+          "winRate": 50
+        },
+        "leader-common": {
+          "wins": 123,
+          "games": 256,
+          "winRate": 48.047
+        }
+      }
+    },
+    {
+      "id": "mitama",
+      "name": "十影美珠",
+      "short": "美珠",
+      "role": "leader",
+      "tier": "A",
+      "target": {
+        "games": 512,
+        "wins": 281,
+        "firstWins": 154,
+        "secondWins": 127,
+        "errors": 0,
+        "limits": 0,
+        "winRate": 54.883,
+        "firstWinRate": 60.156,
+        "secondWinRate": 49.609
+      },
+      "control": {
+        "games": 512,
+        "wins": 253,
+        "firstWins": 141,
+        "secondWins": 112,
+        "errors": 0,
+        "limits": 0,
+        "winRate": 49.414,
+        "firstWinRate": 55.078,
+        "secondWinRate": 43.75
+      },
+      "difference": {
+        "estimate": 5.46875,
+        "low": -0.48496721039247426,
+        "high": 11.422467210392474,
+        "clusters": 256
+      },
+      "winCI": {
+        "estimate": 54.8828125,
+        "low": 50.14525666716543,
+        "high": 59.62036833283457,
+        "clusters": 256
+      },
+      "boundary": true,
+      "schemes": {
+        "team": {
+          "wins": 133,
+          "games": 256,
+          "winRate": 51.953
+        },
+        "leader-common": {
+          "wins": 148,
+          "games": 256,
+          "winRate": 57.813
+        }
+      }
+    },
+    {
+      "id": "mitama",
+      "name": "十影美珠",
+      "short": "美珠",
+      "role": "member",
+      "tier": "B",
+      "target": {
+        "games": 512,
+        "wins": 249,
+        "firstWins": 143,
+        "secondWins": 106,
+        "errors": 0,
+        "limits": 0,
+        "winRate": 48.633,
+        "firstWinRate": 55.859,
+        "secondWinRate": 41.406
+      },
+      "control": {
+        "games": 512,
+        "wins": 246,
+        "firstWins": 135,
+        "secondWins": 111,
+        "errors": 0,
+        "limits": 0,
+        "winRate": 48.047,
+        "firstWinRate": 52.734,
+        "secondWinRate": 43.359
+      },
+      "difference": {
+        "estimate": 0.5859375,
+        "low": -4.516521236922277,
+        "high": 5.688396236922277,
+        "clusters": 256
+      },
+      "winCI": {
+        "estimate": 48.6328125,
+        "low": 44.113793367357864,
+        "high": 53.151831632642136,
+        "clusters": 256
+      },
+      "boundary": false,
+      "schemes": {
+        "team": {
+          "wins": 127,
+          "games": 256,
+          "winRate": 49.609
+        },
+        "leader-common": {
+          "wins": 122,
+          "games": 256,
+          "winRate": 47.656
+        }
+      }
+    },
+    {
+      "id": "riri",
+      "name": "来栖梨里",
+      "short": "梨里",
+      "role": "leader",
+      "tier": "B",
+      "target": {
+        "games": 512,
+        "wins": 257,
+        "firstWins": 140,
+        "secondWins": 117,
+        "errors": 0,
+        "limits": 0,
+        "winRate": 50.195,
+        "firstWinRate": 54.688,
+        "secondWinRate": 45.703
+      },
+      "control": {
+        "games": 512,
+        "wins": 250,
+        "firstWins": 139,
+        "secondWins": 111,
+        "errors": 0,
+        "limits": 0,
+        "winRate": 48.828,
+        "firstWinRate": 54.297,
+        "secondWinRate": 43.359
+      },
+      "difference": {
+        "estimate": 1.3671875,
+        "low": -4.201850206822355,
+        "high": 6.936225206822355,
+        "clusters": 256
+      },
+      "winCI": {
+        "estimate": 50.1953125,
+        "low": 45.705893969333744,
+        "high": 54.684731030666256,
+        "clusters": 256
+      },
+      "boundary": false,
+      "schemes": {
+        "team": {
+          "wins": 127,
+          "games": 256,
+          "winRate": 49.609
+        },
+        "leader-common": {
+          "wins": 130,
+          "games": 256,
+          "winRate": 50.781
+        }
+      }
+    },
+    {
+      "id": "riri",
+      "name": "来栖梨里",
+      "short": "梨里",
+      "role": "member",
+      "tier": "B",
+      "target": {
+        "games": 512,
+        "wins": 233,
+        "firstWins": 127,
+        "secondWins": 106,
+        "errors": 0,
+        "limits": 0,
+        "winRate": 45.508,
+        "firstWinRate": 49.609,
+        "secondWinRate": 41.406
+      },
+      "control": {
+        "games": 512,
+        "wins": 255,
+        "firstWins": 142,
+        "secondWins": 113,
+        "errors": 0,
+        "limits": 0,
+        "winRate": 49.805,
+        "firstWinRate": 55.469,
+        "secondWinRate": 44.141
+      },
+      "difference": {
+        "estimate": -4.296875,
+        "low": -9.270029706150943,
+        "high": 0.6762797061509431,
+        "clusters": 256
+      },
+      "winCI": {
+        "estimate": 45.5078125,
+        "low": 41.22059398901977,
+        "high": 49.79503101098023,
+        "clusters": 256
+      },
+      "boundary": true,
+      "schemes": {
+        "team": {
+          "wins": 115,
+          "games": 256,
+          "winRate": 44.922
+        },
+        "leader-common": {
+          "wins": 118,
+          "games": 256,
+          "winRate": 46.094
+        }
+      }
+    },
+    {
+      "id": "chitose",
+      "name": "早乙女千登勢",
+      "short": "千登勢",
+      "role": "leader",
+      "tier": "B",
+      "target": {
+        "games": 512,
+        "wins": 232,
+        "firstWins": 126,
+        "secondWins": 106,
+        "errors": 0,
+        "limits": 0,
+        "winRate": 45.313,
+        "firstWinRate": 49.219,
+        "secondWinRate": 41.406
+      },
+      "control": {
+        "games": 512,
+        "wins": 256,
+        "firstWins": 138,
+        "secondWins": 118,
+        "errors": 0,
+        "limits": 0,
+        "winRate": 50,
+        "firstWinRate": 53.906,
+        "secondWinRate": 46.094
+      },
+      "difference": {
+        "estimate": -4.6875,
+        "low": -10.242537404349811,
+        "high": 0.8675374043498119,
+        "clusters": 256
+      },
+      "winCI": {
+        "estimate": 45.3125,
+        "low": 40.9772269377224,
+        "high": 49.6477730622776,
+        "clusters": 256
+      },
+      "boundary": true,
+      "schemes": {
+        "team": {
+          "wins": 116,
+          "games": 256,
+          "winRate": 45.313
+        },
+        "leader-common": {
+          "wins": 116,
+          "games": 256,
+          "winRate": 45.313
+        }
+      }
+    },
+    {
+      "id": "chitose",
+      "name": "早乙女千登勢",
+      "short": "千登勢",
+      "role": "member",
+      "tier": "B",
+      "target": {
+        "games": 512,
+        "wins": 269,
+        "firstWins": 151,
+        "secondWins": 118,
+        "errors": 0,
+        "limits": 0,
+        "winRate": 52.539,
+        "firstWinRate": 58.984,
+        "secondWinRate": 46.094
+      },
+      "control": {
+        "games": 512,
+        "wins": 246,
+        "firstWins": 138,
+        "secondWins": 108,
+        "errors": 0,
+        "limits": 0,
+        "winRate": 48.047,
+        "firstWinRate": 53.906,
+        "secondWinRate": 42.188
+      },
+      "difference": {
+        "estimate": 4.4921875,
+        "low": -0.37366967939843576,
+        "high": 9.358044679398436,
+        "clusters": 256
+      },
+      "winCI": {
+        "estimate": 52.5390625,
+        "low": 48.027680076038386,
+        "high": 57.050444923961614,
+        "clusters": 256
+      },
+      "boundary": true,
+      "schemes": {
+        "team": {
+          "wins": 132,
+          "games": 256,
+          "winRate": 51.563
+        },
+        "leader-common": {
+          "wins": 137,
+          "games": 256,
+          "winRate": 53.516
+        }
+      }
+    },
+    {
+      "id": "kokone",
+      "name": "皇狐々音",
+      "short": "狐々音",
+      "role": "leader",
+      "tier": "B",
+      "target": {
+        "games": 512,
+        "wins": 259,
+        "firstWins": 146,
+        "secondWins": 113,
+        "errors": 0,
+        "limits": 0,
+        "winRate": 50.586,
+        "firstWinRate": 57.031,
+        "secondWinRate": 44.141
+      },
+      "control": {
+        "games": 512,
+        "wins": 248,
+        "firstWins": 138,
+        "secondWins": 110,
+        "errors": 0,
+        "limits": 0,
+        "winRate": 48.438,
+        "firstWinRate": 53.906,
+        "secondWinRate": 42.969
+      },
+      "difference": {
+        "estimate": 2.1484375,
+        "low": -3.7505391910418684,
+        "high": 8.047414191041868,
+        "clusters": 256
+      },
+      "winCI": {
+        "estimate": 50.5859375,
+        "low": 46.03195444858416,
+        "high": 55.13992055141584,
+        "clusters": 256
+      },
+      "boundary": true,
+      "schemes": {
+        "team": {
+          "wins": 124,
+          "games": 256,
+          "winRate": 48.438
+        },
+        "leader-common": {
+          "wins": 135,
+          "games": 256,
+          "winRate": 52.734
+        }
+      }
+    },
+    {
+      "id": "kokone",
+      "name": "皇狐々音",
+      "short": "狐々音",
+      "role": "member",
+      "tier": "B",
+      "target": {
+        "games": 512,
+        "wins": 250,
+        "firstWins": 138,
+        "secondWins": 112,
+        "errors": 0,
+        "limits": 0,
+        "winRate": 48.828,
+        "firstWinRate": 53.906,
+        "secondWinRate": 43.75
+      },
+      "control": {
+        "games": 512,
+        "wins": 244,
+        "firstWins": 134,
+        "secondWins": 110,
+        "errors": 0,
+        "limits": 0,
+        "winRate": 47.656,
+        "firstWinRate": 52.344,
+        "secondWinRate": 42.969
+      },
+      "difference": {
+        "estimate": 1.171875,
+        "low": -4.304602995592901,
+        "high": 6.648352995592901,
+        "clusters": 256
+      },
+      "winCI": {
+        "estimate": 48.828125,
+        "low": 44.2920336250712,
+        "high": 53.3642163749288,
+        "clusters": 256
+      },
+      "boundary": false,
+      "schemes": {
+        "team": {
+          "wins": 128,
+          "games": 256,
+          "winRate": 50
+        },
+        "leader-common": {
+          "wins": 122,
+          "games": 256,
+          "winRate": 47.656
+        }
+      }
+    },
+    {
+      "id": "kazuna",
+      "name": "大地一凪",
+      "short": "一凪",
+      "role": "leader",
+      "tier": "B",
+      "target": {
+        "games": 512,
+        "wins": 248,
+        "firstWins": 134,
+        "secondWins": 114,
+        "errors": 0,
+        "limits": 0,
+        "winRate": 48.438,
+        "firstWinRate": 52.344,
+        "secondWinRate": 44.531
+      },
+      "control": {
+        "games": 512,
+        "wins": 249,
+        "firstWins": 140,
+        "secondWins": 109,
+        "errors": 0,
+        "limits": 0,
+        "winRate": 48.633,
+        "firstWinRate": 54.688,
+        "secondWinRate": 42.578
+      },
+      "difference": {
+        "estimate": -0.1953125,
+        "low": -5.633194902001665,
+        "high": 5.242569902001665,
+        "clusters": 256
+      },
+      "winCI": {
+        "estimate": 48.4375,
+        "low": 43.968545613476955,
+        "high": 52.906454386523045,
+        "clusters": 256
+      },
+      "boundary": false,
+      "schemes": {
+        "team": {
+          "wins": 122,
+          "games": 256,
+          "winRate": 47.656
+        },
+        "leader-common": {
+          "wins": 126,
+          "games": 256,
+          "winRate": 49.219
+        }
+      }
+    },
+    {
+      "id": "kazuna",
+      "name": "大地一凪",
+      "short": "一凪",
+      "role": "member",
+      "tier": "A",
+      "target": {
+        "games": 512,
+        "wins": 270,
+        "firstWins": 147,
+        "secondWins": 123,
+        "errors": 0,
+        "limits": 0,
+        "winRate": 52.734,
+        "firstWinRate": 57.422,
+        "secondWinRate": 48.047
+      },
+      "control": {
+        "games": 512,
+        "wins": 244,
+        "firstWins": 139,
+        "secondWins": 105,
+        "errors": 0,
+        "limits": 0,
+        "winRate": 47.656,
+        "firstWinRate": 54.297,
+        "secondWinRate": 41.016
+      },
+      "difference": {
+        "estimate": 5.078125,
+        "low": 0.29727920858282975,
+        "high": 9.858970791417171,
+        "clusters": 256
+      },
+      "winCI": {
+        "estimate": 52.734375,
+        "low": 48.65282476125378,
+        "high": 56.81592523874622,
+        "clusters": 256
+      },
+      "boundary": true,
+      "schemes": {
+        "team": {
+          "wins": 121,
+          "games": 256,
+          "winRate": 47.266
+        },
+        "leader-common": {
+          "wins": 149,
+          "games": 256,
+          "winRate": 58.203
+        }
+      }
+    },
+    {
+      "id": "mio",
+      "name": "青瀧澪",
+      "short": "澪",
+      "role": "leader",
+      "tier": "C",
+      "target": {
+        "games": 512,
+        "wins": 214,
+        "firstWins": 131,
+        "secondWins": 83,
+        "errors": 0,
+        "limits": 0,
+        "winRate": 41.797,
+        "firstWinRate": 51.172,
+        "secondWinRate": 32.422
+      },
+      "control": {
+        "games": 512,
+        "wins": 248,
+        "firstWins": 140,
+        "secondWins": 108,
+        "errors": 0,
+        "limits": 0,
+        "winRate": 48.438,
+        "firstWinRate": 54.688,
+        "secondWinRate": 42.188
+      },
+      "difference": {
+        "estimate": -6.640625,
+        "low": -12.501533132757668,
+        "high": -0.7797168672423309,
+        "clusters": 256
+      },
+      "winCI": {
+        "estimate": 41.796875,
+        "low": 37.27296243583897,
+        "high": 46.32078756416103,
+        "clusters": 256
+      },
+      "boundary": true,
+      "schemes": {
+        "team": {
+          "wins": 104,
+          "games": 256,
+          "winRate": 40.625
+        },
+        "leader-common": {
+          "wins": 110,
+          "games": 256,
+          "winRate": 42.969
+        }
+      }
+    },
+    {
+      "id": "mio",
+      "name": "青瀧澪",
+      "short": "澪",
+      "role": "member",
+      "tier": "B",
+      "target": {
+        "games": 512,
+        "wins": 256,
+        "firstWins": 141,
+        "secondWins": 115,
+        "errors": 0,
+        "limits": 0,
+        "winRate": 50,
+        "firstWinRate": 55.078,
+        "secondWinRate": 44.922
+      },
+      "control": {
+        "games": 512,
+        "wins": 238,
+        "firstWins": 131,
+        "secondWins": 107,
+        "errors": 0,
+        "limits": 0,
+        "winRate": 46.484,
+        "firstWinRate": 51.172,
+        "secondWinRate": 41.797
+      },
+      "difference": {
+        "estimate": 3.515625,
+        "low": -1.034633789067688,
+        "high": 8.065883789067687,
+        "clusters": 256
+      },
+      "winCI": {
+        "estimate": 50,
+        "low": 45.59320377811993,
+        "high": 54.40679622188007,
+        "clusters": 256
+      },
+      "boundary": true,
+      "schemes": {
+        "team": {
+          "wins": 115,
+          "games": 256,
+          "winRate": 44.922
+        },
+        "leader-common": {
+          "wins": 141,
+          "games": 256,
+          "winRate": 55.078
+        }
+      }
+    },
+    {
+      "id": "yuu",
+      "name": "宝槻釉",
+      "short": "釉",
+      "role": "leader",
+      "tier": "C",
+      "target": {
+        "games": 512,
+        "wins": 222,
+        "firstWins": 118,
+        "secondWins": 104,
+        "errors": 0,
+        "limits": 0,
+        "winRate": 43.359,
+        "firstWinRate": 46.094,
+        "secondWinRate": 40.625
+      },
+      "control": {
+        "games": 512,
+        "wins": 252,
+        "firstWins": 141,
+        "secondWins": 111,
+        "errors": 0,
+        "limits": 0,
+        "winRate": 49.219,
+        "firstWinRate": 55.078,
+        "secondWinRate": 43.359
+      },
+      "difference": {
+        "estimate": -5.859375,
+        "low": -11.450503873653465,
+        "high": -0.26824612634653455,
+        "clusters": 256
+      },
+      "winCI": {
+        "estimate": 43.359375,
+        "low": 38.76487444856946,
+        "high": 47.95387555143054,
+        "clusters": 256
+      },
+      "boundary": true,
+      "schemes": {
+        "team": {
+          "wins": 115,
+          "games": 256,
+          "winRate": 44.922
+        },
+        "leader-common": {
+          "wins": 107,
+          "games": 256,
+          "winRate": 41.797
+        }
+      }
+    },
+    {
+      "id": "yuu",
+      "name": "宝槻釉",
+      "short": "釉",
+      "role": "member",
+      "tier": "B",
+      "target": {
+        "games": 512,
+        "wins": 269,
+        "firstWins": 158,
+        "secondWins": 111,
+        "errors": 0,
+        "limits": 0,
+        "winRate": 52.539,
+        "firstWinRate": 61.719,
+        "secondWinRate": 43.359
+      },
+      "control": {
+        "games": 512,
+        "wins": 244,
+        "firstWins": 137,
+        "secondWins": 107,
+        "errors": 0,
+        "limits": 0,
+        "winRate": 47.656,
+        "firstWinRate": 53.516,
+        "secondWinRate": 41.797
+      },
+      "difference": {
+        "estimate": 4.8828125,
+        "low": 0.3031581146961573,
+        "high": 9.462466885303844,
+        "clusters": 256
+      },
+      "winCI": {
+        "estimate": 52.5390625,
+        "low": 48.29658093768269,
+        "high": 56.78154406231731,
+        "clusters": 256
+      },
+      "boundary": true,
+      "schemes": {
+        "team": {
+          "wins": 150,
+          "games": 256,
+          "winRate": 58.594
+        },
+        "leader-common": {
+          "wins": 119,
+          "games": 256,
+          "winRate": 46.484
+        }
+      }
+    },
+    {
+      "id": "chris",
+      "name": "クリスティアーナ・ジョンソン",
+      "short": "クリス",
+      "role": "leader",
+      "tier": "B",
+      "target": {
+        "games": 512,
+        "wins": 244,
+        "firstWins": 140,
+        "secondWins": 104,
+        "errors": 0,
+        "limits": 0,
+        "winRate": 47.656,
+        "firstWinRate": 54.688,
+        "secondWinRate": 40.625
+      },
+      "control": {
+        "games": 512,
+        "wins": 250,
+        "firstWins": 139,
+        "secondWins": 111,
+        "errors": 0,
+        "limits": 0,
+        "winRate": 48.828,
+        "firstWinRate": 54.297,
+        "secondWinRate": 43.359
+      },
+      "difference": {
+        "estimate": -1.171875,
+        "low": -6.781064978651587,
+        "high": 4.437314978651587,
+        "clusters": 256
+      },
+      "winCI": {
+        "estimate": 47.65625,
+        "low": 43.22552341374941,
+        "high": 52.08697658625059,
+        "clusters": 256
+      },
+      "boundary": false,
+      "schemes": {
+        "team": {
+          "wins": 120,
+          "games": 256,
+          "winRate": 46.875
+        },
+        "leader-common": {
+          "wins": 124,
+          "games": 256,
+          "winRate": 48.438
+        }
+      }
+    },
+    {
+      "id": "chris",
+      "name": "クリスティアーナ・ジョンソン",
+      "short": "クリス",
+      "role": "member",
+      "tier": "B",
+      "target": {
+        "games": 512,
+        "wins": 253,
+        "firstWins": 141,
+        "secondWins": 112,
+        "errors": 0,
+        "limits": 0,
+        "winRate": 49.414,
+        "firstWinRate": 55.078,
+        "secondWinRate": 43.75
+      },
+      "control": {
+        "games": 512,
+        "wins": 251,
+        "firstWins": 143,
+        "secondWins": 108,
+        "errors": 0,
+        "limits": 0,
+        "winRate": 49.023,
+        "firstWinRate": 55.859,
+        "secondWinRate": 42.188
+      },
+      "difference": {
+        "estimate": 0.390625,
+        "low": -4.2753664014357184,
+        "high": 5.0566164014357184,
+        "clusters": 256
+      },
+      "winCI": {
+        "estimate": 49.4140625,
+        "low": 44.99119003425232,
+        "high": 53.83693496574768,
+        "clusters": 256
+      },
+      "boundary": false,
+      "schemes": {
+        "team": {
+          "wins": 122,
+          "games": 256,
+          "winRate": 47.656
+        },
+        "leader-common": {
+          "wins": 131,
+          "games": 256,
+          "winRate": 51.172
+        }
+      }
+    },
+    {
+      "id": "kagami",
+      "name": "蒼社鑑",
+      "short": "鑑",
+      "role": "leader",
+      "tier": "B",
+      "target": {
+        "games": 512,
+        "wins": 238,
+        "firstWins": 131,
+        "secondWins": 107,
+        "errors": 0,
+        "limits": 0,
+        "winRate": 46.484,
+        "firstWinRate": 51.172,
+        "secondWinRate": 41.797
+      },
+      "control": {
+        "games": 512,
+        "wins": 249,
+        "firstWins": 138,
+        "secondWins": 111,
+        "errors": 0,
+        "limits": 0,
+        "winRate": 48.633,
+        "firstWinRate": 53.906,
+        "secondWinRate": 43.359
+      },
+      "difference": {
+        "estimate": -2.1484375,
+        "low": -7.442812013731659,
+        "high": 3.1459370137316593,
+        "clusters": 256
+      },
+      "winCI": {
+        "estimate": 46.484375,
+        "low": 42.06533729217559,
+        "high": 50.90341270782441,
+        "clusters": 256
+      },
+      "boundary": true,
+      "schemes": {
+        "team": {
+          "wins": 110,
+          "games": 256,
+          "winRate": 42.969
+        },
+        "leader-common": {
+          "wins": 128,
+          "games": 256,
+          "winRate": 50
+        }
+      }
+    },
+    {
+      "id": "kagami",
+      "name": "蒼社鑑",
+      "short": "鑑",
+      "role": "member",
+      "tier": "B",
+      "target": {
+        "games": 512,
+        "wins": 247,
+        "firstWins": 150,
+        "secondWins": 97,
+        "errors": 0,
+        "limits": 0,
+        "winRate": 48.242,
+        "firstWinRate": 58.594,
+        "secondWinRate": 37.891
+      },
+      "control": {
+        "games": 512,
+        "wins": 245,
+        "firstWins": 136,
+        "secondWins": 109,
+        "errors": 0,
+        "limits": 0,
+        "winRate": 47.852,
+        "firstWinRate": 53.125,
+        "secondWinRate": 42.578
+      },
+      "difference": {
+        "estimate": 0.390625,
+        "low": -4.840248682642533,
+        "high": 5.621498682642533,
+        "clusters": 256
+      },
+      "winCI": {
+        "estimate": 48.2421875,
+        "low": 44.063582236500416,
+        "high": 52.420792763499584,
+        "clusters": 256
+      },
+      "boundary": false,
+      "schemes": {
+        "team": {
+          "wins": 111,
+          "games": 256,
+          "winRate": 43.359
+        },
+        "leader-common": {
+          "wins": 136,
+          "games": 256,
+          "winRate": 53.125
+        }
+      }
+    },
+    {
+      "id": "nitro",
+      "name": "橙木にとろ",
+      "short": "にとろ",
+      "role": "leader",
+      "tier": "A",
+      "target": {
+        "games": 512,
+        "wins": 295,
+        "firstWins": 169,
+        "secondWins": 126,
+        "errors": 0,
+        "limits": 0,
+        "winRate": 57.617,
+        "firstWinRate": 66.016,
+        "secondWinRate": 49.219
+      },
+      "control": {
+        "games": 512,
+        "wins": 245,
+        "firstWins": 137,
+        "secondWins": 108,
+        "errors": 0,
+        "limits": 0,
+        "winRate": 47.852,
+        "firstWinRate": 53.516,
+        "secondWinRate": 42.188
+      },
+      "difference": {
+        "estimate": 9.765625,
+        "low": 3.771312262534046,
+        "high": 15.759937737465954,
+        "clusters": 256
+      },
+      "winCI": {
+        "estimate": 57.6171875,
+        "low": 53.25976705146588,
+        "high": 61.97460794853412,
+        "clusters": 256
+      },
+      "boundary": false,
+      "schemes": {
+        "team": {
+          "wins": 149,
+          "games": 256,
+          "winRate": 58.203
+        },
+        "leader-common": {
+          "wins": 146,
+          "games": 256,
+          "winRate": 57.031
+        }
+      }
+    },
+    {
+      "id": "nitro",
+      "name": "橙木にとろ",
+      "short": "にとろ",
+      "role": "member",
+      "tier": "B",
+      "target": {
+        "games": 512,
+        "wins": 256,
+        "firstWins": 149,
+        "secondWins": 107,
+        "errors": 0,
+        "limits": 0,
+        "winRate": 50,
+        "firstWinRate": 58.203,
+        "secondWinRate": 41.797
+      },
+      "control": {
+        "games": 512,
+        "wins": 247,
+        "firstWins": 139,
+        "secondWins": 108,
+        "errors": 0,
+        "limits": 0,
+        "winRate": 48.242,
+        "firstWinRate": 54.297,
+        "secondWinRate": 42.188
+      },
+      "difference": {
+        "estimate": 1.7578125,
+        "low": -3.965930343998573,
+        "high": 7.481555343998573,
+        "clusters": 256
+      },
+      "winCI": {
+        "estimate": 50,
+        "low": 45.494162283280524,
+        "high": 54.505837716719476,
+        "clusters": 256
+      },
+      "boundary": false,
+      "schemes": {
+        "team": {
+          "wins": 126,
+          "games": 256,
+          "winRate": 49.219
+        },
+        "leader-common": {
+          "wins": 130,
+          "games": 256,
+          "winRate": 50.781
+        }
+      }
+    },
+    {
+      "id": "shion",
+      "name": "雲居時音",
+      "short": "時音",
+      "role": "leader",
+      "tier": "B",
+      "target": {
+        "games": 512,
+        "wins": 246,
+        "firstWins": 139,
+        "secondWins": 107,
+        "errors": 0,
+        "limits": 0,
+        "winRate": 48.047,
+        "firstWinRate": 54.297,
+        "secondWinRate": 41.797
+      },
+      "control": {
+        "games": 512,
+        "wins": 248,
+        "firstWins": 139,
+        "secondWins": 109,
+        "errors": 0,
+        "limits": 0,
+        "winRate": 48.438,
+        "firstWinRate": 54.297,
+        "secondWinRate": 42.578
+      },
+      "difference": {
+        "estimate": -0.390625,
+        "low": -5.705204952545407,
+        "high": 4.923954952545407,
+        "clusters": 256
+      },
+      "winCI": {
+        "estimate": 48.046875,
+        "low": 43.68016640463879,
+        "high": 52.41358359536121,
+        "clusters": 256
+      },
+      "boundary": false,
+      "schemes": {
+        "team": {
+          "wins": 127,
+          "games": 256,
+          "winRate": 49.609
+        },
+        "leader-common": {
+          "wins": 119,
+          "games": 256,
+          "winRate": 46.484
+        }
+      }
+    },
+    {
+      "id": "shion",
+      "name": "雲居時音",
+      "short": "時音",
+      "role": "member",
+      "tier": "B",
+      "target": {
+        "games": 512,
+        "wins": 242,
+        "firstWins": 133,
+        "secondWins": 109,
+        "errors": 0,
+        "limits": 0,
+        "winRate": 47.266,
+        "firstWinRate": 51.953,
+        "secondWinRate": 42.578
+      },
+      "control": {
+        "games": 512,
+        "wins": 247,
+        "firstWins": 135,
+        "secondWins": 112,
+        "errors": 0,
+        "limits": 0,
+        "winRate": 48.242,
+        "firstWinRate": 52.734,
+        "secondWinRate": 43.75
+      },
+      "difference": {
+        "estimate": -0.9765625,
+        "low": -6.106877339456294,
+        "high": 4.153752339456294,
+        "clusters": 256
+      },
+      "winCI": {
+        "estimate": 47.265625,
+        "low": 42.93910980599475,
+        "high": 51.59214019400525,
+        "clusters": 256
+      },
+      "boundary": false,
+      "schemes": {
+        "team": {
+          "wins": 119,
+          "games": 256,
+          "winRate": 46.484
+        },
+        "leader-common": {
+          "wins": 123,
+          "games": 256,
+          "winRate": 48.047
+        }
+      }
+    },
+    {
+      "id": "madoka",
+      "name": "不破円",
+      "short": "円",
+      "role": "leader",
+      "tier": "A",
+      "target": {
+        "games": 512,
+        "wins": 309,
+        "firstWins": 168,
+        "secondWins": 141,
+        "errors": 0,
+        "limits": 0,
+        "winRate": 60.352,
+        "firstWinRate": 65.625,
+        "secondWinRate": 55.078
+      },
+      "control": {
+        "games": 512,
+        "wins": 244,
+        "firstWins": 135,
+        "secondWins": 109,
+        "errors": 0,
+        "limits": 0,
+        "winRate": 47.656,
+        "firstWinRate": 52.734,
+        "secondWinRate": 42.578
+      },
+      "difference": {
+        "estimate": 12.6953125,
+        "low": 6.8468214034662385,
+        "high": 18.543803596533763,
+        "clusters": 256
+      },
+      "winCI": {
+        "estimate": 60.3515625,
+        "low": 56.079921717812965,
+        "high": 64.62320328218703,
+        "clusters": 256
+      },
+      "boundary": true,
+      "schemes": {
+        "team": {
+          "wins": 147,
+          "games": 256,
+          "winRate": 57.422
+        },
+        "leader-common": {
+          "wins": 162,
+          "games": 256,
+          "winRate": 63.281
+        }
+      }
+    },
+    {
+      "id": "madoka",
+      "name": "不破円",
+      "short": "円",
+      "role": "member",
+      "tier": "A",
+      "target": {
+        "games": 512,
+        "wins": 270,
+        "firstWins": 154,
+        "secondWins": 116,
+        "errors": 0,
+        "limits": 0,
+        "winRate": 52.734,
+        "firstWinRate": 60.156,
+        "secondWinRate": 45.313
+      },
+      "control": {
+        "games": 512,
+        "wins": 240,
+        "firstWins": 136,
+        "secondWins": 104,
+        "errors": 0,
+        "limits": 0,
+        "winRate": 46.875,
+        "firstWinRate": 53.125,
+        "secondWinRate": 40.625
+      },
+      "difference": {
+        "estimate": 5.859375,
+        "low": 0.4284191996522493,
+        "high": 11.29033080034775,
+        "clusters": 256
+      },
+      "winCI": {
+        "estimate": 52.734375,
+        "low": 48.340377490201526,
+        "high": 57.128372509798474,
+        "clusters": 256
+      },
+      "boundary": true,
+      "schemes": {
+        "team": {
+          "wins": 126,
+          "games": 256,
+          "winRate": 49.219
+        },
+        "leader-common": {
+          "wins": 144,
+          "games": 256,
+          "winRate": 56.25
+        }
+      }
+    },
+    {
+      "id": "urumi",
+      "name": "橘潤美",
+      "short": "潤美",
+      "role": "leader",
+      "tier": "B",
+      "target": {
+        "games": 512,
+        "wins": 276,
+        "firstWins": 156,
+        "secondWins": 120,
+        "errors": 0,
+        "limits": 0,
+        "winRate": 53.906,
+        "firstWinRate": 60.938,
+        "secondWinRate": 46.875
+      },
+      "control": {
+        "games": 512,
+        "wins": 253,
+        "firstWins": 144,
+        "secondWins": 109,
+        "errors": 0,
+        "limits": 0,
+        "winRate": 49.414,
+        "firstWinRate": 56.25,
+        "secondWinRate": 42.578
+      },
+      "difference": {
+        "estimate": 4.4921875,
+        "low": -0.8355145588203143,
+        "high": 9.819889558820314,
+        "clusters": 256
+      },
+      "winCI": {
+        "estimate": 53.90625,
+        "low": 49.69688225559966,
+        "high": 58.11561774440034,
+        "clusters": 256
+      },
+      "boundary": true,
+      "schemes": {
+        "team": {
+          "wins": 139,
+          "games": 256,
+          "winRate": 54.297
+        },
+        "leader-common": {
+          "wins": 137,
+          "games": 256,
+          "winRate": 53.516
+        }
+      }
+    },
+    {
+      "id": "urumi",
+      "name": "橘潤美",
+      "short": "潤美",
+      "role": "member",
+      "tier": "C",
+      "target": {
+        "games": 512,
+        "wins": 212,
+        "firstWins": 118,
+        "secondWins": 94,
+        "errors": 0,
+        "limits": 0,
+        "winRate": 41.406,
+        "firstWinRate": 46.094,
+        "secondWinRate": 36.719
+      },
+      "control": {
+        "games": 512,
+        "wins": 242,
+        "firstWins": 133,
+        "secondWins": 109,
+        "errors": 0,
+        "limits": 0,
+        "winRate": 47.266,
+        "firstWinRate": 51.953,
+        "secondWinRate": 42.578
+      },
+      "difference": {
+        "estimate": -5.859375,
+        "low": -10.437837101956983,
+        "high": -1.2809128980430158,
+        "clusters": 256
+      },
+      "winCI": {
+        "estimate": 41.40625,
+        "low": 37.19688225559966,
+        "high": 45.61561774440034,
+        "clusters": 256
+      },
+      "boundary": true,
+      "schemes": {
+        "team": {
+          "wins": 102,
+          "games": 256,
+          "winRate": 39.844
+        },
+        "leader-common": {
+          "wins": 110,
+          "games": 256,
+          "winRate": 42.969
+        }
+      }
+    },
+    {
+      "id": "mizuchi",
+      "name": "青瀧蛟",
+      "short": "蛟",
+      "role": "leader",
+      "tier": "A",
+      "target": {
+        "games": 512,
+        "wins": 284,
+        "firstWins": 163,
+        "secondWins": 121,
+        "errors": 0,
+        "limits": 0,
+        "winRate": 55.469,
+        "firstWinRate": 63.672,
+        "secondWinRate": 47.266
+      },
+      "control": {
+        "games": 512,
+        "wins": 252,
+        "firstWins": 141,
+        "secondWins": 111,
+        "errors": 0,
+        "limits": 0,
+        "winRate": 49.219,
+        "firstWinRate": 55.078,
+        "secondWinRate": 43.359
+      },
+      "difference": {
+        "estimate": 6.25,
+        "low": 0.6389661397927595,
+        "high": 11.86103386020724,
+        "clusters": 256
+      },
+      "winCI": {
+        "estimate": 55.46875,
+        "low": 51.14728526627222,
+        "high": 59.79021473372778,
+        "clusters": 256
+      },
+      "boundary": true,
+      "schemes": {
+        "team": {
+          "wins": 137,
+          "games": 256,
+          "winRate": 53.516
+        },
+        "leader-common": {
+          "wins": 147,
+          "games": 256,
+          "winRate": 57.422
+        }
+      }
+    },
+    {
+      "id": "mizuchi",
+      "name": "青瀧蛟",
+      "short": "蛟",
+      "role": "member",
+      "tier": "A",
+      "target": {
+        "games": 512,
+        "wins": 300,
+        "firstWins": 175,
+        "secondWins": 125,
+        "errors": 0,
+        "limits": 0,
+        "winRate": 58.594,
+        "firstWinRate": 68.359,
+        "secondWinRate": 48.828
+      },
+      "control": {
+        "games": 512,
+        "wins": 239,
+        "firstWins": 133,
+        "secondWins": 106,
+        "errors": 0,
+        "limits": 0,
+        "winRate": 46.68,
+        "firstWinRate": 51.953,
+        "secondWinRate": 41.406
+      },
+      "difference": {
+        "estimate": 11.9140625,
+        "low": 6.349567154839919,
+        "high": 17.478557845160083,
+        "clusters": 256
+      },
+      "winCI": {
+        "estimate": 58.59375,
+        "low": 54.14645214847858,
+        "high": 63.04104785152142,
+        "clusters": 256
+      },
+      "boundary": false,
+      "schemes": {
+        "team": {
+          "wins": 151,
+          "games": 256,
+          "winRate": 58.984
+        },
+        "leader-common": {
+          "wins": 149,
+          "games": 256,
+          "winRate": 58.203
+        }
+      }
+    },
+    {
+      "id": "juliet",
+      "name": "在部友里恵",
+      "short": "ジュリエット",
+      "role": "leader",
+      "tier": "A",
+      "target": {
+        "games": 512,
+        "wins": 276,
+        "firstWins": 155,
+        "secondWins": 121,
+        "errors": 0,
+        "limits": 0,
+        "winRate": 53.906,
+        "firstWinRate": 60.547,
+        "secondWinRate": 47.266
+      },
+      "control": {
+        "games": 512,
+        "wins": 249,
+        "firstWins": 139,
+        "secondWins": 110,
+        "errors": 0,
+        "limits": 0,
+        "winRate": 48.633,
+        "firstWinRate": 54.297,
+        "secondWinRate": 42.969
+      },
+      "difference": {
+        "estimate": 5.2734375,
+        "low": -0.5958482971487582,
+        "high": 11.142723297148759,
+        "clusters": 256
+      },
+      "winCI": {
+        "estimate": 53.90625,
+        "low": 49.492156889963844,
+        "high": 58.320343110036156,
+        "clusters": 256
+      },
+      "boundary": true,
+      "schemes": {
+        "team": {
+          "wins": 133,
+          "games": 256,
+          "winRate": 51.953
+        },
+        "leader-common": {
+          "wins": 143,
+          "games": 256,
+          "winRate": 55.859
+        }
+      }
+    },
+    {
+      "id": "juliet",
+      "name": "在部友里恵",
+      "short": "ジュリエット",
+      "role": "member",
+      "tier": "A",
+      "target": {
+        "games": 512,
+        "wins": 275,
+        "firstWins": 151,
+        "secondWins": 124,
+        "errors": 0,
+        "limits": 0,
+        "winRate": 53.711,
+        "firstWinRate": 58.984,
+        "secondWinRate": 48.438
+      },
+      "control": {
+        "games": 512,
+        "wins": 249,
+        "firstWins": 138,
+        "secondWins": 111,
+        "errors": 0,
+        "limits": 0,
+        "winRate": 48.633,
+        "firstWinRate": 53.906,
+        "secondWinRate": 43.359
+      },
+      "difference": {
+        "estimate": 5.078125,
+        "low": -0.3103377305900832,
+        "high": 10.466587730590083,
+        "clusters": 256
+      },
+      "winCI": {
+        "estimate": 53.7109375,
+        "low": 49.17921911755623,
+        "high": 58.24265588244377,
+        "clusters": 256
+      },
+      "boundary": true,
+      "schemes": {
+        "team": {
+          "wins": 136,
+          "games": 256,
+          "winRate": 53.125
+        },
+        "leader-common": {
+          "wins": 139,
+          "games": 256,
+          "winRate": 54.297
+        }
+      }
+    },
+    {
+      "id": "minerva",
+      "name": "ミネルヴァーナ・ジョンソン",
+      "short": "ミネル",
+      "role": "leader",
+      "tier": "B",
+      "target": {
+        "games": 512,
+        "wins": 264,
+        "firstWins": 162,
+        "secondWins": 102,
+        "errors": 0,
+        "limits": 0,
+        "winRate": 51.563,
+        "firstWinRate": 63.281,
+        "secondWinRate": 39.844
+      },
+      "control": {
+        "games": 512,
+        "wins": 244,
+        "firstWins": 135,
+        "secondWins": 109,
+        "errors": 0,
+        "limits": 0,
+        "winRate": 47.656,
+        "firstWinRate": 52.734,
+        "secondWinRate": 42.578
+      },
+      "difference": {
+        "estimate": 3.90625,
+        "low": -1.8143292370701438,
+        "high": 9.626829237070144,
+        "clusters": 256
+      },
+      "winCI": {
+        "estimate": 51.5625,
+        "low": 47.26129640932548,
+        "high": 55.86370359067452,
+        "clusters": 256
+      },
+      "boundary": true,
+      "schemes": {
+        "team": {
+          "wins": 143,
+          "games": 256,
+          "winRate": 55.859
+        },
+        "leader-common": {
+          "wins": 121,
+          "games": 256,
+          "winRate": 47.266
+        }
+      }
+    },
+    {
+      "id": "minerva",
+      "name": "ミネルヴァーナ・ジョンソン",
+      "short": "ミネル",
+      "role": "member",
+      "tier": "B",
+      "target": {
+        "games": 512,
+        "wins": 264,
+        "firstWins": 155,
+        "secondWins": 109,
+        "errors": 0,
+        "limits": 0,
+        "winRate": 51.563,
+        "firstWinRate": 60.547,
+        "secondWinRate": 42.578
+      },
+      "control": {
+        "games": 512,
+        "wins": 251,
+        "firstWins": 141,
+        "secondWins": 110,
+        "errors": 0,
+        "limits": 0,
+        "winRate": 49.023,
+        "firstWinRate": 55.078,
+        "secondWinRate": 42.969
+      },
+      "difference": {
+        "estimate": 2.5390625,
+        "low": -2.8354641825558033,
+        "high": 7.913589182555803,
+        "clusters": 256
+      },
+      "winCI": {
+        "estimate": 51.5625,
+        "low": 47.028182664283364,
+        "high": 56.096817335716636,
+        "clusters": 256
+      },
+      "boundary": true,
+      "schemes": {
+        "team": {
+          "wins": 137,
+          "games": 256,
+          "winRate": 53.516
+        },
+        "leader-common": {
+          "wins": 127,
+          "games": 256,
+          "winRate": 49.609
+        }
+      }
+    }
+  ]
+}
