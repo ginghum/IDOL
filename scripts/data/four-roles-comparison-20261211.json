@@ -1,0 +1,88 @@
+{
+  "pairedComparisons": [
+    {
+      "focus": "mizuchi",
+      "role": "leader",
+      "pairedDifference": {
+        "estimate": 11.173349056603774,
+        "low": 9.015071220952649,
+        "high": 13.331626892254897,
+        "clusters": 1696
+      }
+    },
+    {
+      "focus": "mizuchi",
+      "role": "member",
+      "pairedDifference": {
+        "estimate": -3.2429245283018866,
+        "low": -5.272411005609599,
+        "high": -1.2134380509941745,
+        "clusters": 1696
+      }
+    },
+    {
+      "focus": "ageha",
+      "role": "leader",
+      "pairedDifference": {
+        "estimate": -3.7735849056603774,
+        "low": -5.880188709778461,
+        "high": -1.666981101542293,
+        "clusters": 1696
+      }
+    },
+    {
+      "focus": "ageha",
+      "role": "member",
+      "pairedDifference": {
+        "estimate": -4.038915094339623,
+        "low": -5.931311857333123,
+        "high": -2.1465183313461234,
+        "clusters": 1696
+      }
+    },
+    {
+      "focus": "mimino",
+      "role": "leader",
+      "pairedDifference": {
+        "estimate": 8.077830188679245,
+        "low": 6.470059901985513,
+        "high": 9.685600475372977,
+        "clusters": 1696
+      }
+    },
+    {
+      "focus": "mimino",
+      "role": "member",
+      "pairedDifference": {
+        "estimate": -0.3537735849056604,
+        "low": -1.3068878260677284,
+        "high": 0.5993406562564078,
+        "clusters": 1696
+      }
+    },
+    {
+      "focus": "ichiru",
+      "role": "leader",
+      "pairedDifference": {
+        "estimate": 13.893805309734514,
+        "low": 11.896959308360975,
+        "high": 15.890651311108053,
+        "clusters": 1695
+      }
+    },
+    {
+      "focus": "ichiru",
+      "role": "member",
+      "pairedDifference": {
+        "estimate": 0.8549528301886792,
+        "low": -0.11997526524552618,
+        "high": 1.8298809256228847,
+        "clusters": 1696
+      }
+    }
+  ],
+  "validatedGames": 54272,
+  "beforeLimits": 1,
+  "afterLimits": 0,
+  "hash": "88457f2eb31373bc6654415db321a84702b796d2b2a262b922e155aba8ee478b"
+}

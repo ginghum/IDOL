@@ -1,3 +1,4 @@
+// Historical PRISM study frozen at the engine before the four-role redesign.
 // Reproducible offline balance experiments. Does not edit the live rules or CPU.
 import fs from 'node:fs';
 import path from 'node:path';
@@ -5,9 +6,9 @@ import {fileURLToPath} from 'node:url';
 import {execFileSync} from 'node:child_process';
 import {createHash} from 'node:crypto';
 import {gzipSync} from 'node:zlib';
-import {IDOL as live} from '../room-server/idol-engine.mjs';
+import {IDOL as live} from './fixtures/before-four-20261211.mjs';
 import {random,eventList,interval} from './balance-all.mjs';
-const source=fs.readFileSync(new URL('../room-server/idol-engine.mjs',import.meta.url),'utf8');
+const source=fs.readFileSync(new URL('./fixtures/before-four-20261211.mjs',import.meta.url),'utf8');
 const ids=Object.keys(live.CHAR);
 function sample(pool,n,rnd){const xs=[...pool],out=[];while(out.length<n)out.push(xs.splice(Math.floor(rnd()*xs.length),1)[0]);return out;}
 export function fixtures({perOpponent=16,seed=312112,focus='ageha',opponents=ids.filter(id=>id!==focus)}={}){

@@ -4,17 +4,17 @@ import os from 'node:os';
 import path from 'node:path';
 import {createHash} from 'node:crypto';
 import {gunzipSync} from 'node:zlib';
-import {IDOL as live} from '../room-server/idol-engine.mjs';
+import {IDOL as live} from '../scripts/fixtures/before-four-20261211.mjs';
 import {fixtures,experimentEngine,runGame,collect,chooseAction} from '../scripts/balance-ageha.mjs';
 const ctx=fixtures({perOpponent:2,seed:73,opponents:['kayo','madoka']});assert.deepEqual(ctx,fixtures({perOpponent:2,seed:73,opponents:['kayo','madoka']}));assert.equal(ctx.length,4);assert.equal(ctx.filter(x=>x.scheme==='team').length,2);
 for(const focus of ['ageha','hotaru'])for(const c of fixtures({focus,perOpponent:2,opponents:['kayo','madoka']})){assert(!c.enemy.includes(focus));assert(!c.mates.includes(focus));assert.equal(new Set(c.enemy).size,3);assert.equal(new Set(c.mates).size,2);assert.equal(c.enemyLeader,c.enemy[0]);}
 assert.throws(()=>fixtures({perOpponent:3}));assert.throws(()=>experimentEngine('unknown'));
-const original=JSON.stringify(live.CHAR),engineFile=fs.readFileSync(new URL('../room-server/idol-engine.mjs',import.meta.url));
+const original=JSON.stringify(live.CHAR),engineFile=fs.readFileSync(new URL('../scripts/fixtures/before-four-20261211.mjs',import.meta.url));
 function initial(G){const s=G.create(['ageha','hana','kayo'],'ageha',['machi','natsume','shio'],'machi',0,73);G.dispatch(s,{type:'choose',value:'ageha'});return s;}
 for(const [variant,hand,vol,chips,eventVol] of [['baseline',5,40,1,0],['pre-balance',6,40,2,20],['cheer1',6,40,1,20],['cheer1-hand5',5,40,1,20],['cheer1-hand5+event-vol10',5,40,1,10],['cheer1-hand5+no-event-vol',5,40,1,0],['cheer1-vol30-hand5',5,30,1,20]]){
  const G=experimentEngine(variant),s=initial(G),p=s.players[0];assert.equal(p.hand.length,hand);assert.equal(p.vol,vol);const c={uid:'own-single',owner:'ageha',n:1};p.hand.push(c);G.dispatch(s,{type:'play',card:c.uid,mode:'vol',actors:[0]});assert.equal(p.chips,chips);assert.equal(p.masterpieces.length,1);assert.equal(G.song({owner:'ageha',n:0,special:'future'}).fan,20);while(s.pending)G.dispatch(s,G.ai(s));p.memory=Array.from({length:5},(_,j)=>({uid:'pay'+j,owner:'hana',n:1}));const before=p.vol;G.dispatch(s,{type:'event',id:'ageha',memory:G.autoPay(p,'ageha')});G.dispatch(s,{type:'choose',value:'ageha'});assert.equal(p.vol,before+eventVol);
 }
-assert.equal(JSON.stringify(live.CHAR),original);assert.deepEqual(fs.readFileSync(new URL('../room-server/idol-engine.mjs',import.meta.url)),engineFile);
+assert.equal(JSON.stringify(live.CHAR),original);assert.deepEqual(fs.readFileSync(new URL('../scripts/fixtures/before-four-20261211.mjs',import.meta.url)),engineFile);
 for(const role of ['leader','member'])for(const seat of [0,1]){const r=runGame(live,ctx[0],{role,seat});assert.equal(r.status,'finished');assert.deepEqual(runGame(live,ctx[0],{role,seat}),r);assert.equal(r.config.leaders[seat],role==='leader'?'ageha':ctx[0].mates[0]);assert.equal(r.config.leaders[1-seat],ctx[0].enemyLeader);assert.equal(runGame(live,ctx[0],{role,seat,limit:0}).status,'limit');}
 // Sensitivity policy corrects only visible dominated choices, symmetrically and without changing rules.
 {const s=live.create(['queen','kayo','hana'],'queen',['machi','shio','natsume'],'machi',0,73),p=s.players[0];p.vol=100;p.chips=2;p.hand=[{uid:'queen-one',owner:'queen',n:1}];p.events.forEach(e=>e.used=true);assert.equal(chooseAction(live,s,'live').type,'play');assert.deepEqual(chooseAction(live,s,'aware'),{type:'support',effect:'draw'});assert.throws(()=>chooseAction(live,s,'unknown'));}

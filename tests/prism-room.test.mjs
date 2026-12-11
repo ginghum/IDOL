@@ -18,11 +18,11 @@ for(const seat of [0,1]){
  a=await action({type:'future',card:'future-api'},seat);assert.equal(a.status,400);assert(read().state.players[seat].hand.some(c=>c.uid==='future-api'));
  r=read();r.state.players[seat].ready=[true,false,false];r.state.row=Array.from({length:3},(_,j)=>({uid:'row'+j,type:'dream',lock:null}));r.state.audience=Array.from({length:25},(_,j)=>({uid:'aud'+j,type:'dream',lock:null}));await save(r);
  a=await action({type:'future',card:'future-api'},1-seat);assert.equal(a.status,400);
- a=await action({type:'future',card:'future-api'},seat);assert.equal(a.status,200,JSON.stringify(a.data));assert.equal(a.data.state.players[0].fans.length,20);assert(!a.data.state.players[0].ready[0]);assert.equal(a.data.state.players[0].hand.some(c=>c.special==='future'),false);assert.equal(a.data.state.winner,null);assert.equal(a.data.phase,'playing');
- // A new normal Ageha search pauses the clock and reveals candidates only to the owner.
- r=read();r.state.players[seat].ready=[true,true,true];r.state.players[seat].hand.push({uid:'search-api',owner:'ageha',n:1});await save(r);
- a=await action({type:'play',card:'search-api',mode:'vol',actors:[0]},seat);assert.equal(a.status,200);assert.equal(a.data.state.pending.kind,'waresoraSearch');assert(a.data.state.pending.cards.length);const candidate=a.data.state.pending.cards[0].uid;
- const other=await req('/'+code,undefined,1-seat);assert.deepEqual(other.data.state.pending.options,[]);assert.equal(other.data.state.pending.cards,undefined);assert(!JSON.stringify(other.data.state).includes('"'+candidate+'"'));assert.equal((await action({type:'choose',value:candidate},1-seat)).status,400);assert.equal((await action({type:'choose',value:candidate},seat)).status,200);
+ a=await action({type:'future',card:'future-api'},seat);assert.equal(a.status,200,JSON.stringify(a.data));assert.equal(a.data.state.players[0].fans.length,4);assert(!a.data.state.players[0].ready[0]);assert.equal(a.data.state.players[0].hand.some(c=>c.special==='future'),false);assert.equal(a.data.state.winner,null);assert.equal(a.data.phase,'playing');
+ // Ageha's VOL action draws without search candidates; hidden decks remain hidden.
+ r=read();r.state.players[seat].ready=[true,true,true];r.state.players[seat].hand.push({uid:'draw-api',owner:'ageha',n:1});await save(r);
+ a=await action({type:'play',card:'draw-api',mode:'vol',actors:[0]},seat);assert.equal(a.status,200);assert.equal(a.data.state.pending,null);
+ const other=await req('/'+code,undefined,1-seat);assert(other.data.state.players[1].deck.every(c=>!c.owner));assert(other.data.state.players[1].hand.every(c=>!c.owner));
  await req('/'+code+'/leave',{},seat);await req('/'+code+'/leave',{},1-seat);
 }
-console.log('PRISM rooms: both seats, roster acceptance, Future action/ready authority/20 batches, paused private search and hidden candidate rejection passed');
+console.log('PRISM rooms: both seats, roster acceptance, Future action/ready authority/4 batches, ordinary draws and hidden decks passed');
