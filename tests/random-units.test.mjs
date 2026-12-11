@@ -27,9 +27,9 @@ for(let i=0;i<300;i++){
  assert(run('cpuConfigOK(originalRoll)&&cpuConfigOK(extraRoll)'));
  sawHikari ||= run("extraRoll.team.includes('hikari')");sawOriginal ||= run("extraRoll.team.some(id=>cardSeries('character',id)==='original')");sawExtraEvent ||= run("extraRoll.events.includes('futureExtra')");
 }
-assert(sawHikari&&sawOriginal&&sawExtraEvent);run('delete COMMON.futureExtra;delete EVENTS.futureExtra;');
+assert(sawHikari&&sawOriginal&&!sawExtraEvent);run('delete COMMON.futureExtra;delete EVENTS.futureExtra;');
 const changeRange=value=>{for(const fn of listeners.change)fn({target:{id:'random-collection',value}});};
-run("battleMode='online'");click('unit-random');assert.equal(run('modal.collection'),'extra');assert(nodes.get('#modal').innerHTML.includes('エクストラを含む全キャラクター'));
+run("battleMode='online'");click('unit-random');assert.equal(run('modal.collection'),'extra');assert(nodes.get('#modal').innerHTML.includes('オリジナルとエクストラ'));
 const beforeRange=run('JSON.stringify(unitConfig())');changeRange('original');assert.equal(run('modal.collection'),'original');assert(run("modal.draft.team.every(id=>cardSeries('character',id)==='original')"));assert.equal(run('JSON.stringify(unitConfig())'),beforeRange);
 click('unit-random-again');assert.equal(run('modal.collection'),'original');assert(run("modal.draft.team.every(id=>cardSeries('character',id)==='original')"));click('unit-random-cancel');assert.equal(run('JSON.stringify(unitConfig())'),beforeRange);
 click('unit-random');changeRange('extra');click('unit-random-confirm');assert.equal(run('battleMode'),'online','Online preparation uses the same random flow');assert.equal(run('net'),null,'Randomizing never creates or leaves a room');

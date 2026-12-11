@@ -29,7 +29,7 @@ for(const G of [server,browser])for(const seat of [0,1]){
  }
  // The event really accepts one Hana plus two other memory cards, and readies an actor.
  {const s=make(['hana','misa','hibiki']),p=s.players[seat];assert.deepEqual(G.CHAR.hana.cost,[1,3]);for(const owner of ['hana','misa','hibiki']){const c=give(s,owner,1);p.hand=p.hand.filter(h=>h.uid!==c.uid);p.memory.push(c);}p.ready[0]=false;const memory=G.autoPay(p,'hana');assert.equal(memory.length,3);bad(s,{type:'event',id:'hana',actor:0,memory:memory.slice(0,2)});act(s,{type:'event',id:'hana',actor:0,memory});assert(p.ready[0]);assert.equal(p.memory.length,0);}
- assert.match(G.detail({owner:'hibiki',n:3}).fanText,/声援チップを1枚/);assert.match(G.detail({owner:'misa',n:3}).volText,/声援チップ1枚/);assert.match(G.detail({owner:'misa',n:2}).volText,/声援チップ2枚/);
+ assert.match(G.detail({owner:'hibiki',n:3}).fanText,/声援チップを1枚/);assert.match(G.detail({owner:'misa',n:3}).volText,/声援チップを1枚/);assert.match(G.detail({owner:'misa',n:2}).volText,/声援チップを2枚/);
 }
 assert.match(html,/声援'\+\(z.cost\?\?2\)\+'枚で獲得/);
 console.log('Four small buffs: both engines/seats, cost boundaries, skip, invalid payment, sealing, Drift, event payment and dynamic UI passed');
