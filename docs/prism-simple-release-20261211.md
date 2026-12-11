@@ -1,6 +1,6 @@
 # 蛟・PRISM 簡略化と調整（2026-12-11）
 
-最新main `6f1855e4a91d975aeb7a085abb0ed23991f05440` を基準に両エンジン・UI・CPU・オンライン処理を更新。公開準備中。
+更新前main `6f1855e4a91d975aeb7a085abb0ed23991f05440` を基準に両エンジン・UI・CPU・オンライン処理を更新。2026-12-12、mainマージとフロント／対人戦サーバーの公開を完了。
 
 ## 採用した変更
 
@@ -80,3 +80,11 @@ node room-server/rooms.test.mjs
 ```
 
 95％区間は同じ条件の先後2試合をクラスタにした正規近似。多重比較補正は行っていない。CPU標本であり、人間の勝率、操作感、全対面・先攻後攻それぞれの60％上限を保証しない。元の集計JSONのハッシュは測定時のソースを指し、その後の空白整理等は抽出再実行で挙動一致を確認した。
+
+## 公開結果（2026-12-12）
+
+[PR #57](https://github.com/ginghum/IDOL/pull/57)をmainへマージ（`3548d72e37a87b8272af0334bae0a8951e48cdeb`）。PRのGame rules（48892094850）、mainのGame rules（48892250194）、Pages（48892248034）は全て成功。
+
+[公開ゲーム](https://ginghum.github.io/IDOL/)のHTMLはHTTP 200で検証済みファイルと完全一致（SHA-256 `7ccd38e93179d5e85289e63a6e166ed56d04f8a51f0bc9441ff3da4c336ea6c2`）。公開画面でもアゲハの正式名・初期値・予告30％、技1/2 FANの追加効果なし、未来永劫のメモリー7を確認。
+
+[対人戦サーバー](https://idol-four-digit-rooms.ginnosukeginno.chatgpt.site)は既存プロジェクト・公開範囲・R2を維持し、ソース `bc4fd07bc662a3c495453e071b7afd6bee45d239` をバージョン96として公開。デプロイ `appgdep_6b1c7d96f44c8191a56a742421fbaac8` は成功。公開APIのhealthはHTTP 200・storage:true。公開環境での2席対戦とスマホ実機は未確認。
