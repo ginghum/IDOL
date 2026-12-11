@@ -1,0 +1,150 @@
+{
+  "seed": 313031,
+  "totalGames": 16960,
+  "raw": {
+    "file": "simple-emi-controls-20261211.jsonl.gz",
+    "sha256": "10138b79f74296580b7dcb9ff21cd5a6872e799b3a3ea38a2883780a793cc5e3"
+  },
+  "results": [
+    {
+      "version": "before",
+      "focus": "ageha",
+      "team": [
+        "ageha",
+        "emi",
+        "kazuna"
+      ],
+      "role": "member",
+      "games": 1696,
+      "win": 64.26886792452831,
+      "errors": 0,
+      "limits": 0
+    },
+    {
+      "version": "before",
+      "focus": "mizuchi",
+      "team": [
+        "mizuchi",
+        "emi",
+        "kazuna"
+      ],
+      "role": "member",
+      "games": 1696,
+      "win": 64.50471698113208,
+      "errors": 0,
+      "limits": 0
+    },
+    {
+      "version": "before",
+      "focus": "kayo",
+      "team": [
+        "kayo",
+        "emi",
+        "kazuna"
+      ],
+      "role": "member",
+      "games": 1696,
+      "win": 62.028301886792455,
+      "errors": 0,
+      "limits": 0
+    },
+    {
+      "version": "before",
+      "focus": "shio",
+      "team": [
+        "shio",
+        "emi",
+        "kazuna"
+      ],
+      "role": "member",
+      "games": 1696,
+      "win": 67.09905660377359,
+      "errors": 0,
+      "limits": 0
+    },
+    {
+      "version": "before",
+      "focus": "shion",
+      "team": [
+        "shion",
+        "emi",
+        "kazuna"
+      ],
+      "role": "member",
+      "games": 1696,
+      "win": 59.964622641509436,
+      "errors": 0,
+      "limits": 0
+    },
+    {
+      "version": "after",
+      "focus": "ageha",
+      "team": [
+        "ageha",
+        "emi",
+        "kazuna"
+      ],
+      "role": "member",
+      "games": 1696,
+      "win": 64.20990566037736,
+      "errors": 0,
+      "limits": 0
+    },
+    {
+      "version": "after",
+      "focus": "mizuchi",
+      "team": [
+        "mizuchi",
+        "emi",
+        "kazuna"
+      ],
+      "role": "member",
+      "games": 1696,
+      "win": 63.089622641509436,
+      "errors": 0,
+      "limits": 0
+    },
+    {
+      "version": "after",
+      "focus": "kayo",
+      "team": [
+        "kayo",
+        "emi",
+        "kazuna"
+      ],
+      "role": "member",
+      "games": 1696,
+      "win": 62.44103773584906,
+      "errors": 0,
+      "limits": 0
+    },
+    {
+      "version": "after",
+      "focus": "shio",
+      "team": [
+        "shio",
+        "emi",
+        "kazuna"
+      ],
+      "role": "member",
+      "games": 1696,
+      "win": 67.62971698113208,
+      "errors": 0,
+      "limits": 0
+    },
+    {
+      "version": "after",
+      "focus": "shion",
+      "team": [
+        "shion",
+        "emi",
+        "kazuna"
+      ],
+      "role": "member",
+      "games": 1696,
+      "win": 58.903301886792455,
+      "errors": 0,
+      "limits": 0
+    }
+  ]
+}

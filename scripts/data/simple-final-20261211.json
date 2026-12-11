@@ -1,0 +1,1337 @@
+{
+  "revision": "6f1855e4a91d975aeb7a085abb0ed23991f05440",
+  "options": {
+    "count": 16,
+    "seed": 312997,
+    "targets": [
+      "mizuchi",
+      "mimino",
+      "hotaru",
+      "hataori",
+      "nanaho",
+      "maimai",
+      "queen",
+      "dragon",
+      "ichiru",
+      "iehime",
+      "sickle",
+      "ageha"
+    ],
+    "roles": [
+      "leader",
+      "member"
+    ],
+    "versions": [
+      "before",
+      "after"
+    ],
+    "teams": null
+  },
+  "engineSha256": "d8d147a7d9e3c39dcf865f8479c29649f6afc4090ba73ce9d814149fa503710a",
+  "totalGames": 81408,
+  "status": {
+    "finished": 81408
+  },
+  "raw": {
+    "file": "simple-final-20261211.jsonl.gz",
+    "sha256": "bc43c4f201a137914c2968f3571ac7317a537aa8a039cbf2d458cba38bc3accc"
+  },
+  "results": [
+    {
+      "focus": "mizuchi",
+      "version": "before",
+      "role": "leader",
+      "team": null,
+      "games": 1696,
+      "finished": 1696,
+      "errors": 0,
+      "limits": 0,
+      "win": 56.25,
+      "first": 64.03301886792453,
+      "second": 48.466981132075475,
+      "ci": {
+        "estimate": 56.25,
+        "low": 53.89506111024313,
+        "high": 58.60493888975687,
+        "clusters": 848
+      },
+      "meanTurns": 15.51945754716981,
+      "futures": 0,
+      "curtains": 1,
+      "meanChoices": 4.54186320754717,
+      "byScheme": {
+        "team": 55.070754716981135,
+        "leader-common": 57.429245283018865
+      }
+    },
+    {
+      "focus": "mizuchi",
+      "version": "before",
+      "role": "member",
+      "team": null,
+      "games": 1696,
+      "finished": 1696,
+      "errors": 0,
+      "limits": 0,
+      "win": 55.24764150943396,
+      "first": 62.971698113207545,
+      "second": 47.52358490566038,
+      "ci": {
+        "estimate": 55.24764150943396,
+        "low": 52.850749314590516,
+        "high": 57.644533704277414,
+        "clusters": 848
+      },
+      "meanTurns": 15.737617924528301,
+      "futures": 10,
+      "curtains": 0,
+      "meanChoices": 5.344929245283019,
+      "byScheme": {
+        "team": 54.83490566037736,
+        "leader-common": 55.660377358490564
+      }
+    },
+    {
+      "focus": "mizuchi",
+      "version": "after",
+      "role": "leader",
+      "team": null,
+      "games": 1696,
+      "finished": 1696,
+      "errors": 0,
+      "limits": 0,
+      "win": 48.93867924528302,
+      "first": 55.18867924528302,
+      "second": 42.68867924528302,
+      "ci": {
+        "estimate": 48.93867924528302,
+        "low": 46.55308598473181,
+        "high": 51.32427250583422,
+        "clusters": 848
+      },
+      "meanTurns": 15.672169811320755,
+      "futures": 0,
+      "curtains": 0,
+      "meanChoices": 4.0807783018867925,
+      "byScheme": {
+        "team": 46.93396226415094,
+        "leader-common": 50.943396226415096
+      }
+    },
+    {
+      "focus": "mizuchi",
+      "version": "after",
+      "role": "member",
+      "team": null,
+      "games": 1696,
+      "finished": 1696,
+      "errors": 0,
+      "limits": 0,
+      "win": 54.59905660377358,
+      "first": 62.617924528301884,
+      "second": 46.58018867924528,
+      "ci": {
+        "estimate": 54.59905660377359,
+        "low": 52.20449104677057,
+        "high": 56.9936221607766,
+        "clusters": 848
+      },
+      "meanTurns": 15.545400943396226,
+      "futures": 24,
+      "curtains": 0,
+      "meanChoices": 5.011792452830188,
+      "byScheme": {
+        "team": 55.660377358490564,
+        "leader-common": 53.5377358490566
+      }
+    },
+    {
+      "focus": "mimino",
+      "version": "before",
+      "role": "leader",
+      "team": null,
+      "games": 1696,
+      "finished": 1696,
+      "errors": 0,
+      "limits": 0,
+      "win": 53.301886792452834,
+      "first": 61.320754716981135,
+      "second": 45.283018867924525,
+      "ci": {
+        "estimate": 53.301886792452834,
+        "low": 50.908783533516925,
+        "high": 55.69499005138875,
+        "clusters": 848
+      },
+      "meanTurns": 15.755896226415095,
+      "futures": 0,
+      "curtains": 0,
+      "meanChoices": 3.849646226415094,
+      "byScheme": {
+        "team": 50.35377358490566,
+        "leader-common": 56.25
+      }
+    },
+    {
+      "focus": "mimino",
+      "version": "before",
+      "role": "member",
+      "team": null,
+      "games": 1696,
+      "finished": 1696,
+      "errors": 0,
+      "limits": 0,
+      "win": 48.054245283018865,
+      "first": 55.306603773584904,
+      "second": 40.801886792452834,
+      "ci": {
+        "estimate": 48.05424528301887,
+        "low": 45.646064607318586,
+        "high": 50.46242595871916,
+        "clusters": 848
+      },
+      "meanTurns": 16.04186320754717,
+      "futures": 4,
+      "curtains": 0,
+      "meanChoices": 5.605542452830188,
+      "byScheme": {
+        "team": 49.528301886792455,
+        "leader-common": 46.58018867924528
+      }
+    },
+    {
+      "focus": "mimino",
+      "version": "after",
+      "role": "leader",
+      "team": null,
+      "games": 1696,
+      "finished": 1696,
+      "errors": 0,
+      "limits": 0,
+      "win": 49.764150943396224,
+      "first": 56.839622641509436,
+      "second": 42.68867924528302,
+      "ci": {
+        "estimate": 49.764150943396224,
+        "low": 47.327638119456154,
+        "high": 52.200663767336295,
+        "clusters": 848
+      },
+      "meanTurns": 15.649174528301886,
+      "futures": 25,
+      "curtains": 0,
+      "meanChoices": 3.1491745283018866,
+      "byScheme": {
+        "team": 52.12264150943396,
+        "leader-common": 47.405660377358494
+      }
+    },
+    {
+      "focus": "mimino",
+      "version": "after",
+      "role": "member",
+      "team": null,
+      "games": 1696,
+      "finished": 1696,
+      "errors": 0,
+      "limits": 0,
+      "win": 49.115566037735846,
+      "first": 55.660377358490564,
+      "second": 42.570754716981135,
+      "ci": {
+        "estimate": 49.115566037735846,
+        "low": 46.65515129224313,
+        "high": 51.57598078322856,
+        "clusters": 848
+      },
+      "meanTurns": 15.705778301886792,
+      "futures": 32,
+      "curtains": 0,
+      "meanChoices": 5.23997641509434,
+      "byScheme": {
+        "team": 45.16509433962264,
+        "leader-common": 53.06603773584906
+      }
+    },
+    {
+      "focus": "hotaru",
+      "version": "before",
+      "role": "leader",
+      "team": null,
+      "games": 1696,
+      "finished": 1696,
+      "errors": 0,
+      "limits": 0,
+      "win": 53.83254716981132,
+      "first": 58.0188679245283,
+      "second": 49.64622641509434,
+      "ci": {
+        "estimate": 53.83254716981132,
+        "low": 51.34166196740414,
+        "high": 56.3234323722185,
+        "clusters": 848
+      },
+      "meanTurns": 17.045990566037737,
+      "futures": 0,
+      "curtains": 0,
+      "meanChoices": 8.862617924528301,
+      "byScheme": {
+        "team": 53.77358490566038,
+        "leader-common": 53.89150943396226
+      }
+    },
+    {
+      "focus": "hotaru",
+      "version": "before",
+      "role": "member",
+      "team": null,
+      "games": 1696,
+      "finished": 1696,
+      "errors": 0,
+      "limits": 0,
+      "win": 55.011792452830186,
+      "first": 61.320754716981135,
+      "second": 48.70283018867924,
+      "ci": {
+        "estimate": 55.011792452830186,
+        "low": 52.5739112802224,
+        "high": 57.44967362543798,
+        "clusters": 848
+      },
+      "meanTurns": 16.892099056603772,
+      "futures": 9,
+      "curtains": 0,
+      "meanChoices": 8.88679245283019,
+      "byScheme": {
+        "team": 55.18867924528302,
+        "leader-common": 54.83490566037736
+      }
+    },
+    {
+      "focus": "hotaru",
+      "version": "after",
+      "role": "leader",
+      "team": null,
+      "games": 1696,
+      "finished": 1696,
+      "errors": 0,
+      "limits": 0,
+      "win": 50,
+      "first": 55.424528301886795,
+      "second": 44.575471698113205,
+      "ci": {
+        "estimate": 50,
+        "low": 47.536149395680525,
+        "high": 52.463850604319475,
+        "clusters": 848
+      },
+      "meanTurns": 15.722287735849056,
+      "futures": 31,
+      "curtains": 0,
+      "meanChoices": 7.433962264150943,
+      "byScheme": {
+        "team": 52.594339622641506,
+        "leader-common": 47.405660377358494
+      }
+    },
+    {
+      "focus": "hotaru",
+      "version": "after",
+      "role": "member",
+      "team": null,
+      "games": 1696,
+      "finished": 1696,
+      "errors": 0,
+      "limits": 0,
+      "win": 46.22641509433962,
+      "first": 53.41981132075472,
+      "second": 39.033018867924525,
+      "ci": {
+        "estimate": 46.22641509433962,
+        "low": 43.89883312649145,
+        "high": 48.55399706218779,
+        "clusters": 848
+      },
+      "meanTurns": 16.066627358490567,
+      "futures": 40,
+      "curtains": 0,
+      "meanChoices": 6.837264150943396,
+      "byScheme": {
+        "team": 46.698113207547166,
+        "leader-common": 45.75471698113208
+      }
+    },
+    {
+      "focus": "hataori",
+      "version": "before",
+      "role": "leader",
+      "team": null,
+      "games": 1696,
+      "finished": 1696,
+      "errors": 0,
+      "limits": 0,
+      "win": 44.988207547169814,
+      "first": 54.83490566037736,
+      "second": 35.14150943396226,
+      "ci": {
+        "estimate": 44.988207547169814,
+        "low": 42.61705720155402,
+        "high": 47.3593578927856,
+        "clusters": 848
+      },
+      "meanTurns": 16.080188679245282,
+      "futures": 0,
+      "curtains": 0,
+      "meanChoices": 4.91686320754717,
+      "byScheme": {
+        "team": 48.34905660377358,
+        "leader-common": 41.62735849056604
+      }
+    },
+    {
+      "focus": "hataori",
+      "version": "before",
+      "role": "member",
+      "team": null,
+      "games": 1696,
+      "finished": 1696,
+      "errors": 0,
+      "limits": 0,
+      "win": 49.469339622641506,
+      "first": 55.424528301886795,
+      "second": 43.514150943396224,
+      "ci": {
+        "estimate": 49.46933962264151,
+        "low": 47.03029450265826,
+        "high": 51.90838474262476,
+        "clusters": 848
+      },
+      "meanTurns": 15.836084905660377,
+      "futures": 6,
+      "curtains": 0,
+      "meanChoices": 6.1049528301886795,
+      "byScheme": {
+        "team": 48.466981132075475,
+        "leader-common": 50.471698113207545
+      }
+    },
+    {
+      "focus": "hataori",
+      "version": "after",
+      "role": "leader",
+      "team": null,
+      "games": 1696,
+      "finished": 1696,
+      "errors": 0,
+      "limits": 0,
+      "win": 48.761792452830186,
+      "first": 54.83490566037736,
+      "second": 42.68867924528302,
+      "ci": {
+        "estimate": 48.761792452830186,
+        "low": 46.25895900611478,
+        "high": 51.2646258995456,
+        "clusters": 848
+      },
+      "meanTurns": 15.631485849056604,
+      "futures": 24,
+      "curtains": 0,
+      "meanChoices": 4.402122641509434,
+      "byScheme": {
+        "team": 47.405660377358494,
+        "leader-common": 50.117924528301884
+      }
+    },
+    {
+      "focus": "hataori",
+      "version": "after",
+      "role": "member",
+      "team": null,
+      "games": 1696,
+      "finished": 1696,
+      "errors": 0,
+      "limits": 0,
+      "win": 50.64858490566038,
+      "first": 57.075471698113205,
+      "second": 44.221698113207545,
+      "ci": {
+        "estimate": 50.64858490566038,
+        "low": 48.226172324340666,
+        "high": 53.07099748698009,
+        "clusters": 848
+      },
+      "meanTurns": 15.68808962264151,
+      "futures": 32,
+      "curtains": 0,
+      "meanChoices": 5.626768867924528,
+      "byScheme": {
+        "team": 50.825471698113205,
+        "leader-common": 50.471698113207545
+      }
+    },
+    {
+      "focus": "nanaho",
+      "version": "before",
+      "role": "leader",
+      "team": null,
+      "games": 1696,
+      "finished": 1696,
+      "errors": 0,
+      "limits": 0,
+      "win": 50.235849056603776,
+      "first": 56.721698113207545,
+      "second": 43.75,
+      "ci": {
+        "estimate": 50.235849056603776,
+        "low": 47.72368057104399,
+        "high": 52.74801754216356,
+        "clusters": 848
+      },
+      "meanTurns": 15.922759433962264,
+      "futures": 0,
+      "curtains": 0,
+      "meanChoices": 7.4799528301886795,
+      "byScheme": {
+        "team": 52.83018867924528,
+        "leader-common": 47.64150943396226
+      }
+    },
+    {
+      "focus": "nanaho",
+      "version": "before",
+      "role": "member",
+      "team": null,
+      "games": 1696,
+      "finished": 1696,
+      "errors": 0,
+      "limits": 0,
+      "win": 49.764150943396224,
+      "first": 55.89622641509434,
+      "second": 43.632075471698116,
+      "ci": {
+        "estimate": 49.764150943396224,
+        "low": 47.327638119456154,
+        "high": 52.200663767336295,
+        "clusters": 848
+      },
+      "meanTurns": 15.919811320754716,
+      "futures": 4,
+      "curtains": 0,
+      "meanChoices": 8.798938679245284,
+      "byScheme": {
+        "team": 48.58490566037736,
+        "leader-common": 50.943396226415096
+      }
+    },
+    {
+      "focus": "nanaho",
+      "version": "after",
+      "role": "leader",
+      "team": null,
+      "games": 1696,
+      "finished": 1696,
+      "errors": 0,
+      "limits": 0,
+      "win": 43.867924528301884,
+      "first": 50.471698113207545,
+      "second": 37.264150943396224,
+      "ci": {
+        "estimate": 43.86792452830189,
+        "low": 41.43893030323614,
+        "high": 46.296918753367635,
+        "clusters": 848
+      },
+      "meanTurns": 15.952830188679245,
+      "futures": 25,
+      "curtains": 0,
+      "meanChoices": 4.2647405660377355,
+      "byScheme": {
+        "team": 44.575471698113205,
+        "leader-common": 43.160377358490564
+      }
+    },
+    {
+      "focus": "nanaho",
+      "version": "after",
+      "role": "member",
+      "team": null,
+      "games": 1696,
+      "finished": 1696,
+      "errors": 0,
+      "limits": 0,
+      "win": 47.759433962264154,
+      "first": 53.655660377358494,
+      "second": 41.863207547169814,
+      "ci": {
+        "estimate": 47.759433962264154,
+        "low": 45.36634388124589,
+        "high": 50.15252404328242,
+        "clusters": 848
+      },
+      "meanTurns": 15.932783018867925,
+      "futures": 32,
+      "curtains": 0,
+      "meanChoices": 5.6432783018867925,
+      "byScheme": {
+        "team": 43.632075471698116,
+        "leader-common": 51.886792452830186
+      }
+    },
+    {
+      "focus": "maimai",
+      "version": "before",
+      "role": "leader",
+      "team": null,
+      "games": 1696,
+      "finished": 1696,
+      "errors": 0,
+      "limits": 0,
+      "win": 53.007075471698116,
+      "first": 60.966981132075475,
+      "second": 45.04716981132076,
+      "ci": {
+        "estimate": 53.007075471698116,
+        "low": 50.58721584973017,
+        "high": 55.42693509366606,
+        "clusters": 848
+      },
+      "meanTurns": 15.713443396226415,
+      "futures": 0,
+      "curtains": 0,
+      "meanChoices": 6.759433962264151,
+      "byScheme": {
+        "team": 53.41981132075472,
+        "leader-common": 52.594339622641506
+      }
+    },
+    {
+      "focus": "maimai",
+      "version": "before",
+      "role": "member",
+      "team": null,
+      "games": 1696,
+      "finished": 1696,
+      "errors": 0,
+      "limits": 0,
+      "win": 48.58490566037736,
+      "first": 54.4811320754717,
+      "second": 42.68867924528302,
+      "ci": {
+        "estimate": 48.58490566037736,
+        "low": 46.106659287219074,
+        "high": 51.063152033535644,
+        "clusters": 848
+      },
+      "meanTurns": 15.941037735849056,
+      "futures": 4,
+      "curtains": 0,
+      "meanChoices": 5.703419811320755,
+      "byScheme": {
+        "team": 52.83018867924528,
+        "leader-common": 44.339622641509436
+      }
+    },
+    {
+      "focus": "maimai",
+      "version": "after",
+      "role": "leader",
+      "team": null,
+      "games": 1696,
+      "finished": 1696,
+      "errors": 0,
+      "limits": 0,
+      "win": 50.235849056603776,
+      "first": 58.490566037735846,
+      "second": 41.9811320754717,
+      "ci": {
+        "estimate": 50.235849056603776,
+        "low": 47.80483030162931,
+        "high": 52.66686781157824,
+        "clusters": 848
+      },
+      "meanTurns": 15.693985849056604,
+      "futures": 35,
+      "curtains": 0,
+      "meanChoices": 3.1173349056603774,
+      "byScheme": {
+        "team": 54.009433962264154,
+        "leader-common": 46.4622641509434
+      }
+    },
+    {
+      "focus": "maimai",
+      "version": "after",
+      "role": "member",
+      "team": null,
+      "games": 1696,
+      "finished": 1696,
+      "errors": 0,
+      "limits": 0,
+      "win": 50.825471698113205,
+      "first": 56.60377358490566,
+      "second": 45.04716981132076,
+      "ci": {
+        "estimate": 50.82547169811321,
+        "low": 48.411597989383225,
+        "high": 53.2393454068432,
+        "clusters": 848
+      },
+      "meanTurns": 15.733490566037736,
+      "futures": 41,
+      "curtains": 0,
+      "meanChoices": 4.942806603773585,
+      "byScheme": {
+        "team": 54.24528301886792,
+        "leader-common": 47.405660377358494
+      }
+    },
+    {
+      "focus": "queen",
+      "version": "before",
+      "role": "leader",
+      "team": null,
+      "games": 1696,
+      "finished": 1696,
+      "errors": 0,
+      "limits": 0,
+      "win": 37.735849056603776,
+      "first": 42.45283018867924,
+      "second": 33.0188679245283,
+      "ci": {
+        "estimate": 37.735849056603776,
+        "low": 35.302081716833825,
+        "high": 40.16961639637373,
+        "clusters": 848
+      },
+      "meanTurns": 16.255306603773583,
+      "futures": 0,
+      "curtains": 0,
+      "meanChoices": 7.061320754716981,
+      "byScheme": {
+        "team": 38.679245283018865,
+        "leader-common": 36.79245283018868
+      }
+    },
+    {
+      "focus": "queen",
+      "version": "before",
+      "role": "member",
+      "team": null,
+      "games": 1696,
+      "finished": 1696,
+      "errors": 0,
+      "limits": 0,
+      "win": 48.87971698113208,
+      "first": 55.660377358490564,
+      "second": 42.09905660377358,
+      "ci": {
+        "estimate": 48.87971698113208,
+        "low": 46.39809120626487,
+        "high": 51.361342755999274,
+        "clusters": 848
+      },
+      "meanTurns": 16.006485849056602,
+      "futures": 3,
+      "curtains": 0,
+      "meanChoices": 5.405070754716981,
+      "byScheme": {
+        "team": 50.70754716981132,
+        "leader-common": 47.051886792452834
+      }
+    },
+    {
+      "focus": "queen",
+      "version": "after",
+      "role": "leader",
+      "team": null,
+      "games": 1696,
+      "finished": 1696,
+      "errors": 0,
+      "limits": 0,
+      "win": 48.820754716981135,
+      "first": 57.66509433962264,
+      "second": 39.97641509433962,
+      "ci": {
+        "estimate": 48.82075471698113,
+        "low": 46.38548474769739,
+        "high": 51.256024686264865,
+        "clusters": 848
+      },
+      "meanTurns": 15.616155660377359,
+      "futures": 30,
+      "curtains": 0,
+      "meanChoices": 3.0400943396226414,
+      "byScheme": {
+        "team": 53.89150943396226,
+        "leader-common": 43.75
+      }
+    },
+    {
+      "focus": "queen",
+      "version": "after",
+      "role": "member",
+      "team": null,
+      "games": 1696,
+      "finished": 1696,
+      "errors": 0,
+      "limits": 0,
+      "win": 48.054245283018865,
+      "first": 55.424528301886795,
+      "second": 40.68396226415094,
+      "ci": {
+        "estimate": 48.05424528301887,
+        "low": 45.6516234624592,
+        "high": 50.45686710357854,
+        "clusters": 848
+      },
+      "meanTurns": 15.861438679245284,
+      "futures": 32,
+      "curtains": 0,
+      "meanChoices": 5.105542452830188,
+      "byScheme": {
+        "team": 49.056603773584904,
+        "leader-common": 47.051886792452834
+      }
+    },
+    {
+      "focus": "dragon",
+      "version": "before",
+      "role": "leader",
+      "team": null,
+      "games": 1696,
+      "finished": 1696,
+      "errors": 0,
+      "limits": 0,
+      "win": 26.3561320754717,
+      "first": 30.778301886792452,
+      "second": 21.933962264150942,
+      "ci": {
+        "estimate": 26.3561320754717,
+        "low": 24.238490032251022,
+        "high": 28.47377411869238,
+        "clusters": 848
+      },
+      "meanTurns": 17.183962264150942,
+      "futures": 0,
+      "curtains": 0,
+      "meanChoices": 7.892099056603773,
+      "byScheme": {
+        "team": 27.24056603773585,
+        "leader-common": 25.471698113207548
+      }
+    },
+    {
+      "focus": "dragon",
+      "version": "before",
+      "role": "member",
+      "team": null,
+      "games": 1696,
+      "finished": 1696,
+      "errors": 0,
+      "limits": 0,
+      "win": 36.20283018867924,
+      "first": 40.33018867924528,
+      "second": 32.075471698113205,
+      "ci": {
+        "estimate": 36.20283018867924,
+        "low": 33.82900474986884,
+        "high": 38.57665562748966,
+        "clusters": 848
+      },
+      "meanTurns": 16.514150943396228,
+      "futures": 9,
+      "curtains": 0,
+      "meanChoices": 9.616155660377359,
+      "byScheme": {
+        "team": 33.37264150943396,
+        "leader-common": 39.033018867924525
+      }
+    },
+    {
+      "focus": "dragon",
+      "version": "after",
+      "role": "leader",
+      "team": null,
+      "games": 1696,
+      "finished": 1696,
+      "errors": 0,
+      "limits": 0,
+      "win": 54.54009433962264,
+      "first": 61.20283018867924,
+      "second": 47.87735849056604,
+      "ci": {
+        "estimate": 54.54009433962265,
+        "low": 52.198655896185855,
+        "high": 56.88153278305944,
+        "clusters": 848
+      },
+      "meanTurns": 16.60672169811321,
+      "futures": 26,
+      "curtains": 0,
+      "meanChoices": 7.370283018867925,
+      "byScheme": {
+        "team": 53.06603773584906,
+        "leader-common": 56.014150943396224
+      }
+    },
+    {
+      "focus": "dragon",
+      "version": "after",
+      "role": "member",
+      "team": null,
+      "games": 1696,
+      "finished": 1696,
+      "errors": 0,
+      "limits": 0,
+      "win": 52.594339622641506,
+      "first": 59.66981132075472,
+      "second": 45.5188679245283,
+      "ci": {
+        "estimate": 52.594339622641506,
+        "low": 50.19171452066556,
+        "high": 54.99696472461745,
+        "clusters": 848
+      },
+      "meanTurns": 15.929834905660377,
+      "futures": 29,
+      "curtains": 0,
+      "meanChoices": 9.047759433962264,
+      "byScheme": {
+        "team": 52.00471698113208,
+        "leader-common": 53.18396226415094
+      }
+    },
+    {
+      "focus": "ichiru",
+      "version": "before",
+      "role": "leader",
+      "team": null,
+      "games": 1696,
+      "finished": 1696,
+      "errors": 0,
+      "limits": 0,
+      "win": 61.02594339622642,
+      "first": 67.80660377358491,
+      "second": 54.24528301886792,
+      "ci": {
+        "estimate": 61.02594339622641,
+        "low": 58.64555432792271,
+        "high": 63.40633246453011,
+        "clusters": 848
+      },
+      "meanTurns": 15.099056603773585,
+      "futures": 0,
+      "curtains": 0,
+      "meanChoices": 14.196344339622641,
+      "byScheme": {
+        "team": 60.966981132075475,
+        "leader-common": 61.08490566037736
+      }
+    },
+    {
+      "focus": "ichiru",
+      "version": "before",
+      "role": "member",
+      "team": null,
+      "games": 1696,
+      "finished": 1696,
+      "errors": 0,
+      "limits": 0,
+      "win": 47.52358490566038,
+      "first": 54.363207547169814,
+      "second": 40.68396226415094,
+      "ci": {
+        "estimate": 47.52358490566038,
+        "low": 45.087240347839916,
+        "high": 49.95992946348083,
+        "clusters": 848
+      },
+      "meanTurns": 16.048349056603772,
+      "futures": 9,
+      "curtains": 0,
+      "meanChoices": 5.129127358490566,
+      "byScheme": {
+        "team": 46.344339622641506,
+        "leader-common": 48.70283018867924
+      }
+    },
+    {
+      "focus": "ichiru",
+      "version": "after",
+      "role": "leader",
+      "team": null,
+      "games": 1696,
+      "finished": 1696,
+      "errors": 0,
+      "limits": 0,
+      "win": 57.66509433962264,
+      "first": 63.325471698113205,
+      "second": 52.00471698113208,
+      "ci": {
+        "estimate": 57.66509433962265,
+        "low": 55.211928879862896,
+        "high": 60.1182597993824,
+        "clusters": 848
+      },
+      "meanTurns": 15.099646226415095,
+      "futures": 33,
+      "curtains": 0,
+      "meanChoices": 17.088443396226417,
+      "byScheme": {
+        "team": 53.18396226415094,
+        "leader-common": 62.14622641509434
+      }
+    },
+    {
+      "focus": "ichiru",
+      "version": "after",
+      "role": "member",
+      "team": null,
+      "games": 1696,
+      "finished": 1696,
+      "errors": 0,
+      "limits": 0,
+      "win": 51.238207547169814,
+      "first": 58.25471698113208,
+      "second": 44.221698113207545,
+      "ci": {
+        "estimate": 51.238207547169814,
+        "low": 48.81683666496378,
+        "high": 53.65957842937584,
+        "clusters": 848
+      },
+      "meanTurns": 15.754716981132075,
+      "futures": 43,
+      "curtains": 0,
+      "meanChoices": 4.759433962264151,
+      "byScheme": {
+        "team": 53.77358490566038,
+        "leader-common": 48.70283018867924
+      }
+    },
+    {
+      "focus": "iehime",
+      "version": "before",
+      "role": "leader",
+      "team": null,
+      "games": 1696,
+      "finished": 1696,
+      "errors": 0,
+      "limits": 0,
+      "win": 44.10377358490566,
+      "first": 51.41509433962264,
+      "second": 36.79245283018868,
+      "ci": {
+        "estimate": 44.10377358490566,
+        "low": 41.65569121117669,
+        "high": 46.55185595863463,
+        "clusters": 848
+      },
+      "meanTurns": 16.13797169811321,
+      "futures": 0,
+      "curtains": 0,
+      "meanChoices": 11.116155660377359,
+      "byScheme": {
+        "team": 42.924528301886795,
+        "leader-common": 45.283018867924525
+      }
+    },
+    {
+      "focus": "iehime",
+      "version": "before",
+      "role": "member",
+      "team": null,
+      "games": 1696,
+      "finished": 1696,
+      "errors": 0,
+      "limits": 0,
+      "win": 47.22877358490566,
+      "first": 54.009433962264154,
+      "second": 40.448113207547166,
+      "ci": {
+        "estimate": 47.22877358490566,
+        "low": 44.76928186274209,
+        "high": 49.68826530706923,
+        "clusters": 848
+      },
+      "meanTurns": 16.1438679245283,
+      "futures": 8,
+      "curtains": 0,
+      "meanChoices": 5.0477594339622645,
+      "byScheme": {
+        "team": 48.2311320754717,
+        "leader-common": 46.22641509433962
+      }
+    },
+    {
+      "focus": "iehime",
+      "version": "after",
+      "role": "leader",
+      "team": null,
+      "games": 1696,
+      "finished": 1696,
+      "errors": 0,
+      "limits": 0,
+      "win": 49.410377358490564,
+      "first": 58.37264150943396,
+      "second": 40.448113207547166,
+      "ci": {
+        "estimate": 49.410377358490564,
+        "low": 46.96318399949725,
+        "high": 51.85757071748388,
+        "clusters": 848
+      },
+      "meanTurns": 15.658018867924529,
+      "futures": 17,
+      "curtains": 0,
+      "meanChoices": 10.77004716981132,
+      "byScheme": {
+        "team": 48.70283018867924,
+        "leader-common": 50.117924528301884
+      }
+    },
+    {
+      "focus": "iehime",
+      "version": "after",
+      "role": "member",
+      "team": null,
+      "games": 1696,
+      "finished": 1696,
+      "errors": 0,
+      "limits": 0,
+      "win": 47.22877358490566,
+      "first": 55.070754716981135,
+      "second": 39.386792452830186,
+      "ci": {
+        "estimate": 47.22877358490566,
+        "low": 44.79661677243302,
+        "high": 49.6609303973783,
+        "clusters": 848
+      },
+      "meanTurns": 15.93691037735849,
+      "futures": 27,
+      "curtains": 0,
+      "meanChoices": 4.81191037735849,
+      "byScheme": {
+        "team": 48.2311320754717,
+        "leader-common": 46.22641509433962
+      }
+    },
+    {
+      "focus": "sickle",
+      "version": "before",
+      "role": "leader",
+      "team": null,
+      "games": 1696,
+      "finished": 1696,
+      "errors": 0,
+      "limits": 0,
+      "win": 39.50471698113208,
+      "first": 46.93396226415094,
+      "second": 32.075471698113205,
+      "ci": {
+        "estimate": 39.50471698113208,
+        "low": 37.14442759226596,
+        "high": 41.865006369998184,
+        "clusters": 848
+      },
+      "meanTurns": 16.15683962264151,
+      "futures": 0,
+      "curtains": 0,
+      "meanChoices": 3.714622641509434,
+      "byScheme": {
+        "team": 40.68396226415094,
+        "leader-common": 38.325471698113205
+      }
+    },
+    {
+      "focus": "sickle",
+      "version": "before",
+      "role": "member",
+      "team": null,
+      "games": 1696,
+      "finished": 1696,
+      "errors": 0,
+      "limits": 0,
+      "win": 40.97877358490566,
+      "first": 46.93396226415094,
+      "second": 35.02358490566038,
+      "ci": {
+        "estimate": 40.97877358490566,
+        "low": 38.565935459211495,
+        "high": 43.39161171059982,
+        "clusters": 848
+      },
+      "meanTurns": 16.17747641509434,
+      "futures": 3,
+      "curtains": 0,
+      "meanChoices": 5.413915094339623,
+      "byScheme": {
+        "team": 37.264150943396224,
+        "leader-common": 44.693396226415096
+      }
+    },
+    {
+      "focus": "sickle",
+      "version": "after",
+      "role": "leader",
+      "team": null,
+      "games": 1696,
+      "finished": 1696,
+      "errors": 0,
+      "limits": 0,
+      "win": 48.99764150943396,
+      "first": 56.25,
+      "second": 41.74528301886792,
+      "ci": {
+        "estimate": 48.99764150943396,
+        "low": 46.58684318125126,
+        "high": 51.40843983761667,
+        "clusters": 848
+      },
+      "meanTurns": 15.632665094339623,
+      "futures": 24,
+      "curtains": 0,
+      "meanChoices": 6.23997641509434,
+      "byScheme": {
+        "team": 51.29716981132076,
+        "leader-common": 46.698113207547166
+      }
+    },
+    {
+      "focus": "sickle",
+      "version": "after",
+      "role": "member",
+      "team": null,
+      "games": 1696,
+      "finished": 1696,
+      "errors": 0,
+      "limits": 0,
+      "win": 43.926886792452834,
+      "first": 54.009433962264154,
+      "second": 33.844339622641506,
+      "ci": {
+        "estimate": 43.92688679245283,
+        "low": 41.555709847212874,
+        "high": 46.298063737692786,
+        "clusters": 848
+      },
+      "meanTurns": 15.933372641509434,
+      "futures": 41,
+      "curtains": 0,
+      "meanChoices": 6.907429245283019,
+      "byScheme": {
+        "team": 45.16509433962264,
+        "leader-common": 42.68867924528302
+      }
+    },
+    {
+      "focus": "ageha",
+      "version": "before",
+      "role": "leader",
+      "team": null,
+      "games": 1696,
+      "finished": 1696,
+      "errors": 0,
+      "limits": 0,
+      "win": 56.485849056603776,
+      "first": 63.91509433962264,
+      "second": 49.056603773584904,
+      "ci": {
+        "estimate": 56.485849056603776,
+        "low": 54.08318457798214,
+        "high": 58.888513535225414,
+        "clusters": 848
+      },
+      "meanTurns": 15.459905660377359,
+      "futures": 291,
+      "curtains": 0,
+      "meanChoices": 11.462264150943396,
+      "byScheme": {
+        "team": 58.72641509433962,
+        "leader-common": 54.24528301886792
+      }
+    },
+    {
+      "focus": "ageha",
+      "version": "before",
+      "role": "member",
+      "team": null,
+      "games": 1696,
+      "finished": 1696,
+      "errors": 0,
+      "limits": 0,
+      "win": 50.35377358490566,
+      "first": 57.31132075471698,
+      "second": 43.39622641509434,
+      "ci": {
+        "estimate": 50.35377358490566,
+        "low": 47.92281969255626,
+        "high": 52.78472747725507,
+        "clusters": 848
+      },
+      "meanTurns": 15.758844339622641,
+      "futures": 0,
+      "curtains": 0,
+      "meanChoices": 5.685141509433962,
+      "byScheme": {
+        "team": 49.29245283018868,
+        "leader-common": 51.41509433962264
+      }
+    },
+    {
+      "focus": "ageha",
+      "version": "after",
+      "role": "leader",
+      "team": null,
+      "games": 1696,
+      "finished": 1696,
+      "errors": 0,
+      "limits": 0,
+      "win": 48.054245283018865,
+      "first": 55.89622641509434,
+      "second": 40.2122641509434,
+      "ci": {
+        "estimate": 48.05424528301887,
+        "low": 45.679612923748195,
+        "high": 50.42887764228955,
+        "clusters": 848
+      },
+      "meanTurns": 15.606132075471699,
+      "futures": 1158,
+      "curtains": 0,
+      "meanChoices": 12.875,
+      "byScheme": {
+        "team": 45.40094339622642,
+        "leader-common": 50.70754716981132
+      }
+    },
+    {
+      "focus": "ageha",
+      "version": "after",
+      "role": "member",
+      "team": null,
+      "games": 1696,
+      "finished": 1696,
+      "errors": 0,
+      "limits": 0,
+      "win": 51.3561320754717,
+      "first": 58.9622641509434,
+      "second": 43.75,
+      "ci": {
+        "estimate": 51.35613207547169,
+        "low": 48.95167336273071,
+        "high": 53.76059078821268,
+        "clusters": 848
+      },
+      "meanTurns": 15.60495283018868,
+      "futures": 493,
+      "curtains": 0,
+      "meanChoices": 4.991745283018868,
+      "byScheme": {
+        "team": 55.18867924528302,
+        "leader-common": 47.52358490566038
+      }
+    }
+  ]
+}

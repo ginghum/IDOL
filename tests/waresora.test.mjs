@@ -12,7 +12,7 @@ for(const G of [server,browser]){
  function play(s,i,id,n,mode,flags={}){const p=s.players[i],c=give(s,i,id,n);G.dispatch(s,{type:'play',card:c.uid,mode,actors:G.actors(p,c),...flags});return c;}
  const lightRow=s=>{s.row=Array.from({length:3},(_,j)=>({uid:'row'+j,type:'light',lock:null}));s.audience=s.audience.map(f=>({...f,type:'light'}));};
  for(const seat of [0,1]){
-  for(const [id,vol,hand] of [['mizuchi',20,5],['juliet',30,4],['minerva',30,5]]){
+  for(const [id,vol,hand] of [['mizuchi',30,5],['juliet',30,4],['minerva',30,5]]){
    const s=setup(id,seat),p=s.players[seat];assert.equal(p.vol,vol);assert.equal(p.hand.length,hand);assert.equal(p.hand.length+p.deck.length,27);
    for(const n of [1,2,3]){const d=G.song({owner:id,n});assert.deepEqual([d.need,d.vol,d.fan],[40+n*20,n*10,n]);for(const key of ['idol-'+id,'song-'+id+'-'+n,'event-'+id])assert(existsSync(new URL('../assets/art/'+key+'.webp',import.meta.url)));}
   }

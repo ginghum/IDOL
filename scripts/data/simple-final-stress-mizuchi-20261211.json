@@ -1,0 +1,164 @@
+{
+  "revision": "6f1855e4a91d975aeb7a085abb0ed23991f05440",
+  "options": {
+    "count": 16,
+    "seed": 313001,
+    "targets": [
+      "mizuchi"
+    ],
+    "roles": [
+      "leader",
+      "member"
+    ],
+    "versions": [
+      "after"
+    ],
+    "teams": [
+      [
+        "mizuchi",
+        "emi",
+        "kazuna"
+      ],
+      [
+        "mizuchi",
+        "hikari",
+        "nitro"
+      ]
+    ]
+  },
+  "engineSha256": "d8d147a7d9e3c39dcf865f8479c29649f6afc4090ba73ce9d814149fa503710a",
+  "totalGames": 6784,
+  "status": {
+    "finished": 6784
+  },
+  "raw": {
+    "file": "simple-final-stress-mizuchi-20261211.jsonl.gz",
+    "sha256": "5695e2a8bc10ce058828c704ca5f1d600e1d2b26e66ceb6d2604bfa622ce1fc1"
+  },
+  "results": [
+    {
+      "focus": "mizuchi",
+      "version": "after",
+      "role": "leader",
+      "team": [
+        "mizuchi",
+        "emi",
+        "kazuna"
+      ],
+      "games": 1696,
+      "finished": 1696,
+      "errors": 0,
+      "limits": 0,
+      "win": 60.318396226415096,
+      "first": 66.39150943396227,
+      "second": 54.24528301886792,
+      "ci": {
+        "estimate": 60.318396226415096,
+        "low": 57.91808563614569,
+        "high": 62.7187068166845,
+        "clusters": 848
+      },
+      "meanTurns": 14.991745283018869,
+      "futures": 0,
+      "curtains": 0,
+      "meanChoices": 5.484669811320755,
+      "byScheme": {
+        "team": 55.54245283018868,
+        "leader-common": 65.09433962264151
+      }
+    },
+    {
+      "focus": "mizuchi",
+      "version": "after",
+      "role": "leader",
+      "team": [
+        "mizuchi",
+        "hikari",
+        "nitro"
+      ],
+      "games": 1696,
+      "finished": 1696,
+      "errors": 0,
+      "limits": 0,
+      "win": 54.95283018867924,
+      "first": 61.20283018867924,
+      "second": 48.70283018867924,
+      "ci": {
+        "estimate": 54.95283018867924,
+        "low": 52.544751004279874,
+        "high": 57.36090937307862,
+        "clusters": 848
+      },
+      "meanTurns": 15.143867924528301,
+      "futures": 0,
+      "curtains": 0,
+      "meanChoices": 14.327830188679245,
+      "byScheme": {
+        "team": 52.00471698113208,
+        "leader-common": 57.90094339622642
+      }
+    },
+    {
+      "focus": "mizuchi",
+      "version": "after",
+      "role": "member",
+      "team": [
+        "mizuchi",
+        "emi",
+        "kazuna"
+      ],
+      "games": 1696,
+      "finished": 1696,
+      "errors": 0,
+      "limits": 0,
+      "win": 67.21698113207547,
+      "first": 76.65094339622641,
+      "second": 57.783018867924525,
+      "ci": {
+        "estimate": 67.21698113207547,
+        "low": 64.99435742001911,
+        "high": 69.43960484413184,
+        "clusters": 848
+      },
+      "meanTurns": 15.150353773584905,
+      "futures": 0,
+      "curtains": 0,
+      "meanChoices": 6.096698113207547,
+      "byScheme": {
+        "team": 64.03301886792453,
+        "leader-common": 70.40094339622641
+      }
+    },
+    {
+      "focus": "mizuchi",
+      "version": "after",
+      "role": "member",
+      "team": [
+        "mizuchi",
+        "hikari",
+        "nitro"
+      ],
+      "games": 1696,
+      "finished": 1696,
+      "errors": 0,
+      "limits": 0,
+      "win": 59.905660377358494,
+      "first": 66.50943396226415,
+      "second": 53.301886792452834,
+      "ci": {
+        "estimate": 59.905660377358494,
+        "low": 57.50025424580021,
+        "high": 62.31106650891678,
+        "clusters": 848
+      },
+      "meanTurns": 14.818396226415095,
+      "futures": 0,
+      "curtains": 0,
+      "meanChoices": 13.435141509433961,
+      "byScheme": {
+        "team": 56.721698113207545,
+        "leader-common": 63.089622641509436
+      }
+    }
+  ]
+}

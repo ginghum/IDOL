@@ -1,0 +1,231 @@
+{
+  "revision": "6f1855e4a91d975aeb7a085abb0ed23991f05440",
+  "options": {
+    "count": 16,
+    "seed": 313001,
+    "targets": [
+      "ageha"
+    ],
+    "roles": [
+      "leader",
+      "member"
+    ],
+    "versions": [
+      "after"
+    ],
+    "teams": [
+      [
+        "ageha",
+        "kayo",
+        "shio"
+      ],
+      [
+        "ageha",
+        "kayo",
+        "hibiki"
+      ],
+      [
+        "ageha",
+        "emi",
+        "kazuna"
+      ]
+    ]
+  },
+  "engineSha256": "d8d147a7d9e3c39dcf865f8479c29649f6afc4090ba73ce9d814149fa503710a",
+  "totalGames": 10176,
+  "status": {
+    "finished": 10176
+  },
+  "raw": {
+    "file": "simple-final-stress-ageha-20261211.jsonl.gz",
+    "sha256": "0b54c37d0a729ea65b50e2495124873cf896e80958c82c54b0416a93c7599942"
+  },
+  "results": [
+    {
+      "focus": "ageha",
+      "version": "after",
+      "role": "leader",
+      "team": [
+        "ageha",
+        "kayo",
+        "shio"
+      ],
+      "games": 1696,
+      "finished": 1696,
+      "errors": 0,
+      "limits": 0,
+      "win": 47.99528301886792,
+      "first": 55.660377358490564,
+      "second": 40.33018867924528,
+      "ci": {
+        "estimate": 47.99528301886792,
+        "low": 45.634993630001844,
+        "high": 50.35557240773401,
+        "clusters": 848
+      },
+      "meanTurns": 15.58431603773585,
+      "futures": 1192,
+      "curtains": 0,
+      "meanChoices": 12.14563679245283,
+      "byScheme": {
+        "team": 43.278301886792455,
+        "leader-common": 52.7122641509434
+      }
+    },
+    {
+      "focus": "ageha",
+      "version": "after",
+      "role": "leader",
+      "team": [
+        "ageha",
+        "kayo",
+        "hibiki"
+      ],
+      "games": 1696,
+      "finished": 1696,
+      "errors": 0,
+      "limits": 0,
+      "win": 48.17216981132076,
+      "first": 55.660377358490564,
+      "second": 40.68396226415094,
+      "ci": {
+        "estimate": 48.17216981132076,
+        "low": 45.819739805789354,
+        "high": 50.52459981685216,
+        "clusters": 848
+      },
+      "meanTurns": 15.587264150943396,
+      "futures": 1191,
+      "curtains": 0,
+      "meanChoices": 12.132665094339623,
+      "byScheme": {
+        "team": 43.278301886792455,
+        "leader-common": 53.06603773584906
+      }
+    },
+    {
+      "focus": "ageha",
+      "version": "after",
+      "role": "leader",
+      "team": [
+        "ageha",
+        "emi",
+        "kazuna"
+      ],
+      "games": 1696,
+      "finished": 1696,
+      "errors": 0,
+      "limits": 0,
+      "win": 42.924528301886795,
+      "first": 49.29245283018868,
+      "second": 36.556603773584904,
+      "ci": {
+        "estimate": 42.924528301886795,
+        "low": 40.557501181133134,
+        "high": 45.29155542264046,
+        "clusters": 848
+      },
+      "meanTurns": 16.2311320754717,
+      "futures": 172,
+      "curtains": 0,
+      "meanChoices": 14.94929245283019,
+      "byScheme": {
+        "team": 47.405660377358494,
+        "leader-common": 38.443396226415096
+      }
+    },
+    {
+      "focus": "ageha",
+      "version": "after",
+      "role": "member",
+      "team": [
+        "ageha",
+        "kayo",
+        "shio"
+      ],
+      "games": 1696,
+      "finished": 1696,
+      "errors": 0,
+      "limits": 0,
+      "win": 48.820754716981135,
+      "first": 59.198113207547166,
+      "second": 38.443396226415096,
+      "ci": {
+        "estimate": 48.82075471698113,
+        "low": 46.45228914343915,
+        "high": 51.18922029052311,
+        "clusters": 848
+      },
+      "meanTurns": 15.43867924528302,
+      "futures": 475,
+      "curtains": 0,
+      "meanChoices": 1.7382075471698113,
+      "byScheme": {
+        "team": 51.65094339622642,
+        "leader-common": 45.990566037735846
+      }
+    },
+    {
+      "focus": "ageha",
+      "version": "after",
+      "role": "member",
+      "team": [
+        "ageha",
+        "kayo",
+        "hibiki"
+      ],
+      "games": 1696,
+      "finished": 1696,
+      "errors": 0,
+      "limits": 0,
+      "win": 48.6438679245283,
+      "first": 59.198113207547166,
+      "second": 38.089622641509436,
+      "ci": {
+        "estimate": 48.6438679245283,
+        "low": 46.27301019447464,
+        "high": 51.01472565458196,
+        "clusters": 848
+      },
+      "meanTurns": 15.442216981132075,
+      "futures": 476,
+      "curtains": 0,
+      "meanChoices": 1.7329009433962264,
+      "byScheme": {
+        "team": 51.41509433962264,
+        "leader-common": 45.87264150943396
+      }
+    },
+    {
+      "focus": "ageha",
+      "version": "after",
+      "role": "member",
+      "team": [
+        "ageha",
+        "emi",
+        "kazuna"
+      ],
+      "games": 1696,
+      "finished": 1696,
+      "errors": 0,
+      "limits": 0,
+      "win": 65.2122641509434,
+      "first": 71.69811320754717,
+      "second": 58.72641509433962,
+      "ci": {
+        "estimate": 65.2122641509434,
+        "low": 62.86086325994577,
+        "high": 67.56366504194102,
+        "clusters": 848
+      },
+      "meanTurns": 15.775353773584905,
+      "futures": 66,
+      "curtains": 0,
+      "meanChoices": 6.224056603773585,
+      "byScheme": {
+        "team": 66.27358490566037,
+        "leader-common": 64.15094339622641
+      }
+    }
+  ]
+}
