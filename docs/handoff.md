@@ -4,11 +4,13 @@ ChatGPT・Codexや別の担当が、`ginghum/IDOL` のGitHubリポジトリか�
 
 ## 名称・カード本文・収録区分の確定（2026-12-11）
 
-- 実装済み・公開準備中。ブランチ `fix/card-copy-and-special-tier`。[変更仕様](card-copy-and-collections-20261211.md)を参照。
+- 実装・検証・mainマージ・フロント／対人戦サーバー公開済み。ブランチ `fix/card-copy-and-special-tier`。[変更仕様](card-copy-and-collections-20261211.md)を参照。
 - アゲハの正式名を「寐羅莉乃愛夏羽」（ぬらりの あげは）へ変更。内部ID・画像・保存済み編成を維持し、旧名・旧読みでも検索可能。
 - クイーンを含むPRISM全33曲、既存カードの同種の省略表現を文へ統一。声援チップ／ドロー／任意支払い／対象と条件を明示。数値と効果処理は維持。
 - エクストラを45人・65イベントで確定。オリジナル9人・16イベントを維持。今後の新規IDはスペシャル。両表示のメンバー／イベント絞り込みを追加し、エクストラランダムから将来のスペシャルを除外。AGENTSにも方針を記録。
-- 変更前後216組のCPU対戦（432試合）は全操作・勝者・得点が一致。全113テストとルームテスト、両エンジン一致を確認して公開する。実ブラウザ・公開APIの結果は公開後に追記。
+- 変更前後216組のCPU対戦（432試合）は全操作・勝者・得点が一致。全113テストファイル（`for test in tests/*.test.mjs; do node "$test" || exit 1; done`）、`node room-server/rooms.test.mjs`、preflightの両エンジン一致、`git diff --check`が成功。
+- [PR #56](https://github.com/ginghum/IDOL/pull/56)をmainへマージ済み（`23efcc54b93ffcd4f04503c8b6792af73bc5a066`）。PRのGame rules（48773079729）、mainのGame rules（48773343964）、Pages（48773342659）が成功。公開画面でスペシャル0件、新読み検索による新正式名、クイーン全3曲・イベントの統一文を確認。公開HTMLはHTTP 200・検証済みindex.htmlとバイト一致（SHA-256 `65f2e9db2675d7c1985d7ecf0a44110db473995cd87f5e4f60be5b6e60bd1f8d`）。スマホ実機の目視は未実施。
+- Sitesは既存の公開範囲・R2を維持。ソース `c381c0978f6f22859d19f856b659486c0970ec36`、バージョン95、デプロイ `appgdep_6b1bddf569188191b9715259d8673dcc` の公開成功。Sites側ルーム・部屋番号テストとビルド成功。公開APIのhealthはHTTP 200・storage:true。公開2席接続は今回未実施。
 
 ## 4人の役割調整・測定（2026-12-11）
 
