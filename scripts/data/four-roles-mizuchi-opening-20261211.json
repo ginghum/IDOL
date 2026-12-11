@@ -1,0 +1,128 @@
+{
+  "seed": 312402,
+  "contexts": 16,
+  "totalGames": 6784,
+  "conditions": "Same seeds, teams, events and both seats before/after; 53 equally exposed opponent leaders exclude the focus. Respective version CPU, so estimates include CPU changes. Not human enjoyment or human win-rate data.",
+  "engines": {
+    "before": "0f110fcd1eeb7424e7be02ef9a60adae39dd70969fa3bdde2499260ee1da5bfe",
+    "after": "d8dc9864729be97d164eca2305ad2d1bf9a47f6d0a7472dc9f3fb6cea53a2b2c"
+  },
+  "raw": {
+    "file": "four-roles-mizuchi-opening-20261211.jsonl.gz",
+    "sha256": "6034e39acb2b0860804251b29ba4fb40ed80987525b4a74564e1eb2e3a14b95d"
+  },
+  "results": [
+    {
+      "focus": "mizuchi",
+      "role": "leader",
+      "version": "after",
+      "games": 1696,
+      "finished": 1696,
+      "errors": 0,
+      "limits": 0,
+      "win": 67.04009433962264,
+      "first": 72.2877358490566,
+      "second": 61.79245283018868,
+      "ci": {
+        "estimate": 67.04009433962264,
+        "low": 64.714413372596,
+        "high": 69.3657753066493,
+        "clusters": 848
+      },
+      "meanSearches": 0,
+      "meanChoices": 4.435731132075472,
+      "meanOwnActions": 31.41745283018868,
+      "meanMaxTurnActions": 6.603183962264151,
+      "meanTurns": 15.09316037735849,
+      "forecasts": 0,
+      "bursts": 0,
+      "curtains": 1,
+      "futures": 0,
+      "negativeRewards": 0
+    },
+    {
+      "focus": "mizuchi",
+      "role": "leader",
+      "version": "mizuchi-hand5",
+      "games": 1696,
+      "finished": 1696,
+      "errors": 0,
+      "limits": 0,
+      "win": 61.20283018867924,
+      "first": 67.80660377358491,
+      "second": 54.59905660377358,
+      "ci": {
+        "estimate": 61.20283018867924,
+        "low": 58.81776576139074,
+        "high": 63.587894615967755,
+        "clusters": 848
+      },
+      "meanSearches": 0,
+      "meanChoices": 4.52122641509434,
+      "meanOwnActions": 31.650353773584907,
+      "meanMaxTurnActions": 6.576061320754717,
+      "meanTurns": 15.26945754716981,
+      "forecasts": 0,
+      "bursts": 0,
+      "curtains": 1,
+      "futures": 0,
+      "negativeRewards": 0
+    },
+    {
+      "focus": "mizuchi",
+      "role": "member",
+      "version": "after",
+      "games": 1696,
+      "finished": 1696,
+      "errors": 0,
+      "limits": 0,
+      "win": 56.014150943396224,
+      "first": 62.85377358490566,
+      "second": 49.174528301886795,
+      "ci": {
+        "estimate": 56.014150943396224,
+        "low": 53.578324200388614,
+        "high": 58.449977686403834,
+        "clusters": 848
+      },
+      "meanSearches": 0.01179245283018868,
+      "meanChoices": 5.569575471698113,
+      "meanOwnActions": 33.8685141509434,
+      "meanMaxTurnActions": 6.9887971698113205,
+      "meanTurns": 15.73938679245283,
+      "forecasts": 119,
+      "bursts": 32,
+      "curtains": 0,
+      "futures": 13,
+      "negativeRewards": 79
+    },
+    {
+      "focus": "mizuchi",
+      "role": "member",
+      "version": "mizuchi-hand5",
+      "games": 1696,
+      "finished": 1696,
+      "errors": 0,
+      "limits": 0,
+      "win": 56.014150943396224,
+      "first": 62.85377358490566,
+      "second": 49.174528301886795,
+      "ci": {
+        "estimate": 56.014150943396224,
+        "low": 53.578324200388614,
+        "high": 58.449977686403834,
+        "clusters": 848
+      },
+      "meanSearches": 0.01179245283018868,
+      "meanChoices": 5.569575471698113,
+      "meanOwnActions": 33.8685141509434,
+      "meanMaxTurnActions": 6.9887971698113205,
+      "meanTurns": 15.73938679245283,
+      "forecasts": 119,
+      "bursts": 32,
+      "curtains": 0,
+      "futures": 13,
+      "negativeRewards": 79
+    }
+  ]
+}

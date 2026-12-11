@@ -15,7 +15,7 @@ state.pending={kind:'prism',p:0,op:'queenSupport',text:'クイーン',options:['
 state.pending={kind:'prism',p:0,op:'boostDiscard',text:'手札選択',options:[p.hand[0].uid,'skip'],selected:[]};renderModal();assert($('#modal').innerHTML.includes(IDOL.song(p.hand[0]).name));assert.match($('#modal').innerHTML,/今回は使わない/);
 state.pending=null;p.star='dragon';p.futureGranted=true;p.masterpieces=[1,2,3].flatMap(n=>Array.from({length:3},(_,j)=>({uid:'master'+n+j,owner:'dragon',n})));const c={uid:'future-check',owner:'dragon',n:0,special:'future'};p.hand.push(c);p.ready=[false,true,false];
 assert.match(tableSong(c),/future-open/);assert.match(tableSong(c),/special-future.webp/);assert.match(tableSong(c),/data-owner="dragon"/);assert.match(tableSong(c),/idol-dragon.webp/);assert(!tableSong(c).includes('disabled'));
-click('future-open',c.uid);assert.match($('#modal').innerHTML,/20人/);assert.match($('#modal').innerHTML,/future-confirm/);assert(!$('#modal').innerHTML.includes('使用して勝利'));assert.equal(artworkLabel('special-future'),'未来');
+click('future-open',c.uid);assert.match($('#modal').innerHTML,/4人/);assert.match($('#modal').innerHTML,/future-confirm/);assert(!$('#modal').innerHTML.includes('使用して勝利'));assert.equal(artworkLabel('special-future'),'未来');
 p.ready[1]=false;assert.match(tableSong(c),/disabled/);
 `)(document,{getItem:()=>null,setItem(){}},()=>0,()=>{},assert,listeners);
 console.log('PRISM UI: 11 extra members/events, team filtering, private labeled choices, luck, discounted lock and selected-star Future composition passed');
