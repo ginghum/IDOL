@@ -6,7 +6,7 @@ import {gunzipSync} from 'node:zlib';
 import {createHash} from 'node:crypto';
 import {ALL_IDS,contexts,setupContext,eventList,interval,simulate,collect,CSV_HEADER} from '../scripts/balance-all.mjs';
 const ids=['shion','madoka','urumi','kayo'];
-assert.equal(ALL_IDS.length,43);
+assert.equal(ALL_IDS.length,54);
 const ctx=contexts(4,123,ids);assert.deepEqual(ctx,contexts(4,123,ids));
 for(const c of ctx)for(const id of ids)for(const role of ['leader','member']){
  const s=setupContext(c,id,role);
