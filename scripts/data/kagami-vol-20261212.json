@@ -1,0 +1,54 @@
+{
+  "baselineRevision": "19fc943bcd2244431a903d2cb10ccd6450abc064",
+  "contextsPerOpponent": 8,
+  "seed": 3121201,
+  "description": "53 enemy leaders, matched team/event/seed contexts, both seats; CPU heuristics change with rules",
+  "beforeSha256": "c0bd2b276ff473d83cbdce5dac5fcc60318c32920e84885c42f0920c7602ddbe",
+  "afterSha256": "ce9d2ebd73792521e21e24c9bf28bc167b1662225e8988e9f4555c45470d5376",
+  "totalGames": 3392,
+  "status": {
+    "finished": 3392
+  },
+  "raw": {
+    "file": "kagami-vol-20261212.jsonl.gz",
+    "sha256": "948d56e6d84ef167a40a088f14db0166098ce1861956e15c9d6aed6ef464b2e8"
+  },
+  "results": [
+    {
+      "version": "before",
+      "role": "leader",
+      "games": 848,
+      "finished": 848,
+      "win": 50.943396226415096,
+      "first": 59.66981132075472,
+      "second": 42.216981132075475
+    },
+    {
+      "version": "before",
+      "role": "member",
+      "games": 848,
+      "finished": 848,
+      "win": 50.943396226415096,
+      "first": 59.905660377358494,
+      "second": 41.9811320754717
+    },
+    {
+      "version": "after",
+      "role": "leader",
+      "games": 848,
+      "finished": 848,
+      "win": 50,
+      "first": 54.009433962264154,
+      "second": 45.990566037735846
+    },
+    {
+      "version": "after",
+      "role": "member",
+      "games": 848,
+      "finished": 848,
+      "win": 52.35849056603774,
+      "first": 59.43396226415094,
+      "second": 45.283018867924525
+    }
+  ]
+}
