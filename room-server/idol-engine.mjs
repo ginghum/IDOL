@@ -511,7 +511,7 @@ function endEffect(s,i,id){const p=s.players[i];if(id==='chris'&&p.chips>=2)choi
  if(id==='kokone'&&!p.rehearsal){const options=p.hand.filter(c=>c.n>=2&&!c.special).map(c=>c.uid);if(options.length)choice(s,'kokoneSet',i,['skip',...options],'リハーサルに置く楽曲を選択（任意）',{continueEnd:true});}
  if(id==='mimizuku'&&p.chips>=1&&s.players[1-i].hand.some(discardable))choice(s,'mimizukuEnd',i,['skip','use'],'任務を遂行します！：声援1枚で相手の手札を捨てさせますか？',{continueEnd:true});}
 function next(s,afterFamily=false){
- const current=s.players[s.active];if(!afterFamily&&(hasLeader(current,'ageha')||current.forecastEventDue)&&current.suppressForecastTurn!==s.turn&&current.forecastAskedTurn!==s.turn){current.forecastAskedTurn=s.turn;choice(s,'forecast',s.active,['skip','1','2','3'],'次の自分ターン最初の通常楽曲を予告（人数・FANモード）');return;}
+ const current=s.players[s.active];if(current.forecast&&current.forecast.turn<s.turn)current.forecast.used=true;if(!afterFamily&&(hasLeader(current,'ageha')||current.forecastEventDue)&&current.suppressForecastTurn!==s.turn&&current.forecastAskedTurn!==s.turn){current.forecastAskedTurn=s.turn;choice(s,'forecast',s.active,['skip','1','2','3'],'次の自分ターン最初の通常楽曲を予告（人数・FANモード）');return;}
  const chooser=1-s.active;
  const p=s.players[s.active];
  if(!afterFamily){

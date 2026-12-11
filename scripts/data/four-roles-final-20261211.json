@@ -5,11 +5,11 @@
   "conditions": "Same seeds, teams, events and both seats before/after; 53 equally exposed opponent leaders exclude the focus. Respective version CPU, so estimates include CPU changes. Not human enjoyment or human win-rate data.",
   "engines": {
     "before": "0f110fcd1eeb7424e7be02ef9a60adae39dd70969fa3bdde2499260ee1da5bfe",
-    "after": "f5cac450931f2211e1d0efa9a191eefad5500bd611237117698a5874d37c0736"
+    "after": "9ba709ef1e6307ad104ba58767532f8ee8df0c336bdda4181c1b3dde5f8f84cd"
   },
   "raw": {
     "file": "four-roles-final-20261211.jsonl.gz",
-    "sha256": "88457f2eb31373bc6654415db321a84702b796d2b2a262b922e155aba8ee478b"
+    "sha256": "e046846edb04f3529f5d5fd8da0420308f32b343d86c46a102ce60a56670a5e5"
   },
   "results": [
     {
@@ -460,5 +460,10 @@
       "futures": 17,
       "negativeRewards": 112
     }
-  ]
+  ],
+  "replayVerification": {
+    "games": 27136,
+    "changedRecords": 0,
+    "reason": "Unused forecasts expire at target turn end, including timeout; all after trials re-run on final engine. Before records reused from immutable snapshot."
+  }
 }
