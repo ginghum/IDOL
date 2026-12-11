@@ -6,7 +6,7 @@ const browser=new Function(source+';return IDOL')();
 for(const G of [server,browser])for(const seat of [0,1]){
  const own=['mizuchi','juliet','minerva'],enemy=['kayo','hana','natsume'];
  function settle(s){let n=0;while(s.pending&&n++<100)G.dispatch(s,G.ai(s));assert(n<100);}
- function setup(star='mizuchi'){const s=seat?G.create(enemy,'kayo',own,'mizuchi',seat,303):G.create(own,'mizuchi',enemy,'kayo',seat,303);assert.equal(s.players[seat].vol,20);assert.equal(s.players[seat].hand.length,5);G.dispatch(s,{type:'choose',value:star});return s;}
+ function setup(star='mizuchi'){const s=seat?G.create(enemy,'kayo',own,'mizuchi',seat,303):G.create(own,'mizuchi',enemy,'kayo',seat,303);assert.equal(s.players[seat].vol,30);assert.equal(s.players[seat].hand.length,5);G.dispatch(s,{type:'choose',value:star});return s;}
  function give(s,id,n){const p=s.players[seat],c=[...p.hand,...p.deck].find(c=>c.owner===id&&c.n===n);assert(c);p.hand=p.hand.filter(x=>x!==c);p.deck=p.deck.filter(x=>x!==c);p.hand.push(c);return c;}
  function play(s,id,n=1){const p=s.players[seat],c=give(s,id,n);p.ready=[true,true,true];G.dispatch(s,{type:'play',card:c.uid,mode:'vol',actors:G.actors(p,c)});settle(s);return c;}
  for(const star of ['mizuchi','juliet','minerva']){
@@ -25,4 +25,4 @@ for(const G of [server,browser])for(const seat of [0,1]){
  // Extra leader's conversion still uses the standard chip queue.
  {const s=setup('juliet'),p=s.players[seat];p.extraLeaders=['shio'];p.songSeal=true;const c=give(s,'juliet',1);G.dispatch(s,{type:'play',card:c.uid,mode:'vol',actors:G.actors(p,c)});assert.equal(s.pending,null);settle(s);assert.equal(p.chips,0);}
 }
-console.log('Mizuchi leader: both engines/seats, 20/5 opening, any star, growth replaces chip rewards, sealed extras, switch persistence and rehearsal/event archive passed');
+console.log('Mizuchi leader: both engines/seats, 30/5 opening, any star, growth replaces chip rewards, sealed extras, switch persistence and rehearsal/event archive passed');

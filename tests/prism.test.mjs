@@ -19,41 +19,41 @@ for(const G of [server,browser]){
   // Every song/mode is legal in either seat, sealed extras stay silent, usage/archive remains singular.
   for(const id of ids)for(const n of [1,2,3])for(const mode of ['vol','fan'])for(const sealed of [false,true]){
    const own=[id,'hana','kayo'];const s=setup('hana',seat,own),p=s.players[seat];row(s);p.songSeal=sealed;p.chips=5;
-   const before=p.chips,c=play(s,seat,id,n,mode);settle(s);
+   const before=p.chips,h=p.hand.length,c=play(s,seat,id,n,mode);settle(s);
    assert.equal(p.memory.filter(x=>x.uid===c.uid).length,1,id);assert.equal(p.ready.filter(Boolean).length,3-n);assert(Number.isFinite(G.score(p)));
    if(mode==='vol')assert.equal(p.vol,100+n*10+(!sealed&&id==='ichiru'?10:0));
    if(sealed&&mode==='fan')assert.equal(p.fans.length,n);
+   if(id==='ageha')assert.equal(p.hand.length,h+(!sealed?(mode==='vol'?1:n===3?2:0):0));
    if(!sealed&&id==='queen')assert.equal(p.chips-before,mode==='vol'?1:n===3?2:0);
    if(!sealed&&id==='maimai')assert.equal(G.items(p).filter(x=>x.item==='meat').length,mode==='vol'?1:n===3?2:0);
   }
-  // Optional FAN boost pays exactly two hand songs; cancel leaves both in hand.
-  {const s=setup('hataori',seat),p=s.players[seat];row(s);p.hand=[card('hana',1),card('kayo',1)];play(s,seat,'hataori',3);assert.equal(s.pending.op,'boostDiscard');const first=p.hand[0].uid;G.dispatch(s,{type:'choose',value:first});G.dispatch(s,{type:'choose',value:'skip'});assert(p.hand.some(c=>c.uid===first));assert.equal(p.fans.length,3);}
-  // Host-authoritative luck: cap, reduced cost, once/turn, protection and removal cleanup.
-  {const s=setup('mimino',seat),p=s.players[seat],q=s.players[1-seat];p.chips=3;q.fans=[{uid:'lucky',type:'core',lock:null}];G.dispatch(s,{type:'support',effect:'luck',target:'lucky'});assert.equal(G.score(p),2);assert.equal(p.chips,0);assert(!G.luckOK(s,seat));assert.throws(()=>G.peerAction(s,{type:'support',effect:'luck',target:'lucky'},seat));p.fans=[{uid:'bad',type:'anti',lock:null}];assert.equal(G.luckCost(s,seat),3);}
-  // Conversion chooses the amount at each award, crossing 150 halves the second conversion.
-  {const s=setup('ichiru',seat),p=s.players[seat];p.vol=145;G.dispatch(s,{type:'service',actor:0});assert.equal(s.pending.kind,'shio');G.dispatch(s,{type:'choose',value:'vol'});assert.equal(p.vol,155);G.dispatch(s,{type:'service',actor:1});G.dispatch(s,{type:'choose',value:'vol'});assert.equal(p.vol,160);}
+  // Optional FAN boost now pays one hand song; skipping preserves it.
+  for(const use of [true,false]){const s=setup('hataori',seat),p=s.players[seat];row(s);p.hand=[card('hana',1),card('kayo',1)];play(s,seat,'hataori',3);assert.equal(s.pending.op,'boostDiscard');const first=p.hand[0].uid;G.dispatch(s,{type:'choose',value:use?first:'skip'});settle(s);assert.equal(p.hand.some(c=>c.uid===first),!use);assert.equal(p.fans.length,use?5:3);}
+  // Mimino's replacement/core-gain reward and removed Luck actions are tested in four-roles.test.mjs.
+  // Conversion chooses the amount at each award, conversion remains 10 across 150.
+  {const s=setup('ichiru',seat),p=s.players[seat];p.vol=145;G.dispatch(s,{type:'service',actor:0});assert.equal(s.pending.kind,'shio');G.dispatch(s,{type:'choose',value:'vol'});assert.equal(p.vol,155);G.dispatch(s,{type:'service',actor:1});G.dispatch(s,{type:'choose',value:'vol'});assert.equal(p.vol,165);}
   // Sickle checks memory before use, not the card just placed there or a masterpiece.
-  for(const previous of [false,true]){const s=setup('sickle',seat),p=s.players[seat];row(s);if(previous)p.memory.push(card('sickle',3));play(s,seat,'sickle',3);settle(s);assert.equal(p.fans.length,previous?6:4);assert.equal(p.chips,previous?1:0);}
+  for(const previous of [false,true]){const s=setup('sickle',seat),p=s.players[seat];row(s);if(previous)p.memory.push(card('sickle',3));play(s,seat,'sickle',3);settle(s);assert.equal(p.fans.length,previous?6:3);assert.equal(p.chips,0);}
   // Dream scoring is a team property, never doubled by both matching team members.
   {const p={team:['haru','iehime','kayo']};assert.equal(G.fanPoints(p,{type:'dream'}),1);assert.equal(G.fanPoints(p,{type:'dream',muted:true}),0);assert.equal(G.fanPoints({team:rival},{type:'dream'}),0);}
   // All eleven events resolve atomically with exact own-card/total costs.
   for(const id of ids){const s=setup(id,seat,[id,'hana','kayo'],[id,'wit','request']),p=s.players[seat];row(s);if(id==='dragon')s.audience[0].type='core';p.memory=Array.from({length:12},()=>card(id,1));p.ready=[false,false,false];p.hand.push(card('hana',1));const paid=G.autoPay(p,id);assert.equal(paid.length,G.eventData(p,id).cost[1]);const snapshot=JSON.stringify(s);assert.throws(()=>G.peerAction(s,{type:'event',id,memory:paid.slice(1)},seat));assert.equal(JSON.stringify(s),snapshot);event(s,seat,id);assert(p.events.find(e=>e.id===id).used);assert(!s.pending);}
-  // Nonleader Fortuna can place its added luck token for free; no ordinary luck support.
-  {const s=setup('hana',seat,['mimino','hana','kayo'],['mimino','wit','request']),p=s.players[seat],q=s.players[1-seat];p.memory=Array.from({length:6},()=>card('mimino',1));q.fans=[{uid:'lucky-free',type:'core',lock:null}];event(s,seat,'mimino');assert(q.fans[0].luck);assert.equal(G.score(p),2);assert(!G.luckOK(s,seat));}
+  // Nonleader Fortuna grants one fan chip per opposing core; Luck support stays unavailable.
+  {const s=setup('hana',seat,['mimino','hana','kayo'],['mimino','wit','request']),p=s.players[seat],q=s.players[1-seat];p.memory=Array.from({length:6},()=>card('mimino',1));q.fans=[{uid:'lucky-free',type:'core',lock:null}];event(s,seat,'mimino');assert(!q.fans[0].luck);assert.equal(G.score(p),1);assert(!G.luckOK(s,seat));}
   // Maimai cannot farm repeatable Akina events: exactly one activation this turn.
   {const s=setup('maimai',seat,['maimai','akina','kayo'],['akina','wit','request']),p=s.players[seat];p.memory=Array.from({length:5},()=>card('akina',1));event(s,seat,'akina');assert.equal(G.items(p).filter(x=>x.item==='meat').length,2);event(s,seat,'akina');assert.equal(G.items(p).filter(x=>x.item==='meat').length,2);}
-  // Forecast progress grants Future without a star or archive; four sequential gains.
-  {const s=setup('ageha',seat),p=s.players[seat];row(s,'dream',30);assert.equal(p.star,null);p.forecastSuccesses=G.ROLE_TUNING.forecastGoal-1;p.forecast={n:1,turn:0,used:false};p.songSeal=true;play(s,seat,'ageha',1);settle(s);const c=p.hand.find(c=>c.special==='future');assert(c);assert(!p.hand.some(c=>c.special==='curtain'));assert(!G.discardable(c));assert(!G.memoryable(c));assert.equal(G.actors(p,c),null);assert(!G.playOK(s,seat,c,[],'fan'));p.ready=[false,false,false];assert(!G.futureOK(s,seat,c.uid));p.ready[0]=true;p.vol=0;const chips=p.chips,before=p.fans.length;G.dispatch(s,{type:'future',card:c.uid});settle(s);assert.equal(p.fans.length-before,G.ROLE_TUNING.futureFan);assert.equal(p.vol,0);assert.equal(p.chips,chips);assert(!p.ready[0]);assert(s.exiledCards.some(x=>x.uid===c.uid));}
+  // The event grants Future without a star or archive; four sequential gains.
+  {const s=setup('ageha',seat),p=s.players[seat];row(s,'dream',30);assert.equal(p.star,null);p.memory=Array.from({length:7},()=>card('hana',1));event(s,seat,'ageha');const c=p.hand.find(c=>c.special==='future');assert(c);assert(!p.hand.some(c=>c.special==='curtain'));assert(!G.discardable(c));assert(!G.memoryable(c));assert.equal(G.actors(p,c),null);assert(!G.playOK(s,seat,c,[],'fan'));p.ready=[false,false,false];assert(!G.futureOK(s,seat,c.uid));p.ready[0]=true;p.vol=0;const chips=p.chips,before=p.fans.length;G.dispatch(s,{type:'future',card:c.uid});settle(s);assert.equal(p.fans.length-before,G.ROLE_TUNING.futureFan);assert.equal(p.vol,0);assert.equal(p.chips,chips);assert(!p.ready[0]);assert(s.exiledCards.some(x=>x.uid===c.uid));}
   // Ageha's VOL song now draws without a search decision or a deck exposure.
   {const s=setup('hana',seat,['ageha','hana','kayo']),p=s.players[seat],h=p.hand.length;play(s,seat,'ageha',1,'vol');settle(s);assert.equal(s.pending,null);assert.equal(p.hand.length,h+1);const view=G.publicView(s,1-seat);assert(view.players[1].hand.every(c=>!c.owner));}
 
  }
  // Juliet repeats FAN additions before the single acquisition; payments remain optional each time.
- for(const id of ['hataori','iehime','sickle']){const s=setup('juliet',0,[id,'juliet','kayo']),p=s.players[0];row(s);p.hand=Array.from({length:4},()=>card('kayo',1));p.memory.push(card(id,3));p.smallSongTurn=s.turn;play(s,0,id,3);settle(s);assert.equal(p.fans.length,7,id+' repeated FAN bonus');if(id==='hataori')assert.equal(p.discard.length,4);}
- // The negative-fan condition persists through Juliet's second additional effect.
- {const s=setup('juliet',0,['mimino','juliet','kayo']),p=s.players[0];row(s,'anti');play(s,0,'mimino',3);settle(s);assert.equal(p.chips,6);}
+ for(const id of ['hataori','iehime','sickle']){const s=setup('juliet',0,[id,'juliet','kayo']),p=s.players[0];row(s);p.hand=Array.from({length:4},()=>card('kayo',1));p.memory.push(card(id,3));if(id==='iehime')p.fans.push({uid:'owned-dream',type:'dream',lock:null});const before=p.fans.length;play(s,0,id,3);settle(s);assert.equal(p.fans.length-before,7,id+' repeated FAN bonus');if(id==='hataori')assert.equal(p.discard.length,2);}
+ // Juliet repeats the fixed Mimino chip award.
+ {const s=setup('juliet',0,['mimino','juliet','kayo']),p=s.players[0];row(s,'anti');play(s,0,'mimino',3);settle(s);assert.equal(p.chips,4);}
  // Each leader plays against legacy and PRISM teams; authority, choices and termination checked.
  for(const id of ids)for(let seed=1;seed<=12;seed++){
   const team=[id,...ids.filter(x=>x!==id).slice(seed%8,seed%8+2)];const opponent=seed%2?rival:ids.slice(7,10);let s=G.create(team,id,opponent,opponent[0],seed%2,seed,team,opponent);let n=0;while(s.winner===null&&n++<2000){const action=G.ai(s),seat=s.pending?.p??s.active;G.validateAction(action);const out=G.peerAction(s,action,seat);s=out;}assert(n<2000,id+' stalled');assert(s.winner===0||s.winner===1);for(const p of s.players)assert(Number.isFinite(G.score(p)));}
 }
-console.log('PRISM: both engines/seats, 264 song/seal cases, eleven events, luck, conversion, memory snapshots, action limits, Future sequence/privacy and 264 CPU games passed');
+console.log('PRISM: both engines/seats, 264 song/seal cases, eleven events, core rewards, flat conversion, memory snapshots, action limits, Future sequence/privacy and 264 CPU games passed');

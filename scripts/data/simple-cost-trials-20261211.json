@@ -1,0 +1,179 @@
+{
+  "seed": 313019,
+  "engineSha256": "be9dd0d4fe0cde3ae507dc236a9df9b3dc97849f7187ab36e292fc0c2ca84122",
+  "totalGames": 10176,
+  "raw": {
+    "file": "simple-cost-trials-20261211.jsonl.gz",
+    "sha256": "6b85454d6113b8251526bcbf6a5a2ee921c9b97ca040cd97cbbe6427032d91dd"
+  },
+  "results": [
+    {
+      "name": "live",
+      "agehaCost": 7,
+      "mizuchiCost": 5,
+      "focus": "mizuchi",
+      "role": "leader",
+      "team": null,
+      "games": 848,
+      "win": 49.056603773584904,
+      "errors": 0,
+      "limits": 0
+    },
+    {
+      "name": "live",
+      "agehaCost": 7,
+      "mizuchiCost": 5,
+      "focus": "mizuchi",
+      "role": "member",
+      "team": [
+        "mizuchi",
+        "emi",
+        "kazuna"
+      ],
+      "games": 848,
+      "win": 66.86320754716981,
+      "errors": 0,
+      "limits": 0
+    },
+    {
+      "name": "live",
+      "agehaCost": 7,
+      "mizuchiCost": 5,
+      "focus": "ageha",
+      "role": "leader",
+      "team": null,
+      "games": 848,
+      "win": 48.466981132075475,
+      "errors": 0,
+      "limits": 0
+    },
+    {
+      "name": "live",
+      "agehaCost": 7,
+      "mizuchiCost": 5,
+      "focus": "ageha",
+      "role": "member",
+      "team": [
+        "ageha",
+        "emi",
+        "kazuna"
+      ],
+      "games": 848,
+      "win": 65.33018867924528,
+      "errors": 0,
+      "limits": 0
+    },
+    {
+      "name": "cost8-6",
+      "agehaCost": 8,
+      "mizuchiCost": 6,
+      "focus": "mizuchi",
+      "role": "leader",
+      "team": null,
+      "games": 848,
+      "win": 49.29245283018868,
+      "errors": 0,
+      "limits": 0
+    },
+    {
+      "name": "cost8-6",
+      "agehaCost": 8,
+      "mizuchiCost": 6,
+      "focus": "mizuchi",
+      "role": "member",
+      "team": [
+        "mizuchi",
+        "emi",
+        "kazuna"
+      ],
+      "games": 848,
+      "win": 67.57075471698113,
+      "errors": 0,
+      "limits": 0
+    },
+    {
+      "name": "cost8-6",
+      "agehaCost": 8,
+      "mizuchiCost": 6,
+      "focus": "ageha",
+      "role": "leader",
+      "team": null,
+      "games": 848,
+      "win": 42.09905660377358,
+      "errors": 0,
+      "limits": 0
+    },
+    {
+      "name": "cost8-6",
+      "agehaCost": 8,
+      "mizuchiCost": 6,
+      "focus": "ageha",
+      "role": "member",
+      "team": [
+        "ageha",
+        "emi",
+        "kazuna"
+      ],
+      "games": 848,
+      "win": 64.03301886792453,
+      "errors": 0,
+      "limits": 0
+    },
+    {
+      "name": "cost9-7",
+      "agehaCost": 9,
+      "mizuchiCost": 7,
+      "focus": "mizuchi",
+      "role": "leader",
+      "team": null,
+      "games": 848,
+      "win": 49.64622641509434,
+      "errors": 0,
+      "limits": 0
+    },
+    {
+      "name": "cost9-7",
+      "agehaCost": 9,
+      "mizuchiCost": 7,
+      "focus": "mizuchi",
+      "role": "member",
+      "team": [
+        "mizuchi",
+        "emi",
+        "kazuna"
+      ],
+      "games": 848,
+      "win": 67.80660377358491,
+      "errors": 0,
+      "limits": 0
+    },
+    {
+      "name": "cost9-7",
+      "agehaCost": 9,
+      "mizuchiCost": 7,
+      "focus": "ageha",
+      "role": "leader",
+      "team": null,
+      "games": 848,
+      "win": 38.089622641509436,
+      "errors": 0,
+      "limits": 0
+    },
+    {
+      "name": "cost9-7",
+      "agehaCost": 9,
+      "mizuchiCost": 7,
+      "focus": "ageha",
+      "role": "member",
+      "team": [
+        "ageha",
+        "emi",
+        "kazuna"
+      ],
+      "games": 848,
+      "win": 63.91509433962264,
+      "errors": 0,
+      "limits": 0
+    }
+  ]
+}
