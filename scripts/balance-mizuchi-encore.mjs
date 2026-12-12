@@ -1,3 +1,4 @@
+import {balanceCreate} from './lib/balance-events.mjs';
 import fs from 'node:fs';import path from 'node:path';import {gzipSync} from 'node:zlib';import {createHash} from 'node:crypto';
 import {IDOL as after} from '../room-server/idol-engine.mjs';import {fixtures} from './balance-ageha.mjs';import {eventList} from './balance-all.mjs';
 const args=Object.fromEntries(process.argv.slice(2).map(x=>x.replace(/^--/,'').split('=')));
@@ -27,7 +28,7 @@ export function decision(s,policy,seat,game=G,pointPolicy=pointsCPU){
 export function run(ctx,seat,role,policy,variant='after'){
  const G=variant==='after'?after:before;
  const own=['mizuchi',...ctx.mates],lead=role==='leader'?'mizuchi':own[1],teams=seat?[ctx.enemy,own]:[own,ctx.enemy],leaders=seat?[ctx.enemyLeader,lead]:[lead,ctx.enemyLeader],events=teams.map((t,i)=>eventList(t,leaders[i],ctx.scheme));
- const s=G.create(teams[0],leaders[0],teams[1],leaders[1],0,ctx.seed,...events);let steps=0,error=null,curtainUse=0,firstCompleted=null,starVol=0,starFan=0;const actions={};
+ const s=balanceCreate(G,teams[0],leaders[0],teams[1],leaders[1],0,ctx.seed,...events);let steps=0,error=null,curtainUse=0,firstCompleted=null,starVol=0,starFan=0;const actions={};
  try{while(s.winner===null&&steps<2200){const i=s.pending?.p??s.active,p=s.players[i],a=decision(s,policy,seat,G,variant==='after'?afterPoints:pointsCPU);if(i===seat){actions[a.type]=(actions[a.type]||0)+1;const c=a.type==='play'?p.hand.find(c=>c.uid===a.card):null;if(c?.owner===p.star){if(a.mode==='vol')starVol++;else starFan++;}if(a.type==='curtain')curtainUse++;}G.dispatch(s,a);steps++;if(firstCompleted===null&&s.players[seat].curtainGranted)firstCompleted=s.turn;}}catch(e){error={message:e.message,pending:s.pending};}
  const p=s.players[seat],win=s.winner===seat;
  return {variant,context:ctx.index,seed:ctx.seed,scheme:ctx.scheme,seat,role,policy,teams,leaders,events,status:error?'error':s.winner===null?'limit':'finished',error,win,winType:win?s.endReason==='curtain'?'curtain':G.score(p)>=20?'points':'other':null,curtainUse,completed:!!p.curtainGranted,firstCompleted,star:p.star,starCounts:G.starCounts(p),ownPoints:G.score(p),enemyPoints:G.score(s.players[1-seat]),turn:s.turn,steps,starVol,starFan,actions};

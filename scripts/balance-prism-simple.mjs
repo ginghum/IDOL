@@ -1,3 +1,4 @@
+import {balanceCreate} from './lib/balance-events.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
 import {pathToFileURL} from 'node:url';
@@ -11,7 +12,7 @@ import {eventList,interval} from './balance-all.mjs';
 export const TARGETS=['mizuchi',...Object.keys(after.PRISM)];
 export function run(G,ctx,focus,role,seat,team=null){
  const own=team||[focus,...ctx.mates],leader=role==='leader'?focus:own[1],teams=seat?[ctx.enemy,own]:[own,ctx.enemy],leaders=seat?[ctx.enemyLeader,leader]:[leader,ctx.enemyLeader],events=teams.map((t,i)=>eventList(t,leaders[i],ctx.scheme));
- const s=G.create(teams[0],leaders[0],teams[1],leaders[1],0,ctx.seed,...events);
+ const s=balanceCreate(G,teams[0],leaders[0],teams[1],leaders[1],0,ctx.seed,...events);
  let steps=0,error=null,futures=0,curtains=0,choices=0;const uses={};
  try{while(s.winner===null&&steps<2200){const a=G.ai(s),i=s.pending?.p??s.active;if(i===seat){futures+=+(a.type==='future');curtains+=+(a.type==='curtain');choices+=+(a.type==='choose');if(a.type==='event')uses[a.id]=(uses[a.id]||0)+1;}G.dispatch(s,a);steps++;}}catch(e){error={message:e.message,pending:s.pending};}
  return {context:ctx.index,seed:ctx.seed,scheme:ctx.scheme,focus,role,seat,teams,leaders,events,status:error?'error':s.winner===null?'limit':'finished',win:s.winner===seat,score:G.score(s.players[seat]),enemyScore:G.score(s.players[1-seat]),turns:s.turn,steps,futures,curtains,choices,uses,error};
