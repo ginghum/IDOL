@@ -1,6 +1,6 @@
 # PRISM11人の互換再設計と強さ確認（2026-12-12）
 
-利用者の「修整＆強さチェック」を受け、最新main `bb86f6aea3e6332b3ced6dd5c13fb7a61df109b6` から `feat/prism-counterparts` で実装。簡略化前の個性を戻し、元キャラの役割と準備・支払い・対象の差を設ける。実装・ローカル検証済み、公開準備中。[全カードの現行本文と裁定](prism.md)。
+利用者の「修整＆強さチェック」を受け、最新main `bb86f6aea3e6332b3ced6dd5c13fb7a61df109b6` から `feat/prism-counterparts` で実装。簡略化前の個性を戻し、元キャラの役割と準備・支払い・対象の差を設ける。実装・検証・mainマージ・フロント／対人戦サーバー公開済み。[全カードの現行本文と裁定](prism.md)。
 
 ## 採用内容と調整差分
 
@@ -118,7 +118,7 @@
 - 声援・VOL・肉の不足／ちょうど／余剰、追加効果封印、獲得済みエリア保護、補充観客の扱い、クイーンの再行動上限、イベント支払い、河奈によるコピーを検証。
 - 山札検索候補・手札の秘匿、不正対象・相手席・不正な選択での無変更、リクエスト再送の冪等性を検証。旧保存のfutureGrantedだけでは特殊勝利にできない。
 - `python3 scripts/verify-prism-counterparts.py` で全55,968件のハッシュ・件数・先後集計・対応する編成／イベント／乱数・入替差を独立再検算。
-- 対人戦Sites側のルーム・部屋番号テスト、ビルド成功。公開2席・スマホ実機は未確認。全54人の新Tier表は今回作成していない。
+- 対人戦Sites側のルーム・部屋番号テスト、ビルド成功。公開ブラウザでアゲハ・クイーン・ミミノの新本文と初期値を確認。公開2席・スマホ実機は未確認。全54人の新Tier表は今回作成していない。
 
 ```sh
 git show bb86f6aea3e6332b3ced6dd5c13fb7a61df109b6:room-server/idol-engine.mjs > /tmp/prism-before.mjs
@@ -129,4 +129,8 @@ node --test tests/*.test.mjs room-server/rooms.test.mjs
 
 ## 公開
 
-GitHub・対人戦サーバーとも公開準備中。Sitesバージョン101、ソース `12576f3b5d9706ab1a5b00338203844197ba666a` を保存済み。公開範囲public・R2 BUCKETを維持。バージョン100は中間案の保存のみで未公開。
+[PR #61](https://github.com/ginghum/IDOL/pull/61)をmainへマージ（`be989c2371b4921271703ab144b6e7eb8e8138bf`）。PRのGame rules（48969364303）、mainのGame rules（48969550697）、Pages（48969549531）が成功。
+
+公開HTMLはHTTP 200、検証済みindex.htmlとバイト一致（SHA-256 `34ecc2d2643a57ab95ec23813e05a9572f900434bf6bc9ecbe0a1f9e48313fd1`）。公開ブラウザでアゲハの4回連続予告・0％／4枚・検索イベント、クイーンの声援とターン1回再行動、ミミノの6人条件と支払いを確認。
+
+対人戦はSitesバージョン101、ソース `12576f3b5d9706ab1a5b00338203844197ba666a`、デプロイ `appgdep_6b1d31dff7588191afe39f4594938be3` の公開成功。公開範囲public・R2 BUCKETを維持。`/api/rooms/health` はHTTP 200・storage:true。バージョン100は中間案の保存のみで未公開。公開2席の実操作・スマホ実機は未確認。
