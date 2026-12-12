@@ -1,0 +1,61 @@
+{
+  "baselineRevision": "c89fdc96144550150420ddc35e9707c68833caf5",
+  "contextsPerOpponent": 8,
+  "seed": 3121202,
+  "targets": [
+    "mimino"
+  ],
+  "description": "53 enemy leaders, matched team/event/seed contexts, both seats; CPU heuristics change with rules",
+  "beforeSha256": "ce9d2ebd73792521e21e24c9bf28bc167b1662225e8988e9f4555c45470d5376",
+  "afterSha256": "f77c7918befabb1061315aa35576318dff8e0076b7680d66693a15ac33953250",
+  "totalGames": 3392,
+  "status": {
+    "finished": 3392
+  },
+  "raw": {
+    "file": "chip-meta-mimino-initial10-20261212.jsonl.gz",
+    "sha256": "b2e1ad69c1187bc2d00132dee988cf6bb385fbf430b2e3731fc5e4824067b8d7"
+  },
+  "results": [
+    {
+      "focus": "mimino",
+      "version": "before",
+      "role": "leader",
+      "games": 848,
+      "finished": 848,
+      "win": 50.825471698113205,
+      "first": 58.490566037735846,
+      "second": 43.160377358490564
+    },
+    {
+      "focus": "mimino",
+      "version": "before",
+      "role": "member",
+      "games": 848,
+      "finished": 848,
+      "win": 49.528301886792455,
+      "first": 58.72641509433962,
+      "second": 40.33018867924528
+    },
+    {
+      "focus": "mimino",
+      "version": "after",
+      "role": "leader",
+      "games": 848,
+      "finished": 848,
+      "win": 60.14150943396226,
+      "first": 64.85849056603773,
+      "second": 55.424528301886795
+    },
+    {
+      "focus": "mimino",
+      "version": "after",
+      "role": "member",
+      "games": 848,
+      "finished": 848,
+      "win": 56.367924528301884,
+      "first": 65.09433962264151,
+      "second": 47.64150943396226
+    }
+  ]
+}
