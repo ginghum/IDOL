@@ -1,6 +1,6 @@
 # 蛟・主役VOL後の再行動（2026-12-12）
 
-利用者が主役だけを回復する保守案を採用し「これで行きましょう。修整」と依頼。最新main `40255efbde23f5e68401b23490aff8d519d99750` から `feat/mizuchi-encore` で実装。実装・検証済み、公開準備中。
+利用者が主役だけを回復する保守案を採用し「これで行きましょう。修整」と依頼。最新main `40255efbde23f5e68401b23490aff8d519d99750` から `feat/mizuchi-encore` で実装。実装・検証・マージ・公開済み。
 
 ## 採用した仕様
 
@@ -68,4 +68,7 @@ node --test tests/*.test.mjs room-server/rooms.test.mjs
 
 ## 公開記録
 
-公開準備中。既存Sitesの公開範囲public・R2 BUCKETを維持して更新する。
+- [PR #63](https://github.com/ginghum/IDOL/pull/63) をmainへマージ。マージコミット `4cb8f93fd1da95cb34e19aa7e4cbc91bf51e8b4f`。PRのGame rules（48981752986）、mainのGame rules（48981878302）、Pages（48981876249）はすべて成功。
+- 既存Sitesの公開範囲public・R2 BUCKETを維持。ソース `f26a41b6f7fdc384c38699234b9fd650d256a585` をバージョン102へ保存し、デプロイ `appgdep_6b1d510940388191bd716c12af3d6dc9` が成功。
+- 公開HTMLはHTTP 200、検証済みindex.htmlとバイト一致。SHA-256 `5bc56c379c4872c63d95fc3aca325cfdd4174ddd5064323de5c84c8ca1583100`。公開API healthはHTTP 200・ok:true・storage:true。
+- 公開ブラウザで蛟の初期VOL30％／手札5枚、各ターン最初の主役VOL後の未行動化、代表作と終演、通常楽曲・イベント本文を確認。公開2席の実操作・スマホ実機は未確認。
