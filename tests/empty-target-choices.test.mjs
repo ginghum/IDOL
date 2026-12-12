@@ -1,0 +1,27 @@
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+const html=readFileSync(new URL('../index.html',import.meta.url),'utf8');
+const sources=[html,readFileSync(new URL('../room-server/idol-engine.mjs',import.meta.url),'utf8')];let serial=0;
+for(const source of sources){const code=source.match(/const IDOL = \(\(\) => \{[\s\S]*?\n\}\)\(\);/)[0];const G=new Function(code.replace('return {ORIGINAL_CARDS,','return {process,prismStart,ORIGINAL_CARDS,')+';return IDOL')();
+for(const seat of [0,1]){
+ const card=(owner='sickle',n=1,special)=>({uid:'empty'+serial++,owner,n,...(special?{special}:{})});
+ function make(id='sickle'){const own=[id,'hana','kayo'],other=['hana','kayo','natsume'];const s=seat?G.create(other,'hana',own,id,1,82,other,[id,'request','lastOrder']):G.create(own,id,other,'hana',0,82,[id,'request','lastOrder'],other);s.active=seat;s.pending=null;s.queue=[];s.players[seat].vol=100;for(const f of [...s.row,...s.audience])f.type='dream';return s;}
+ function enqueue(s,e){s.queue.push(e,{kind:'vol',p:seat,n:10});const v=s.players[seat].vol;G.process(s);if(!s.pending)assert.equal(s.players[seat].vol,v+10);}
+ // Real Sickle play: all sizes, no normal discard vs special-only discard vs an eligible card.
+ for(const n of [1,2,3])for(const available of [0,1,2]){const s=make(),p=s.players[seat],c=card('sickle',n),target=card('hana');p.discard=available===0?[]:available===1?[card('ageha',0,'future')]:[card('ageha',0,'future'),target];p.hand.push(c);G.dispatch(s,{type:'play',card:c.uid,mode:'vol',actors:G.actors(p,c)});if(available===2){assert.equal(s.pending.op,'memory');assert.deepEqual(s.pending.options,['skip',target.uid]);G.dispatch(s,{type:'choose',value:target.uid});assert(p.memory.some(x=>x.uid===target.uid));assert(!p.discard.some(x=>x.uid===target.uid));}else assert.equal(s.pending,null);assert.equal(p.vol,100+n*10);assert(p.memory.some(x=>x.uid===c.uid));assert.equal(s.queue.length,0);}
+ for(const available of [false,true]){const s=make('iehime'),p=s.players[seat],c=card('hana');p.discard=available?[c]:[card('hana',2),card('ageha',0,'future')];G.prismStart(s,seat,'iehime');if(available){assert.equal(s.pending.op,'recover');G.dispatch(s,{type:'choose',value:c.uid});assert(p.hand.includes(c));}else assert.equal(s.pending,null);}
+ for(const op of ['hotaruRecover','queenReady','eventMaimai'])for(const available of [false,true]){const s=make(),p=s.players[seat];p.chips=3;p.discard=available?[card('hotaru')]:[card('hana')];p.items=available?[{uid:'meat'+serial++,item:'meat'}]:[];p.ready=available?[true,false,true]:[true,true,true];enqueue(s,{kind:'prism',p:seat,op});assert.equal(!!s.pending,available);if(available){assert(s.pending.options.some(x=>!['skip','done'].includes(x)));G.dispatch(s,{type:'choose',value:'skip'});assert.equal(s.pending,null);}assert.equal(p.chips,3);}
+ // No meat doesn't interrupt the song's FAN acquisition or the event's guaranteed three chips.
+ {const s=make('maimai'),p=s.players[seat],c=card('maimai',3);p.hand.push(c);G.dispatch(s,{type:'play',card:c.uid,mode:'fan',actors:[0,1,2]});assert.equal(s.pending,null);assert(p.fans.length>=3);}
+ {const s=make('maimai'),p=s.players[seat];p.memory=Array.from({length:4},()=>card('maimai'));G.dispatch(s,{type:'event',id:'maimai',memory:G.autoPay(p,'maimai')});assert.equal(s.pending,null);assert.equal(p.fanChips,3);}
+ // Hotaru's no-row choice still advances to recovery. Dragon's skipped placement still grants acquisition and draw.
+ {const s=make('hotaru'),p=s.players[seat],c=card('hotaru');p.discard=[c];s.row.forEach(f=>f.lock=1-seat);enqueue(s,{kind:'prism',p:seat,op:'eventHotaru'});assert.equal(s.pending.op,'hotaruRecover');G.dispatch(s,{type:'choose',value:c.uid});assert(p.hand.some(x=>x.uid===c.uid));assert.equal(s.pending,null);}
+ {const s=make(),p=s.players[seat],h=p.hand.length,f=p.fans.length;s.row.forEach(f=>f.lock=1-seat);enqueue(s,{kind:'prism',p:seat,op:'eventDragon'});assert.equal(s.pending,null);assert.equal(p.hand.length,h+1);assert.equal(p.fans.length,f+1);}
+ // Empty viewing targets don't ask for confirmation; nonempty private viewing remains intact.
+ for(const kind of ['shiroPeek','mimizukuReveal'])for(const available of [false,true]){const s=make();if(kind==='shiroPeek')s.players[1-seat].hand=available?[card('hana')]:[];else if(!available)s.audience=[];enqueue(s,{kind,p:seat});assert.equal(!!s.pending,available);if(available){assert(s.pending.cards.length);assert(!G.publicView(s,1-seat).pending.cards);G.dispatch(s,{type:'choose',value:'confirm'});assert.equal(s.pending,null);}}
+ for(const available of [false,true]){const s=make(),p=s.players[seat];p.deck=available?[card('hana')]:[];p.memory=Array.from({length:2},()=>card('sickle'));G.dispatch(s,{type:'event',id:'request',memory:G.autoPay(p,'request')});assert.equal(!!s.pending,available);if(available){assert.equal(s.pending.kind,'request');G.dispatch(s,{type:'choose',value:'skip'});}assert.equal(s.pending,null);}
+ // No eligible objects: existing guards for recovery, mute, ready and memory also keep flowing.
+ for(const kind of ['recover','emiBottom','hakkaReady','kanaMemory','truthMemory','mutePick','nitroMod']){const s=make(),p=s.players[seat];p.chips=3;p.discard=[];p.memory=[];p.hand=[];p.ready=[true,true,true];s.row=[];enqueue(s,{kind,p:seat,left:1,selected:[]});assert.equal(s.pending,null);}
+}
+}
+console.log('Empty targets: both engines/seats, all Sickle VOL songs, eligible-only options, auto-skip continuations, guaranteed effects, private reveals and existing target guards passed');

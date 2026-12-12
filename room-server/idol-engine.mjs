@@ -298,7 +298,15 @@ function resetEvent(s,i,id){const p=s.players[i];if(hasLeader(p,'chie')&&!p.chie
 function adversity(s,i){const q=s.players[1-i];if(!fansProtected(s,1-i,i)){for(const f of [...q.fans]){if(teddyProtect(s,1-i,f))continue;q.fans=q.fans.filter(x=>x.uid!==f.uid);delete f.family;delete f.luck;s.exiledFans.push({...f,lock:null});}s.exiledFanChips=(s.exiledFanChips||0)+(q.fanChips||0);q.fanChips=0;}else log(s,'MCタイム：終わりをほどくによる獲得済みエリアの移動を防いだ');fanChips(s,1-i,19);log(s,'終わりをほどく：相手にファンチップ19枚、現在ターン終了');s.queue.push({kind:'chieEnd',p:i});}
 // PRISM choices use the same authoritative queue for local and online games.
 function remembered(p,c){return p.memory.some(x=>!x.special&&x.uid!==c.uid&&x.owner===c.owner&&x.n===c.n);}
-function prismChoice(s,i,op,options,text,extra={}){if(options.length)choice(s,'prism',i,options,text,{op,...extra});}
+function prismChoice(s,i,op,options,text,extra={}){
+ // An empty optional choice resolves just as skipping it would, including its continuation.
+ if(!options.some(x=>x!=='skip'&&x!=='done')){
+  const value=options.includes('skip')?'skip':options.includes('done')?'done':null;
+  if(value!==null)prismChoose(s,{kind:'prism',p:i,op,options,text,...extra},value);
+  return;
+ }
+ choice(s,'prism',i,options,text,{op,...extra});
+}
 function luckOptions(s,i){const p=s.players[i],q=s.players[1-i],marked=q.fans.filter(f=>f.luck);return {marked,targets:fansProtected(s,1-i,i)?[]:q.fans.filter(f=>!f.luck),canPlace:marked.length<(p.luckCapacity??1)};}
 function luckCost(s,i){return 3;}
 function luckOK(s,i){return false;}
@@ -434,12 +442,12 @@ function process(s){
  if(e.kind==='rakugakiPick'){const opts=p.hand.filter(c=>!['painted','curtain','future'].includes(c.special)).map(c=>c.uid);if(opts.length)choice(s,'rakugakiSong',e.p,opts,'ラクガキ：FANモードで使用する楽曲を1枚選択');}
  if(e.kind==='thunderPick'){const opts=thunderTargets(s,e.p).map(f=>f.uid);if(opts.length)choice(s,'thunderPick',e.p,opts,'双雷惡華：相手の現在3ポイント以下の観客を1人選択');}
  if(e.kind==='fill')fill(s);
- if(e.kind==='shiroPeek'){const cards=JSON.parse(JSON.stringify(s.players[1-e.p].hand));if(cards.filter(c=>c.special==='painted').length>=2){fanChips(s,e.p,1);log(s,'しろ：相手の手札に塗りつぶされたカードが2枚以上あるためファンチップ＋1');}choice(s,'shiroPeek',e.p,['confirm'],'色が音になる時：相手の手札を確認',{cards});}
+ if(e.kind==='shiroPeek'){const cards=JSON.parse(JSON.stringify(s.players[1-e.p].hand));if(cards.filter(c=>c.special==='painted').length>=2){fanChips(s,e.p,1);log(s,'しろ：相手の手札に塗りつぶされたカードが2枚以上あるためファンチップ＋1');}if(cards.length)choice(s,'shiroPeek',e.p,['confirm'],'色が音になる時：相手の手札を確認',{cards});}
  if(e.kind==='misaStart'&&p.chips>=1)choice(s,'misaStart',e.p,['skip','drinkBlue','drinkRed'],'貴方に相応しい一杯：声援1枚でドリンクを選択');
  if(e.kind==='misaPurple'&&p.chips>=(e.cost??2))choice(s,'misaPurple',e.p,['skip','use'],'声援'+(e.cost??2)+'枚で紫のドリンクを得ますか？',{cost:e.cost??2});
  if(e.kind==='endDrinks'){finish(s);if(s.winner!==null)continue;const ds=drinkItems(p);if(ds.length)choice(s,'endDrinks',e.p,['skip',...ds.map(c=>c.uid)],'ターン終了：ドリンクを1つずつ使用（順番自由）');else next(s);}
 
- if(e.kind==='mimizukuReveal')choice(s,'mimizukuReveal',e.p,['confirm'],'ざこどもちゃれんじ！：観客山札の上を確認',{cards:JSON.parse(JSON.stringify(s.audience.slice(0,5)))});
+ if(e.kind==='mimizukuReveal'&&s.audience.length)choice(s,'mimizukuReveal',e.p,['confirm'],'ざこどもちゃれんじ！：観客山札の上を確認',{cards:JSON.parse(JSON.stringify(s.audience.slice(0,5)))});
  if(e.kind==='akinaDraw'){const opts=p.deck.slice(0,3).map(c=>c.uid);if(opts.length===1)draw(s,e.p,1,true);else if(opts.length)choice(s,'akinaDraw',e.p,opts,'私なりの最適解：山札の上から1枚選択');}
  if(e.kind==='moeReady')choice(s,'moeReady',e.p,p.team.map((_,j)=>String(j)),'萌：未行動にするアイドルを選択。その後、可能ならファンサービス');
  if(e.kind==='akinaReturn'&&p.memory.some(c=>c.uid===e.card))choice(s,'akinaReturn',e.p,['skip','return'],'秋奈：楽曲を手札に戻すか、メモリーに残して声援1枚を得ます。',{card:e.card});
@@ -721,7 +729,7 @@ function dispatch(s,a){
  if(id==='springDuo'){fanChips(s,i,3);awardChips(s,i,3);p.springGuard=true;}
  if(id==='dualThunder')s.queue.push({kind:'thunderPick',p:i},{kind:'duetFan',p:i,n:2});
  if(id==='collection'){teddy(s,p);teddy(s,p);}
- if(id==='request'){const cards=p.deck.slice(0,4);choice(s,'request',i,['skip',...cards.map(c=>c.uid)],'リクエスト募集：手札に加える楽曲を1枚まで選択',{cards:JSON.parse(JSON.stringify(cards))});}
+ if(id==='request'){const cards=p.deck.slice(0,4);if(cards.length)choice(s,'request',i,['skip',...cards.map(c=>c.uid)],'リクエスト募集：手札に加える楽曲を1枚まで選択',{cards:JSON.parse(JSON.stringify(cards))});else shuffle(s,p.deck);}
  if(id==='solo'){p.soloSpot=true;log(s,'ソロスポット：次の手札の3人用楽曲を本人1人で使用');}
  if(id==='lastOrder'){p.chips-=a.amount;fanChips(s,i,a.amount/3);log(s,'ラストオーダー：声援'+a.amount+'枚でファンチップ＋'+a.amount/3);}
  if(id==='duo'){p.extraLeaders=[a.target];log(s,'DUO：'+CHAR[a.target].name+'もリーダーになった');}
