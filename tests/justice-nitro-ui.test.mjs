@@ -11,7 +11,7 @@ c.mod='power';assert.match(tableSong(c),/改造済/);assert.match(songDock(),/�
 modal=null;click('mod-info',null,{p:'0'});assert.equal(modal.kind,'mod-info');assert.match($('#modal').innerHTML,/全12枚/);for(const id in IDOL.MODS)assert($('#modal').innerHTML.includes('assets/art/mod-'+id));
 state.pending={kind:'nitroMod',p:0,options:['skip',...p.hand.filter(c=>!c.mod).map(c=>c.uid)],text:'改造'};modal=null;renderModal();assert.match($('#modal').innerHTML,/今回は改造しない/);assert.match($('#modal').innerHTML,/data-action="choose"/);
 state.pending={kind:'modEncore',p:0,options:['0','1'],text:'再行動'};renderModal();assert.match($('#modal').innerHTML,/にとろ/);assert.match($('#modal').innerHTML,/鑑/);
-assert.match(IDOL.detail({owner:'kagami',n:3}).volText,/カードを1枚引く。声援チップを1枚得る。/);
+assert.match(IDOL.detail({owner:'kagami',n:3}).volText,/カード効果でカードを引く/);
 for(const id of ['kagami','nitro']){modal={kind:'rules',section:'characters',character:id};renderModal();assert($('#modal').innerHTML.includes(CHAR[id].skill));}
 `)(document,{getItem:()=>null,setItem(){}},()=>0,()=>{},assert,listeners);
 console.log('Justice/Nitro UI: team, checkbox defaults/toggle, modification effects/base values, deck/count/art, pending choices and guide passed');

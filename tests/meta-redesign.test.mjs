@@ -1,0 +1,27 @@
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+const html=readFileSync(new URL('../index.html',import.meta.url),'utf8');
+const browser=html.slice(html.indexOf('const IDOL = (() => {'),html.indexOf('const $=s=>')).trim();
+const server=readFileSync(new URL('../room-server/idol-engine.mjs',import.meta.url),'utf8').split('\n').slice(1).join('\n').replace(/export \{IDOL\};\s*$/,'').trim();assert.equal(browser,server);
+let serial=0;
+for(const code of [browser,server]){const G=new Function(code.replace('return {ORIGINAL_CARDS,','return {draw,cardReady,prismStart,ORIGINAL_CARDS,')+';return IDOL;')();
+for(const seat of [0,1]){
+ const make=(id='kagami',leader=id)=>{const team=[id,'juliet','kayo'],rival=['hana','aya','hikari'];const s=G.create(...(seat?[rival,'hana',team,leader,1,91,rival,[id,'request','lastOrder']]:[team,leader,rival,'hana',0,91,[id,'request','lastOrder'],rival]));s.pending=null;s.queue=[];for(const f of [...s.row,...s.audience])f.type='light';return s;};
+ const card=(p,id,n)=>{for(const z of ['hand','deck','memory','discard']){const at=p[z].findIndex(c=>c.owner===id&&c.n===n);if(at>=0){const c=p[z].splice(at,1)[0];p.hand.push(c);return c;}}throw Error('card missing');};
+ const settle=s=>{let steps=0;while(s.pending){assert(steps++<100);G.dispatch(s,G.ai(s));}};
+ const play=(s,id,n,mode='fan',flags={})=>{const p=s.players[seat],c=card(p,id,n);p.ready=[true,true,true];G.dispatch(s,{type:'play',card:c.uid,actors:G.actors(p,c),mode,...flags});settle(s);};
+ const fans=n=>Array.from({length:n},()=>({uid:'meta-f'+serial++,type:'light',lock:null}));
+ for(const n of [1,2,3])for(const mode of ['vol','fan'])for(const sealed of [false,true]){const s=make(),p=s.players[seat],q=s.players[1-seat];p.vol=100;p.songSeal=sealed;const hand=p.hand.length,deck=p.deck.length;play(s,'kagami',n,mode);assert.equal(!!q.kagamiDrawUntil,!sealed);assert.equal(p.chips,0);assert.equal(p.deck.length,deck-(p.hand.length===hand?1:0));assert.equal(q.vol,30);assert.equal(p.vol,100+(mode==='vol'?n*10:0));}
+ // Actual turn transition exempts normal draw, a three-card effect charges only once; repeat use does not stack.
+ {const s=make(),p=s.players[seat],q=s.players[1-seat];p.vol=100;play(s,'kagami',1,'vol');play(s,'kagami',2,'vol');q.vol=100;G.dispatch(s,{type:'end',skipEndSkill:true});settle(s);assert.equal(q.vol,100);const hand=q.hand.length;G.draw(s,1-seat,3);assert.equal(q.hand.length,hand+3);assert.equal(q.vol,90);G.draw(s,1-seat,2);assert.equal(q.vol,80);q.hand.push(...q.deck.splice(0));G.draw(s,1-seat,3);assert.equal(q.vol,80);G.dispatch(s,{type:'end',skipEndSkill:true});settle(s);assert(!q.kagamiDrawUntil);}
+ {const s=make(),p=s.players[seat],q=s.players[1-seat];p.vol=100;play(s,'kagami',1,'vol');G.dispatch(s,{type:'end',skipEndSkill:true});settle(s);q.vol=100;q.chips=2;G.dispatch(s,{type:'support',effect:'draw'});assert.equal(q.vol,100,'Support draw is not a card effect');q.events.push({id:'overcome',used:false});q.memory.push(...q.deck.splice(0,8));const h=q.hand.length;G.dispatch(s,{type:'event',id:'overcome',memory:G.autoPay(q,'overcome')});settle(s);assert.equal(q.hand.length,h+2);assert.equal(q.vol,90,'One card effect draws twice with one tax');}
+ for(const guarded of [false,true]){const s=make(),q=s.players[1-seat];q.vol=100;q.volGuard=guarded;q.ready=[false,false,false];G.cardReady(s,1-seat,[0,1,2]);assert.equal(q.vol,guarded?100:90);G.cardReady(s,1-seat,[0,1,2]);assert.equal(q.vol,guarded?100:90);s.active=1-seat;q.chips=6;q.ready=[false,false,false];const before=q.vol;G.dispatch(s,{type:'support',effect:'refresh'});settle(s);assert.equal(q.vol,before);}
+ // Second independent card effect can reactivate again; a nonleader Kagami does not tax it.
+ {const s=make('kagami','juliet'),q=s.players[1-seat];q.vol=100;q.ready=[false,false,false];G.cardReady(s,1-seat,[0,1,2]);assert.equal(q.vol,100);}
+ for(const n of [1,2,3])for(const count of [5,6,7])for(const sealed of [false,true]){const s=make('mimino'),p=s.players[seat],q=s.players[1-seat];q.fans=fans(count);p.vol=100;p.songSeal=sealed;play(s,'mimino',n,'fan',{miminoEligible:true});assert.equal(p.fans.length,n+(!sealed&&count>=6?2:0));assert.equal(p.chips,0);}
+ {const s=make('mimino','juliet'),p=s.players[seat],q=s.players[1-seat];q.fans=fans(6);p.vol=100;play(s,'mimino',3);assert.equal(p.fans.length,7,'Juliet repeats FAN +2');}
+ for(const count of [5,6,7]){const s=make('mimino'),p=s.players[seat],q=s.players[1-seat];q.fans=fans(count);G.prismStart(s,seat,'mimino');assert.equal(p.fanChips,count>=6?1:0);p.memory.push(...p.deck.splice(0));p.memory.push(...p.hand.splice(0));assert.equal(G.eventOK(s,seat,'mimino'),count>=6);if(count<6){const snapshot=JSON.stringify(s);assert.throws(()=>G.peerAction(s,{type:'event',id:'mimino',memory:G.autoPay(p,'mimino')},seat));assert.equal(JSON.stringify(s),snapshot);}else{const score=p.fanChips;G.dispatch(s,{type:'event',id:'mimino',memory:G.autoPay(p,'mimino')});settle(s);assert.equal(p.fanChips,score+4);}}
+ // Falling back to five acquired audience disables both the leader and the songs immediately.
+ {const s=make('mimino'),p=s.players[seat],q=s.players[1-seat];q.fans=fans(6);q.fans.pop();p.vol=100;G.prismStart(s,seat,'mimino');play(s,'mimino',1);assert.equal(p.fans.length,1);assert.equal(p.fanChips,0);}
+}}
+console.log('Meta redesign: both engines/seats, all songs/modes/seals, draw/ready scope and expiry, 5/6/7 gate, payload tampering, event atomicity, leader and Juliet passed');
