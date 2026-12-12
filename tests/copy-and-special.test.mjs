@@ -5,7 +5,7 @@ for(const G of [server,browser]){
  assert.equal(G.ORIGINAL_CARDS.characters.length,9);assert.equal(G.ORIGINAL_CARDS.events.length,16);assert.equal(G.EXTRA_CARDS.characters.length,45);assert.equal(G.EXTRA_CARDS.events.length,65);assert(Object.isFrozen(G.EXTRA_CARDS.characters));assert(Object.isFrozen(G.EXTRA_CARDS.events));
  for(const id of Object.keys(G.CHAR))assert.equal(G.cardSeries('character',id),G.ORIGINAL_CARDS.characters.includes(id)?'original':'extra');assert.equal(G.cardSeries('character','new-id-after-extra'),'special');assert.equal(G.cardSeries('event','new-common-after-extra'),'special');
  for(const id of Object.keys(G.PRISM))for(const n of [1,2,3]){const d=G.detail({owner:id,n});assert.deepEqual([d.vol,d.fan,d.need],[10*n,n,40+20*n]);for(const key of ['volText','fanText'])if(d[key]){assert(d[key].endsWith('。'),id+' '+key);assert(!/声援[123]枚。|[123]枚ドロー。/.test(d[key]),d[key]);}}
- for(const n of [1,2,3]){const d=G.detail({owner:'queen',n});assert.equal(d.volText,'声援チップを1枚得る。');assert.equal(d.fanText,n===3?'声援チップを2枚得る。':'');}
+ for(const n of [1,2,3]){const d=G.detail({owner:'queen',n});assert.equal(d.volText,'声援チップを1枚得る。');if(n===3){assert(d.fanText.startsWith('声援チップを2枚得る。'));assert(d.fanText.includes('各自分ターン1回'));}else assert.equal(d.fanText,'');}
 }
 const code=html.match(/<script>([\s\S]*?)<\/script>/)[1],nodes=new Map(),document={querySelector(k){if(!nodes.has(k))nodes.set(k,{innerHTML:'',querySelector:()=>null});return nodes.get(k);},addEventListener(){}};
 new Function('document','localStorage','setTimeout','clearTimeout','assert',code+String.raw`
