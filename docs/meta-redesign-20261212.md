@@ -1,6 +1,6 @@
 # 鑑・ミミノのチップメタ調整（2026-12-12 現行）
 
-利用者の再調整依頼により、鑑の対象をチップ獲得へ揃え、ミミノの通常楽曲の追加獲得を＋1に変更。実装・ローカル検証済み、公開準備中。[PR #59](https://github.com/ginghum/IDOL/pull/59)。
+利用者の再調整依頼により、鑑の対象をチップ獲得へ揃え、ミミノの通常楽曲の追加獲得を＋1に変更。実装・検証・mainマージ・フロント／対人戦サーバー公開済み。[PR #59](https://github.com/ginghum/IDOL/pull/59)。
 
 ## 現行能力
 
@@ -45,6 +45,12 @@ node scripts/balance-kagami-vol.mjs --before=/tmp/meta-before.mjs --revision=c89
 ```
 
 全116テスト、両エンジン一致、Sites側ルーム・部屋番号テストとビルドが成功。両席・全技両モード・封印・5/6/7人・6→5人・不正な条件フラグ・イベント不正支払いと状態不変・ジュリエット・複数枚チップ・0枚・獲得封印・VOL低下防止・VOL変換・変換途中のJSON保存・期限を確認。公開2席とスマホ実機は未確認。
+
+## 公開結果
+
+[PR #59](https://github.com/ginghum/IDOL/pull/59)をmainへマージ（`c3be524f64902ccb69846288d2d78312202e017d`）。PRのGame rules（48907074437）、mainのGame rules（48907251053）、Pages（48907250127）が成功。
+
+[公開ゲーム](https://ginghum.github.io/IDOL/)のHTMLはHTTP 200で検証済みファイルとバイト一致。SHA-256 `b1999ba71965500d798006891885ef1cdd2a521fe70d237bc265fa9594883740`。Sitesの既存公開範囲・R2を保ち、ソース `d658caeabb6ec9e85c8053171c80d42ed0b905a6`、バージョン98、デプロイ `appgdep_6b1c978d382081919ba7899ec6cc41a5` が公開成功。公開APIのhealthはHTTP 200・storage:true。今回の公開版での実ブラウザ操作・公開2席・スマホ実機は未確認。
 
 ---
 
