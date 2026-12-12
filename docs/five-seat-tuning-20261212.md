@@ -1,6 +1,6 @@
 # 円・秋奈・時音・河奈・美沙の調整（2026-12-12）
 
-利用者が5人の調整案を採用。時音だけは条件削除ではなく「相手の獲得済み観客6人以下」への緩和と指定。更新前main `078d7847ca44616e36c29661f9b24f30e6cffb6d` から `feat/five-seat-tuning` で実装。実装・ローカル検証済み、公開準備中。
+利用者が5人の調整案を採用。時音だけは条件削除ではなく「相手の獲得済み観客6人以下」への緩和と指定。更新前main `078d7847ca44616e36c29661f9b24f30e6cffb6d` から `feat/five-seat-tuning` で実装。実装・検証・mainマージ・フロント／対人戦サーバー公開済み。
 
 ## 採用した5変更
 
@@ -52,3 +52,10 @@
 git show 078d7847ca44616e36c29661f9b24f30e6cffb6d:room-server/idol-engine.mjs > /tmp/five-before.mjs
 node scripts/balance-kagami-vol.mjs --before=/tmp/five-before.mjs --revision=078d7847ca44616e36c29661f9b24f30e6cffb6d --targets=madoka,akina,shion,kana,misa --contexts=16 --seed=3121211 --output=scripts/data/five-seat-tuning-20261212
 ```
+
+## 公開記録
+
+- [PR #60](https://github.com/ginghum/IDOL/pull/60)をmainへマージ（`3981dec7d085c116aaf8352a5264b7622ae1f21b`）。PRのGame rules（48913476058）、mainのGame rules（48913678704）、Pages（48913677408）は成功。
+- 公開HTMLはHTTP 200、検証済みindex.htmlとバイト一致。SHA-256 `8a8aa9e9709ba6f562c9046f6277aa9a86714c850dbfac633f3fb59752978244`。
+- 対人戦サーバーはソース `a55c7f2ac3105c5249fa4af40c1201a5abc5fa4c` を既存Sitesバージョン99へ保存し、デプロイ `appgdep_6b1ca49ded6c81919b05984a075020ca` の公開成功を確認。公開範囲public・R2 BUCKETを維持。
+- `/api/rooms/health` はHTTP 200・storage:true。実ブラウザ操作・公開2席対戦・スマホ実機は今回未確認。
