@@ -1,0 +1,286 @@
+{
+  "engineSha256": "b34c27f55921f1c66df247ce3ad9e8e9193aca01a69c94965ab48d1c09fba20b",
+  "policySha256": "2266fe8e712d33751ca9efa78d21de86e03fccd62f97cafece1e4308c01d9a92",
+  "seed": 3121264,
+  "contextsPerOpponent": 8,
+  "totalGames": 15264,
+  "status": {
+    "finished": 15264
+  },
+  "raw": {
+    "file": "mizuchi-fixed-20261212.jsonl.gz",
+    "sha256": "d2297571178ef77633c63aaec686fe1dc23855fcb5ec36c4bad4d81fa55dd99b"
+  },
+  "results": [
+    {
+      "mates": [
+        "hana",
+        "kayo"
+      ],
+      "variant": "live",
+      "policy": "points",
+      "games": 848,
+      "finished": 848,
+      "win": 41.0377358490566,
+      "first": 46.93396226415094,
+      "second": 35.14150943396226,
+      "specialSuccess": 0,
+      "completion": 0
+    },
+    {
+      "mates": [
+        "hana",
+        "kayo"
+      ],
+      "variant": "live",
+      "policy": "special",
+      "games": 848,
+      "finished": 848,
+      "win": 14.622641509433961,
+      "first": 16.50943396226415,
+      "second": 12.735849056603774,
+      "specialSuccess": 14.622641509433961,
+      "completion": 30.42452830188679
+    },
+    {
+      "mates": [
+        "hana",
+        "kayo"
+      ],
+      "variant": "live",
+      "policy": "hybrid",
+      "games": 848,
+      "finished": 848,
+      "win": 35.84905660377358,
+      "first": 41.27358490566038,
+      "second": 30.42452830188679,
+      "specialSuccess": 0.2358490566037736,
+      "completion": 0.4716981132075472
+    },
+    {
+      "mates": [
+        "hana",
+        "kayo"
+      ],
+      "variant": "encoreDraw3",
+      "policy": "points",
+      "games": 848,
+      "finished": 848,
+      "win": 39.85849056603774,
+      "first": 48.34905660377358,
+      "second": 31.367924528301888,
+      "specialSuccess": 0,
+      "completion": 0.1179245283018868
+    },
+    {
+      "mates": [
+        "hana",
+        "kayo"
+      ],
+      "variant": "encoreDraw3",
+      "policy": "special",
+      "games": 848,
+      "finished": 848,
+      "win": 71.69811320754717,
+      "first": 76.17924528301887,
+      "second": 67.21698113207547,
+      "specialSuccess": 71.69811320754717,
+      "completion": 75.35377358490567
+    },
+    {
+      "mates": [
+        "hana",
+        "kayo"
+      ],
+      "variant": "encoreDraw3",
+      "policy": "hybrid",
+      "games": 848,
+      "finished": 848,
+      "win": 34.08018867924528,
+      "first": 39.85849056603774,
+      "second": 28.30188679245283,
+      "specialSuccess": 1.2971698113207548,
+      "completion": 1.7688679245283019
+    },
+    {
+      "mates": [
+        "emi",
+        "kazuna"
+      ],
+      "variant": "live",
+      "policy": "points",
+      "games": 848,
+      "finished": 848,
+      "win": 56.721698113207545,
+      "first": 66.50943396226415,
+      "second": 46.93396226415094,
+      "specialSuccess": 0,
+      "completion": 0
+    },
+    {
+      "mates": [
+        "emi",
+        "kazuna"
+      ],
+      "variant": "live",
+      "policy": "special",
+      "games": 848,
+      "finished": 848,
+      "win": 2.5943396226415096,
+      "first": 4.009433962264151,
+      "second": 1.179245283018868,
+      "specialSuccess": 2.5943396226415096,
+      "completion": 6.9575471698113205
+    },
+    {
+      "mates": [
+        "emi",
+        "kazuna"
+      ],
+      "variant": "live",
+      "policy": "hybrid",
+      "games": 848,
+      "finished": 848,
+      "win": 56.367924528301884,
+      "first": 63.443396226415096,
+      "second": 49.29245283018868,
+      "specialSuccess": 0.589622641509434,
+      "completion": 1.179245283018868
+    },
+    {
+      "mates": [
+        "emi",
+        "kazuna"
+      ],
+      "variant": "encoreDraw3",
+      "policy": "points",
+      "games": 848,
+      "finished": 848,
+      "win": 56.25,
+      "first": 67.21698113207547,
+      "second": 45.283018867924525,
+      "specialSuccess": 0,
+      "completion": 0.2358490566037736
+    },
+    {
+      "mates": [
+        "emi",
+        "kazuna"
+      ],
+      "variant": "encoreDraw3",
+      "policy": "special",
+      "games": 848,
+      "finished": 848,
+      "win": 36.08490566037736,
+      "first": 37.264150943396224,
+      "second": 34.905660377358494,
+      "specialSuccess": 36.08490566037736,
+      "completion": 40.91981132075472
+    },
+    {
+      "mates": [
+        "emi",
+        "kazuna"
+      ],
+      "variant": "encoreDraw3",
+      "policy": "hybrid",
+      "games": 848,
+      "finished": 848,
+      "win": 59.7877358490566,
+      "first": 67.45283018867924,
+      "second": 52.12264150943396,
+      "specialSuccess": 10.023584905660377,
+      "completion": 10.495283018867925
+    },
+    {
+      "mates": [
+        "juliet",
+        "minerva"
+      ],
+      "variant": "live",
+      "policy": "points",
+      "games": 848,
+      "finished": 848,
+      "win": 42.68867924528302,
+      "first": 50.471698113207545,
+      "second": 34.905660377358494,
+      "specialSuccess": 0,
+      "completion": 0
+    },
+    {
+      "mates": [
+        "juliet",
+        "minerva"
+      ],
+      "variant": "live",
+      "policy": "special",
+      "games": 848,
+      "finished": 848,
+      "win": 6.721698113207547,
+      "first": 7.0754716981132075,
+      "second": 6.367924528301887,
+      "specialSuccess": 6.721698113207547,
+      "completion": 13.20754716981132
+    },
+    {
+      "mates": [
+        "juliet",
+        "minerva"
+      ],
+      "variant": "live",
+      "policy": "hybrid",
+      "games": 848,
+      "finished": 848,
+      "win": 40.094339622641506,
+      "first": 47.405660377358494,
+      "second": 32.783018867924525,
+      "specialSuccess": 0.589622641509434,
+      "completion": 1.179245283018868
+    },
+    {
+      "mates": [
+        "juliet",
+        "minerva"
+      ],
+      "variant": "encoreDraw3",
+      "policy": "points",
+      "games": 848,
+      "finished": 848,
+      "win": 48.58490566037736,
+      "first": 56.60377358490566,
+      "second": 40.56603773584906,
+      "specialSuccess": 0,
+      "completion": 0
+    },
+    {
+      "mates": [
+        "juliet",
+        "minerva"
+      ],
+      "variant": "encoreDraw3",
+      "policy": "special",
+      "games": 848,
+      "finished": 848,
+      "win": 55.660377358490564,
+      "first": 58.9622641509434,
+      "second": 52.35849056603774,
+      "specialSuccess": 55.660377358490564,
+      "completion": 61.320754716981135
+    },
+    {
+      "mates": [
+        "juliet",
+        "minerva"
+      ],
+      "variant": "encoreDraw3",
+      "policy": "hybrid",
+      "games": 848,
+      "finished": 848,
+      "win": 37.264150943396224,
+      "first": 44.81132075471698,
+      "second": 29.71698113207547,
+      "specialSuccess": 2.358490566037736,
+      "completion": 2.5943396226415096
+    }
+  ]
+}
