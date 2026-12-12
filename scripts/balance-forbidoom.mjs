@@ -1,3 +1,4 @@
+import {balanceCreate} from './lib/balance-events.mjs';
 import fs from 'node:fs';
 import {IDOL as G} from '../room-server/idol-engine.mjs';
 
@@ -21,8 +22,8 @@ const metric = () => ({games: 0, wins: 0, unfinished: 0, turns: 0, firstWins: 0,
 function run(team, leader, enemy, firstSeed, seat, focus, policy = 'default') {
   const ownEvents = [focus, 'request', 'lastOrder'], otherEvents = [enemy[0], 'request', 'lastOrder'];
   const s = seat === 0
-    ? G.create(team, leader, enemy, enemy[0], 0, firstSeed, ownEvents, otherEvents)
-    : G.create(enemy, enemy[0], team, leader, 0, firstSeed, otherEvents, ownEvents);
+    ? balanceCreate(G,team, leader, enemy, enemy[0], 0, firstSeed, ownEvents, otherEvents)
+    : balanceCreate(G,enemy, enemy[0], team, leader, 0, firstSeed, otherEvents, ownEvents);
   const m = metric();
   let steps = 0, familyPeak = 0;
   while (s.winner === null && steps++ < 2200) {

@@ -1,3 +1,4 @@
+import {balanceCreate} from './lib/balance-events.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
 import {createHash} from 'node:crypto';
@@ -27,7 +28,7 @@ function counters(){return {volSongs:0,fanSongs:0,services:0,supports:0,events:0
 const inc=(o,k,n=1)=>o[k]=(o[k]||0)+n;
 export function simulate(config,limit=2200){
  const {teams,leaders,events,seed}=config;
- const s=G.create(teams[0],leaders[0],teams[1],leaders[1],0,seed,events[0],events[1]);
+ const s=balanceCreate(G,teams[0],leaders[0],teams[1],leaders[1],0,seed,events[0],events[1]);
  const stats=[counters(),counters()];let steps=0,error=null;
  while(s.winner===null&&steps<limit){
   let a,z=s.pending,i=z?.p??s.active;

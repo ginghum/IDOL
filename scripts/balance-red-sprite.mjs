@@ -1,3 +1,4 @@
+import {balanceCreate} from './lib/balance-events.mjs';
 import fs from 'node:fs';
 import {IDOL as G} from '../room-server/idol-engine.mjs';
 const newIDs=['riri','chitose','kokone'],old=Object.keys(G.CHAR).filter(id=>!newIDs.includes(id));
@@ -5,7 +6,7 @@ let randSeed=0x18112026;const rand=()=>((randSeed=(Math.imul(randSeed,1664525)+1
 const pick=a=>a[Math.floor(rand()*a.length)];
 const sample=(a,n)=>{a=[...a];const out=[];while(out.length<n)out.push(a.splice(Math.floor(rand()*a.length),1)[0]);return out;};
 const rows=[];
-function run(a,b,seed,seat){const cfg=seat?[b,a]:[a,b],s=G.create(cfg[0].team,cfg[0].leader,cfg[1].team,cfg[1].leader,0,seed,cfg[0].events,cfg[1].events);let steps=0,events=0,rehearsals=0,passes=0;
+function run(a,b,seed,seat){const cfg=seat?[b,a]:[a,b],s=balanceCreate(G,cfg[0].team,cfg[0].leader,cfg[1].team,cfg[1].leader,0,seed,cfg[0].events,cfg[1].events);let steps=0,events=0,rehearsals=0,passes=0;
  while(s.winner===null&&steps++<2500){const who=s.pending?.p??s.active,act=G.ai(s);if(who===seat){events+=act.type==='event'&&act.id===a.team[0]?1:0;rehearsals+=s.pending?.kind==='kokoneUse'?1:0;passes+=s.pending?.kind==='ririPass'&&act.value==='pass'?1:0;}try{G.dispatch(s,act);}catch(e){throw Error(JSON.stringify({a,b,seed,seat,steps,act,pending:s.pending})+' '+e.message);}
   for(const p of s.players){const cards=[...p.hand,...p.deck,...p.memory,...p.discard,...(p.rehearsal?[p.rehearsal]:[])].filter(c=>!c.special);if(cards.length!==27||new Set(cards.map(c=>c.uid)).size!==27||p.chips<0||p.fanChips<0||p.vol<0||p.vol>G.maxVoltage(p))throw Error('card/resource invariant');}
  }

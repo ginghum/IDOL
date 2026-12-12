@@ -1,3 +1,4 @@
+import {balanceCreate} from './lib/balance-events.mjs';
 // Historical PRISM study frozen at the engine before the four-role redesign.
 // Reproducible offline balance experiments. Does not edit the live rules or CPU.
 import fs from 'node:fs';
@@ -63,7 +64,7 @@ export function chooseAction(G,s,policy='live'){
 export function runGame(G,ctx,{role='leader',seat=0,team=null,focus='ageha',policy='live',limit=2200}={}){
  const own=team||[focus,...ctx.mates],lead=role==='leader'?own[0]:own[1],ownEvents=eventList(own,lead,ctx.scheme),foeEvents=eventList(ctx.enemy,ctx.enemyLeader,ctx.scheme);
  const config={teams:seat?[ctx.enemy,own]:[own,ctx.enemy],leaders:seat?[ctx.enemyLeader,lead]:[lead,ctx.enemyLeader],events:seat?[foeEvents,ownEvents]:[ownEvents,foeEvents],seed:ctx.seed};
- const s=G.create(config.teams[0],config.leaders[0],config.teams[1],config.leaders[1],0,ctx.seed,config.events[0],config.events[1]);
+ const s=balanceCreate(G,config.teams[0],config.leaders[0],config.teams[1],config.leaders[1],0,ctx.seed,config.events[0],config.events[1]);
  let steps=0,futureUses=0,agehaSongs=0,agehaFan3=0,archiveTriggers=0,eventUses=0,eventAgeha=0,firstFanTurn=null,error=null;
  const selectedStars=[];
  while(s.winner===null&&steps<limit){

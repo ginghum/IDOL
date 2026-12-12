@@ -1,3 +1,4 @@
+import {balanceCreate} from './lib/balance-events.mjs';
 import fs from 'node:fs';
 import {gzipSync} from 'node:zlib';
 import {createHash} from 'node:crypto';
@@ -8,7 +9,7 @@ import {fixtures} from './balance-ageha.mjs';
 import {eventList,interval} from './balance-all.mjs';
 export function game(G,ctx,focus,role,seat){
  const own=[focus,...ctx.mates],lead=role==='leader'?focus:ctx.mates[0],teams=seat?[ctx.enemy,own]:[own,ctx.enemy],leaders=seat?[ctx.enemyLeader,lead]:[lead,ctx.enemyLeader],events=teams.map((t,i)=>eventList(t,leaders[i],ctx.scheme));
- const s=G.create(teams[0],leaders[0],teams[1],leaders[1],0,ctx.seed,...events),m={steps:0,searches:0,choices:0,ownActions:0,maxTurnActions:0,forecast:0,burst:0,negativeReward:0,curtain:0,future:0},turnActions={};let error=null;
+ const s=balanceCreate(G,teams[0],leaders[0],teams[1],leaders[1],0,ctx.seed,...events),m={steps:0,searches:0,choices:0,ownActions:0,maxTurnActions:0,forecast:0,burst:0,negativeReward:0,curtain:0,future:0},turnActions={};let error=null;
  try{while(s.winner===null&&m.steps<2200){const i=s.pending?.p??s.active,z=s.pending,a=G.ai(s),tag=s.players[seat].miminoRewardTurn;if(i===seat){m.ownActions++;turnActions[s.turn]=(turnActions[s.turn]||0)+1;if(a.type==='choose'){m.choices++;m.searches+=Number(z.kind==='waresoraSearch');m.burst+=Number(z.kind==='ichiruBurst'&&a.value==='use');}m.curtain+=Number(a.type==='curtain');m.future+=Number(a.type==='future');}G.dispatch(s,a);if(s.players[seat].miminoRewardTurn!==tag)m.negativeReward++;m.steps++;}}catch(e){error={message:e.message,pending:s.pending};}
  const p=s.players[seat];m.forecast=p.forecastSuccesses||0;m.maxTurnActions=Math.max(0,...Object.values(turnActions));
  return {context:ctx.index,seed:ctx.seed,scheme:ctx.scheme,teams,leaders,events,seat,focus,role,win:s.winner===seat,status:error?'error':s.winner===null?'limit':'finished',turns:s.turn,score:G.score(p),opponentScore:G.score(s.players[1-seat]),...m,error};
