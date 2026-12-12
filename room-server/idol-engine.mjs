@@ -44,7 +44,7 @@ nitro:{"name": "橙木にとろ", "reading": "とうのきにとろ", "short": "
 shion:{name:'雲居時音',reading:'くもいしおん',short:'時音',color:'#849b55',vol:30,hand:5,skillName:'あなたも家族でいいよね？',skill:'声援効果を追加：自分の各ターンに1回、声援チップを3枚支払って家族チップを1枚配置または移動する。通常1枚、観客1人につき1枚。対象観客の実得点を自分にも加算し、相手の獲得済みエリアを離れたら未配置に戻る。',songs:['Hello, Familia!','無血縁主義','全人類家族計画'],event:'Familia∞',cost:[3,6],effect:'使用可能な家族チップを1枚増やす（合計最大2枚）。増やした1枚を相手の獲得済み観客に無料で置いてもよい。リーダーでなくても配置できる。'},
 madoka:{name:'不破円',reading:'ふわまどか',short:'円',color:'#3677c4',vol:40,hand:5,skillName:'ムキになったら、こっちのもの',skill:'自分の各ターン1回、自分の楽曲クイズで相手が正解したら、カードを1枚引き、声援チップを1枚得る。',songs:['WWW','煽情エンターテインメント','GRAND SLAM!!'],event:'RES: BATTLE',cost:[2,5],effect:'相手が人数を回答し、自分の山札の上から最大3枚を公開。一致ごとに相手ファンチップ1枚、不一致ごとに自分ファンチップ1枚。公開カードを山札の下へ。'},
 urumi:{name:'橘潤美',reading:'たちばなうるみ',short:'潤美',color:'#34343e',vol:40,hand:6,skillName:'その程度で、やめるんですか？',skill:'自分のVOLが下げられると刺激チップを1枚得る（最大8枚）。',songs:['アイロニー','冷笑カタルシス','痛覚エクスタシー'],event:'TRAGIC♡HEROINE',cost:[2,5],effect:'全刺激チップを消費し、端数切り捨て分の一時ポイントを得る。その後VOL－40％。'},
-mizuchi:{name:'青瀧蛟',reading:'あおたきみずち',short:'蛟',color:'#477bb5',vol:30,hand:5,skillName:'君を傑作にしてあげる',skill:'主役を1人指定。主役の通常楽曲はVOLの上昇量＋10％、使用後は必ず代表作へ。技1・2・3が各3枚そろったら終演。未行動の主役1人を行動済みにして特殊勝利。',songs:['天賦','超克','極星独尊'],event:'天上天下',cost:[0,7],effect:'任意メモリー7枚（蛟採用時5枚）。選んだ自分のメンバーを未行動にし、カードを2枚引く。'},
+mizuchi:{name:'青瀧蛟',reading:'あおたきみずち',short:'蛟',color:'#477bb5',vol:30,hand:5,skillName:'君を傑作にしてあげる',skill:'主役を1人指定。主役の通常楽曲は使用後、必ず代表作へ置く。自分の各ターン、初めて主役の通常楽曲をVOLモードで使った後、主役を未行動にする。代表作が技1・2・3各3枚そろったら「終演」を得る。未行動の主役1人を行動済みにして特殊勝利。',songs:['天賦','超克','極星独尊'],event:'天上天下',cost:[0,7],effect:'任意メモリー7枚（蛟採用時5枚）。選んだ自分のメンバーを未行動にし、カードを2枚引く。'},
 juliet:{name:'在部友里恵',reading:'あるべゆりえじゅりえっと',short:'ジュリエット',color:'#b39a57',vol:30,hand:4,skillName:'この舞台に脇役はいない！',skill:'自分の3人用楽曲の、選んだモードの追加効果を2回発動する。基本のVOL上昇・FAN獲得は1回。追加の支払いは各回必要。',songs:['CROWN','UNISONOVA','群星戴冠'],event:'カーテンコールは三人で',cost:[3,7],effect:'山札から3人用楽曲を1枚手札に加える。自分のメンバー全員を未行動にする。'},
 minerva:{name:'ミネルヴァーナ・ジョンソン',reading:'みねるゔぁーなじょんそんみねる',short:'ミネル',color:'#ab4d55',vol:30,hand:5,skillName:'餌付けのつもりですけど？',skill:'自分の効果で相手に声援チップを与えたとき、自分も同数を得る。受け取った声援では再発動しない。',songs:['Patte','Noblesse','夜宴支配'],event:'幕切れの勅命',cost:[2,5],effect:'相手が声援チップを6枚支払って全員回復を使ったとき、本人2枚を含むメモリー5枚を支払って発動できる。その回復を無効にし、自分は声援チップを4枚得る。相手の支払いは戻らない。'}
 };
@@ -250,7 +250,6 @@ function growth(p){return [hasLeader(p,'mizuchi'),false,false];}
 function forecastBonus(s,i,c){return 0;}
 function resetForecast(s,p){if(p.forecastStreak)log(s,'アゲハ：連続予告成功を0に戻した');p.forecastStreak=0;}
 function prepareRoleSong(s,i,c,a){const p=s.players[i];s.roleSong={card:c.uid,fan:0,vol:0,draw:false,startVol:p.vol};if(c.special)return;
- if(c.owner===p.star&&hasLeader(p,'mizuchi')&&a.mode==='vol')s.roleSong.vol=10;
  if(s.active===i&&p.firstNormalTurn!==s.turn){p.firstNormalTurn=s.turn;const f=p.forecast;if(f&&s.turn>f.turn&&!f.used){f.used=true;if(hasLeader(p,'ageha')&&a.mode==='fan'&&f.n===c.n){p.forecastStreak=(p.forecastStreak||0)+1;log(s,'アゲハ：予告連続成功 '+p.forecastStreak+'/4');if(p.forecastStreak>=4&&!p.futureGranted){p.futureGranted=true;p.futureCompleted=true;p.hand.push({uid:uid(s),owner:'ageha',n:0,special:'future'});log(s,'4回連続予告成功：「未来」を手札へ');}}else resetForecast(s,p);}}
 }
 function counterOptions(p,selected=[]){const cs=paymentCards(p).filter(c=>!selected.includes(c.uid)),chosen=paymentCards(p).filter(c=>selected.includes(c.uid)),need=Math.max(0,2-chosen.filter(c=>c.owner==='minerva'||c.item==='meat').length),left=5-selected.length;return cs.filter(c=>{const n=need-Number(c.owner==='minerva'||c.item==='meat');return n<=left-1&&cs.filter(x=>x!==c&&(x.owner==='minerva'||x.item==='meat')).length>=n;}).map(c=>c.uid);}
@@ -389,6 +388,7 @@ function process(s){
  cleanSpecial(s);
  while(s.queue.length&&!s.pending&&s.winner===null){
  const e=s.queue.shift(),p=s.players[e.p];
+ if(e.kind==='mizuchiEncore'){const j=p.team.indexOf(e.star);if(j>=0){cardReady(s,e.p,[j]);log(s,'蛟：このターン最初の主役VOLで'+CHAR[e.star].short+'を未行動にした');}continue;}
  if(e.kind==='prism'){prismEffect(s,e);continue;}
  if(e.kind==='startOrder'||e.kind==='endOrder'){const effects=e.effects||[];if(effects.length>1)choice(s,e.kind,e.p,effects,'同時に発動する効果：次に処理するものを選択',{effects});else if(effects.length)s.queue.unshift({kind:e.kind==='startOrder'?'startEffect':'endEffect',p:e.p,id:effects[0]},...(e.kind==='endOrder'?[{kind:'endOrder',p:e.p,effects:[]}]:[]));else if(e.kind==='endOrder'){finish(s);if(s.pending)s.queue.push(e);else if(s.winner===null)endDrinks(s);}continue;}
  if(e.kind==='repeatExtra'){const action={...e.action};if(action.debuff){if(p.chips>=1)p.chips--;else action.debuff=false;}s.songContinuation=s.queue.splice(0);return resolveSong(s,e.p,e.card,action,e.source,true);}
@@ -845,6 +845,7 @@ function resolveSong(s,i,c,a,ec=c,extraOnly=false){
  if(effects&&ec.owner==='hikari'&&(a.mode==='fan'||ec.n===3))s.queue.push({kind:'hikariCycle',p:i,count:ec.n===3?2:1,draw:ec.n===3?2:1});
  if(effects&&ec.owner==='mitama'&&a.mode==='fan')s.queue.push({kind:'mitamaChip',p:i});
  if(!extraOnly&&role.draw)s.queue.push({kind:'draw',p:i});
+ if(!extraOnly&&!c.special&&s.active===i&&c.owner===p.star&&hasLeader(p,'mizuchi')&&a.mode==='vol'&&p.mizuchiEncoreTurn!==s.turn){p.mizuchiEncoreTurn=s.turn;s.queue.push({kind:'mizuchiEncore',p:i,star:p.star});}
  if(!extraOnly||['mio','chris'].includes(ec.owner))s.queue.push({kind:'funkSong',p:i,card:c,owner:ec.owner});if(effects&&ec.owner==='kagami')s.queue.push({kind:'kagamiSong',p:i,n:ec.n,mode:a.mode});if(mod==='encore')s.queue.push({kind:'modEncore',p:i,actors:actorsUsed});if(effects&&canModify(ec,a.mode)&&a.modify)s.queue.push({kind:'nitroMod',p:i});if(low&&!extraOnly)s.queue.push({kind:'kagamiLow',p:i});
  if(!extraOnly&&hasLeader(p,'tenko')&&ec.n===2)s.queue.push({kind:'chip',p:i});
  if(effects&&!extraOnly&&!c.special&&c.n===3&&hasLeader(p,'juliet')&&ec.owner!=='minerva'&&!prismFanRepeat)s.queue.push({kind:'repeatExtra',p:i,card:{...c},action:{...a},source:{...ec}});
