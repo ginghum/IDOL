@@ -1,0 +1,21 @@
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+import {IDOL as server} from '../room-server/idol-engine.mjs';
+const code=readFileSync(new URL('../index.html',import.meta.url),'utf8').match(/const IDOL = \(\(\) => \{[\s\S]*?\n\}\)\(\);/)[0];
+const browser=new Function(code+';return IDOL')();let uid=0;
+for(const G of [server,browser])for(const seat of [0,1]){
+const c=(owner,n=1)=>({uid:'bnd'+uid++,owner,n}),fan=type=>({uid:'fan'+uid++,type,lock:null});
+function make(id){const own=[id,'hana','kayo'],enemy=['machi','rai','hakka'];const s=seat?G.create(enemy,'machi',own,id,1,9,enemy,own):G.create(own,id,enemy,'machi',0,9,own,enemy);s.pending=null;s.queue=[];s.row=[fan('light'),fan('light'),fan('light')];s.audience=Array.from({length:40},()=>fan('light'));return s;}
+function settle(s){let k=0;while(s.pending&&s.winner===null){assert(++k<100);G.dispatch(s,G.ai(s));}}
+function play(s,id,n){const p=s.players[seat],a=c(id,n);p.hand.push(a);p.ready=[true,true,true];G.dispatch(s,{type:'play',card:a.uid,mode:'fan',actors:G.actors(p,a)});}
+for(const chips of [0,1,2])for(const protectedArea of [false,true]){const s=make('hotaru'),p=s.players[seat],q=s.players[1-seat];p.vol=100;p.chips=chips;q.fans=[fan('core'),fan('light')];q.fanShield=protectedArea;play(s,'hotaru',1);settle(s);assert.equal(q.fans.length,!protectedArea&&chips>=2?1:2);assert.equal(p.chips,chips-(!protectedArea&&chips>=2?2:0));}
+for(const sealed of [false,true]){const s=make('nanaho'),p=s.players[seat];p.songSeal=sealed;p.vol=100;s.row=[fan('heavy'),fan('heavy'),fan('heavy')];s.audience=Array.from({length:20},()=>fan('heavy'));play(s,'nanaho',3);settle(s);assert.equal(p.vol,sealed?70:100);assert(p.fans.every(f=>!!f.muted===!sealed));assert(s.row.every(f=>!f.muted));}
+for(const initial of [0,1,2,3]){const s=make('maimai'),p=s.players[seat];p.memory=Array.from({length:4},()=>c('maimai'));p.items=Array.from({length:initial},()=>({uid:'meat'+uid++,item:'meat'}));p.ready[0]=false;G.dispatch(s,{type:'event',id:'maimai',memory:G.autoPay(p,'maimai')});settle(s);assert.equal(p.fanChips,3+Math.min(2,initial));assert.equal(G.items(p).length,Math.max(0,initial-2));assert(p.ready[0]);}
+for(const vol of [29,30,59,60,179,180,200]){const s=make('ichiru'),p=s.players[seat];p.vol=vol;p.memory=Array.from({length:8},()=>c('ichiru'));assert.equal(G.eventOK(s,seat,'ichiru'),vol>=30);if(vol>=30){G.dispatch(s,{type:'event',id:'ichiru',memory:G.autoPay(p,'ichiru')});assert.equal(s.pending.op,'eventIchiru');const n=Math.min(6,Math.floor(vol/30));G.dispatch(s,{type:'choose',value:String(n)});settle(s);assert.equal(p.vol,vol-30*n);assert.equal(p.temp,n);}}
+for(const previous of [false,true]){const s=make('sickle'),p=s.players[seat];p.vol=100;p.memory=Array.from({length:3},()=>c('sickle',3));if(previous)p.memory.push(c('hana'));G.dispatch(s,{type:'event',id:'sickle',memory:G.autoPay(p,'sickle')});settle(s);play(s,'hana',1);settle(s);assert.equal(p.fans.length,previous?4:2);G.dispatch(s,{type:'end',skipEndSkill:true});settle(s);assert.equal(p.sickleEvent,0);}
+// Mimino keeps the six-audience gate, and each extra requires the actual chip cost.
+for(const n of [1,2,3])for(const count of [5,6,7])for(const chips of [0,1,2])for(const sealed of [false,true]){const s=make('mimino'),p=s.players[seat],q=s.players[1-seat];p.songSeal=sealed;p.vol=100;p.chips=chips;q.fans=Array.from({length:count},()=>fan('light'));play(s,'mimino',n);settle(s);const cost=n===3?2:1,paid=!sealed&&count>=6&&chips>=cost;assert.equal(p.fans.length,n+(paid?cost:0));assert.equal(p.chips,chips-(paid?cost:0));}
+// Source copying keeps the new conditional costs and does not create generic chip income.
+for(const source of ['maimai','ichiru','sickle']){const s=make('kana'),p=s.players[seat];p.vol=160;p.chips=0;p.items=Array.from({length:3},()=>({uid:'meat'+uid++,item:'meat'}));p.discard.push(c(source,3));play(s,'kana',3);assert.equal(s.pending.kind,'kanaDrift');G.dispatch(s,{type:'choose',value:p.discard[0].uid});settle(s);assert.equal(p.fans.length,source==='maimai'?6:source==='ichiru'?5:3);assert.equal(p.chips,0);}
+}
+console.log('PRISM boundaries: both engines/seats, Hotaru costs/protection, Nanaho visible-only mute/refills, meat consumption, VOL event tiers, Sickle expiry and Drift passed');
