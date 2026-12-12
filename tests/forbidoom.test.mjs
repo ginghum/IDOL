@@ -53,7 +53,7 @@ for (const G of [browser, server]) {
     }
     {
       const s = setup('shion', seat), p = s.players[seat], q = s.players[1-seat];
-      q.fans = [fan('anti','negative'), fan('light','bonus',{plusOne:2}), fan('core','core'),fan('light','last')];
+      q.fans = [fan('anti','negative'), fan('light','bonus',{plusOne:2}), fan('core','core'),fan('light','last')];q.fans.push(...Array.from({length:3},(_,j)=>fan('light','over-gate'+j)));
       p.vol=100;p.chips=12;s.row=[fan('light','r0'),fan('light','r1'),fan('light','r2')];
       play(s,'shion',2,'fan');assert.equal(s.pending,null,'Songs no longer place family chips');assert.equal(p.chips,12);
       assert.equal(G.familyLimit(p),1);
@@ -76,11 +76,11 @@ for (const G of [browser, server]) {
       const s=setup('shion',seat),p=s.players[seat],q=s.players[1-seat];q.fans=[fan('core','winning')];p.fanChips=17;p.chips=3;
       G.dispatch(s,{type:'support',effect:'family',target:'winning'});assert.equal(s.winner,seat,'Paid family scoring can win');
     }
-    for(const n of [1,2,3])for(const mode of ['vol','fan'])for(const spectators of [0,3,4])for(const sealed of [false,true]){
+    for(const n of [1,2,3])for(const mode of ['vol','fan'])for(const spectators of [0,3,4,6,7])for(const sealed of [false,true]){
       const s=setup('shion',seat),p=s.players[seat],q=s.players[1-seat];p.vol=100;p.songSeal=sealed;p.chips=0;
       q.fans=Array.from({length:spectators},(_,j)=>fan('light','enemy-'+j));s.row=[0,1,2].map(j=>fan('light','row-'+j));
       play(s,'shion',n,mode);assert.equal(s.pending,null);
-      assert.equal(p.chips,mode==='fan'&&!sealed&&spectators<=3?(n===3?2:1):0,'Only FAN rewards one/one/two after the <=3 spectator condition');
+      assert.equal(p.chips,mode==='fan'&&!sealed&&spectators<=6?(n===3?2:1):0,'Only FAN rewards one/one/two after the <=6 spectator condition');
       assert.equal(G.familyLimit(p),1);
     }
     {
