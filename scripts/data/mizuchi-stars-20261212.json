@@ -1,0 +1,82 @@
+{
+  "engineSha256": "b34c27f55921f1c66df247ce3ad9e8e9193aca01a69c94965ab48d1c09fba20b",
+  "policySha256": "e849168873f0dffde6d365bd4ea585c5fe206fd4eb80d22900e3c1d2cbd592d6",
+  "seed": 3121263,
+  "contextsPerOpponent": 8,
+  "totalGames": 5088,
+  "status": {
+    "finished": 5088
+  },
+  "raw": {
+    "file": "mizuchi-stars-20261212.jsonl.gz",
+    "sha256": "a5941aceb4a6252ef09eb1d140880caa866163b3fa88696ee15f2bc9b3b8e0c6"
+  },
+  "results": [
+    {
+      "slot": 0,
+      "policy": "live",
+      "games": 848,
+      "finished": 848,
+      "win": 47.64150943396226,
+      "first": 54.24528301886792,
+      "second": 41.0377358490566,
+      "specialSuccess": 0,
+      "completion": 0
+    },
+    {
+      "slot": 0,
+      "policy": "special",
+      "games": 848,
+      "finished": 848,
+      "win": 4.481132075471698,
+      "first": 5.89622641509434,
+      "second": 3.0660377358490565,
+      "specialSuccess": 4.481132075471698,
+      "completion": 11.084905660377359
+    },
+    {
+      "slot": 1,
+      "policy": "live",
+      "games": 848,
+      "finished": 848,
+      "win": 38.79716981132076,
+      "first": 45.75471698113208,
+      "second": 31.839622641509433,
+      "specialSuccess": 0,
+      "completion": 0
+    },
+    {
+      "slot": 1,
+      "policy": "special",
+      "games": 848,
+      "finished": 848,
+      "win": 2.1226415094339623,
+      "first": 3.30188679245283,
+      "second": 0.9433962264150944,
+      "specialSuccess": 2.1226415094339623,
+      "completion": 5.188679245283019
+    },
+    {
+      "slot": 2,
+      "policy": "live",
+      "games": 848,
+      "finished": 848,
+      "win": 38.679245283018865,
+      "first": 47.16981132075472,
+      "second": 30.18867924528302,
+      "specialSuccess": 0,
+      "completion": 0
+    },
+    {
+      "slot": 2,
+      "policy": "special",
+      "games": 848,
+      "finished": 848,
+      "win": 2.240566037735849,
+      "first": 3.0660377358490565,
+      "second": 1.4150943396226414,
+      "specialSuccess": 2.240566037735849,
+      "completion": 4.834905660377358
+    }
+  ]
+}
