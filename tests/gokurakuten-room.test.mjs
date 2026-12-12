@@ -14,7 +14,7 @@ for(const seat of [0,1]){
  let v=await req('/'+code,undefined,seat),card=v.state.players[0].hand.find(c=>c.owner==='kana'&&c.n===1);
  let d=await action(code,{type:'play',card:card.uid,actors:[0],mode:'vol'},seat);assert.equal(d.status,200);assert.equal(d.state.pending.kind,'kanaDrift');assert(d.state.pending.free);const denied=await action(code,{type:'choose',value:'borrow-kayo'},other);assert.equal(denied.status,400);assert.deepEqual((await req('/'+code,undefined,other)).state.pending.options,[]);
  const invalid=await action(code,{type:'choose',value:'borrow-tenko'},seat);assert.equal(invalid.status,400);
- d=await action(code,{type:'choose',value:'borrow-kayo'},seat);assert.equal(d.status,200);assert.equal(d.state.pending,null);assert.equal(d.state.players[0].chips,0);assert.equal(d.state.players[0].vol,40);assert(d.state.players[1].memory.some(c=>c.uid==='borrow-kayo'));assert(d.state.players[1].hand.every(c=>!c.owner));
+ d=await action(code,{type:'choose',value:'borrow-kayo'},seat);assert.equal(d.status,200);assert.equal(d.state.pending,null);assert.equal(d.state.players[0].chips,0);assert.equal(d.state.players[0].vol,50);assert(d.state.players[1].memory.some(c=>c.uid==='borrow-kayo'));assert(d.state.players[1].hand.every(c=>!c.owner));
  // Extra turns reset the turn clock while keeping the same player active; payload round-trips are authoritative.
  patch(code,r=>{const s=r.state,p=s.players[seat];s.active=seat;s.pending=null;s.queue=[];for(let j=0;j<8;j++)p.items.push({uid:'meat-'+s.serial++,item:'meat'});});
  let view=await req('/'+code,undefined,seat);d=await action(code,{type:'event',id:'tenko',memory:G.autoPay(view.state.players[0],'tenko')},seat);assert.equal(d.status,200);const turn=d.state.turn;

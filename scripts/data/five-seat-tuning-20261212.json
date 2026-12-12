@@ -1,0 +1,225 @@
+{
+  "baselineRevision": "078d7847ca44616e36c29661f9b24f30e6cffb6d",
+  "contextsPerOpponent": 16,
+  "seed": 3121211,
+  "targets": [
+    "madoka",
+    "akina",
+    "shion",
+    "kana",
+    "misa"
+  ],
+  "description": "53 enemy leaders, matched team/event/seed contexts, both seats; CPU heuristics change with rules",
+  "beforeSha256": "f77c7918befabb1061315aa35576318dff8e0076b7680d66693a15ac33953250",
+  "afterSha256": "4e0d595bc30cc6c350c01c910c9995c8c8706a0c24f78c97aea71befba784e76",
+  "totalGames": 33920,
+  "status": {
+    "finished": 33920
+  },
+  "raw": {
+    "file": "five-seat-tuning-20261212.jsonl.gz",
+    "sha256": "367284340a2a427b7fa10bc100bb81e716e3df6c838a2d5e6168bd247ca3d95c"
+  },
+  "results": [
+    {
+      "focus": "madoka",
+      "version": "before",
+      "role": "leader",
+      "games": 1696,
+      "finished": 1696,
+      "win": 59.492924528301884,
+      "first": 67.45283018867924,
+      "second": 51.533018867924525
+    },
+    {
+      "focus": "madoka",
+      "version": "before",
+      "role": "member",
+      "games": 1696,
+      "finished": 1696,
+      "win": 56.485849056603776,
+      "first": 62.617924528301884,
+      "second": 50.35377358490566
+    },
+    {
+      "focus": "madoka",
+      "version": "after",
+      "role": "leader",
+      "games": 1696,
+      "finished": 1696,
+      "win": 58.25471698113208,
+      "first": 66.86320754716981,
+      "second": 49.64622641509434
+    },
+    {
+      "focus": "madoka",
+      "version": "after",
+      "role": "member",
+      "games": 1696,
+      "finished": 1696,
+      "win": 55.95518867924528,
+      "first": 62.028301886792455,
+      "second": 49.882075471698116
+    },
+    {
+      "focus": "akina",
+      "version": "before",
+      "role": "leader",
+      "games": 1696,
+      "finished": 1696,
+      "win": 39.85849056603774,
+      "first": 44.575471698113205,
+      "second": 35.14150943396226
+    },
+    {
+      "focus": "akina",
+      "version": "before",
+      "role": "member",
+      "games": 1696,
+      "finished": 1696,
+      "win": 46.698113207547166,
+      "first": 53.41981132075472,
+      "second": 39.97641509433962
+    },
+    {
+      "focus": "akina",
+      "version": "after",
+      "role": "leader",
+      "games": 1696,
+      "finished": 1696,
+      "win": 46.344339622641506,
+      "first": 52.240566037735846,
+      "second": 40.448113207547166
+    },
+    {
+      "focus": "akina",
+      "version": "after",
+      "role": "member",
+      "games": 1696,
+      "finished": 1696,
+      "win": 46.93396226415094,
+      "first": 53.655660377358494,
+      "second": 40.2122641509434
+    },
+    {
+      "focus": "shion",
+      "version": "before",
+      "role": "leader",
+      "games": 1696,
+      "finished": 1696,
+      "win": 42.570754716981135,
+      "first": 48.70283018867924,
+      "second": 36.43867924528302
+    },
+    {
+      "focus": "shion",
+      "version": "before",
+      "role": "member",
+      "games": 1696,
+      "finished": 1696,
+      "win": 45.695754716981135,
+      "first": 52.594339622641506,
+      "second": 38.79716981132076
+    },
+    {
+      "focus": "shion",
+      "version": "after",
+      "role": "leader",
+      "games": 1696,
+      "finished": 1696,
+      "win": 42.511792452830186,
+      "first": 48.58490566037736,
+      "second": 36.43867924528302
+    },
+    {
+      "focus": "shion",
+      "version": "after",
+      "role": "member",
+      "games": 1696,
+      "finished": 1696,
+      "win": 46.58018867924528,
+      "first": 54.009433962264154,
+      "second": 39.15094339622642
+    },
+    {
+      "focus": "kana",
+      "version": "before",
+      "role": "leader",
+      "games": 1696,
+      "finished": 1696,
+      "win": 49.823113207547166,
+      "first": 55.89622641509434,
+      "second": 43.75
+    },
+    {
+      "focus": "kana",
+      "version": "before",
+      "role": "member",
+      "games": 1696,
+      "finished": 1696,
+      "win": 45.990566037735846,
+      "first": 52.47641509433962,
+      "second": 39.50471698113208
+    },
+    {
+      "focus": "kana",
+      "version": "after",
+      "role": "leader",
+      "games": 1696,
+      "finished": 1696,
+      "win": 53.360849056603776,
+      "first": 59.31603773584906,
+      "second": 47.405660377358494
+    },
+    {
+      "focus": "kana",
+      "version": "after",
+      "role": "member",
+      "games": 1696,
+      "finished": 1696,
+      "win": 45.990566037735846,
+      "first": 52.7122641509434,
+      "second": 39.2688679245283
+    },
+    {
+      "focus": "misa",
+      "version": "before",
+      "role": "leader",
+      "games": 1696,
+      "finished": 1696,
+      "win": 51.945754716981135,
+      "first": 57.54716981132076,
+      "second": 46.344339622641506
+    },
+    {
+      "focus": "misa",
+      "version": "before",
+      "role": "member",
+      "games": 1696,
+      "finished": 1696,
+      "win": 55.18867924528302,
+      "first": 61.43867924528302,
+      "second": 48.93867924528302
+    },
+    {
+      "focus": "misa",
+      "version": "after",
+      "role": "leader",
+      "games": 1696,
+      "finished": 1696,
+      "win": 50.825471698113205,
+      "first": 56.367924528301884,
+      "second": 45.283018867924525
+    },
+    {
+      "focus": "misa",
+      "version": "after",
+      "role": "member",
+      "games": 1696,
+      "finished": 1696,
+      "win": 50,
+      "first": 55.306603773584904,
+      "second": 44.693396226415096
+    }
+  ]
+}

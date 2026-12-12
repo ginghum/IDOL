@@ -11,6 +11,6 @@ click('close');assert.equal(JSON.stringify(state),snapshot,'Cancelling is free')
 state=IDOL.peerAction(state,{type:'end'},0);state=IDOL.peerAction(state,{type:'end'},1);state.players[0].chips=3;render();click('family-support');assert.equal(modal.from,'core');assert.match($('#modal').innerHTML,/コアファンから移動/);click('family-target','light');assert.equal(state.players[0].familyPoints,1);assert.equal(state.players[1].fans[0].family,undefined);
 state=IDOL.peerAction(state,{type:'end'},0);state=IDOL.peerAction(state,{type:'end'},1);state.players[0].moeFreeSupport=1;state.players[0].chips=0;render();click('free-support');assert.match($('#modal').innerHTML,/無料：家族を置く／移す/);click('free-family');assert.match($('#modal').innerHTML,/無料の声援効果を1回/);click('family-target','core');assert.equal(state.players[0].chips,0);assert.equal(state.players[0].moeFreeSupport,0);
 assert.match(CHAR.shion.skill,/自分の各ターンに1回/);assert.deepEqual(EVENTS.shion.cost,[3,6]);
-for(const n of [1,2,3]){const d=IDOL.detail({owner:'shion',n});assert(!d.volText);assert.match(d.fanText,/3人以下/);assert(d.fanText.includes('声援チップを'+(n===3?2:1)+'枚'));}
+for(const n of [1,2,3]){const d=IDOL.detail({owner:'shion',n});assert(!d.volText);assert.match(d.fanText,/6人以下/);assert(d.fanText.includes('声援チップを'+(n===3?2:1)+'枚'));}
 `)(document,{getItem:()=>null,setItem(){}},()=>0,()=>{},assert,listeners);
 console.log('Shion UI: paid/free family action, cancellation, movement, once-per-turn display, capacity and card descriptions passed.');
