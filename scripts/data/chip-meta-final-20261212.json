@@ -1,0 +1,102 @@
+{
+  "baselineRevision": "c89fdc96144550150420ddc35e9707c68833caf5",
+  "contextsPerOpponent": 16,
+  "seed": 3121203,
+  "targets": [
+    "kagami",
+    "mimino"
+  ],
+  "description": "53 enemy leaders, matched team/event/seed contexts, both seats; CPU heuristics change with rules",
+  "beforeSha256": "ce9d2ebd73792521e21e24c9bf28bc167b1662225e8988e9f4555c45470d5376",
+  "afterSha256": "f77c7918befabb1061315aa35576318dff8e0076b7680d66693a15ac33953250",
+  "totalGames": 13568,
+  "status": {
+    "finished": 13568
+  },
+  "raw": {
+    "file": "chip-meta-final-20261212.jsonl.gz",
+    "sha256": "9bfe0b233d3e7194b087a94a376a5b1cdf5d26a8156271db2bca502717fa8683"
+  },
+  "results": [
+    {
+      "focus": "kagami",
+      "version": "before",
+      "role": "leader",
+      "games": 1696,
+      "finished": 1696,
+      "win": 47.405660377358494,
+      "first": 53.301886792452834,
+      "second": 41.509433962264154
+    },
+    {
+      "focus": "kagami",
+      "version": "before",
+      "role": "member",
+      "games": 1696,
+      "finished": 1696,
+      "win": 50.05896226415094,
+      "first": 57.54716981132076,
+      "second": 42.570754716981135
+    },
+    {
+      "focus": "kagami",
+      "version": "after",
+      "role": "leader",
+      "games": 1696,
+      "finished": 1696,
+      "win": 57.90094339622642,
+      "first": 61.08490566037736,
+      "second": 54.716981132075475
+    },
+    {
+      "focus": "kagami",
+      "version": "after",
+      "role": "member",
+      "games": 1696,
+      "finished": 1696,
+      "win": 46.992924528301884,
+      "first": 52.47641509433962,
+      "second": 41.509433962264154
+    },
+    {
+      "focus": "mimino",
+      "version": "before",
+      "role": "leader",
+      "games": 1696,
+      "finished": 1696,
+      "win": 50.884433962264154,
+      "first": 57.31132075471698,
+      "second": 44.45754716981132
+    },
+    {
+      "focus": "mimino",
+      "version": "before",
+      "role": "member",
+      "games": 1696,
+      "finished": 1696,
+      "win": 50.884433962264154,
+      "first": 57.075471698113205,
+      "second": 44.693396226415096
+    },
+    {
+      "focus": "mimino",
+      "version": "after",
+      "role": "leader",
+      "games": 1696,
+      "finished": 1696,
+      "win": 58.431603773584904,
+      "first": 63.089622641509436,
+      "second": 53.77358490566038
+    },
+    {
+      "focus": "mimino",
+      "version": "after",
+      "role": "member",
+      "games": 1696,
+      "finished": 1696,
+      "win": 57.31132075471698,
+      "first": 60.37735849056604,
+      "second": 54.24528301886792
+    }
+  ]
+}
