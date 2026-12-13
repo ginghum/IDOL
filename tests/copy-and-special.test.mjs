@@ -10,6 +10,6 @@ for(const G of [server,browser]){
 const code=html.match(/<script>([\s\S]*?)<\/script>/)[1],nodes=new Map(),document={querySelector(k){if(!nodes.has(k))nodes.set(k,{innerHTML:'',querySelector:()=>null});return nodes.get(k);},addEventListener(){}};
 new Function('document','localStorage','setTimeout','clearTimeout','assert',code+String.raw`
 rosterFilter='all';rosterGroup='all';for(const q of ['寐羅莉乃愛夏羽','ぬらりのあげは','塗離愛夏羽','ぬらりあげは']){rosterQuery=q;assert.deepEqual(rosterIDs(),['ageha']);}
-rosterQuery='';rosterFilter='series-special';assert.equal(rosterIDs().length,0);eventFilter='series-special';assert.equal(compactEventIDs().length,16);assert.match(compactFiltersHTML(),/series-special/);assert.match(compactEventsHTML(),/スペシャル/);assert.match(eventChoicesHTML(),/スペシャル/);assert.match(legacySetupHTML(),/スペシャル/);
+rosterQuery='';rosterFilter='series-special';assert.equal(rosterIDs().length,0);eventFilter='series-special';assert.equal(compactEventIDs().length,22);assert.match(compactFiltersHTML(),/series-special/);assert.match(compactEventsHTML(),/スペシャル/);assert.match(eventChoicesHTML(),/スペシャル/);assert.match(legacySetupHTML(),/スペシャル/);
 `)(document,{getItem:()=>null,setItem(){}},()=>0,()=>{},assert);
 console.log('Copy and tiers: both engines, renamed identity/aliases, fixed 9/45 and 16/65 boundaries, future Special, Queen wording/base values and compact/legacy empty filters passed');

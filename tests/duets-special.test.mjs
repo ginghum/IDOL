@@ -10,7 +10,7 @@ for(const G of [server,browser])for(const seat of [0,1]){
  function use(s,id){const p=s.players[seat];G.dispatch(s,{type:'event',id,memory:G.autoPay(p,id)});}
  function settle(s){let k=0;while(s.pending&&s.winner===null){assert(++k<100);G.dispatch(s,G.ai(s));}}
  function bad(s,a,who=seat){const before=JSON.stringify(s);assert.throws(()=>G.peerAction(s,a,who));assert.equal(JSON.stringify(s),before);}
- assert.equal(Object.keys(G.DUETS).length,16);
+ assert.equal(Object.keys(G.DUETS).length,19);
  for(const [id,d] of Object.entries(G.DUETS)){assert.equal(G.cardSeries('event',id),'special');assert(!G.EXTRA_CARDS.events.includes(id));assert.throws(()=>assertBalanceEvents([id]));}
  for(const id of ids){const s=make(id),p=s.players[seat],d=G.DUETS[id];pay(s,id);if(id==='ovation'){p.goal=c('kazuna');p.goalTurn=s.turn;}assert(G.eventOK(s,seat,id));const paid=G.autoPay(p,id);assert(G.paymentOK(p,id,paid));bad(s,{type:'event',id,memory:[...paid.slice(1),paid[1]]});bad(s,{type:'event',id,memory:paid},1-seat);p.memory=p.memory.filter(x=>x.owner!==d.members[1]);while(p.memory.length<d.cost[1])p.memory.push(c(d.members[0]));assert(!G.paymentOK(p,id,G.autoPay(p,id)));p.items=[{uid:'m'+serial++,item:'meat'},{uid:'m'+serial++,item:'meat'}];assert(G.paymentOK(p,id,G.autoPay(p,id)));p.team[1]='natsume';assert(!G.eventOK(s,seat,id));}
  {const s=make('lastCall','hibiki'),p=s.players[seat];pay(s,'lastCall');p.vol=370;p.ready=[false,true,false];use(s,'lastCall');settle(s);assert.equal(p.vol,400);assert.deepEqual(p.ready,[false,true,false]);assert.equal(G.drinkItems(p).length,2);assert(G.drinkItems(p).every(x=>x.item==='drinkPurple'));assert(!G.eventOK(s,seat,'lastCall'));}
