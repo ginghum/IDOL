@@ -44,7 +44,7 @@ for(const G of [server,browser]){
  // Generic three-person additional effects repeat; base values/leader procs/mods never do.
  for(const owner of ['kayo','hana','chris','mio','miyabi','shion','urumi','rai'])for(const mode of ['vol','fan']){
   const s=setup('juliet',0,['juliet',owner,'minerva']),p=s.players[0],q=s.players[1];lightRow(s);p.vol=100;p.chips=2;q.vol=100;give(s,0,owner,3);const h=p.hand.length;play(s,0,owner,3,mode,owner==='miyabi'?{debuff:true}:{});settle(s);
-  if(mode==='vol'){if(owner!=='urumi')assert.equal(p.vol,130,owner+' base VOL once');if(owner==='kayo')assert.equal(p.hand.length,h+1);if(owner==='hana')assert.equal(p.chips,4);if(owner==='chris')assert.equal(p.wealth,2);if(owner==='mio')assert.equal(p.experience,4);if(owner==='miyabi'){assert.equal(q.vol,60);assert.equal(p.chips,0);}}
+  if(mode==='vol'){if(owner!=='urumi')assert.equal(p.vol,130,owner+' base VOL once');if(owner==='kayo')assert.equal(p.hand.length,h+3);if(owner==='hana')assert.equal(p.chips,4);if(owner==='chris')assert.equal(p.wealth,2);if(owner==='mio')assert.equal(p.experience,4);if(owner==='miyabi'){assert.equal(q.vol,60);assert.equal(p.chips,0);}}
   if(mode==='fan'){assert.equal(p.fans.length,3,owner+' base FAN once');if(owner==='shion')assert.equal(p.chips,6);}
  }
 
