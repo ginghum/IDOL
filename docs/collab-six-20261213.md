@@ -43,4 +43,8 @@
 
 - `node --test tests/*.test.mjs room-server/*.test.mjs`：全129ファイル成功。両エンジン・両席、6種の支払い/肉/候補なし、回収/上限/改造/強制捨て札/正確な1人獲得、時間切れ、権限・秘匿・リトライ、UI/画像/分類/ランダム除外を確認。
 - `git diff --check` 成功。
-- 公開後のGitHub/Pages/Sitesの記録は引き継ぎ台帳へ追記する。公開2席実操作・スマホ実機での目視は未確認。
+- preflight：両エンジン一致・天子/時音の定義と素材確認が成功。
+- [PR #67](https://github.com/ginghum/IDOL/pull/67) mainマージ `b63dd57d795cb9085fbf7ec79fb8256eba7ae062`。最終PR Game rules 49061157457、main Game rules 49061367643、Pages 49061366552 が成功。
+- Sites：ソース `e2752b157940bbbae378999bf75c33afa4dda41e`、最終版107、`appgdep_6b1e0f8ce174819195e9d24ee1446641` 公開成功。クイズ結果もトリオ曲名表示。既存public/R2維持。Sitesルーム・部屋番号テスト・ビルド成功。
+- 公開HTML SHA-256 `4202f09def2650f620e75d270177f6a3e343b4f4892e33f9af633352ad890d43`。HTTP 200・手元の検証済みHTMLとバイト一致。新6画像も上表のハッシュと全件一致。公開health HTTP 200・storage:true。
+- 公開版でのブラウザ目視・公開2席実操作・スマホ実機での目視は未確認。勝率の測定は行っていない。
