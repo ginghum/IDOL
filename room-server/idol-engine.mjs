@@ -208,7 +208,7 @@ function familyChoice(s,i,atEnd=false){
 }
 function resolveMadokaQuiz(s,z,value){
  const i=1-z.p,p=s.players[i],cards=p.deck.splice(0,z.event?3:1),guess=Number(value);
- s.quizLast={id:uid(s),guess,event:z.event,cards:cards.map(c=>({name:song(c).name,art:songArt(c),n:c.n}))};
+ s.quizLast={id:uid(s),guess,event:z.event,trio:!!z.trio,cards:cards.map(c=>({name:song(c).name,art:songArt(c),n:c.n}))};
  let leaderDraw=false;
  for(const c of cards){
   const correct=c.n===guess;

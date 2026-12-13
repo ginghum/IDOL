@@ -543,7 +543,7 @@ function familyChoice(s,i,atEnd=false){
 }
 function resolveMadokaQuiz(s,z,value){
  const i=1-z.p,p=s.players[i],cards=p.deck.splice(0,z.event?3:1),guess=Number(value);
- s.quizLast={id:uid(s),guess,event:z.event,cards:cards.map(c=>({name:song(c).name,art:songArt(c),n:c.n}))};
+ s.quizLast={id:uid(s),guess,event:z.event,trio:!!z.trio,cards:cards.map(c=>({name:song(c).name,art:songArt(c),n:c.n}))};
  let leaderDraw=false;
  for(const c of cards){
   const correct=c.n===guess;
@@ -2101,7 +2101,7 @@ function quizSummary(quiz){
 }
 function moveNotice(){let m=lastMove;lastMove=null;
  const quiz=state?.quizLast;
- if(quiz&&lastQuizShown!==quiz.id){lastQuizShown=quiz.id;m={who:'円のクイズ',title:quiz.event?'RES: BATTLE':'クイズ結果',art:quiz.cards[0]?.art,detail:esc(quizSummary(quiz))};}
+ if(quiz&&lastQuizShown!==quiz.id){lastQuizShown=quiz.id;m={who:'円のクイズ',title:quiz.trio?TRIOS.allOurKids.event:quiz.event?'RES: BATTLE':'クイズ結果',art:quiz.cards[0]?.art,detail:esc(quizSummary(quiz))};}
  if(!m)return '';if(m.art==='special-curtain')return '<div class="move-announcement">'+curtainArt(state.players[state.winner??0].star)+'<div><strong>終演</strong><small>主役の代表作完成・特殊勝利</small></div></div>';return `<div class="move-announcement">${m.art?art(m.art):''}<div><b>${m.who}</b><strong>${m.title}</strong><small>${m.detail}</small></div></div>`;}
 
 function costLabel(d){if(d.event==='天上天下'&&d.cost[1]===7)return '任意7メモリー（蛟採用時は5枚）';if(d.costMembers)return Object.entries(d.costMembers).map(([id,n])=>CHAR[id].short+' '+n+'枚以上').join('・')+'を含む、合計ちょうど'+d.cost[1]+'メモリー';if(d.costEach)return d.short+'のメモリー'+d.costSelf+'枚＋他メンバー各'+d.costEach+'枚、合計'+d.cost[1]+'枚';return d.cost[0]?d.short+' '+d.cost[0]+'枚以上を含む、合計ちょうど'+d.cost[1]+'メモリー':'合計ちょうど'+d.cost[1]+'メモリー';}
