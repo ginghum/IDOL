@@ -34,4 +34,6 @@
 - `node --test tests/*.test.mjs room-server/*.test.mjs`：130件成功。
 - `tests/guide-completeness.test.mjs`：54人の注意事項、特殊4種・改造4種、全22コラボ、現行定義のコスト追従、6分類切替、資源・くじ・購入先、選択待ち対戦中の参照で状態が変わらないこと、画像実在、表のアクセシビリティを確認。
 - ガイド・ギャラリーの既存回帰テストとpreflight（shion）成功。埋め込み/サーバーエンジン一致。エンジン差分なし。PRISMのJSON定義はpreflightのキャラ抽出対象外のため、アゲハはガイドテストで確認。
-- 勝率測定なし。サーバールール変更がないためSitesの再デプロイは不要。公開後のCI・ページ・画面確認は引き継ぎ台帳へ記録する。
+- 勝率測定なし。サーバールール変更がないためSitesの再デプロイは不要。[PR #68](https://github.com/ginghum/IDOL/pull/68) mainマージ `b42f8cdddb502f35e91d566deef0a7ecbbdcfbac`。PR Game rules 49077309738、main Game rules 49077448351、Pages 49077447165 が成功。
+- 公開HTMLはHTTP 200・手元の検証済み版とバイト一致。SHA-256 `a47edcbef5af865bf92bb8dffb0cfd0e44dd5ff78002972d49775bc6931f21dd`。
+- 公開ブラウザで6分類の切替、特殊カード4種・改造4種の画像読込（全てnaturalWidth>0）、アイテム/資源/買い物/くじの表、デュエット19/トリオ3の見出しと全22曲の個別補足、アゲハの予告/未来の説明を確認。画面を確認タブとして保持。スマホ実機での目視は未実施。
