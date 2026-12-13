@@ -19,4 +19,5 @@ FAN効果・必要VOL・初期VOL/手札・声援のVOL変換・イベントは�
 - `node --test tests/*.test.mjs room-server/*.test.mjs`：全132件成功。両エンジン一致preflight成功。
 - 同条件の旧版/新版比較3456試合、全件完了。CPU評価の基本VOLも変わるため、合計値が通常同じでも操作・勝率は完全一致しない。数値と区間は[最新Tier表](tier-current-20261213.md)に掲載。
 - Sitesソース `a91532373f9f269ff653754aed6fafbeef1dfa74`、版108、`appgdep_6b1e4965543c819193f0ceed7596eb0f` の公開成功。既存public/R2を維持。Sites側ルーム・部屋番号テスト・ビルド成功。
-- GitHub/Pagesの公開確認は引き継ぎ台帳に記録する。スマホ実機は未確認。
+- [PR #69](https://github.com/ginghum/IDOL/pull/69) mainマージ `9fe179c884555c3432e89d9008b82cc4c1f89125`。PR Game rules 49082456795、main Game rules 49082620744、Pages 49082619623 成功。
+- 公開HTML SHA-256 `95d7e0d34d38b3b279dc93c843e43872252e1004c8cb25f8091c6252310dcc48`。公開ゲーム・Tier表・CSVは検証版とバイト一致。ブラウザで基本VOL20/30/40と追加効果なしを確認。API health HTTP 200・storage:true。スマホ実機と公開2席実操作は未確認。
