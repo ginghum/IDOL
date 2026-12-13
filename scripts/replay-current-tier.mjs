@@ -1,0 +1,4 @@
+import fs from 'node:fs';import {gunzipSync} from 'node:zlib';import assert from 'node:assert/strict';import {play,configFor} from './tier-current.mjs';
+const p='scripts/data/tier-current-20261213',m=JSON.parse(fs.readFileSync(p+'.json','utf8')),rows=gunzipSync(fs.readFileSync(p+'.jsonl.gz')).toString().trim().split('\n').map(JSON.parse);let checks=0;
+for(let id=0;id<m.ids.length;id++)for(const role of [0,1])for(const seat of [0,1]){const context=(id*7+role*11+seat*3)%m.contextsPerRole,row=rows.find(r=>r[0]===id&&r[1]===role&&r[2]===context&&r[3]===0&&r[4]===seat);assert(row);const result=play(configFor(m.contexts[context],m.ids[id],role===0?'leader':'member',0,seat),m.limit);assert.deepEqual([result.status,result.winner,result.turns,result.steps,result.scores[seat],result.scores[1-seat],result.special],row.slice(5));checks++;}
+console.log(JSON.stringify({replayed:checks,matched:checks,engine:m.engineSha256}));

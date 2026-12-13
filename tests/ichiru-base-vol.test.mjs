@@ -1,0 +1,12 @@
+import assert from 'node:assert/strict';import {readFileSync} from 'node:fs';import {IDOL as server} from '../room-server/idol-engine.mjs';
+const html=readFileSync(new URL('../index.html',import.meta.url),'utf8'),source=html.match(/const IDOL = \(\(\) => \{[\s\S]*?\n\}\)\(\);/)[0],browser=new Function(source+';return IDOL')();let serial=0;
+for(const G of [server,browser])for(const seat of [0,1]){
+ function make(lead='juliet'){const own=['ichiru','juliet','kana'],enemy=['kayo','hana','natsume'],s=seat?G.create(enemy,'kayo',own,lead,seat,42,enemy,own):G.create(own,lead,enemy,'kayo',seat,42,own,enemy);s.pending=null;s.queue=[];return s;}
+ const card=(owner,n,mod)=>({uid:'base-'+serial++,owner,n,...(mod?{mod}:{})});
+ const settle=s=>{let n=0;while(s.pending){assert(++n<30);G.dispatch(s,G.ai(s));}};
+ for(const n of [1,2,3])for(const sealed of [false,true])for(const mod of [null,'power']){const s=make(),p=s.players[seat],c=card('ichiru',n,mod);p.hand=[c];p.ready=[true,true,true];p.vol=40;p.songSeal=sealed;assert.equal(G.detail(c).vol,n*10+10+(mod?20:0));assert.equal(G.detail(c).volText,'');G.dispatch(s,{type:'play',card:c.uid,mode:'vol',actors:G.actors(p,c)});settle(s);assert.equal(p.vol,40+n*10+10+(mod?20:0),'Juliet never repeats folded VOL');assert.equal(p.memory.filter(x=>x.uid===c.uid).length,1);}
+ {const s=make('kana'),p=s.players[seat];p.vol=40;p.discard=[card('ichiru',3)];const c=card('kana',3);p.hand=[c];assert(!G.driftSources(s,seat,3,'vol').some(x=>x.owner==='ichiru'));assert(G.driftSources(s,seat,3,'fan').some(x=>x.owner==='ichiru'));G.dispatch(s,{type:'play',card:c.uid,mode:'vol',actors:[0,1,2]});settle(s);assert.equal(p.vol,70);assert.equal(s.pending,null);}
+ {const s=make('ichiru'),p=s.players[seat];p.vol=190;const c=card('ichiru',3);p.hand=[c];G.dispatch(s,{type:'play',card:c.uid,mode:'vol',actors:[0,1,2]});settle(s);assert.equal(p.vol,200);}
+ {const s=make('ichiru'),p=s.players[seat];p.vol=160;p.hand=[card('ichiru',3)];s.row.forEach(f=>f.type='light');s.audience.forEach(f=>f.type='light');G.dispatch(s,{type:'play',card:p.hand[0].uid,mode:'fan',actors:[0,1,2]});assert.equal(s.pending.op,'ichiruFan');G.dispatch(s,{type:'choose',value:'use'});settle(s);assert.equal(p.vol,100);assert.equal(p.fans.length,5);}
+}
+console.log('Ichiru base VOL: both engines/seats, +20/30/40, seals, Juliet, modification, Drift VOL exclusion/FAN preservation, caps and FAN payment passed');

@@ -21,7 +21,7 @@ for(const G of [server,browser]){
    const own=[id,'hana','kayo'];const s=setup('hana',seat,own),p=s.players[seat];row(s);p.songSeal=sealed;p.chips=5;
    const before=p.chips,h=p.hand.length,c=play(s,seat,id,n,mode);settle(s);
    assert.equal(p.memory.filter(x=>x.uid===c.uid).length,1,id);assert.equal(p.ready.filter(Boolean).length,3-n+(p.queenReadyTurn===s.turn?1:0));assert(Number.isFinite(G.score(p)));
-   if(mode==='vol')assert.equal(p.vol,100+n*10+(!sealed&&id==='ichiru'?10:0));
+   if(mode==='vol')assert.equal(p.vol,100+n*10+(id==='ichiru'?10:0));
    if(sealed&&mode==='fan')assert.equal(p.fans.length,n);
    if(id==='ageha')assert.equal(p.hand.length,h+(!sealed?(mode==='vol'?1:n===3?2:0):0));
    if(!sealed&&id==='queen')assert.equal(p.chips-before,mode==='vol'?1:n===3?2-(p.queenReadyTurn===s.turn?3:0):0);

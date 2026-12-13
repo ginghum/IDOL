@@ -1,0 +1,38 @@
+{
+  "beforeRevision": "54e63ee5fc5e5b4aa818c40046ef3a943ef119d1",
+  "beforeEngineSha256": "1ac3c2d6e7dc81164563fa06d6003d4adad48342fc62550ccbbf979dda9daa92",
+  "afterEngineSha256": "b38d2de4ec2cfd3d5b37c6adb2a3febf1298d97636d65f1866d152d20208b827",
+  "totalGames": 3456,
+  "seed": 3121340,
+  "perLeader": 8,
+  "raw": {
+    "file": "ichiru-base-vol-20261213.jsonl.gz",
+    "sha256": "a3bfdde739cad3d69d4499a243368d3d0b57bf5d18c9f59ae821671919299070"
+  },
+  "results": [
+    {
+      "role": "leader",
+      "gamesEach": 864,
+      "before": 43.98148148148148,
+      "after": 46.75925925925926,
+      "delta": {
+        "estimate": 2.7777777777777777,
+        "low": -0.8180084123179727,
+        "high": 6.373563967873527,
+        "clusters": 432
+      }
+    },
+    {
+      "role": "member",
+      "gamesEach": 864,
+      "before": 50.92592592592593,
+      "after": 54.05092592592593,
+      "delta": {
+        "estimate": 3.125,
+        "low": -0.6159376405208271,
+        "high": 6.865937640520828,
+        "clusters": 432
+      }
+    }
+  ]
+}
