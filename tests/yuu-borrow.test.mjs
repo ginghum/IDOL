@@ -1,0 +1,38 @@
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+import {IDOL as server} from '../room-server/idol-engine.mjs';
+const raw=readFileSync(new URL('../index.html',import.meta.url),'utf8').match(/const IDOL = \(\(\) => \{[\s\S]*?\n\}\)\(\);/)[0];
+const browser=new Function(raw+';return IDOL')();let serial=0;
+for(const G of [server,browser])for(const seat of [0,1]){
+const card=(owner,n=1)=>({uid:'borrow-'+serial++,owner,n});
+function make(leader='yuu',team=['yuu','hana','juliet'],events=team){const other=['hana','kayo','natsume'];const s=seat?G.create(other,'hana',team,leader,seat,911,other,events):G.create(team,leader,other,'hana',seat,911,events,other);s.pending=null;s.queue=[];s.row=Array.from({length:3},()=>({uid:'light-'+serial++,type:'light',lock:null}));s.audience=Array.from({length:35},()=>({uid:'light-'+serial++,type:'light',lock:null}));s.players[seat].vol=100;return s;}
+function settle(s){let n=0;while(s.pending&&s.winner===null){assert(++n<100);G.dispatch(s,G.ai(s));}}
+function play(s,n=1,owner='yuu',mode='fan'){const p=s.players[seat],c=card(owner,n);p.hand.push(c);p.ready=[true,true,true];G.dispatch(s,{type:'play',card:c.uid,actors:G.actors(p,c),mode});return c;}
+function choose(s,v='use'){G.dispatch(s,{type:'choose',value:v});settle(s);}
+function cycle(s){G.dispatch(s,{type:'end',skipEndSkill:true});settle(s);G.dispatch(s,{type:'end',skipEndSkill:true});settle(s);}
+for(const n of [1,2,3])for(const leader of ['yuu','hana']){
+ const s=make(leader),p=s.players[seat];p.vol=G.song({owner:'yuu',n}).need-1;const c=card('yuu',n);p.hand.push(c);const a={type:'play',card:c.uid,actors:G.actors(p,c),mode:'fan'},snap=JSON.stringify(s);assert.equal(G.requiredVoltage(p,c),40+20*n);assert.throws(()=>G.peerAction(s,a,seat));assert.equal(JSON.stringify(s),snap);p.vol++;G.dispatch(s,a);assert.equal(s.pending.kind,'yuuBorrow');assert.equal(p.fans.length,0,'base and extra acquired together');const before=JSON.stringify(s);assert.throws(()=>G.peerAction(s,{type:'choose',value:'use'},1-seat));assert.equal(JSON.stringify(s),before);choose(s);assert.equal(p.fans.length,n+1);assert(p.borrowDue);assert.equal(p.borrowAmount,20);assert.equal(p.vol,40+20*n);const h=p.hand.length,chips=p.chips;cycle(s);assert.equal(p.vol,20+20*n);assert(!p.borrowDue);assert.equal(p.borrowAmount,0);assert.equal(p.hand.length,h+(leader==='yuu'?2:1));assert.equal(p.chips,chips+(leader==='yuu'?2:0));p.vol=100;play(s);assert.equal(s.pending.kind,'yuuBorrow','repayment turn can borrow again');
+}
+// Skip is free; timeout chooses the first option and leaves the once-per-turn right available.
+for(const timeout of [false,true]){const s=make(),p=s.players[seat];play(s);if(timeout)G.timeout(s);else choose(s,'skip');assert(!p.borrowDue);assert.equal(p.yuuBorrowTurn,undefined);assert.equal(p.fans.length,1);if(timeout){assert.equal(s.active,1-seat);G.dispatch(s,{type:'end',skipEndSkill:true});settle(s);}play(s);assert.equal(s.pending.kind,'yuuBorrow');choose(s);play(s);assert.equal(s.pending,null);assert.equal(p.fans.length,4);assert.equal(p.borrowAmount,20);}
+// Sealed extras and VOL never offer borrowing; a spent right survives JSON and a leader change.
+{const s=make(),p=s.players[seat];p.songSeal=true;play(s);assert(!s.pending);assert(!p.borrowDue);p.songSeal=false;play(s,1,'yuu','vol');assert(!s.pending);assert(!p.borrowDue);play(s);choose(s);p.leader='hana';const copy=JSON.parse(JSON.stringify(s));play(copy);assert(!copy.pending);assert.equal(copy.players[seat].borrowAmount,20);}
+// Juliet repeats the extra, not the once-per-turn bonus or debt. Simultaneous acquisition resolves trouble correctly.
+{const s=make('juliet'),p=s.players[seat];s.row=[{uid:'trouble',type:'trouble',lock:null},{uid:'core',type:'core',lock:null},{uid:'light',type:'light',lock:null}];play(s,3);choose(s);assert(!s.pending);assert.equal(p.fans.length,3);assert(!p.fans.some(f=>f.uid==='core'));assert.equal(p.borrowAmount,20);assert.equal(s.log.filter(x=>x.startsWith('釉の前借り：')).length,1);}
+{const s=make('juliet'),p=s.players[seat];play(s,3);choose(s,'skip');assert(!s.pending,'a skipped bonus is not offered again as a separate repeat acquisition');assert.equal(p.fans.length,3);assert(!p.borrowDue);play(s);assert.equal(s.pending.kind,'yuuBorrow');}
+// Truncated debt and protection settle once; only a real decrease pays the leader reward.
+for(const vol of [0,10,20])for(const guard of [false,true]){const s=make(),p=s.players[seat];play(s);choose(s);p.vol=vol;p.volGuard=guard;const h=p.hand.length;cycle(s);assert.equal(p.vol,guard?vol:Math.max(0,vol-20));assert.equal(p.hand.length,h+1+Number(vol>0&&!guard));assert.equal(p.chips,vol>0&&!guard?2:0);assert(!p.borrowDue);cycle(s);assert.equal(p.vol,guard?vol:Math.max(0,vol-20));}
+// Debt -> reward -> dedicated event -> normal draw. Legacy debts remain 10%, collab debt never stacks.
+{const s=make(),p=s.players[seat];play(s);choose(s);p.tomorrowEvent=true;p.vol=10;const h=p.hand.length;cycle(s);assert.equal(p.vol,30);assert.equal(p.hand.length,h+4);const debt=s.log.findIndex(x=>x==='前借り：VOL－20％'),reward=s.log.findIndex(x=>x.startsWith('計画なんていらない：')),event=s.log.findIndex(x=>x.startsWith('フライング・ハッピー！：'));assert(debt<reward&&reward<event);}
+{const s=make(),p=s.players[seat];p.vol=50;p.borrowDue=true;const h=p.hand.length;cycle(s);assert.equal(p.vol,40);assert.equal(p.hand.length,h+2);}
+for(const eventFirst of [false,true]){const s=make('yuu',['yuu','chris','hana'],['yuu','borrowedWarmth','hana']),p=s.players[seat];p.memory=Array.from({length:6},(_,j)=>card(j<2?'yuu':j<4?'chris':'hana'));const event=()=>G.dispatch(s,{type:'event',id:'borrowedWarmth',memory:G.autoPay(p,'borrowedWarmth')});if(eventFirst)event();play(s);choose(s);if(!eventFirst)event();assert.equal(p.borrowAmount,20);cycle(s);assert.equal(p.vol,80);assert.equal(s.log.filter(x=>x.startsWith('前借り：')).length,1);assert.equal(s.log.filter(x=>x.startsWith('計画なんていらない：')).length,1);}
+// A rehearsal borrows using its printed base FAN, and shares the cap with ordinary songs.
+{const s=make(),p=s.players[seat];p.rehearsal=card('yuu',3);G.dispatch(s,{type:'end',skipEndSkill:true});settle(s);G.dispatch(s,{type:'end',skipEndSkill:true});assert.equal(s.pending.kind,'kokoneUse');const aa=s.pending.options.find(x=>x!=='skip');G.dispatch(s,{type:'choose',value:aa});assert.equal(s.pending.kind,'yuuBorrow');choose(s);assert.equal(p.fans.length,4);assert.equal(p.rehearsal,null);play(s);assert(!s.pending);assert.equal(p.fans.length,5);}
+// Kana copies the printed FAN extra and shares the same once-per-turn right with Yuu.
+{const s=make('kana',['yuu','kana','hana']),p=s.players[seat],source=card('yuu');p.discard.push(source);play(s,1,'kana');assert.equal(s.pending.kind,'kanaDrift');G.dispatch(s,{type:'choose',value:source.uid});assert.equal(s.pending.kind,'yuuBorrow');choose(s);assert.equal(p.fans.length,2);play(s);assert(!s.pending);assert.equal(p.fans.length,3);}
+// No empty choice, and CPU values the extra spectator/reward and skips a harmful marginal acquisition.
+{const s=make(),p=s.players[seat];s.row=[];s.audience=[];play(s);assert(!s.pending);assert(!p.borrowDue);}
+{const s=make(),p=s.players[seat];p.hand=[card('hana'),card('yuu')];assert.equal(G.ai(s).card,p.hand[1].uid);play(s);assert.equal(G.ai(s).value,'use');}
+{const s=make('hana'),p=s.players[seat];s.row=[{uid:'core',type:'core',lock:null},{uid:'trouble',type:'trouble',lock:null}];s.audience=[];play(s);assert.equal(G.ai(s).value,'skip');}
+}
+console.log('Yuu borrow: both engines/seats/sizes/leaders, thresholds, choice/skip/timeout, atomic authority, once cap, repeats, simultaneous fans, repayment/order/legacy/guards, collab merging and CPU valuation passed');
