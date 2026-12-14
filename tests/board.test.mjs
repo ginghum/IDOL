@@ -23,7 +23,7 @@ selection.actors=IDOL.actors(p,c)||[];
 if(selection.actors.length)assert(!songDock().includes('data-action="play-vol" disabled'));
 
 const readyBefore=[...p.ready];p.ready=[false,true,true];assert.match(tableSong({uid:'check1',owner:'kayo',n:1}),/unplayable/,'Required idol exhausted');assert.match(tableSong({uid:'check2',owner:'machi',n:3}),/unplayable/,'Not enough ready idols');assert(!tableSong({uid:'check3',owner:'machi',n:1}).includes('unplayable'),'VOL stays usable below FAN threshold');p.ready=readyBefore;
-assert.match(songDock(),/dock-cover/,'Selected song has large artwork');
+assert.match(songDock(),/dock-heading/,'Selected song keeps its title and a details control');
 const rect=(left)=>({left,top:100,width:100,height:140}),oldFans=[{id:'a',rect:rect(10)},{id:'b',rect:rect(120)},{id:'c',rect:rect(230)}],newFans=[{id:'b',rect:rect(10)},{id:'c',rect:rect(120)},{id:'d',rect:rect(230)}];
 const plan=audienceMotionPlan(oldFans,newFans,{left:350,top:150,width:30,height:40});assert.deepEqual(plan.filter(x=>x.kind==='slide').map(x=>[x.id,x.x]),[['b',110],['c',110]]);const refill=plan.find(x=>x.kind==='refill');assert(refill.x>0,'New audience enters from deck on right');assert(refill.delay>=Math.max(...plan.filter(x=>x.kind==='slide').map(x=>x.delay+x.duration)),'Refill follows compaction');assert.deepEqual(audienceMotionPlan(oldFans,oldFans,null),[],'Unchanged row does not replay movement');
 
