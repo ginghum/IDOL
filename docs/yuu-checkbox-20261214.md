@@ -29,4 +29,8 @@
 
 ## 公開確認
 
-公開後に追記する。
+- [PR #72](https://github.com/ginghum/IDOL/pull/72) をmainへマージ（`0248ceb546d06ab765e38ba69dfb0dbdf926ca8c`）。PR Game rules `49284886917` とPages `49285115634` 成功。main rules `49285118586` も成功。
+- Sites版111、ソース `621ea655ca5125b2d3ff5c5ac515dbbf47101e0b`、デプロイ `appgdep_6b1fdf3133c08191ac9af06195221b44` が成功。既存public/R2を保持。ルーム/部屋番号テスト・ビルド成功。
+- API healthはHTTP 200・storage:true。全135テストと新旧3456試合の原票独立再集計成功。
+- 公開HTMLはHTTP 200・検証済みファイルとバイト一致。SHA-256 `50bd75c0cb05d8d4da04dba9eda55021f4136765451f5228e08546020c18be36`、エンジンSHA-256 `6ee103eeeab4a89a29e999975697b740da7bb9638d31ccbc7efe9847430c684d`。
+- 公開ブラウザ実操作・スマホ実機・公開2席実対戦は未確認。チェックボックスの操作と送信はUIテスト、対人戦の両席はルームAPIテストで確認。
