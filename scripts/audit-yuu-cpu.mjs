@@ -1,0 +1,14 @@
+import fs from 'node:fs';
+import {createHash} from 'node:crypto';
+import {IDOL as G} from '../room-server/idol-engine.mjs';
+import {buildContexts,configFor} from './tier-current.mjs';
+import {balanceCreate} from './lib/balance-events.mjs';
+const contexts=buildContexts(),rows=[];
+for(const role of ['leader','member'])for(const ctx of contexts)for(const seat of [0,1]){
+const cfg=configFor(ctx,'yuu',role,0,seat),s=balanceCreate(G,cfg.teams[0],cfg.leaders[0],cfg.teams[1],cfg.leaders[1],0,cfg.seed,...cfg.events),m={role,context:ctx.index,seat,win:false,steps:0,borrowPlays:0,borrowTurns:0,procs:0,turns:0,yuuFan:0,yuuVol:0,vol:0,fan:0,borrowOpportunityTurns:0,endedWithBorrowOption:0,normalYuuFan:0,light:0,yuuSizes:[0,0,0],yuuFanVol:[],allFanSizes:[0,0,0]};let lastTurn=-1,oppTurns=new Set();
+while(s.winner===null&&m.steps++<2200){const i=s.pending?.p??s.active,p=s.players[seat],a=G.ai(s);if(s.active===seat&&s.turn!==lastTurn){lastTurn=s.turn;m.turns++;}if(i===seat&&!s.pending){const opts=p.hand.filter(c=>c.owner==='yuu'&&!c.special&&G.actors(p,c)&&G.playOK(s,seat,c,G.actors(p,c),'fan')&&p.vol<G.song(c).need-(G.hasLeader(p,'miyabi')?20:0));if(opts.length)oppTurns.add(s.turn);if(a.type==='end'&&opts.length)m.endedWithBorrowOption++;if(a.type==='play'){const c=p.hand.find(c=>c.uid===a.card);if(!c.special){if(a.mode==='fan'){m.fan++;m.allFanSizes[c.n-1]++;}else m.vol++;if(c.owner==='yuu'){m.yuuSizes[c.n-1]++;if(a.mode==='fan'){m.yuuFan++;m.yuuFanVol.push(p.vol);if(p.vol<G.song(c).need-(G.hasLeader(p,'miyabi')?20:0)){m.borrowPlays++;if(!p.borrowDue)m.borrowTurns++;}else m.normalYuuFan++;}else m.yuuVol++;}}}}
+const old=s.log.length;G.dispatch(s,a);if(s.active===seat)m.procs+=s.log.slice(old).filter(x=>x.startsWith('計画なんていらない：')).length;
+}if(s.winner===null)throw Error('limit');m.win=s.winner===seat;m.borrowOpportunityTurns=oppTurns.size;rows.push(m);
+}
+const results=['leader','member'].map(role=>{const xs=rows.filter(x=>x.role===role),sum=k=>xs.reduce((a,x)=>a+x[k],0);return {role,games:xs.length,winRate:100*sum('win')/xs.length,first:100*xs.filter(x=>x.seat===0&&x.win).length/(xs.length/2),second:100*xs.filter(x=>x.seat===1&&x.win).length/(xs.length/2),gamesWithProc:xs.filter(x=>x.procs).length,gamesWithBorrow:xs.filter(x=>x.borrowPlays).length,...Object.fromEntries(['turns','borrowPlays','borrowTurns','procs','yuuFan','yuuVol','fan','vol','borrowOpportunityTurns','endedWithBorrowOption','normalYuuFan'].map(k=>[k,sum(k)])),yuuSizes:[0,1,2].map(j=>xs.reduce((a,x)=>a+x.yuuSizes[j],0)),allFanSizes:[0,1,2].map(j=>xs.reduce((a,x)=>a+x.allFanSizes[j],0))};});
+const output={engineSha256:createHash('sha256').update(fs.readFileSync(new URL('../room-server/idol-engine.mjs',import.meta.url))).digest('hex'),seed:3121340,results,rows};fs.writeFileSync(process.argv[2]||'/tmp/audit-yuu.json',JSON.stringify(output));console.log(JSON.stringify(results,null,2));

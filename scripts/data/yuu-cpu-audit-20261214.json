@@ -1,0 +1,72 @@
+{
+  "engineSha256": "828b917e53cbc47464eabcc4fd0bf6a4ab5e7f49a7de8a8626920d2db362e937",
+  "seed": 3121340,
+  "results": [
+    {
+      "role": "leader",
+      "games": 864,
+      "winRate": 45.601851851851855,
+      "first": 50.69444444444444,
+      "second": 40.50925925925926,
+      "gamesWithProc": 422,
+      "gamesWithBorrow": 461,
+      "turns": 6898,
+      "borrowPlays": 668,
+      "borrowTurns": 662,
+      "procs": 576,
+      "yuuFan": 2714,
+      "yuuVol": 572,
+      "fan": 7222,
+      "vol": 3550,
+      "borrowOpportunityTurns": 2603,
+      "endedWithBorrowOption": 0,
+      "normalYuuFan": 2046,
+      "yuuSizes": [
+        1559,
+        1035,
+        692
+      ],
+      "allFanSizes": [
+        3914,
+        2228,
+        1080
+      ]
+    },
+    {
+      "role": "member",
+      "games": 864,
+      "winRate": 53.24074074074074,
+      "first": 57.175925925925924,
+      "second": 49.30555555555556,
+      "gamesWithProc": 0,
+      "gamesWithBorrow": 470,
+      "turns": 6875,
+      "borrowPlays": 695,
+      "borrowTurns": 694,
+      "procs": 0,
+      "yuuFan": 2679,
+      "yuuVol": 493,
+      "fan": 7023,
+      "vol": 3230,
+      "borrowOpportunityTurns": 2500,
+      "endedWithBorrowOption": 0,
+      "normalYuuFan": 1984,
+      "yuuSizes": [
+        1426,
+        1068,
+        678
+      ],
+      "allFanSizes": [
+        3812,
+        2237,
+        974
+      ]
+    }
+  ],
+  "sourceRevision": "6b6c047",
+  "games": 1728,
+  "errors": 0,
+  "limits": 0,
+  "policy": "unchanged live CPU; no duets or trios",
+  "command": "node scripts/audit-yuu-cpu.mjs /tmp/audit-yuu.json"
+}
