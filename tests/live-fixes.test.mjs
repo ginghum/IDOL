@@ -15,7 +15,7 @@ const nodes=new Map(),document={querySelector(k){if(!nodes.has(k))nodes.set(k,{i
 new Function('document','localStorage','setTimeout','clearTimeout','assert',code+`
 state=IDOL.create(['kayo','machi','hana'],'kayo',['rai','shio','natsume'],'rai',0,9);screen='match';modal=null;net=null;state.clock={turn:state.turn,deadline:1};const beforeTurn=state.turn;clockTick();assert.equal(state.turn,beforeTurn);assert.equal(clockDeadline(),0);assert.equal(clockHTML(),'');armCpuClock();assert.equal(state.clock,undefined);assert.equal(state.turn,beforeTurn);
 send({type:'service',actor:0});assert.equal(state.players[0].service,1,'Solo can act after old saved deadline');
-const p=state.players[0],c=p.hand.find(c=>c.owner==='kayo')||p.hand[0];p.vol=0;modal={kind:'song',id:c.uid};selection={actors:IDOL.actors(p,c)||[],boost:false,pick:false};assert.match(songDock(),/data-action="play-fan" disabled/);p.vol=200;selection.actors=[0,0,0];assert.match(songDock(),/data-action="play-fan" disabled/);
+const p=state.players[0],c=p.hand.find(c=>c.owner==='kayo')||p.hand[0];p.vol=0;modal={kind:'song',id:c.uid};selection={mode:'fan',actors:IDOL.actors(p,c)||[],boost:false,pick:false};assert.match(songDock(),/data-action="play-fan" disabled/);p.vol=200;selection.actors=[0,0,0];assert.match(songDock(),/data-action="play-fan" disabled/);
 assert(html===undefined||true);
 ` .replace('assert(html===undefined||true);',''))(document,{getItem:()=>null,setItem(){}},()=>0,()=>{},assert);
 console.log('Live fixes: solo clock removal, saved deadlines, FAN legality, atomic validation and Kayo cap passed');
