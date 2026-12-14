@@ -1,0 +1,9 @@
+import assert from 'node:assert/strict';import {readFileSync} from 'node:fs';
+const code=readFileSync(new URL('../index.html',import.meta.url),'utf8').match(/<script>([\s\S]*?)<\/script>/)[1],nodes=new Map(),listeners={},document={querySelector(k){if(!nodes.has(k))nodes.set(k,{innerHTML:'',querySelector:()=>null});return nodes.get(k);},addEventListener(k,f){listeners[k]=f;}};
+new Function('document','localStorage','setTimeout','clearTimeout','assert','listeners',code+String.raw`
+state=IDOL.create(['yuu','hana','juliet'],'yuu',['kayo','hana','natsume'],'kayo',0,102);screen='match';state.pending=null;state.queue=[];const p=state.players[0];p.vol=100;p.hand.push({uid:'yuu-ui',owner:'yuu',n:1});state.row=Array.from({length:3},(_,j)=>({uid:'light'+j,type:'light',lock:null}));
+IDOL.dispatch(state,{type:'play',card:'yuu-ui',actors:[0],mode:'fan'});assert.equal(state.pending.kind,'yuuBorrow');modal=null;renderModal();let h=$('#modal').innerHTML;assert.match(h,/前借りしない/);assert.match(h,/前借りする：観客＋1人/);assert.match(h,/20％/);assert.match(h,/data-id="skip"/);assert.match(h,/data-id="use"/);
+const before=JSON.stringify(state);modal={kind:'rules',section:'characters',character:'yuu'};renderModal();assert.equal(JSON.stringify(state),before);h=$('#modal').innerHTML;assert.match(h,/60／80／100％/);assert.match(h,/各自分ターン1回/);assert(!h.includes('不足20％以内'));assert.match(h,/通常の開始時ドロー/);
+modal=null;IDOL.dispatch(state,{type:'choose',value:'use'});assert.match(tableHUD(p,0),/次の開始時VOL－20％/);p.borrowAmount=10;assert.match(tableHUD(p,0),/次の開始時VOL－10％/);delete p.borrowAmount;assert.match(tableHUD(p,0),/次の開始時VOL－10％/);
+`)(document,{getItem:()=>null,setItem(){}},()=>0,()=>{},assert,listeners);
+console.log('Yuu UI: explicit use/skip, repayment amount and legacy HUD, updated thresholds/guide and read-only pending inspection passed');
