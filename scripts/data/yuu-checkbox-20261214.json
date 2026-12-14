@@ -1,0 +1,71 @@
+{
+  "baselineRevision": "c4ac363",
+  "beforeSha256": "2d9b05d3e73afbdc3b225fc0b66e705838d5401d589ebe4140f628db5eeb861c",
+  "afterSha256": "6ee103eeeab4a89a29e999975697b740da7bb9638d31ccbc7efe9847430c684d",
+  "runnerSha256": "0d1e3871ca2ff1cb37b0f6ff77dacdc67d240150cc345cf3407d12caf510b262",
+  "seed": 3121340,
+  "contexts": 432,
+  "perSeatPerVariantRole": 432,
+  "eventPolicy": "no-duets-or-trios",
+  "total": 3456,
+  "errors": 0,
+  "limits": 0,
+  "raw": {
+    "file": "yuu-checkbox-20261214.jsonl.gz",
+    "sha256": "64aaf0c67015a080571e53765504bbd60906c026145eff8f76bc13e6ef5549f6"
+  },
+  "results": [
+    {
+      "variant": "before",
+      "role": "leader",
+      "games": 864,
+      "winRate": 46.41203703703704,
+      "first": 52.77777777777778,
+      "second": 40.0462962962963,
+      "procs": 2303,
+      "meanProcs": 2.665509259259259,
+      "gamesWithProc": 844,
+      "borrows": 2847,
+      "ownTurns": 6793
+    },
+    {
+      "variant": "before",
+      "role": "member",
+      "games": 864,
+      "winRate": 45.254629629629626,
+      "first": 51.157407407407405,
+      "second": 39.351851851851855,
+      "procs": 0,
+      "meanProcs": 0,
+      "gamesWithProc": 0,
+      "borrows": 1965,
+      "ownTurns": 6933
+    },
+    {
+      "variant": "after",
+      "role": "leader",
+      "games": 864,
+      "winRate": 46.75925925925926,
+      "first": 53.7037037037037,
+      "second": 39.81481481481482,
+      "procs": 2292,
+      "meanProcs": 2.6527777777777777,
+      "gamesWithProc": 844,
+      "borrows": 2821,
+      "ownTurns": 6792
+    },
+    {
+      "variant": "after",
+      "role": "member",
+      "games": 864,
+      "winRate": 46.06481481481482,
+      "first": 51.620370370370374,
+      "second": 40.50925925925926,
+      "procs": 0,
+      "meanProcs": 0,
+      "gamesWithProc": 0,
+      "borrows": 1956,
+      "ownTurns": 6933
+    }
+  ]
+}
