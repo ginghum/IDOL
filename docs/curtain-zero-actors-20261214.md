@@ -13,4 +13,11 @@
 
 この変更後の勝率・Tierは未再測定。12月13日のTierは変更前の測定結果として保持する。
 
-公開記録はマージ・配信確認後に追記する。
+## 公開確認
+
+- [PR #70](https://github.com/ginghum/IDOL/pull/70) をmainへマージ。実装マージ `baef155337c463c658099e4672be78506b3746d6`。
+- PR Game rules `49246730694`、main Game rules `49246956667`、Pages `49246955238` が成功。
+- 対人戦Sites版109、ソース `fd7c80b753b2a33af3b7d389e0ee5930668664b1`、デプロイ `appgdep_6b1fac1a04988191b1d26e4291838ea6` が成功。既存public/R2を保持。ルーム・部屋番号テストとビルド成功。
+- 公開ゲーム https://ginghum.github.io/IDOL/ のHTMLはHTTP 200、検証済みローカル版とバイト一致。SHA-256 `3231ebed7a9eb6286441d2daec819ae4e7792d84daf44599a65276c4d5ad27e5`。エンジンSHA-256 `828b917e53cbc47464eabcc4fd0bf6a4ab5e7f49a7de8a8626920d2db362e937`。
+- 公開ブラウザで蛟のリーダー説明、特殊カード説明、注意事項の0人・行動不要・完成手番使用を確認。API healthはHTTP 200・storage:true。
+- スマホ実機と公開2席の実対戦は未確認。両席ルームAPIはローカルで検証済み。実装依頼の残作業なし。
