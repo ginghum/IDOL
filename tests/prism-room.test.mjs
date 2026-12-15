@@ -22,7 +22,9 @@ for(const seat of [0,1]){
  r=read();r.state.winner=null;r.phase='playing';r.state.players[seat].ready=[true,true,true];r.state.players[seat].hand.push({uid:'draw-api',owner:'ageha',n:1});await save(r);
  a=await action({type:'play',card:'draw-api',mode:'vol',actors:[0]},seat);assert.equal(a.status,200);assert.equal(a.data.state.pending,null);
  const other=await req('/'+code,undefined,1-seat);assert(other.data.state.players[1].deck.every(c=>!c.owner));assert(other.data.state.players[1].hand.every(c=>!c.owner));
- r=read();r.state.players[seat].ready[0]=true;await save(r);
+ r=read();r.state.players[seat].ready[0]=true;r.state.players[1-seat].fanChips=1;await save(r);
+ const behind=JSON.stringify(read().state);a=await action({type:'future',card:'future-api'},seat);assert.equal(a.status,400);assert.equal(JSON.stringify(read().state),behind,'Behind-score Future is rejected without changing state');
+ r=read();r.state.players[1-seat].fanChips=0;await save(r);
  a=await action({type:'future',card:'future-api'},seat);assert.equal(a.status,200,JSON.stringify(a.data));assert.equal(a.data.state.players[0].fans.length,0);assert(!a.data.state.players[0].ready[0]);assert.equal(a.data.state.players[0].hand.some(c=>c.special==='future'),false);assert.equal(a.data.state.winner,0);assert.equal(a.data.phase,'ended');
  await req('/'+code+'/leave',{},seat);await req('/'+code+'/leave',{},1-seat);
 }
