@@ -13,9 +13,9 @@ let p=state.players[0],q=state.players[1];p.chips=4;q.fans=[{uid:'lucky-target',
 p.extraLeaders=['dragon'];assert.match(matchHTML(),/✦2 独占/);click('lock');assert.match($('#modal').innerHTML,/声援チップ2枚/);
 state.pending={kind:'prism',p:0,op:'futureOwner',text:'未来の使用者',options:p.team};modal=null;renderModal();assert.match($('#modal').innerHTML,/data-id="dragon"/);assert.match($('#modal').innerHTML,/飛野龍子/);
 state.pending={kind:'prism',p:0,op:'boostDiscard',text:'手札選択',options:[p.hand[0].uid,'skip'],selected:[]};renderModal();assert($('#modal').innerHTML.includes(IDOL.song(p.hand[0]).name));assert.match($('#modal').innerHTML,/今回は使わない/);
-state.pending=null;p.star='dragon';p.futureGranted=true;p.futureCompleted=true;p.masterpieces=[1,2,3].flatMap(n=>Array.from({length:3},(_,j)=>({uid:'master'+n+j,owner:'dragon',n})));const c={uid:'future-check',owner:'ageha',n:0,special:'future'};p.hand.push(c);p.ready=[false,false,true];
+state.pending=null;p.star='dragon';p.futureGranted=true;p.futureCompleted=true;p.masterpieces=[1,2,3].flatMap(n=>Array.from({length:3},(_,j)=>({uid:'master'+n+j,owner:'dragon',n})));p.temp=IDOL.score(q);const c={uid:'future-check',owner:'ageha',n:0,special:'future'};p.hand.push(c);p.ready=[false,false,true];
 assert.match(tableSong(c),/future-open/);assert.match(tableSong(c),/special-future-ageha-20261212.webp/);assert(!tableSong(c).includes('curtain-star'));assert(!tableSong(c).includes('idol-ageha.webp'));assert.match(tableSong(c),/専用ジャケット/);assert(!tableSong(c).includes('disabled'));
 click('future-open',c.uid);assert.match($('#modal').innerHTML,/4回連続/);assert.match($('#modal').innerHTML,/future-confirm/);assert($('#modal').innerHTML.includes('ゲームに勝利')); assert.equal(artworkLabel('special-future'),'未来');
-p.ready[2]=false;assert.match(tableSong(c),/disabled/);
+q.temp=(q.temp||0)+1;assert.match(tableSong(c),/disabled/);renderModal();assert.match($('#modal').innerHTML,/相手以上/);assert.match($('#modal').innerHTML,/data-action="future-confirm" disabled/);q.temp--;p.ready[2]=false;assert.match(tableSong(c),/disabled/);
 `)(document,{getItem:()=>null,setItem(){}},()=>0,()=>{},assert,listeners);
 console.log('PRISM UI: 11 extra members/events, team filtering, private labeled choices, luck, discounted lock and selected-star Future composition passed');
