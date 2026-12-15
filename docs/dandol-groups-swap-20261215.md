@@ -26,4 +26,6 @@
 
 ## 検証・公開
 
-既存の立ち絵テストを拡張し、54人の素材台帳一致、入替後の名前/画像、12チームの所属人数・重複なし、正式名/略称の検索、両レイアウト、モード切替時の絞り込み解除と編成保持、JODOL不変を確認する。`node --test tests/*.test.mjs room-server/rooms.test.mjs` 全141件成功。エンジン一致preflight、`git diff --check` 成功。PR・公開確認を継続中。
+既存の立ち絵テストを拡張し、54人の素材台帳一致、入替後の名前/画像、12チームの所属人数・重複なし、正式名/略称の検索、両レイアウト、モード切替時の絞り込み解除と編成保持、JODOL不変を確認する。`node --test tests/*.test.mjs room-server/rooms.test.mjs` 全141件成功。エンジン一致preflight、`git diff --check` 成功。[PR #78](https://github.com/ginghum/IDOL/pull/78) をmainへマージ（`6f1fe92135e776c2c15b5740a91188d1c2f828fe`）。PR Game rules 49546213710、main Game rules・Pages成功。
+
+公開通常表示で12チーム名、armeoの4人、千早がミミズク枠/偃月がフクロウ枠であること、それぞれの画像読込を確認。「やみめし」の略称検索で4人、JODOL切替時の全チームへの解除と元チーム名への復帰も実操作確認。固定表示は自動テストで検証。スマホ実機・公開2席実対戦は未確認。依頼範囲の残作業なし。
