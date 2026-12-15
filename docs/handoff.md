@@ -2,12 +2,12 @@
 
 ChatGPT・Codexや別の担当が、`ginghum/IDOL` のGitHubリポジトリから作業を再開するための台帳です。[AGENTS.md](../AGENTS.md)に沿って、作業前に該当項目と参照先を読み、終了時に進行中の項目と作業記録を更新してください。
 
-## 蛟「天上天下」対象選択修正（2026-12-15 実装・公開準備中）
+## 蛟「天上天下」対象選択修正（2026-12-15 公開済み）
 
 - 調査後、利用者が修正を依頼。基点 `ce282e3a66b83b424cbd3e026f43ea9490031ee6`、ブランチ `fix/mizuchi-event-target`。調査記録は `investigate/mizuchi-event-target`。
 - `event-target` の単体対象に mizuchi が抜けていたため、回復対象が `selection.targets` に入り、使用判定が見る `selection.target` がnullのままだった。単体対象へ追加し、メンバー選択/選び直しで確認ボタンが有効になるよう修正。
 - `tests/mizuchi-event-ui.test.mjs`：実際のUIリスナーから対象選択・変更・支払い不足/再選択、採用時5/不採用時7メモリー、肉代用、ローカル実使用、対人戦送信payloadとサーバー実行を8条件で検証。選択者だけ回復・2ドロー・支払い・使用済みも確認。既存ちとせ/コラボUIテスト成功。
-- ブラウザ/サーバーの両エンジンは変更なし・preflight一致。Sites版114を継続。ゲームの効果・代表作・コストは維持。公開2席実対戦・スマホ実機は未実施。`node --test tests/*.test.mjs room-server/rooms.test.mjs` 全143件成功、`git diff --check` 成功。残作業：PR/mainマージ・Pages公開確認。
+- ブラウザ/サーバーの両エンジンは変更なし・preflight一致。Sites版114を継続。ゲームの効果・代表作・コストは維持。公開2席実対戦・スマホ実機は未実施。`node --test tests/*.test.mjs room-server/rooms.test.mjs` 全143件成功、`git diff --check` 成功。[PR #80](https://github.com/ginghum/IDOL/pull/80) をmainへマージ（`8def30905897279843a518c38fdef52cc7fcc4b7`）。PR/main Game rules・Pages成功、公開HTML完全一致。対人戦API health正常。公開画面での実試合操作は未実施。残作業なし。
 
 ## アゲハ：本人限定の予告・未来の得点条件（2026-12-15 公開済み）
 
