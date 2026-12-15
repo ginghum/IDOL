@@ -1,0 +1,488 @@
+[
+  {
+    "id": "kayo",
+    "jodolName": "小鳥遊佳代",
+    "name": "昇日嘉",
+    "short": "嘉",
+    "portrait": "assets/art/dandol/idol-kayo.webp",
+    "source": "exec-6f496559-8335-4c4a-8f54-d4e2d69f9d28.png",
+    "sourceSha256": "fd711f4edb65045f5c2b4f18d6159e1729d828f8076ca8e1b4dc3ebbdc520857"
+  },
+  {
+    "id": "hikari",
+    "jodolName": "轍光",
+    "name": "薄白明夢",
+    "short": "明夢",
+    "portrait": "assets/art/dandol/idol-hikari.webp",
+    "source": "exec-894463e0-57b9-49e1-aa61-ea1985b9221c.png",
+    "sourceSha256": "22a489ea538d5e03829a66b4f93cca98f94840a29caabf9e693096464d2ae524"
+  },
+  {
+    "id": "aya",
+    "jodolName": "宝槻彩",
+    "name": "烏間枝暮",
+    "short": "枝暮",
+    "portrait": "assets/art/dandol/idol-aya.webp",
+    "source": "exec-fff380de-08c8-41a1-9a8d-8c5b7135f6db.png",
+    "sourceSha256": "eca288f7273525d688b03e7a34bc823dedd37fe3a2a771b9fbbf17c90b85f379"
+  },
+  {
+    "id": "emi",
+    "jodolName": "黒曜恵美",
+    "name": "終夜祢人",
+    "short": "祢人",
+    "portrait": "assets/art/dandol/idol-emi.webp",
+    "source": "exec-c1869fc4-c6bd-4b90-8e8d-19558e30e29b.png",
+    "sourceSha256": "0c4467d57b591da9ef21f571b773355276a7539f29ef265be7eef2702e4dd197"
+  },
+  {
+    "id": "haru",
+    "jodolName": "福園春",
+    "name": "萩野触出",
+    "short": "触出",
+    "portrait": "assets/art/dandol/idol-haru.webp",
+    "source": "exec-6f494447-6ec4-4e96-a850-f6ca2cf368ea.png",
+    "sourceSha256": "c574e2ada1ca0659d3339138474d5281e9e5706188694fe45162aa95f3679cf1"
+  },
+  {
+    "id": "akina",
+    "jodolName": "弓城秋奈",
+    "name": "湯川即",
+    "short": "即",
+    "portrait": "assets/art/dandol/idol-akina.webp",
+    "source": "exec-13262093-6e94-464c-8371-fb61b5060620.png",
+    "sourceSha256": "1973b7d024f1c99071c3f53e885939beea5dfb9f4bee3308138c66d0410f4d69"
+  },
+  {
+    "id": "moe",
+    "jodolName": "西藤萌",
+    "name": "南方発作",
+    "short": "発作",
+    "portrait": "assets/art/dandol/idol-moe.webp",
+    "source": "exec-64b3ba17-12c8-4be6-b885-0db6606ea888.png",
+    "sourceSha256": "ebb78464f479f2d9f99ac66580089d526877d49637175b7633abe36c653267f5"
+  },
+  {
+    "id": "nina",
+    "jodolName": "街角仁奈",
+    "name": "朝永一",
+    "short": "一",
+    "portrait": "assets/art/dandol/idol-nina.webp",
+    "source": "exec-d75df4f0-d52c-4660-bd55-f99d4722217e.png",
+    "sourceSha256": "b6992305b20138903568f0c6d1fed6fab146a4d844395e865c35c76988fb5e13"
+  },
+  {
+    "id": "machi",
+    "jodolName": "芥川麻智",
+    "name": "五十嵐流星",
+    "short": "流星",
+    "portrait": "assets/art/dandol/idol-machi.webp",
+    "source": "exec-5c0db5f5-fdc6-46b3-82da-7bd3effb0ea5.png",
+    "sourceSha256": "9add89068a5259ee95777af1a6b38ed9e26d4ac51bc79ce02b3aa2ee83a988b0"
+  },
+  {
+    "id": "ayame",
+    "jodolName": "三澄彩女",
+    "name": "東堂哲",
+    "short": "哲",
+    "portrait": "assets/art/dandol/idol-ayame.webp",
+    "source": "exec-130e5210-05d9-49d7-9748-d44103d57aab.png",
+    "sourceSha256": "4792f6c7e18b33cdee5e122fcf54b35aa64467feb96b5bac46d7e7d30c8493d0"
+  },
+  {
+    "id": "fukurou",
+    "jodolName": "月田フクロウ",
+    "name": "三森千早",
+    "short": "千早",
+    "portrait": "assets/art/dandol/idol-fukurou.webp",
+    "source": "exec-ed71202a-d366-4186-8bda-5b08c30c74a0.png",
+    "sourceSha256": "d69fab66237d0bedbd0f48abb656ade021bd00c24325ca146549aefa6565c242"
+  },
+  {
+    "id": "mimizuku",
+    "jodolName": "月田ミミズク",
+    "name": "九重偃月",
+    "short": "偃月",
+    "portrait": "assets/art/dandol/idol-mimizuku.webp",
+    "source": "exec-3614fa41-b498-4aac-b7d7-764ed38e3ae8.png",
+    "sourceSha256": "fa804a267c94df5391ffddb200396ec85b4a04136731824bac3a6ecc229276a6"
+  },
+  {
+    "id": "natsume",
+    "jodolName": "険崎夏芽",
+    "name": "皇龍司",
+    "short": "龍司",
+    "portrait": "assets/art/dandol/idol-natsume.webp",
+    "source": "exec-cc778aa7-7457-45ac-9f32-b45df5c886e1.png",
+    "sourceSha256": "3521a35b672f8c0aadee3c1d7b492fd8d2d24ed1157b260ebb302a2d721c5a90"
+  },
+  {
+    "id": "shiro",
+    "jodolName": "五百瀬しろ",
+    "name": "如月優里",
+    "short": "優里",
+    "portrait": "assets/art/dandol/idol-shiro.webp",
+    "source": "exec-7909a48c-fead-4501-8f9a-2510eefcbeec.png",
+    "sourceSha256": "72f596b180dab2007562a3479a9a94b47d837e05f6a61e5fdeb1cd5625e245e4"
+  },
+  {
+    "id": "hibiki",
+    "jodolName": "足立響",
+    "name": "小栗神楽",
+    "short": "神楽",
+    "portrait": "assets/art/dandol/idol-hibiki.webp",
+    "source": "exec-0473421e-6ff4-43ad-bdb7-9581876575ac.png",
+    "sourceSha256": "fddd1c2d522d4492192ba48deac013ef0a3096fbb8977a2fe2fdd38fa8482fe7"
+  },
+  {
+    "id": "misa",
+    "jodolName": "大谷美紗",
+    "name": "一ノ瀬良",
+    "short": "良",
+    "portrait": "assets/art/dandol/idol-misa.webp",
+    "source": "exec-5e7ea0d3-751a-4f4d-ad38-03463304025c.png",
+    "sourceSha256": "8b1c6efa93f11de64e9833c237c5da54f96cafdeb7c8ccbbc98e173bce80bd83"
+  },
+  {
+    "id": "shio",
+    "jodolName": "雲居時尾",
+    "name": "天王寺慶吾",
+    "short": "慶吾",
+    "portrait": "assets/art/dandol/idol-shio.webp",
+    "source": "exec-0342f93d-d6ea-4825-8802-5066b634cbec.png",
+    "sourceSha256": "196e9fefd22ba268c726bdddccbdf197f8b4b87b80964917892acf134e118812"
+  },
+  {
+    "id": "miyabi",
+    "jodolName": "不破雅",
+    "name": "妃究",
+    "short": "究",
+    "portrait": "assets/art/dandol/idol-miyabi.webp",
+    "source": "exec-158c561b-1b09-4cb8-954e-e973894d13ee.png",
+    "sourceSha256": "b54920de0240543f316e4b80778a7687c1609d836a7a2b483af9ae6d6e4757e3"
+  },
+  {
+    "id": "kono",
+    "jodolName": "橘湖乃",
+    "name": "ペ・ジェイン",
+    "short": "ジェイン",
+    "portrait": "assets/art/dandol/idol-kono.webp",
+    "source": "exec-f244d322-7369-465f-9636-5712367c4239.png",
+    "sourceSha256": "c7d230a933b8c17dac8f73feafe7f958d8adccc946057b43edb29515763b8a2e"
+  },
+  {
+    "id": "chie",
+    "jodolName": "弥生千詠",
+    "name": "第地英凪",
+    "short": "英凪",
+    "portrait": "assets/art/dandol/idol-chie.webp",
+    "source": "exec-bfa8d1bd-5ca9-416c-b403-516be9e4611f.png",
+    "sourceSha256": "a9b57586892d5a6cf7b53a75bd84330a55985bcb4b12c7f75501d193f787d816"
+  },
+  {
+    "id": "tenko",
+    "jodolName": "尊国天子",
+    "name": "時雨かける",
+    "short": "かける",
+    "portrait": "assets/art/dandol/idol-tenko.webp",
+    "source": "exec-2b8e1afc-1f21-434c-afd4-028c6ca85b11.png",
+    "sourceSha256": "96e4c1ffb75e0bc010bc99f9f4e238bc0d04b4816ed79044a524d430a8968db9"
+  },
+  {
+    "id": "hakka",
+    "jodolName": "一条白花",
+    "name": "氷上真",
+    "short": "真",
+    "portrait": "assets/art/dandol/idol-hakka.webp",
+    "source": "exec-44c0043a-65c5-4641-a6bc-52d1667ad4c3.png",
+    "sourceSha256": "6b1f7bb353d7218c997a13b6dcd7ba744100f1b216309eb168a9c65b38a8603c"
+  },
+  {
+    "id": "kana",
+    "jodolName": "佐護河菜",
+    "name": "入間叶",
+    "short": "叶",
+    "portrait": "assets/art/dandol/idol-kana.webp",
+    "source": "exec-d39e3923-ef7a-4108-a238-9c48b7578cf2.png",
+    "sourceSha256": "e898c360b0623204b9be5c9013647158d54982aa308a71f4183e20df3d41aab8"
+  },
+  {
+    "id": "mitsuha",
+    "jodolName": "法師三葉",
+    "name": "乃木日向",
+    "short": "日向",
+    "portrait": "assets/art/dandol/idol-mitsuha.webp",
+    "source": "exec-41485cc4-a0dd-42e8-bb37-e89a2df8cb4f.png",
+    "sourceSha256": "9847f4aaafaa70dab8b9a9cc6e1f849e034945f10a2232e0cdbef7da4a27e2c4"
+  },
+  {
+    "id": "mitama",
+    "jodolName": "十影美珠",
+    "name": "フェニックス味噌煮",
+    "short": "味噌煮",
+    "portrait": "assets/art/dandol/idol-mitama.webp",
+    "source": "exec-220ad615-ac3f-4acd-9d6f-60af863db58d.png",
+    "sourceSha256": "6863ff39c2995cbe5fbcbe752a13d860ba514fde311e57a109e1c3ddcc0ea393"
+  },
+  {
+    "id": "rai",
+    "jodolName": "赤兎雷",
+    "name": "不死川大斗",
+    "short": "大斗",
+    "portrait": "assets/art/dandol/idol-rai.webp",
+    "source": "exec-b8442a89-3c85-4053-8b60-861e88adf3cb.png",
+    "sourceSha256": "4ceafeb86720956d4dce8edd9bc43c73a0a98ea08451eb078257485d159221bd"
+  },
+  {
+    "id": "riri",
+    "jodolName": "来栖梨里",
+    "name": "右京李作",
+    "short": "李作",
+    "portrait": "assets/art/dandol/idol-riri.webp",
+    "source": "exec-d7c45a96-3e77-4699-8a24-38b13a609235.png",
+    "sourceSha256": "f9a16412e189f399e066d9827de9f364425588744b6568888e780ab852affe19"
+  },
+  {
+    "id": "chitose",
+    "jodolName": "五月女千登勢",
+    "name": "不知火ぬい",
+    "short": "ぬい",
+    "portrait": "assets/art/dandol/idol-chitose.webp",
+    "source": "exec-c225fb27-f13b-41d0-9136-9e1b906c4c53.png",
+    "sourceSha256": "c2cac3e2de57f80300e908977818a344ddadb128538a027a30026d512a88b315"
+  },
+  {
+    "id": "kokone",
+    "jodolName": "皇狐々音",
+    "name": "暁烏渚左",
+    "short": "渚左",
+    "portrait": "assets/art/dandol/idol-kokone.webp",
+    "source": "exec-d3278e8b-c18f-494d-bac4-21e541dc83c5.png",
+    "sourceSha256": "5a79b8a81910764b982ff493f5c0599b671fa8602037c9257b9f1df3e08bdb58"
+  },
+  {
+    "id": "hana",
+    "jodolName": "入間華",
+    "name": "兎見レナ",
+    "short": "レナ",
+    "portrait": "assets/art/dandol/idol-hana.webp",
+    "source": "exec-d4e4cf50-2ae0-4df5-95a5-c891472cb10c.png",
+    "sourceSha256": "a97c72fa8d293f192b4476014e64da0be38fb55cf956a0b31ff2c9bc4f76bf0d"
+  },
+  {
+    "id": "mio",
+    "jodolName": "青瀧澪",
+    "name": "美月真夜",
+    "short": "真夜",
+    "portrait": "assets/art/dandol/idol-mio.webp",
+    "source": "exec-1e272012-8f54-43a6-a2c6-9dfea873a963.png",
+    "sourceSha256": "8fa48ff3c10a7b1ffdea2d9238c5227d39f45f80a468976162bae0caee1f17e2"
+  },
+  {
+    "id": "yuu",
+    "jodolName": "宝槻釉",
+    "name": "剣城結",
+    "short": "結",
+    "portrait": "assets/art/dandol/idol-yuu.webp",
+    "source": "exec-c16c0b43-8ccc-4b1b-8fb9-1b8a81271ee2.png",
+    "sourceSha256": "6fe2e8af4a7bdf8e4e46e237156927e3bc4d766d2943670486927d10afe7a514"
+  },
+  {
+    "id": "chris",
+    "jodolName": "クリスティアーナジョンソン",
+    "name": "篝梗",
+    "short": "梗",
+    "portrait": "assets/art/dandol/idol-chris.webp",
+    "source": "exec-957d4ce7-1607-43bc-96dd-d5dd299574b1.png",
+    "sourceSha256": "717fe8a57872acab32887ad4f5ec6a572bc61233e3c77e34ec6c1f781a221d4f"
+  },
+  {
+    "id": "kazuna",
+    "jodolName": "第地一凪",
+    "name": "二階堂葉月",
+    "short": "葉月",
+    "portrait": "assets/art/dandol/idol-kazuna.webp",
+    "source": "exec-5f5043ff-1b66-4bac-b820-420713d37879.png",
+    "sourceSha256": "1fb1aec797bc04538014a41e735b3f95a3055552a2c1ea0469db666c7c74702d"
+  },
+  {
+    "id": "homura",
+    "jodolName": "紅松焔",
+    "name": "天鬼笑琉",
+    "short": "笑琉",
+    "portrait": "assets/art/dandol/idol-homura.webp",
+    "source": "exec-4ea34fdc-9525-4d35-af21-eafd46579aa2.png",
+    "sourceSha256": "6252b7f5961f93064c72ba1d2eac902c081293ee8bd42531a12f04e97f94ae73"
+  },
+  {
+    "id": "kagami",
+    "jodolName": "蒼社鑑",
+    "name": "四季薗雨",
+    "short": "薗雨",
+    "portrait": "assets/art/dandol/idol-kagami.webp",
+    "source": "exec-2683ea5f-ebe8-4bcb-a0fb-1ff00ce22bf0.png",
+    "sourceSha256": "e34bd01352652d33bdd6c95132a29efc8376a09ed7aa0d06fb5a402614a3b991"
+  },
+  {
+    "id": "nitro",
+    "jodolName": "橙木にとろ",
+    "name": "極海",
+    "short": "海",
+    "portrait": "assets/art/dandol/idol-nitro.webp",
+    "source": "exec-91d5445a-0974-43ad-bb49-44a128c97d62.png",
+    "sourceSha256": "91e7491f51e205e2c436ab0eeba089823dd79e1e6b6dcd18d85fc75dce8eb58d"
+  },
+  {
+    "id": "ageha",
+    "jodolName": "寐羅莉乃愛夏羽",
+    "name": "西園寺巳凪",
+    "short": "巳凪",
+    "portrait": "assets/art/dandol/idol-ageha.webp",
+    "source": "exec-ffc3a262-acea-4bea-a115-9eb913156192.png",
+    "sourceSha256": "983f5a3c3792d4341425bd7a5c7c58a7197ed1363ac033b7d2bbb1999ae6832e"
+  },
+  {
+    "id": "queen",
+    "jodolName": "針生王女",
+    "name": "東条輝樹",
+    "short": "輝樹",
+    "portrait": "assets/art/dandol/idol-queen.webp",
+    "source": "exec-881fdf81-2bfc-40bb-8eaa-9e4a49d5817d.png",
+    "sourceSha256": "72b8931cace570c813a44a94ab44a42a655657d6beb1174ee806e0999f613532"
+  },
+  {
+    "id": "nanaho",
+    "jodolName": "霊堂七帆",
+    "name": "夜桜雨竜",
+    "short": "雨竜",
+    "portrait": "assets/art/dandol/idol-nanaho.webp",
+    "source": "exec-90bb827d-0ef9-4504-b8e4-2937d843469e.png",
+    "sourceSha256": "148766ca6a236cbda38bb9776f6affa12637b36b8ab865d69fe7a42c70ee90d5"
+  },
+  {
+    "id": "dragon",
+    "jodolName": "飛野龍子",
+    "name": "綿貫心",
+    "short": "心",
+    "portrait": "assets/art/dandol/idol-dragon.webp",
+    "source": "exec-99edec49-6273-42b9-b2f7-7a9492786d78.png",
+    "sourceSha256": "c529da06d86780bd600f145f4f0425c145c5e3f99125254aa246c0ad93b522c1"
+  },
+  {
+    "id": "hataori",
+    "jodolName": "畑水織香",
+    "name": "五十嵐灯濃",
+    "short": "灯濃",
+    "portrait": "assets/art/dandol/idol-hataori.webp",
+    "source": "exec-4ae40d17-6a16-4e2a-809e-686e4f2efe0c.png",
+    "sourceSha256": "ad97eeb072122940ee419097b268cb242341b7d4dfb3f69693fd80c4685395a1"
+  },
+  {
+    "id": "ichiru",
+    "jodolName": "糸金一縷",
+    "name": "篝薊",
+    "short": "薊",
+    "portrait": "assets/art/dandol/idol-ichiru.webp",
+    "source": "exec-69e6e6a9-6cba-4e4f-ae41-1a00614e8ab0.png",
+    "sourceSha256": "44524f48e949bd19b1a6f2ce8436d24c4c3750b6ecff194354ea36bd14eb3657"
+  },
+  {
+    "id": "hotaru",
+    "jodolName": "火垂るる",
+    "name": "紅羽玲苑",
+    "short": "玲苑",
+    "portrait": "assets/art/dandol/idol-hotaru.webp",
+    "source": "exec-1164b107-371f-4515-affc-9881cd5a28d4.png",
+    "sourceSha256": "ed7117d62e0f7b528b8ed72ddebb726bb723566459e7735c321a1a88fdc23a63"
+  },
+  {
+    "id": "iehime",
+    "jodolName": "亜里園偉枝",
+    "name": "柏木雫夢",
+    "short": "雫夢",
+    "portrait": "assets/art/dandol/idol-iehime.webp",
+    "source": "exec-a3ed491c-ccff-4222-abe4-cdfd44d700ef.png",
+    "sourceSha256": "74cf5f6de98f457d6de70cf6358ba4c1043691c8900ba30685cd8d8cbf6c2d4d"
+  },
+  {
+    "id": "maimai",
+    "jodolName": "嵐山真唯",
+    "name": "上杉たづな",
+    "short": "たづな",
+    "portrait": "assets/art/dandol/idol-maimai.webp",
+    "source": "exec-47239ef0-8016-4efe-960a-01d31493fb24.png",
+    "sourceSha256": "5dab8f1d4597b80f51faf1e179782e9c824337ba735da102d27ccefceb99dfe5"
+  },
+  {
+    "id": "sickle",
+    "jodolName": "シックル",
+    "name": "五六九十九",
+    "short": "九十九",
+    "portrait": "assets/art/dandol/idol-sickle.webp",
+    "source": "exec-b101e52f-492c-4233-a1af-a548399634b3.png",
+    "sourceSha256": "6cb418878a22e0b6882552a86a3c3142dfabc6dd0bd7c88a11e14dc606970e0f"
+  },
+  {
+    "id": "mimino",
+    "jodolName": "雲居巳実",
+    "name": "甘露寺卯月",
+    "short": "卯月",
+    "portrait": "assets/art/dandol/idol-mimino.webp",
+    "source": "exec-d4b29760-685f-4d55-89a1-7b2d7612fe19.png",
+    "sourceSha256": "80d4d5060dc729a37347d24c8aa1646977e8abbadbf8015b73ec4364cc7f5116"
+  },
+  {
+    "id": "mizuchi",
+    "jodolName": "青瀧蛟",
+    "name": "鳳紅",
+    "short": "紅",
+    "portrait": "assets/art/dandol/idol-mizuchi.webp",
+    "source": "exec-011f4955-971c-4886-93ac-e5d6eabbe0a9.png",
+    "sourceSha256": "7d6dfa114030d08bfb85db441c98cd971cd7319a8e562c832f444712f42caea3"
+  },
+  {
+    "id": "juliet",
+    "jodolName": "有部友里恵",
+    "name": "月音渉",
+    "short": "渉",
+    "portrait": "assets/art/dandol/idol-juliet.webp",
+    "source": "exec-765ada7b-2815-4b94-b5c0-3de7c0704799.png",
+    "sourceSha256": "997b064962a2eae385f5bfcebbddc703b65a549cba1beb6a3e1259e486230ec6"
+  },
+  {
+    "id": "minerva",
+    "jodolName": "ミネルヴァーナジョンソン",
+    "name": "東雲旭",
+    "short": "旭",
+    "portrait": "assets/art/dandol/idol-minerva.webp",
+    "source": "exec-81ef7e28-d913-4f21-a72a-08fae40ae98d.png",
+    "sourceSha256": "87a04ff6c90703acba9e9360bb501f1de4e2f6f73d67126544e209f89449dfad"
+  },
+  {
+    "id": "shion",
+    "jodolName": "雲居時音",
+    "name": "西園寺彩花",
+    "short": "彩花",
+    "portrait": "assets/art/dandol/idol-shion.webp",
+    "source": "exec-755c571b-f458-4755-8f97-bfeb5e137d29.png",
+    "sourceSha256": "47261ad004ea21d565f574c171b697d743b172b66e52aa6e600d76aa6604c77d"
+  },
+  {
+    "id": "madoka",
+    "jodolName": "不破円",
+    "name": "柿日翡翠",
+    "short": "翡翠",
+    "portrait": "assets/art/dandol/idol-madoka.webp",
+    "source": "exec-d919b675-51fb-482c-9f87-53d57a959943.png",
+    "sourceSha256": "e8eb77389b4cebedd1b9be808113f660f817846ae97e783d55750be3baa62d4e"
+  },
+  {
+    "id": "urumi",
+    "jodolName": "橘潤美",
+    "name": "二階堂玖音",
+    "short": "玖音",
+    "portrait": "assets/art/dandol/idol-urumi.webp",
+    "source": "exec-748f8985-8ba6-48fd-bf32-597608bf0069.png",
+    "sourceSha256": "5944432df3a14476d2286adf72472e86947394ecb60b0c6ef99b1c20ba2658ef"
+  }
+]
