@@ -2745,7 +2745,7 @@ document.addEventListener('click',e=>{
  if(a==='event'){modal={kind:'event',id};selection={memory:IDOL.autoPay(state.players[0],id),discard:[],targets:[],target:null,actor:null,amount:id==='lastOrder'?3:1};renderModal();}
  if(a==='discard'&&!selection.discard.includes(id)&&selection.discard.length>=3){notify('捨てる手札は最大3枚です');return;}
  if(a==='pay'||a==='discard'){const key=a==='pay'?'memory':'discard',list=selection[key];if(list.includes(id))selection[key]=list.filter(x=>x!==id);else{if(a==='pay'&&list.length>=IDOL.eventData(state.players[0],modal.id).cost[1]){notify('支払いは指定枚数ちょうどです。先に1枚外してください');return;}selection[key]=[...list,id];}renderModal();}
- if(a==='event-target'){if(['rai','emi','chitose'].includes(modal.id))selection.target=id;else selection.targets=selection.targets.includes(id)?selection.targets.filter(x=>x!==id):[...selection.targets,id];renderModal();}
+ if(a==='event-target'){if(['rai','emi','chitose','mizuchi'].includes(modal.id))selection.target=id;else selection.targets=selection.targets.includes(id)?selection.targets.filter(x=>x!==id):[...selection.targets,id];renderModal();}
  if(a==='event-actor'){selection.actor=Number(id);renderModal();}
  if(a==='wit-hand'){selection.hand=id;renderModal();}
  if(a==='duo-target'){selection.target=id;renderModal();return;}
