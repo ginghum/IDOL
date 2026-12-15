@@ -23,3 +23,5 @@ CPU戦で両者の表示をDANDOLにすること、対人戦で各プレイヤ�
 
 `node --test tests/*.test.mjs room-server/rooms.test.mjs`：全139テスト成功。
 `tests/dandol-mode.test.mjs` で切替、スペシャル除外、リーダー変更、保存データ保持、再読込、CPU戦開始、対人戦復元、確定後の切替ロックを検証。将来のスペシャルキャラ追加も仮IDで検証。
+
+公開：[PR #76](https://github.com/ginghum/IDOL/pull/76)、main `4bbb156869f36fe42641e97f68a718dbdca1b16a`、Pages成功。公開通常表示でモード切替・選択済みスペシャルの解除・選択肢の除外・再読込後のモード保持を確認。固定表示は自動テストで検証し、スマホ実機と公開2席実対戦は未確認。
