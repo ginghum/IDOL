@@ -92,20 +92,20 @@
   {
     "id": "fukurou",
     "jodolName": "月田フクロウ",
-    "name": "三森千早",
-    "short": "千早",
-    "portrait": "assets/art/dandol/idol-fukurou.webp",
-    "source": "exec-ed71202a-d366-4186-8bda-5b08c30c74a0.png",
-    "sourceSha256": "d69fab66237d0bedbd0f48abb656ade021bd00c24325ca146549aefa6565c242"
-  },
-  {
-    "id": "mimizuku",
-    "jodolName": "月田ミミズク",
     "name": "九重偃月",
     "short": "偃月",
     "portrait": "assets/art/dandol/idol-mimizuku.webp",
     "source": "exec-3614fa41-b498-4aac-b7d7-764ed38e3ae8.png",
     "sourceSha256": "fa804a267c94df5391ffddb200396ec85b4a04136731824bac3a6ecc229276a6"
+  },
+  {
+    "id": "mimizuku",
+    "jodolName": "月田ミミズク",
+    "name": "三森千早",
+    "short": "千早",
+    "portrait": "assets/art/dandol/idol-fukurou.webp",
+    "source": "exec-ed71202a-d366-4186-8bda-5b08c30c74a0.png",
+    "sourceSha256": "d69fab66237d0bedbd0f48abb656ade021bd00c24325ca146549aefa6565c242"
   },
   {
     "id": "natsume",
