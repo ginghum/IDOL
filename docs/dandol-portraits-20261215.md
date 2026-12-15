@@ -17,4 +17,8 @@ CPU戦は双方が選択中のモード。対人戦は `config.presentationMode`
 
 ## 公開記録
 
-GitHub PR・PagesとSitesの公開確認を継続中。確認後に引き継ぎ台帳へ記録する。
+[PR #77](https://github.com/ginghum/IDOL/pull/77)、main `8efef2433a4e837be725b982974f46148192be49`、PR rules・Pages成功。Sites版113、ソース `a9e533556ea75d96c70a04d8924e5d6038bb6390`、デプロイ `appgdep_6b210bf69670819190951f8498136623` 公開成功。
+
+公開ブラウザでDANDOL名、巳凪の検索・1024×1536画像読込、JODOL名/旧画像への復帰、DANDOL再切替を確認。スマホ実機・公開2席実対戦は未確認。公開APIのPOST確認は実行環境からHTTP 403で未実施、healthはHTTP 200。ローカルの両席API・秘匿テストは成功。
+
+終演の主役立ち絵キャッシュも画像URL単位とし、同一IDでモードを変えても旧画像が再利用されないようにした。変更後の立ち絵/盤面テスト成功。

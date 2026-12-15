@@ -1956,7 +1956,7 @@ const art=(key='')=>'<div class="art '+(artworkSource(key)?'has-art':'')+' '+(ke
 
 const curtainCutouts=new Map();
 function cutoutPortrait(img){
- const key=img.dataset.owner;
+ const key=img.src;
  if(curtainCutouts.has(key)){img.onload=null;img.src=curtainCutouts.get(key);img.style.opacity=1;return;}
  try{
   const canvas=document.createElement('canvas'),scale=Math.min(1,700/img.naturalHeight);canvas.width=Math.round(img.naturalWidth*scale);canvas.height=Math.round(img.naturalHeight*scale);
