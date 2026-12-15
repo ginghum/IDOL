@@ -22,3 +22,5 @@
 ## 公開
 
 基点 `98907263c7b4bff86e73a1e0e7308fe104f43b9b`、ブランチ `nerf/ageha-forecast-future`。PRと公開結果は引き継ぎ台帳を参照。
+
+PR #79をmainへマージ（`893249c23b288103cc198827c3ad2dd2285d94d7`）。PR/main Game rules・Pages成功。公開HTML完全一致、公開ブラウザの特殊カード説明で本人限定・得点条件を確認。既存Sites版114（`fa8336e6120d420a7299ceb566fdce615450d0fb`）公開成功、health正常。
