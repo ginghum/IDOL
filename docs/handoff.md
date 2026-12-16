@@ -2,6 +2,16 @@
 
 ChatGPT・Codexや別の担当が、`ginghum/IDOL` のGitHubリポジトリから作業を再開するための台帳です。[AGENTS.md](../AGENTS.md)に沿って、作業前に該当項目と参照先を読み、終了時に進行中の項目と作業記録を更新してください。
 
+## DANDOL画像の実装前整理（2026-12-17 素材準備・未実装）
+
+- 作業ブランチ `assets/dandol-album-preparation-20261217`。[素材台帳・導入手順](dandol-artwork/README.md)、[画像一覧](dandol-artwork/gallery.html)、[216枠の状態とハッシュ](dandol-artwork/manifest.json)。
+- 前回チャットでは165枚制作と報告したが、現在の環境と保存済み画像の検索で確保できた元ファイルは150枚。後半の15枚は `generated-unrecovered`、別の51枚は `not-created` と明示。代替の既存JODOL画像をDANDOL制作済みに数えていない。
+- 確保済み150枚を既存規格800×800 WebP（quality 92、トリミングなし）で `assets/art/dandol/song-*-1〜3.webp` / `event-*.webp` へ書き出し。既存54立ち絵は台帳から参照。原寸PNG・旧版は作業出力内に維持、採用元ファイル名とSHA256を記録。
+- 仮説Aは再作成v3、かける・ぬいは小柄修正版、一はあんこちゃんv3、匿名オーバーレイは題字修正版を採用。千早=mimizuku・偃月=fukurou、李櫻・茜・玲苑の最新表記を素材側で維持。ゲーム表示名は未変更。
+- `artwork-map.json` は利用可能150キーだけ。未回収・未作成のplanned_pathを参照しない。後続実装は所有者ごとのpresentationModeで解決し、画像のないキーをフォールバックする。効果・数値・エンジン・表示処理・公開サイトは変更なし。
+- 検証：216キー重複なし、150枚のWebP全デコード・800角・内容ハッシュ重複なし、54立ち絵の参照、204画像埋込HTML、ZIP全ファイルCRC確認、`git diff --check` 成功。ゲームコード変更なしのため全対戦テストは再実行していない。
+- 再開：未回収15枚の回収を優先（一覧はREADME）。新規制作は茜「クリア・ヴィジョン」から残り51枚。素材のゲーム組み込み・mainマージ・公開は今回未実施。
+
 ## 蛟「天上天下」対象選択修正（2026-12-15 公開済み）
 
 - 調査後、利用者が修正を依頼。基点 `ce282e3a66b83b424cbd3e026f43ea9490031ee6`、ブランチ `fix/mizuchi-event-target`。調査記録は `investigate/mizuchi-event-target`。
