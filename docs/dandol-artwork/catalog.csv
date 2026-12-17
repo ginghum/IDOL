@@ -193,16 +193,16 @@ BOUQUET,紅羽玲苑,hotaru,song,3,song-hotaru-3,一世一代純情Bouquet,ready
 BOUQUET,紅羽玲苑,hotaru,event,,event-hotaru,Tokimeki!!,ready,assets/art/dandol/event-hotaru.webp,output/dandol-albums/event-hotaru.png
 Slay,西園寺彩花,shion,song,1,song-shion-1,Vanité,ready,assets/art/dandol/song-shion-1.webp,output/dandol-albums/song-shion-1.png
 Slay,西園寺彩花,shion,song,2,song-shion-2,Beauté Absolue,ready,assets/art/dandol/song-shion-2.webp,output/dandol-albums/song-shion-2.png
-Slay,西園寺彩花,shion,song,3,song-shion-3,Le Beau Idéal,generated-unrecovered,,
-Slay,西園寺彩花,shion,event,,event-shion,美術館,generated-unrecovered,,
-Slay,柿日翡翠,madoka,song,1,song-madoka-1,WARNING,generated-unrecovered,,
-Slay,柿日翡翠,madoka,song,2,song-madoka-2,UNCHAIN,generated-unrecovered,,
-Slay,柿日翡翠,madoka,song,3,song-madoka-3,BAD BOY’S ORDER,generated-unrecovered,,
-Slay,柿日翡翠,madoka,event,,event-madoka,監獄番長ROCK'N'ROLL,generated-unrecovered,,
-Slay,二階堂玖音,urumi,song,1,song-urumi-1,蒐集室,generated-unrecovered,,
-Slay,二階堂玖音,urumi,song,2,song-urumi-2,極秘保護対象,generated-unrecovered,,
-Slay,二階堂玖音,urumi,song,3,song-urumi-3,硝子越しのユートピア,generated-unrecovered,,
-Slay,二階堂玖音,urumi,event,,event-urumi,理性陥落キュリオケース,generated-unrecovered,,
+Slay,西園寺彩花,shion,song,3,song-shion-3,Le Beau Idéal,ready,assets/art/dandol/song-shion-3.webp,output/dandol-albums/song-shion-3.png
+Slay,西園寺彩花,shion,event,,event-shion,美術館,ready,assets/art/dandol/event-shion.webp,output/dandol-albums/event-shion.png
+Slay,柿日翡翠,madoka,song,1,song-madoka-1,WARNING,ready,assets/art/dandol/song-madoka-1.webp,output/dandol-albums/song-madoka-1.png
+Slay,柿日翡翠,madoka,song,2,song-madoka-2,UNCHAIN,ready,assets/art/dandol/song-madoka-2.webp,output/dandol-albums/song-madoka-2.png
+Slay,柿日翡翠,madoka,song,3,song-madoka-3,BAD BOY’S ORDER,ready,assets/art/dandol/song-madoka-3.webp,output/dandol-albums/song-madoka-3.png
+Slay,柿日翡翠,madoka,event,,event-madoka,監獄番長ROCK'N'ROLL,ready,assets/art/dandol/event-madoka.webp,output/dandol-albums/event-madoka.png
+Slay,二階堂玖音,urumi,song,1,song-urumi-1,蒐集室,ready,assets/art/dandol/song-urumi-1.webp,output/dandol-albums/song-urumi-1.png
+Slay,二階堂玖音,urumi,song,2,song-urumi-2,極秘保護対象,ready,assets/art/dandol/song-urumi-2.webp,output/dandol-albums/song-urumi-2.png
+Slay,二階堂玖音,urumi,song,3,song-urumi-3,硝子越しのユートピア,ready,assets/art/dandol/song-urumi-3.webp,output/dandol-albums/song-urumi-3.png
+Slay,二階堂玖音,urumi,event,,event-urumi,理性陥落キュリオケース,ready,assets/art/dandol/event-urumi.webp,output/dandol-albums/event-urumi.png
 Precious Stone,月音渉,juliet,song,1,song-juliet-1,トルマリン,ready,assets/art/dandol/song-juliet-1.webp,output/dandol-albums/song-juliet-1.png
 Precious Stone,月音渉,juliet,song,2,song-juliet-2,淡青の約束,ready,assets/art/dandol/song-juliet-2.webp,output/dandol-albums/song-juliet-2.png
 Precious Stone,月音渉,juliet,song,3,song-juliet-3,蒼明RESONANCE,ready,assets/art/dandol/song-juliet-3.webp,output/dandol-albums/song-juliet-3.png

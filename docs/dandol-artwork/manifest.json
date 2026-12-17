@@ -12,8 +12,7 @@
     "crop": false
   },
   "counts": {
-    "ready": 212,
-    "generated-unrecovered": 4
+    "ready": 216
   },
   "portraits": [
     {
@@ -6090,7 +6089,9 @@
         800,
         800
       ],
-      "bytes": 162488
+      "bytes": 162488,
+      "review_note": "2026-12-17 元ファイル未回収につき正式立ち絵から再作成。題字・顔髪衣装・手指を目視確認。",
+      "recreated_after_unrecovered": true
     },
     {
       "owner": "shion",
@@ -6116,7 +6117,9 @@
         800,
         800
       ],
-      "bytes": 204564
+      "bytes": 204564,
+      "review_note": "2026-12-17 元ファイル未回収につき正式立ち絵から再作成。題字・顔髪衣装・手指を目視確認。",
+      "recreated_after_unrecovered": true
     },
     {
       "owner": "madoka",
@@ -6142,7 +6145,9 @@
         800,
         800
       ],
-      "bytes": 196902
+      "bytes": 196902,
+      "review_note": "2026-12-17 元ファイル未回収につき正式立ち絵から再作成。題字・顔髪衣装・手指を目視確認。",
+      "recreated_after_unrecovered": true
     },
     {
       "owner": "madoka",
@@ -6168,7 +6173,9 @@
         800,
         800
       ],
-      "bytes": 213924
+      "bytes": 213924,
+      "review_note": "2026-12-17 元ファイル未回収につき正式立ち絵から再作成。題字・顔髪衣装・手指を目視確認。",
+      "recreated_after_unrecovered": true
     },
     {
       "owner": "madoka",
@@ -6194,7 +6201,9 @@
         800,
         800
       ],
-      "bytes": 187862
+      "bytes": 187862,
+      "review_note": "2026-12-17 元ファイル未回収につき正式立ち絵から再作成。題字・顔髪衣装・手指を目視確認。",
+      "recreated_after_unrecovered": true
     },
     {
       "owner": "madoka",
@@ -6220,7 +6229,9 @@
         800,
         800
       ],
-      "bytes": 237816
+      "bytes": 237816,
+      "review_note": "2026-12-17 元ファイル未回収につき正式立ち絵から再作成。題字・顔髪衣装・手指を目視確認。",
+      "recreated_after_unrecovered": true
     },
     {
       "owner": "urumi",
@@ -6230,11 +6241,25 @@
       "slot": 1,
       "artwork_key": "song-urumi-1",
       "title": "蒐集室",
-      "path": null,
+      "path": "assets/art/dandol/song-urumi-1.webp",
       "planned_path": "assets/art/dandol/song-urumi-1.webp",
-      "status": "generated-unrecovered",
+      "status": "ready",
       "implemented": false,
-      "published": false
+      "published": false,
+      "source_file": "output/dandol-albums/song-urumi-1.png",
+      "source_sha256": "930be6d3bd8d1a1754073a1189fa334026dd379616296e9610cbb622eb4d6389",
+      "original_dimensions": [
+        1254,
+        1254
+      ],
+      "sha256": "3f3c3a6706fdc1685b73e6cb9d73a77cf57e177cf453d14b7d5d8f23de769c96",
+      "dimensions": [
+        800,
+        800
+      ],
+      "bytes": 198836,
+      "review_note": "2026-12-17 元ファイル未回収につき正式立ち絵から再作成。題字・顔髪衣装・手指を目視確認。",
+      "recreated_after_unrecovered": true
     },
     {
       "owner": "urumi",
@@ -6244,11 +6269,25 @@
       "slot": 2,
       "artwork_key": "song-urumi-2",
       "title": "極秘保護対象",
-      "path": null,
+      "path": "assets/art/dandol/song-urumi-2.webp",
       "planned_path": "assets/art/dandol/song-urumi-2.webp",
-      "status": "generated-unrecovered",
+      "status": "ready",
       "implemented": false,
-      "published": false
+      "published": false,
+      "source_file": "output/dandol-albums/song-urumi-2.png",
+      "source_sha256": "abb408c90c6a778c6c527c06ea112281ec0ae2ed70925cdf414178d482d18647",
+      "original_dimensions": [
+        1254,
+        1254
+      ],
+      "sha256": "b2cee8184771ab27859ee9240651aa6fd6900451309cd79b8df610268aea2bbb",
+      "dimensions": [
+        800,
+        800
+      ],
+      "bytes": 168664,
+      "review_note": "2026-12-17 元ファイル未回収につき正式立ち絵から再作成。題字・顔髪衣装・手指を目視確認。",
+      "recreated_after_unrecovered": true
     },
     {
       "owner": "urumi",
@@ -6258,11 +6297,25 @@
       "slot": 3,
       "artwork_key": "song-urumi-3",
       "title": "硝子越しのユートピア",
-      "path": null,
+      "path": "assets/art/dandol/song-urumi-3.webp",
       "planned_path": "assets/art/dandol/song-urumi-3.webp",
-      "status": "generated-unrecovered",
+      "status": "ready",
       "implemented": false,
-      "published": false
+      "published": false,
+      "source_file": "output/dandol-albums/song-urumi-3.png",
+      "source_sha256": "7bbd4f8e77846eacba4182b07d04f3cffe367bf041e626ae710db5e7e0dc3270",
+      "original_dimensions": [
+        1254,
+        1254
+      ],
+      "sha256": "54175e66d791074943fdd97dcb1ebe4ed4bf5b0134945d04a8a51422328aaa8d",
+      "dimensions": [
+        800,
+        800
+      ],
+      "bytes": 218338,
+      "review_note": "2026-12-17 元ファイル未回収につき正式立ち絵から再作成。題字・顔髪衣装・手指を目視確認。",
+      "recreated_after_unrecovered": true
     },
     {
       "owner": "urumi",
@@ -6272,11 +6325,25 @@
       "slot": null,
       "artwork_key": "event-urumi",
       "title": "理性陥落キュリオケース",
-      "path": null,
+      "path": "assets/art/dandol/event-urumi.webp",
       "planned_path": "assets/art/dandol/event-urumi.webp",
-      "status": "generated-unrecovered",
+      "status": "ready",
       "implemented": false,
-      "published": false
+      "published": false,
+      "source_file": "output/dandol-albums/event-urumi.png",
+      "source_sha256": "2a03316ea07a9fdb366eb55bab210f0ad665f0044ba3bbca40f9143275e1f170",
+      "original_dimensions": [
+        1254,
+        1254
+      ],
+      "sha256": "262021a75fea9cb6e2b4f0f02814da059a2da37156fb49c6077a8facc7a34560",
+      "dimensions": [
+        800,
+        800
+      ],
+      "bytes": 271860,
+      "review_note": "2026-12-17 元ファイル未回収につき正式立ち絵から再作成。題字・顔髪衣装・手指を目視確認。",
+      "recreated_after_unrecovered": true
     },
     {
       "owner": "juliet",
