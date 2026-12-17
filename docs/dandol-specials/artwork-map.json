@@ -1,0 +1,98 @@
+{
+  "mode": "dandol",
+  "game_implemented": true,
+  "assets": {
+    "item-teddy": {
+      "title": "あんこちゃん人形",
+      "path": "assets/art/dandol/item-teddy.webp"
+    },
+    "item-drink-red": {
+      "title": "バニラクッキー",
+      "path": "assets/art/dandol/item-drink-red.webp"
+    },
+    "item-drink-blue": {
+      "title": "ココアクッキー",
+      "path": "assets/art/dandol/item-drink-blue.webp"
+    },
+    "item-drink-purple": {
+      "title": "クッキー詰め合わせ",
+      "path": "assets/art/dandol/item-drink-purple.webp"
+    },
+    "item-cash": {
+      "title": "ファンレター",
+      "path": "assets/art/dandol/item-cash.webp"
+    },
+    "item-ticket": {
+      "title": "CRITICALCHANCE",
+      "path": "assets/art/dandol/item-ticket.webp"
+    },
+    "lottery-grand": {
+      "title": "Excellent",
+      "path": "assets/art/dandol/lottery-grand.webp"
+    },
+    "lottery-medium": {
+      "title": "Great",
+      "path": "assets/art/dandol/lottery-medium.webp"
+    },
+    "lottery-small": {
+      "title": "Nice",
+      "path": "assets/art/dandol/lottery-small.webp"
+    },
+    "lottery-miss": {
+      "title": "Boo...",
+      "path": "assets/art/dandol/lottery-miss.webp"
+    },
+    "lottery-bomb": {
+      "title": "Panic!?",
+      "path": "assets/art/dandol/lottery-bomb.webp"
+    },
+    "special-painted": {
+      "title": "汚れたカード",
+      "path": "assets/art/dandol/special-painted.webp"
+    },
+    "special-world": {
+      "title": "今日と言う日を生きる者",
+      "path": "assets/art/dandol/special-world.webp"
+    },
+    "special-curtain": {
+      "title": "完遂",
+      "path": "assets/art/dandol/special-curtain.webp"
+    },
+    "special-future": {
+      "title": "夢時代",
+      "path": "assets/art/dandol/special-future.webp"
+    },
+    "fan-dream": {
+      "title": "奥様ファン",
+      "path": "assets/art/dandol/fan-dream.webp"
+    },
+    "fan-anti": {
+      "title": "嫉妬民",
+      "path": "assets/art/dandol/fan-anti.webp"
+    },
+    "fan-believer": {
+      "title": "ガチ勢",
+      "path": "assets/art/dandol/fan-believer.webp"
+    },
+    "fan-local": {
+      "title": "従属者",
+      "path": "assets/art/dandol/fan-local.webp"
+    },
+    "mod-power": {
+      "title": "強火仕上げ",
+      "path": "assets/art/dandol/mod-power.webp"
+    },
+    "mod-cheer": {
+      "title": "絶品味付け",
+      "path": "assets/art/dandol/mod-cheer.webp"
+    },
+    "mod-shortcut": {
+      "title": "時短仕込み",
+      "path": "assets/art/dandol/mod-shortcut.webp"
+    },
+    "mod-encore": {
+      "title": "まかない",
+      "path": "assets/art/dandol/mod-encore.webp"
+    }
+  }
+}

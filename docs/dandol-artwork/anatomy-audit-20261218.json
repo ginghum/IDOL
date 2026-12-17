@@ -1,0 +1,4366 @@
+{
+  "date": "2026-12-18",
+  "scope": "DANDOL現行配信用WebPのみ。旧版・不採用原画・JODOL共用画像は対象外。",
+  "method": "全289枚を27枚の一覧画像で目視。候補14枚を個別画像/上半身切抜きで拡大確認。指の隠れや細かな違和感の完全保証ではない。",
+  "counts": {
+    "portraits": 54,
+    "albums": 216,
+    "specials": 19,
+    "total": 289,
+    "enlarged": 14
+  },
+  "clear_extra_limbs_found": 0,
+  "other_findings": [
+    {
+      "key": "idol-ageha",
+      "finding": "巳凪の立ち絵に眼鏡が残存",
+      "status": "修整済み",
+      "resolved_at": "2026-12-18",
+      "replacement_sha256": "f7976f67948841da4b8365cd2bea9e3c96d655fa4e17c9d4bb5d6a04f6906157"
+    }
+  ],
+  "assets": [
+    {
+      "group": "portraits",
+      "index": 1,
+      "key": "idol-kayo",
+      "path": "assets/art/dandol/idol-kayo.webp",
+      "character": "昇日嘉",
+      "title": null,
+      "sha256": "51c309474d94a0009490436cf3a727d03e72e53022dc2238850f895bebdc19fd",
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "portraits",
+      "index": 2,
+      "key": "idol-hikari",
+      "path": "assets/art/dandol/idol-hikari.webp",
+      "character": "薄白明夢",
+      "title": null,
+      "sha256": "877f5d239cc0f3947a5a9dbab210cb0f90c0c861b650b3e78ce78ac90f9e1735",
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "portraits",
+      "index": 3,
+      "key": "idol-aya",
+      "path": "assets/art/dandol/idol-aya.webp",
+      "character": "烏間枝暮",
+      "title": null,
+      "sha256": "ee0018d580212b4d8bedeb33e3d8f26071caffc2c751e0718e0b35e423027b4c",
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "portraits",
+      "index": 4,
+      "key": "idol-emi",
+      "path": "assets/art/dandol/idol-emi.webp",
+      "character": "終夜祢人",
+      "title": null,
+      "sha256": "7c4a70100927d0be4bab8224f36444bd5359821c0876c779df1a434afdc1aba1",
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "portraits",
+      "index": 5,
+      "key": "idol-nina",
+      "path": "assets/art/dandol/idol-nina.webp",
+      "character": "朝永一",
+      "title": null,
+      "sha256": "e04d1f64584ef9f396a7f3ddf66e246cf4236e9655787f2d615a5e0ed4e08c4e",
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "portraits",
+      "index": 6,
+      "key": "idol-haru",
+      "path": "assets/art/dandol/idol-haru.webp",
+      "character": "萩野触出",
+      "title": null,
+      "sha256": "5ed750c1c92d8c2bb591e79b6a41e0be1bb70a26b4e1a3166771ad6ab63496a7",
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "portraits",
+      "index": 7,
+      "key": "idol-akina",
+      "path": "assets/art/dandol/idol-akina.webp",
+      "character": "湯川即",
+      "title": null,
+      "sha256": "ac0162016dd5d61eb520524c9973b74b50f8236f9043fd8e0a3e496878201dd0",
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "portraits",
+      "index": 8,
+      "key": "idol-moe",
+      "path": "assets/art/dandol/idol-moe.webp",
+      "character": "南方発作",
+      "title": null,
+      "sha256": "c2ef501fbecf91d9e395f3c39c8bc9d69c0f9ae5a2ce6e036b28c87d9470255a",
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "portraits",
+      "index": 9,
+      "key": "idol-machi",
+      "path": "assets/art/dandol/idol-machi.webp",
+      "character": "五十嵐流星",
+      "title": null,
+      "sha256": "5641c4495a9d95c8e9d80d5ac14d1efb9fb81f2cf8d4eca85f8ee17e8187a6c6",
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "portraits",
+      "index": 10,
+      "key": "idol-mimizuku",
+      "path": "assets/art/dandol/idol-fukurou.webp",
+      "character": "三森千早",
+      "title": null,
+      "sha256": "75648a62e8286d1f71fc8fbe41cebba22f8feaeeebf5a22721ee86b451c73b95",
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "portraits",
+      "index": 11,
+      "key": "idol-ayame",
+      "path": "assets/art/dandol/idol-ayame.webp",
+      "character": "東堂哲",
+      "title": null,
+      "sha256": "613f43786610fb04d9eba61982e571ce288c215a7677ee218aee14de32c79989",
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "portraits",
+      "index": 12,
+      "key": "idol-fukurou",
+      "path": "assets/art/dandol/idol-mimizuku.webp",
+      "character": "九重偃月",
+      "title": null,
+      "sha256": "16d9255f0b9523882e47a0899c74c64ec51b5a025b8da8406ce29d1a8f0e2491",
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "portraits",
+      "index": 13,
+      "key": "idol-shiro",
+      "path": "assets/art/dandol/idol-shiro.webp",
+      "character": "如月優里",
+      "title": null,
+      "sha256": "7e60e51abc904c1444555c159b4a18f7c6bb3d7719abbdb88a6857655487c0e2",
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "portraits",
+      "index": 14,
+      "key": "idol-natsume",
+      "path": "assets/art/dandol/idol-natsume.webp",
+      "character": "皇龍司",
+      "title": null,
+      "sha256": "1648ef42b832018e8fcbbfaa20022ab4a61d7a1e11f3434a7c42422a17f1fdcb",
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "portraits",
+      "index": 15,
+      "key": "idol-hibiki",
+      "path": "assets/art/dandol/idol-hibiki.webp",
+      "character": "小栗神楽",
+      "title": null,
+      "sha256": "fb89549ee699dcb87354432c9d4e3540bfb6feb5d4922d6db2aac92acbb173e5",
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "portraits",
+      "index": 16,
+      "key": "idol-misa",
+      "path": "assets/art/dandol/idol-misa.webp",
+      "character": "一ノ瀬良",
+      "title": null,
+      "sha256": "d489bf469381432126aee90d49eca6cba847554d5b17be529d9c914846a517be",
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "review": "一覧目視＋拡大確認",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "portraits",
+      "index": 17,
+      "key": "idol-miyabi",
+      "path": "assets/art/dandol/idol-miyabi.webp",
+      "character": "妃究",
+      "title": null,
+      "sha256": "fddba8117f0d9c108d15f5eb2de3ca55d55ce45fa94d15e4d4436c028cccec2a",
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "portraits",
+      "index": 18,
+      "key": "idol-shio",
+      "path": "assets/art/dandol/idol-shio.webp",
+      "character": "天王寺慶吾",
+      "title": null,
+      "sha256": "8fbcc4ae6de863fb67128e42364eb00e0cad410a0d7682a880be7f44ebfe38af",
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "review": "一覧目視＋拡大確認",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "portraits",
+      "index": 19,
+      "key": "idol-kono",
+      "path": "assets/art/dandol/idol-kono.webp",
+      "character": "ペ・ジェイン",
+      "title": null,
+      "sha256": "01f04548e2e44be14b1575093e7a01a86019dc6c3e135a04dae036c3cfb99ded",
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "portraits",
+      "index": 20,
+      "key": "idol-chie",
+      "path": "assets/art/dandol/idol-chie.webp",
+      "character": "第地英凪",
+      "title": null,
+      "sha256": "1b7ac7369d368208a472f13bf848222ebafc639a06bf6d1a0a88c45dc8466a8e",
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "portraits",
+      "index": 21,
+      "key": "idol-hakka",
+      "path": "assets/art/dandol/idol-hakka.webp",
+      "character": "氷上真",
+      "title": null,
+      "sha256": "6d08a7af609e62b9d1a22010d02e2bc66e98bc77ffce8275b3f1d61e349ec032",
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "portraits",
+      "index": 22,
+      "key": "idol-mitsuha",
+      "path": "assets/art/dandol/idol-mitsuha.webp",
+      "character": "乃木日向",
+      "title": null,
+      "sha256": "5f63fd983423866d81c1cd557c1ed314fb358996a351e412308ea3466006e03a",
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "portraits",
+      "index": 23,
+      "key": "idol-tenko",
+      "path": "assets/art/dandol/idol-tenko.webp",
+      "character": "時雨かける",
+      "title": null,
+      "sha256": "5a5ae7dec0f65c2481542b6b8d3865cbd1e48540080370ebfbd3c4462ed4454f",
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "portraits",
+      "index": 24,
+      "key": "idol-mitama",
+      "path": "assets/art/dandol/idol-mitama.webp",
+      "character": "フェニックス味噌煮",
+      "title": null,
+      "sha256": "83af4cbe7a087ea67330242116920e5f236b9265a843380f7920f9aa9f4437d1",
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "portraits",
+      "index": 25,
+      "key": "idol-kana",
+      "path": "assets/art/dandol/idol-kana.webp",
+      "character": "入間叶",
+      "title": null,
+      "sha256": "eb1fb521da0db715ac4c9c2757f30a6d241b00d5c2575f3aa67fefc72aeb9b2c",
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "portraits",
+      "index": 26,
+      "key": "idol-chitose",
+      "path": "assets/art/dandol/idol-chitose.webp",
+      "character": "不知火ぬい",
+      "title": null,
+      "sha256": "16b6021925f66865af595e808cb32809cf74bfa6024e8f1e81f4e9f068742527",
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "portraits",
+      "index": 27,
+      "key": "idol-kokone",
+      "path": "assets/art/dandol/idol-kokone.webp",
+      "character": "暁烏渚左",
+      "title": null,
+      "sha256": "b98431e731467b18a56b8c356e0be2c9145910f0315d6ed2623f89543a72e0a3",
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "portraits",
+      "index": 28,
+      "key": "idol-riri",
+      "path": "assets/art/dandol/idol-riri.webp",
+      "character": "右京李櫻",
+      "title": null,
+      "sha256": "11f5d414058a82bf68b3a7383d29d682b5daab5ee9df0b5ba806fc29c59397f6",
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "portraits",
+      "index": 29,
+      "key": "idol-rai",
+      "path": "assets/art/dandol/idol-rai.webp",
+      "character": "不死川大斗",
+      "title": null,
+      "sha256": "cfb07a59265d9092b4d233d602cc09833d6ce62b2ccb331b5ce3ffa981bdb0d8",
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "portraits",
+      "index": 30,
+      "key": "idol-kazuna",
+      "path": "assets/art/dandol/idol-kazuna.webp",
+      "character": "二階堂葉月",
+      "title": null,
+      "sha256": "e81d29a16574c5d8a3dbc9b0c747eb38d300da4198705d728323eef1b03ef14f",
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "portraits",
+      "index": 31,
+      "key": "idol-hana",
+      "path": "assets/art/dandol/idol-hana.webp",
+      "character": "兎見レナ",
+      "title": null,
+      "sha256": "cb82dddf92f23403210a55d3d152013ee59e7eca3821afb3b0e3480cd578a5a1",
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "portraits",
+      "index": 32,
+      "key": "idol-yuu",
+      "path": "assets/art/dandol/idol-yuu.webp",
+      "character": "剣城結",
+      "title": null,
+      "sha256": "a7cf51a084f8a3d9c51b2a3ca4c6b820497f51db2892cf787bc70ad0139e2e24",
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "portraits",
+      "index": 33,
+      "key": "idol-mio",
+      "path": "assets/art/dandol/idol-mio.webp",
+      "character": "美月真夜",
+      "title": null,
+      "sha256": "22226af3941f5efb5a7ada94f199055efd8d9522c0b102df59f2b5360af10f07",
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "review": "一覧目視＋拡大確認",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "portraits",
+      "index": 34,
+      "key": "idol-chris",
+      "path": "assets/art/dandol/idol-chris.webp",
+      "character": "篝梗",
+      "title": null,
+      "sha256": "ffd60279f3e71850e2a9c0d3fe4504d7492db9b913dce271e3d7f300d2fd0fb6",
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "portraits",
+      "index": 35,
+      "key": "idol-nitro",
+      "path": "assets/art/dandol/idol-nitro.webp",
+      "character": "極海",
+      "title": null,
+      "sha256": "bcced37d79fd0a4db142381b9f0bb0c1e2d12ca4a863c534fc372600d741492b",
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "portraits",
+      "index": 36,
+      "key": "idol-homura",
+      "path": "assets/art/dandol/idol-homura.webp",
+      "character": "天鬼笑琉",
+      "title": null,
+      "sha256": "1be5c8f44a929ca691383d90e850559b9f67f90a571d2fb6baa39046ef84ea33",
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "portraits",
+      "index": 37,
+      "key": "idol-kagami",
+      "path": "assets/art/dandol/idol-kagami.webp",
+      "character": "四季薗雨",
+      "title": null,
+      "sha256": "c6b271118003b593fafdf66ff3a0fe5b5b91942d17bb8af9400b7a307abc6ccd",
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "portraits",
+      "index": 38,
+      "key": "idol-sickle",
+      "path": "assets/art/dandol/idol-sickle.webp",
+      "character": "五六九十九",
+      "title": null,
+      "sha256": "e68188bb2e398ac9ad96841b683aeeef237393d2588f75658ef11840d275b005",
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "portraits",
+      "index": 39,
+      "key": "idol-maimai",
+      "path": "assets/art/dandol/idol-maimai.webp",
+      "character": "上杉たづな",
+      "title": null,
+      "sha256": "d897768035a35a3e82f28a7c8d431902129c11236b370b7ff326f528dc902f8d",
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "portraits",
+      "index": 40,
+      "key": "idol-ichiru",
+      "path": "assets/art/dandol/idol-ichiru.webp",
+      "character": "篝薊",
+      "title": null,
+      "sha256": "410c3e1b0e231635c160e671f9d22b2b626db056df6824a5729d54dfcdeb905b",
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "portraits",
+      "index": 41,
+      "key": "idol-hataori",
+      "path": "assets/art/dandol/idol-hataori.webp",
+      "character": "五十嵐灯濃",
+      "title": null,
+      "sha256": "f665a6eb0cdf22d41d8fe0489470911d8aba0578bd8abcd5f3e66314e4319339",
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "portraits",
+      "index": 42,
+      "key": "idol-mimino",
+      "path": "assets/art/dandol/idol-mimino.webp",
+      "character": "甘露寺卯月",
+      "title": null,
+      "sha256": "979ec8a0ce8e1ab8f633347628d3b4a4fa3ec68f817dc5d416447f424a4c3f87",
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "portraits",
+      "index": 43,
+      "key": "idol-ageha",
+      "path": "assets/art/dandol/idol-ageha.webp",
+      "character": "西園寺巳凪",
+      "title": null,
+      "sha256": "4d3cadcdb4678929d800f01ec4f2c0ede22a74082aa8470536e188d46c21c442",
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "review": "一覧目視＋拡大確認",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず",
+      "other_finding": "眼鏡が残存。以前の眼鏡なし指定との不一致。要修正。"
+    },
+    {
+      "group": "portraits",
+      "index": 44,
+      "key": "idol-queen",
+      "path": "assets/art/dandol/idol-queen.webp",
+      "character": "東条輝樹",
+      "title": null,
+      "sha256": "e195f13124864cdfe3db6787c5f82dd5a4266eab2116f85575fc8994ff8c531e",
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "portraits",
+      "index": 45,
+      "key": "idol-nanaho",
+      "path": "assets/art/dandol/idol-nanaho.webp",
+      "character": "夜桜雨竜",
+      "title": null,
+      "sha256": "38a2b6e00dca6c0e19b296f9b21cc2e90f7144a2a7b26ce26db1bf870b2eb732",
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "portraits",
+      "index": 46,
+      "key": "idol-dragon",
+      "path": "assets/art/dandol/idol-dragon.webp",
+      "character": "綿貫心",
+      "title": null,
+      "sha256": "3e387197201990d47e4efc2f1f1d8054d4db81abd207b90a3ff66549119441a7",
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "portraits",
+      "index": 47,
+      "key": "idol-iehime",
+      "path": "assets/art/dandol/idol-iehime.webp",
+      "character": "柏木雫夢",
+      "title": null,
+      "sha256": "cd7d3f0a7b0234dae1ef77bd9d994d334aa86e8cae0ce22ed9f453af2c08181a",
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "portraits",
+      "index": 48,
+      "key": "idol-hotaru",
+      "path": "assets/art/dandol/idol-hotaru.webp",
+      "character": "紅羽玲苑",
+      "title": null,
+      "sha256": "90056149f1290b5624afb473a98b115a3610034b0437e046490f7f3ab7f42530",
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "portraits",
+      "index": 49,
+      "key": "idol-shion",
+      "path": "assets/art/dandol/idol-shion.webp",
+      "character": "西園寺彩花",
+      "title": null,
+      "sha256": "ad6ee8d3235749433f57b6e430fe7449035b9746236f04150e12def76b3d30ef",
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "portraits",
+      "index": 50,
+      "key": "idol-madoka",
+      "path": "assets/art/dandol/idol-madoka.webp",
+      "character": "柿日翡翠",
+      "title": null,
+      "sha256": "060f430c972b5f769565e9945970d3bc09102ae2cb794dc4d0d11d73a190b916",
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "portraits",
+      "index": 51,
+      "key": "idol-urumi",
+      "path": "assets/art/dandol/idol-urumi.webp",
+      "character": "二階堂玖音",
+      "title": null,
+      "sha256": "5706f26e07b1b464b2e0b0c78aef9e78fb06a8124aa8669294c2c2873711912d",
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "portraits",
+      "index": 52,
+      "key": "idol-juliet",
+      "path": "assets/art/dandol/idol-juliet.webp",
+      "character": "月音渉",
+      "title": null,
+      "sha256": "95cf5ae7c3c2bad442e71435a07d6121ec8b43402bcb5c5e2a682f043c71e854",
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "portraits",
+      "index": 53,
+      "key": "idol-mizuchi",
+      "path": "assets/art/dandol/idol-mizuchi.webp",
+      "character": "茜",
+      "title": null,
+      "sha256": "232fa56659673d45c8c3fa15b0212f4c8a9df8f80c285c0194397ee47d8b7a1b",
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "portraits",
+      "index": 54,
+      "key": "idol-minerva",
+      "path": "assets/art/dandol/idol-minerva.webp",
+      "character": "東雲旭",
+      "title": null,
+      "sha256": "8e5f28bcf5714d9ad0ead2cb8bc0eb66d3331325aa8e3625b33816e34c96e04c",
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "albums",
+      "index": 1,
+      "key": "song-kayo-1",
+      "path": "assets/art/dandol/song-kayo-1.webp",
+      "character": "昇日嘉",
+      "title": "アオハル前線",
+      "sha256": "a2c7c95f1111493dde8e4e2b66a9fbfce74c9777d648fdb945fe33dad98462ae",
+      "dimensions": [
+        800,
+        800
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "albums",
+      "index": 2,
+      "key": "song-kayo-2",
+      "path": "assets/art/dandol/song-kayo-2.webp",
+      "character": "昇日嘉",
+      "title": "ポップ晴レーション",
+      "sha256": "5a6c3fd9f8f79bb48d4b6716b713de62d35c462685147d58862a7ff5356354c2",
+      "dimensions": [
+        800,
+        800
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "albums",
+      "index": 3,
+      "key": "song-kayo-3",
+      "path": "assets/art/dandol/song-kayo-3.webp",
+      "character": "昇日嘉",
+      "title": "ブランニューデイズ！",
+      "sha256": "2e0c18f292d3378271af5b348bd070c64e4495633e88d14f74ce039d24625b70",
+      "dimensions": [
+        800,
+        800
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "albums",
+      "index": 4,
+      "key": "event-kayo",
+      "path": "assets/art/dandol/event-kayo.webp",
+      "character": "昇日嘉",
+      "title": "黄金灼熱サンライズアワー",
+      "sha256": "3ee6caf24145f55bbef0c89b03f5a4f6ec64bea4a5ac7c0e0941fc54457ccf0c",
+      "dimensions": [
+        800,
+        800
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "albums",
+      "index": 5,
+      "key": "song-hikari-1",
+      "path": "assets/art/dandol/song-hikari-1.webp",
+      "character": "薄白明夢",
+      "title": "夢うつつ",
+      "sha256": "0544d713843332a184e9dbfdb6709927997bf83cff692d930e3ba2ec6c6ac159",
+      "dimensions": [
+        800,
+        800
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "albums",
+      "index": 6,
+      "key": "song-hikari-2",
+      "path": "assets/art/dandol/song-hikari-2.webp",
+      "character": "薄白明夢",
+      "title": "フロート・メロウ",
+      "sha256": "c1c01904db708dd5244b1cd6829ec1c174d4bc91aaf3acd50192e533cd98e214",
+      "dimensions": [
+        800,
+        800
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "albums",
+      "index": 7,
+      "key": "song-hikari-3",
+      "path": "assets/art/dandol/song-hikari-3.webp",
+      "character": "薄白明夢",
+      "title": "雲間すりーぷうぉーく",
+      "sha256": "01e62a75492d44cd039fad698279ce08f1638304672c2e7f6fa835d8651d9760",
+      "dimensions": [
+        800,
+        800
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "albums",
+      "index": 8,
+      "key": "event-hikari",
+      "path": "assets/art/dandol/event-hikari.webp",
+      "character": "薄白明夢",
+      "title": "レムリア",
+      "sha256": "0d155ba606645f8f9b45f50a9662f393713af13df274442c06ee566ff7e4c91c",
+      "dimensions": [
+        800,
+        800
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "albums",
+      "index": 9,
+      "key": "song-aya-1",
+      "path": "assets/art/dandol/song-aya-1.webp",
+      "character": "烏間枝暮",
+      "title": "木漏れ日和",
+      "sha256": "d4489d44d7ae4f9ff25f1152b095a2c84a852e58fc70d75f0c97604cd8554c4c",
+      "dimensions": [
+        800,
+        800
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "albums",
+      "index": 10,
+      "key": "song-aya-2",
+      "path": "assets/art/dandol/song-aya-2.webp",
+      "character": "烏間枝暮",
+      "title": "琥珀の余韻",
+      "sha256": "6b69eb68e92de6c0f8a84b5d89dfe148b4aeaa6feb12ee894c5f85f4a0c06383",
+      "dimensions": [
+        800,
+        800
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "albums",
+      "index": 11,
+      "key": "song-aya-3",
+      "path": "assets/art/dandol/song-aya-3.webp",
+      "character": "烏間枝暮",
+      "title": "黄昏セッション",
+      "sha256": "cdf0d8f24844d87ff4607b0623e46eb8fff70b6e0bd337172c90772fe2821d46",
+      "dimensions": [
+        800,
+        800
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "albums",
+      "index": 12,
+      "key": "event-aya",
+      "path": "assets/art/dandol/event-aya.webp",
+      "character": "烏間枝暮",
+      "title": "夕凪協奏曲",
+      "sha256": "317b4f8d30caef70718ed00fd2ff93f7e1a30af63f2397a9a15070c4e729aff6",
+      "dimensions": [
+        800,
+        800
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "albums",
+      "index": 13,
+      "key": "song-emi-1",
+      "path": "assets/art/dandol/song-emi-1.webp",
+      "character": "終夜祢人",
+      "title": "微睡弦",
+      "sha256": "a723e2d773fe27dd2e604590d4e2a463ce3c08cb6f5209354c808566c162a0ec",
+      "dimensions": [
+        800,
+        800
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "albums",
+      "index": 14,
+      "key": "song-emi-2",
+      "path": "assets/art/dandol/song-emi-2.webp",
+      "character": "終夜祢人",
+      "title": "BLUENOTE",
+      "sha256": "376422c423450f0289d63fe0b554f7600ca692690a3415191fa40afc0588642d",
+      "dimensions": [
+        800,
+        800
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "albums",
+      "index": 15,
+      "key": "song-emi-3",
+      "path": "assets/art/dandol/song-emi-3.webp",
+      "character": "終夜祢人",
+      "title": "マスターピース",
+      "sha256": "ab213469c5e7c2da900d54b546850ae4515404a88ef7ca5bd8fc38db938ae8a3",
+      "dimensions": [
+        800,
+        800
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "albums",
+      "index": 16,
+      "key": "event-emi",
+      "path": "assets/art/dandol/event-emi.webp",
+      "character": "終夜祢人",
+      "title": "月光Cadenza",
+      "sha256": "f52b2210c066d45d1b116ed04e34198447e44147643b77b0503d4ea6707f1dde",
+      "dimensions": [
+        800,
+        800
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "albums",
+      "index": 17,
+      "key": "song-nina-1",
+      "path": "assets/art/dandol/song-nina-1.webp",
+      "character": "朝永一",
+      "title": "ひなたぼっこ",
+      "sha256": "cae44beab65d8e6be49dca6037b0b7cf61e4b84a3a6c0fc0af7277ff9cd5b430",
+      "dimensions": [
+        800,
+        800
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "albums",
+      "index": 18,
+      "key": "song-nina-2",
+      "path": "assets/art/dandol/song-nina-2.webp",
+      "character": "朝永一",
+      "title": "珍獣行進曲",
+      "sha256": "4902e5d53be78df68d7ac8a36f9ccbf29672af40ecaae8fe1e223d3acb74b4c1",
+      "dimensions": [
+        800,
+        800
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "albums",
+      "index": 19,
+      "key": "song-nina-3",
+      "path": "assets/art/dandol/song-nina-3.webp",
+      "character": "朝永一",
+      "title": "パタパタパレード",
+      "sha256": "3fafd3237196848e51f2cee8ecfc62198029541bf89106df185d533041ff4146",
+      "dimensions": [
+        800,
+        800
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "albums",
+      "index": 20,
+      "key": "event-nina",
+      "path": "assets/art/dandol/event-nina.webp",
+      "character": "朝永一",
+      "title": "あんこ観察記録",
+      "sha256": "5726cb4c956b18350f8c5aa166f9cf587e5fef060898d3bd4518a777d7ea53d3",
+      "dimensions": [
+        800,
+        800
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "albums",
+      "index": 21,
+      "key": "song-haru-1",
+      "path": "assets/art/dandol/song-haru-1.webp",
+      "character": "萩野触出",
+      "title": "仮説A",
+      "sha256": "9fd92253c1a2213f389fbf41aff8d48eda7f14d05ba8710bcd3f5c0bb840ab6b",
+      "dimensions": [
+        800,
+        800
+      ],
+      "review": "一覧目視＋拡大確認",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "albums",
+      "index": 22,
+      "key": "song-haru-2",
+      "path": "assets/art/dandol/song-haru-2.webp",
+      "character": "萩野触出",
+      "title": "禁断のエウレカ",
+      "sha256": "e71a74356a629765c7250159376be0c765827d5b1f9a7fd49bf4edf89d221757",
+      "dimensions": [
+        800,
+        800
+      ],
+      "review": "一覧目視＋拡大確認",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "albums",
+      "index": 23,
+      "key": "song-haru-3",
+      "path": "assets/art/dandol/song-haru-3.webp",
+      "character": "萩野触出",
+      "title": "ガラクタリアクタ",
+      "sha256": "8625e4ae7f9f827dae7fb8d6f01fc7d52290d618391c8f58f373cc8f5aa2a1d0",
+      "dimensions": [
+        800,
+        800
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "albums",
+      "index": 24,
+      "key": "event-haru",
+      "path": "assets/art/dandol/event-haru.webp",
+      "character": "萩野触出",
+      "title": "常識追放カーニバル",
+      "sha256": "bb42a7a6f67a2d5f5287fc9ab5b47bf7f7e67c145772455e6e46b6d2cd4c43be",
+      "dimensions": [
+        800,
+        800
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "albums",
+      "index": 25,
+      "key": "song-akina-1",
+      "path": "assets/art/dandol/song-akina-1.webp",
+      "character": "湯川即",
+      "title": "青い果実",
+      "sha256": "7cf99da3f061f9ffaa0f60dc65c9af0bd03e432f7dd0c72024cbcdc9185a0cd9",
+      "dimensions": [
+        800,
+        800
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "albums",
+      "index": 26,
+      "key": "song-akina-2",
+      "path": "assets/art/dandol/song-akina-2.webp",
+      "character": "湯川即",
+      "title": "酸味注意報",
+      "sha256": "b62bbd42f6d5de3410f971b9f04ac312817bd41b7cb7547d31bc294d81e30f1a",
+      "dimensions": [
+        800,
+        800
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "albums",
+      "index": 27,
+      "key": "song-akina-3",
+      "path": "assets/art/dandol/song-akina-3.webp",
+      "character": "湯川即",
+      "title": "優等生の自由解",
+      "sha256": "441f4778b00a41c10de99b95973fde2983fd500824d65d019ce06311f299a7c7",
+      "dimensions": [
+        800,
+        800
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "albums",
+      "index": 28,
+      "key": "event-akina",
+      "path": "assets/art/dandol/event-akina.webp",
+      "character": "湯川即",
+      "title": "予習復習完熟証明",
+      "sha256": "03506114dd2eeb064ad1716153c6598ae7c465e0bbc4ff203c098aa2c0538967",
+      "dimensions": [
+        800,
+        800
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "albums",
+      "index": 29,
+      "key": "song-moe-1",
+      "path": "assets/art/dandol/song-moe-1.webp",
+      "character": "南方発作",
+      "title": "定点観測",
+      "sha256": "91966189a4d6049d146ac12f20d28087952457ee4a873c614beeb2e32660ebb7",
+      "dimensions": [
+        800,
+        800
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "albums",
+      "index": 30,
+      "key": "song-moe-2",
+      "path": "assets/art/dandol/song-moe-2.webp",
+      "character": "南方発作",
+      "title": "箱庭飼育",
+      "sha256": "98a1dbed525e32202fe7dc61e3a1c10d5d577d8520c4159a559147f3b5109b57",
+      "dimensions": [
+        800,
+        800
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "albums",
+      "index": 31,
+      "key": "song-moe-3",
+      "path": "assets/art/dandol/song-moe-3.webp",
+      "character": "南方発作",
+      "title": "楽園培養",
+      "sha256": "12d8b63c2a90676441555468eb1c125e017b5945abdc0875ddc4d82c28a4cb4d",
+      "dimensions": [
+        800,
+        800
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "albums",
+      "index": 32,
+      "key": "event-moe",
+      "path": "assets/art/dandol/event-moe.webp",
+      "character": "南方発作",
+      "title": "完全保存「BLACKBOX」",
+      "sha256": "1ce7865969f38885ab3abdc205dc07d2ed6907c7b07c5be3b9e10dafd8445b3f",
+      "dimensions": [
+        800,
+        800
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "albums",
+      "index": 33,
+      "key": "song-machi-1",
+      "path": "assets/art/dandol/song-machi-1.webp",
+      "character": "五十嵐流星",
+      "title": "偽命",
+      "sha256": "cd5781d767d1c29a4d9025614ed9860c9b413071e290c1663a27c4067fbd29c0",
+      "dimensions": [
+        800,
+        800
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "albums",
+      "index": 34,
+      "key": "song-machi-2",
+      "path": "assets/art/dandol/song-machi-2.webp",
+      "character": "五十嵐流星",
+      "title": "PERSONA",
+      "sha256": "2f7536aaf87bedeecf79bc10058019556ed7032c004dcdf57b0677b50b4a9779",
+      "dimensions": [
+        800,
+        800
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "albums",
+      "index": 35,
+      "key": "song-machi-3",
+      "path": "assets/art/dandol/song-machi-3.webp",
+      "character": "五十嵐流星",
+      "title": "星竜軌道",
+      "sha256": "8a5f83f7904af121f516f5b93a046d0c04e2faaf756e2bafea9dabc1c2388175",
+      "dimensions": [
+        800,
+        800
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "albums",
+      "index": 36,
+      "key": "event-machi",
+      "path": "assets/art/dandol/event-machi.webp",
+      "character": "五十嵐流星",
+      "title": "Operation'0'",
+      "sha256": "ef74bda28cdaa726e8a2df69cf9adf50833ee18fbf8eb770605c4fa80cd728af",
+      "dimensions": [
+        800,
+        800
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "albums",
+      "index": 37,
+      "key": "song-mimizuku-1",
+      "path": "assets/art/dandol/song-mimizuku-1.webp",
+      "character": "三森千早",
+      "title": "カゲワタリ",
+      "sha256": "20808d355ca1515482edeeca8001c82c968ec43553595eb87bdaf4434a264c44",
+      "dimensions": [
+        800,
+        800
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "albums",
+      "index": 38,
+      "key": "song-mimizuku-2",
+      "path": "assets/art/dandol/song-mimizuku-2.webp",
+      "character": "三森千早",
+      "title": "Catch Me!!",
+      "sha256": "7bf2fc757341c31e8c0e656aba6e2cffe4cbef0efa453a6de0fcabf1f9c5543e",
+      "dimensions": [
+        800,
+        800
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "albums",
+      "index": 39,
+      "key": "song-mimizuku-3",
+      "path": "assets/art/dandol/song-mimizuku-3.webp",
+      "character": "三森千早",
+      "title": "タービュランス",
+      "sha256": "71799457d0459c6287c3bbc612aee7e07ad1e6765e14c2ab84d8acb97f7c2965",
+      "dimensions": [
+        800,
+        800
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "albums",
+      "index": 40,
+      "key": "event-mimizuku",
+      "path": "assets/art/dandol/event-mimizuku.webp",
+      "character": "三森千早",
+      "title": "隼",
+      "sha256": "43d4b8b460f5cd2ec8d231a0d3ac5f673492b98618774daf8a6ec3500474d903",
+      "dimensions": [
+        800,
+        800
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "albums",
+      "index": 41,
+      "key": "song-ayame-1",
+      "path": "assets/art/dandol/song-ayame-1.webp",
+      "character": "東堂哲",
+      "title": "セーフティオフ",
+      "sha256": "fc89bf6be64ba45b8bff391a7e3b0117889e6594a8bbfda0372d6c34534ce104",
+      "dimensions": [
+        800,
+        800
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "albums",
+      "index": 42,
+      "key": "song-ayame-2",
+      "path": "assets/art/dandol/song-ayame-2.webp",
+      "character": "東堂哲",
+      "title": "トリガーハッピー",
+      "sha256": "a2b8615788be3bbc45a96fdbb7a3ca06434b7656ef82b24047e6b8df24fe7dfa",
+      "dimensions": [
+        800,
+        800
+      ],
+      "review": "一覧目視＋拡大確認",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "albums",
+      "index": 43,
+      "key": "song-ayame-3",
+      "path": "assets/art/dandol/song-ayame-3.webp",
+      "character": "東堂哲",
+      "title": "ファントムスター",
+      "sha256": "301963448438d01e2aa70e40c21c5692fdea12bb5d92203b850b2d54d60dd545",
+      "dimensions": [
+        800,
+        800
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "albums",
+      "index": 44,
+      "key": "event-ayame",
+      "path": "assets/art/dandol/event-ayame.webp",
+      "character": "東堂哲",
+      "title": "LAST DANCE",
+      "sha256": "e3cef8a51d7c214b22345dfa2b71bd9e7f1dc430adc20a8b106952b7a09f83c5",
+      "dimensions": [
+        800,
+        800
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "albums",
+      "index": 45,
+      "key": "song-fukurou-1",
+      "path": "assets/art/dandol/song-fukurou-1.webp",
+      "character": "九重偃月",
+      "title": "破城",
+      "sha256": "ec50c8a0757c71f52ea99abbf374579e1028e25e1c55d1bad93f748469b91ecf",
+      "dimensions": [
+        800,
+        800
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "albums",
+      "index": 46,
+      "key": "song-fukurou-2",
+      "path": "assets/art/dandol/song-fukurou-2.webp",
+      "character": "九重偃月",
+      "title": "不退転",
+      "sha256": "fdc1cdee36baa3bfd4f5ee4a95076b66ded43d6fd2ab5ec34bc8e3050a0049ac",
+      "dimensions": [
+        800,
+        800
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "albums",
+      "index": 47,
+      "key": "song-fukurou-3",
+      "path": "assets/art/dandol/song-fukurou-3.webp",
+      "character": "九重偃月",
+      "title": "金剛不壊",
+      "sha256": "29edb13d2475802755a86498bad47090cf298b2bb5bf8d684d969db7a60b3728",
+      "dimensions": [
+        800,
+        800
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "albums",
+      "index": 48,
+      "key": "event-fukurou",
+      "path": "assets/art/dandol/event-fukurou.webp",
+      "character": "九重偃月",
+      "title": "絶対軍律",
+      "sha256": "b79ff71be4d43f3c9e8a5fa36ec1d11bb1d5d4f6450de400086a596fbe19c47b",
+      "dimensions": [
+        800,
+        800
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "albums",
+      "index": 49,
+      "key": "song-shiro-1",
+      "path": "assets/art/dandol/song-shiro-1.webp",
+      "character": "如月優里",
+      "title": "ねこの手",
+      "sha256": "e312b8993d47a0c5ae6d7d3627c221c3dea367b730d33ee5be1163a7201653ec",
+      "dimensions": [
+        800,
+        800
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "albums",
+      "index": 50,
+      "key": "song-shiro-2",
+      "path": "assets/art/dandol/song-shiro-2.webp",
+      "character": "如月優里",
+      "title": "ミルククラウン",
+      "sha256": "6cb30b42bb29cad6a83354faa0b28f2ae3a358ce975eb9d4d5573dff5aaafff5",
+      "dimensions": [
+        800,
+        800
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "albums",
+      "index": 51,
+      "key": "song-shiro-3",
+      "path": "assets/art/dandol/song-shiro-3.webp",
+      "character": "如月優里",
+      "title": "ムーンライトドリーミン",
+      "sha256": "618fb3af12e429035611a4c3b7e92f909459f4888575799be63f599a29fd0409",
+      "dimensions": [
+        800,
+        800
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "albums",
+      "index": 52,
+      "key": "event-shiro",
+      "path": "assets/art/dandol/event-shiro.webp",
+      "character": "如月優里",
+      "title": "キャットナップ・ワンダーランド",
+      "sha256": "c97949e0c0e2785dbe08aec886eadfda1cbff2d2b38922f5976466eea36216ac",
+      "dimensions": [
+        800,
+        800
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "albums",
+      "index": 53,
+      "key": "song-natsume-1",
+      "path": "assets/art/dandol/song-natsume-1.webp",
+      "character": "皇龍司",
+      "title": "Hope",
+      "sha256": "3a46c2caf00109f8ed76377dc438a3b9f13f22cec17e6c85b3dc52b8377a0aa4",
+      "dimensions": [
+        800,
+        800
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "albums",
+      "index": 54,
+      "key": "song-natsume-2",
+      "path": "assets/art/dandol/song-natsume-2.webp",
+      "character": "皇龍司",
+      "title": "ライジング",
+      "sha256": "abc9ec4f9b6426783d53d0f224146dc6f9d0b74d6ea0fbba39c6a7aaeb849e19",
+      "dimensions": [
+        800,
+        800
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "albums",
+      "index": 55,
+      "key": "song-natsume-3",
+      "path": "assets/art/dandol/song-natsume-3.webp",
+      "character": "皇龍司",
+      "title": "Peaceful Days",
+      "sha256": "81e678718d1ea67bc40068bb38c995238c93da03ced7fc21c94808edeb50f1c7",
+      "dimensions": [
+        800,
+        800
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "albums",
+      "index": 56,
+      "key": "event-natsume",
+      "path": "assets/art/dandol/event-natsume.webp",
+      "character": "皇龍司",
+      "title": "カーペディウム・勇気の花束",
+      "sha256": "850915468138a47b943818529dee9d2352199db893c72191d1741f7dee46f0e7",
+      "dimensions": [
+        800,
+        800
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "albums",
+      "index": 57,
+      "key": "song-hibiki-1",
+      "path": "assets/art/dandol/song-hibiki-1.webp",
+      "character": "小栗神楽",
+      "title": "Never Settle",
+      "sha256": "c8b7af1c67a1ee93d40f2109cdf47790fdd534436081a86bc4fe52c8360546f2",
+      "dimensions": [
+        800,
+        800
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "albums",
+      "index": 58,
+      "key": "song-hibiki-2",
+      "path": "assets/art/dandol/song-hibiki-2.webp",
+      "character": "小栗神楽",
+      "title": "Allure Royale",
+      "sha256": "91621e2976301df1cf6903b417ac0eda6a3ccec8f4b805ed65b6f4b3f6c2d0c1",
+      "dimensions": [
+        800,
+        800
+      ],
+      "review": "一覧目視＋拡大確認",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "albums",
+      "index": 59,
+      "key": "song-hibiki-3",
+      "path": "assets/art/dandol/song-hibiki-3.webp",
+      "character": "小栗神楽",
+      "title": "比類なき存在",
+      "sha256": "3b978e15d739ec9d976d396f0710410ff8f1edc4390bc2147cd259624942e2fb",
+      "dimensions": [
+        800,
+        800
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "albums",
+      "index": 60,
+      "key": "event-hibiki",
+      "path": "assets/art/dandol/event-hibiki.webp",
+      "character": "小栗神楽",
+      "title": "舞台神楽",
+      "sha256": "2b5be4be4ff75bf3e78eca075d296eaf98486feaa27bfb3665b1a42b89b103f2",
+      "dimensions": [
+        800,
+        800
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "albums",
+      "index": 61,
+      "key": "song-misa-1",
+      "path": "assets/art/dandol/song-misa-1.webp",
+      "character": "一ノ瀬良",
+      "title": "砂糖ひとさじ",
+      "sha256": "667670e5055822b4aac839f269bddf764e43a0fc5e761b4963e7d892a98b12fc",
+      "dimensions": [
+        800,
+        800
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "albums",
+      "index": 62,
+      "key": "song-misa-2",
+      "path": "assets/art/dandol/song-misa-2.webp",
+      "character": "一ノ瀬良",
+      "title": "スイートマリアージュ",
+      "sha256": "d3c1773bb0d9841fd8c26893f62133e0f86c74b48bad3e89b18fcc277abbd7dd",
+      "dimensions": [
+        800,
+        800
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "albums",
+      "index": 63,
+      "key": "song-misa-3",
+      "path": "assets/art/dandol/song-misa-3.webp",
+      "character": "一ノ瀬良",
+      "title": "幸福の焼加減",
+      "sha256": "5b3c7b5ac0e07920d396fbeab4f5e8d44a1f9fe202ecfc14f2108c5314e9ec20",
+      "dimensions": [
+        800,
+        800
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "albums",
+      "index": 64,
+      "key": "event-misa",
+      "path": "assets/art/dandol/event-misa.webp",
+      "character": "一ノ瀬良",
+      "title": "ヒミツのかくし味",
+      "sha256": "f5a9fe19ac2b267929c15084484e571948bf28a8cd0e7ed5540df23cbd834a96",
+      "dimensions": [
+        800,
+        800
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "albums",
+      "index": 65,
+      "key": "song-miyabi-1",
+      "path": "assets/art/dandol/song-miyabi-1.webp",
+      "character": "妃究",
+      "title": "一分の隙",
+      "sha256": "ec8c10891a509ba7b02ed16c639c49b39ad2097ab9547e3fd5d17ec1df8ad244",
+      "dimensions": [
+        800,
+        800
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "albums",
+      "index": 66,
+      "key": "song-miyabi-2",
+      "path": "assets/art/dandol/song-miyabi-2.webp",
+      "character": "妃究",
+      "title": "不撓不屈",
+      "sha256": "df8de78a6284941848c8545fcc927d826f5948932dd444f81219f9c3d4ff0f6b",
+      "dimensions": [
+        800,
+        800
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "albums",
+      "index": 67,
+      "key": "song-miyabi-3",
+      "path": "assets/art/dandol/song-miyabi-3.webp",
+      "character": "妃究",
+      "title": "誓いのアイアンコード",
+      "sha256": "89cfbccacaaa5f4107192ca1f3e0bded01014903b2e03b348c744503dc6ec3b7",
+      "dimensions": [
+        800,
+        800
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "albums",
+      "index": 68,
+      "key": "event-miyabi",
+      "path": "assets/art/dandol/event-miyabi.webp",
+      "character": "妃究",
+      "title": "揺るぎなき北極星",
+      "sha256": "9e72944881bba7aeb94e241a093afd3fd673204188071555e84c8b8d31e4d2ab",
+      "dimensions": [
+        800,
+        800
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "albums",
+      "index": 69,
+      "key": "song-shio-1",
+      "path": "assets/art/dandol/song-shio-1.webp",
+      "character": "天王寺慶吾",
+      "title": "妖精の剣",
+      "sha256": "253169680b005e0f8dd5325b23aa7932a9a68479136f213cca3d8afeae9f8933",
+      "dimensions": [
+        800,
+        800
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "albums",
+      "index": 70,
+      "key": "song-shio-2",
+      "path": "assets/art/dandol/song-shio-2.webp",
+      "character": "天王寺慶吾",
+      "title": "ノーブルエッジ",
+      "sha256": "a85e616754372c2d91b71ac4ead5dcab0b292fbdd2317cd06a97d0ca74b2dd64",
+      "dimensions": [
+        800,
+        800
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "albums",
+      "index": 71,
+      "key": "song-shio-3",
+      "path": "assets/art/dandol/song-shio-3.webp",
+      "character": "天王寺慶吾",
+      "title": "極彩Excalibur",
+      "sha256": "92f8171700e31b3caa1c89652a01076703a4de90e7c6a6f79b1e206e089ace09",
+      "dimensions": [
+        800,
+        800
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "albums",
+      "index": 72,
+      "key": "event-shio",
+      "path": "assets/art/dandol/event-shio.webp",
+      "character": "天王寺慶吾",
+      "title": "天上天下唯我独尊",
+      "sha256": "f0121ebc84f87baf2a9a406804dd9740093b1ad7f8fafb11b04cf4d780ab94f1",
+      "dimensions": [
+        800,
+        800
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "albums",
+      "index": 73,
+      "key": "song-kono-1",
+      "path": "assets/art/dandol/song-kono-1.webp",
+      "character": "ペ・ジェイン",
+      "title": "シークレット",
+      "sha256": "886e3187ce870770dbaac915fa30f3f8d41c27ed468ee357fe9b92afb183ecb1",
+      "dimensions": [
+        800,
+        800
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "albums",
+      "index": 74,
+      "key": "song-kono-2",
+      "path": "assets/art/dandol/song-kono-2.webp",
+      "character": "ペ・ジェイン",
+      "title": "Rendez-vous",
+      "sha256": "c4025251b41c6f184bf92d87ab22634bfe2985a91272138484f1212b29afb16f",
+      "dimensions": [
+        800,
+        800
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "albums",
+      "index": 75,
+      "key": "song-kono-3",
+      "path": "assets/art/dandol/song-kono-3.webp",
+      "character": "ペ・ジェイン",
+      "title": "客先のシンデレラ",
+      "sha256": "9a68c49e0f1b0fd0c9fe3215030d7cb6e6f196a514c1050569dcfb6ad6abbfcb",
+      "dimensions": [
+        800,
+        800
+      ],
+      "review": "一覧目視＋拡大確認",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "albums",
+      "index": 76,
+      "key": "event-kono",
+      "path": "assets/art/dandol/event-kono.webp",
+      "character": "ペ・ジェイン",
+      "title": "Midnight Romance",
+      "sha256": "74a483f6da9f2ae8e086b7d78f61b56e384f3110d626695c6ddbf1f075810a9d",
+      "dimensions": [
+        800,
+        800
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "albums",
+      "index": 77,
+      "key": "song-chie-1",
+      "path": "assets/art/dandol/song-chie-1.webp",
+      "character": "第地英凪",
+      "title": "一番星へ",
+      "sha256": "7b885f29ff3ce3c6c54a0f17d290c15747b2f199ac1e2006ebe775c79d0d631c",
+      "dimensions": [
+        800,
+        800
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "albums",
+      "index": 78,
+      "key": "song-chie-2",
+      "path": "assets/art/dandol/song-chie-2.webp",
+      "character": "第地英凪",
+      "title": "ペンライト銀河",
+      "sha256": "aefb7f83048a7d11261b6d430288f6cde98b4c8756fbb1c4726e724a56daa4f1",
+      "dimensions": [
+        800,
+        800
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "albums",
+      "index": 79,
+      "key": "song-chie-3",
+      "path": "assets/art/dandol/song-chie-3.webp",
+      "character": "第地英凪",
+      "title": "客席発ステージ行",
+      "sha256": "d66badea1389e8f4d706c1afa8db6f93e6eae6db2bbe866423d3c17a79e412b4",
+      "dimensions": [
+        800,
+        800
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "albums",
+      "index": 80,
+      "key": "event-chie",
+      "path": "assets/art/dandol/event-chie.webp",
+      "character": "第地英凪",
+      "title": "追憶の煌めき",
+      "sha256": "14b1723e280776fc5166b65ccd9df8bd4a1012cbe44f3665a7ba5d8fee795e48",
+      "dimensions": [
+        800,
+        800
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "albums",
+      "index": 81,
+      "key": "song-hakka-1",
+      "path": "assets/art/dandol/song-hakka-1.webp",
+      "character": "氷上真",
+      "title": "暴食圏",
+      "sha256": "b13b571bf8fd5443c8bd3ceef2a69c1b1fe22d4ce3f845621f6853ce49602d83",
+      "dimensions": [
+        800,
+        800
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "albums",
+      "index": 82,
+      "key": "song-hakka-2",
+      "path": "assets/art/dandol/song-hakka-2.webp",
+      "character": "氷上真",
+      "title": "弱肉強食コース",
+      "sha256": "bfdb6749b577f1934ea535eb0df873cc3838059e40fb6e256826bd82a4c23807",
+      "dimensions": [
+        800,
+        800
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "albums",
+      "index": 83,
+      "key": "song-hakka-3",
+      "path": "assets/art/dandol/song-hakka-3.webp",
+      "character": "氷上真",
+      "title": "牙剥くワイルドサイド",
+      "sha256": "3b1a5120a6c867981d46cadf33e5aaf7f915c0d60dfe400067f4849a1a921225",
+      "dimensions": [
+        800,
+        800
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "albums",
+      "index": 84,
+      "key": "event-hakka",
+      "path": "assets/art/dandol/event-hakka.webp",
+      "character": "氷上真",
+      "title": "万物捕食Behemoth",
+      "sha256": "8b9af60f4e4e00fb00b36667174d0cc1294bc7f3516e41bd4e84f4904fa59cd7",
+      "dimensions": [
+        800,
+        800
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "albums",
+      "index": 85,
+      "key": "song-mitsuha-1",
+      "path": "assets/art/dandol/song-mitsuha-1.webp",
+      "character": "乃木日向",
+      "title": "喧嘩上等",
+      "sha256": "c8a4738fe601f9bbeee663ac8dc8411634c7ea22171083e1476de112d80a4f3b",
+      "dimensions": [
+        800,
+        800
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "albums",
+      "index": 86,
+      "key": "song-mitsuha-2",
+      "path": "assets/art/dandol/song-mitsuha-2.webp",
+      "character": "乃木日向",
+      "title": "チェイン・ギャング",
+      "sha256": "78f7332729fb3fa8fd5bbe27221b6eb1afd614cbf4a6e53c5e084476f768697a",
+      "dimensions": [
+        800,
+        800
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "albums",
+      "index": 87,
+      "key": "song-mitsuha-3",
+      "path": "assets/art/dandol/song-mitsuha-3.webp",
+      "character": "乃木日向",
+      "title": "RIDE OR DIE",
+      "sha256": "c23fe52c5a0ec88eae9cbb146caca5534c041d1ff042ad08cedefb79a1212951",
+      "dimensions": [
+        800,
+        800
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "albums",
+      "index": 88,
+      "key": "event-mitsuha",
+      "path": "assets/art/dandol/event-mitsuha.webp",
+      "character": "乃木日向",
+      "title": "無頼派ロックンロール",
+      "sha256": "5b27551411911c7f96c5dbfe7410be726c0e6e43bbc3fecd0c4a71bd42660825",
+      "dimensions": [
+        800,
+        800
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "albums",
+      "index": 89,
+      "key": "song-tenko-1",
+      "path": "assets/art/dandol/song-tenko-1.webp",
+      "character": "時雨かける",
+      "title": "黒冠Majesty",
+      "sha256": "50579a9bff2fb9b1572153b100daffe7d26f27386714612a448b887758c68ab1",
+      "dimensions": [
+        800,
+        800
+      ],
+      "review": "一覧目視＋拡大確認",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "albums",
+      "index": 90,
+      "key": "song-tenko-2",
+      "path": "assets/art/dandol/song-tenko-2.webp",
+      "character": "時雨かける",
+      "title": "禁忌のグリモワール",
+      "sha256": "aaae9a9e42d4d254ec045e0cdeef4378745e2c67c6b5f6032f99394610cc0363",
+      "dimensions": [
+        800,
+        800
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "albums",
+      "index": 91,
+      "key": "song-tenko-3",
+      "path": "assets/art/dandol/song-tenko-3.webp",
+      "character": "時雨かける",
+      "title": "創生滅亡カタストロフィ",
+      "sha256": "11bc79244417a8f0134ea02fe580848faf4296194dcd99cb0b390f7762d8ae00",
+      "dimensions": [
+        800,
+        800
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "albums",
+      "index": 92,
+      "key": "event-tenko",
+      "path": "assets/art/dandol/event-tenko.webp",
+      "character": "時雨かける",
+      "title": "魔王降臨・最終楽章",
+      "sha256": "20d3e5fd59204c0a882ac4e66a10f970b0ce07e6e6e3df8af307a8b28c1c37f6",
+      "dimensions": [
+        800,
+        800
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "albums",
+      "index": 93,
+      "key": "song-mitama-1",
+      "path": "assets/art/dandol/song-mitama-1.webp",
+      "character": "フェニックス味噌煮",
+      "title": "常夜灯",
+      "sha256": "6a623d2defadfbe2949dfc60183b92c7929d6fbb1937b00325b3c7ab21734b6a",
+      "dimensions": [
+        800,
+        800
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "albums",
+      "index": 94,
+      "key": "song-mitama-2",
+      "path": "assets/art/dandol/song-mitama-2.webp",
+      "character": "フェニックス味噌煮",
+      "title": "竈の守護者",
+      "sha256": "4b8c901c0f4ccb4316adee3fec53f6da12700d974615f509ed67bd32da0cd95b",
+      "dimensions": [
+        800,
+        800
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "albums",
+      "index": 95,
+      "key": "song-mitama-3",
+      "path": "assets/art/dandol/song-mitama-3.webp",
+      "character": "フェニックス味噌煮",
+      "title": "輪廻転生の晩餐",
+      "sha256": "0a77f041f74c35394f3213c8f5c3a39f258c6652e5be0a2cf0e8bfa0df8625e2",
+      "dimensions": [
+        800,
+        800
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "albums",
+      "index": 96,
+      "key": "event-mitama",
+      "path": "assets/art/dandol/event-mitama.webp",
+      "character": "フェニックス味噌煮",
+      "title": "天地再燃グランドキッチン",
+      "sha256": "24316004489b581e951aee9f0828c378924cc81e547a1933f6ae747f9c9d52d4",
+      "dimensions": [
+        800,
+        800
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "albums",
+      "index": 97,
+      "key": "song-kana-1",
+      "path": "assets/art/dandol/song-kana-1.webp",
+      "character": "入間叶",
+      "title": "おばけごっこ",
+      "sha256": "a2c24c6a75eec320f67636678110a79925ced183792917585e702f5ad778074d",
+      "dimensions": [
+        800,
+        800
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "albums",
+      "index": 98,
+      "key": "song-kana-2",
+      "path": "assets/art/dandol/song-kana-2.webp",
+      "character": "入間叶",
+      "title": "ごーすとすてっぷ",
+      "sha256": "c2eb405b22c86a271d168a94d7bee46e8c8eea1c3fbe1c880b7b4a8d834ac8ad",
+      "dimensions": [
+        800,
+        800
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "albums",
+      "index": 99,
+      "key": "song-kana-3",
+      "path": "assets/art/dandol/song-kana-3.webp",
+      "character": "入間叶",
+      "title": "まよなかかくれんぼ",
+      "sha256": "529e8e46d2ee071333b07d80825685100cbb7476f8cb5899e07de1d4292227f7",
+      "dimensions": [
+        800,
+        800
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "albums",
+      "index": 100,
+      "key": "event-kana",
+      "path": "assets/art/dandol/event-kana.webp",
+      "character": "入間叶",
+      "title": "みんなでうらめしや！",
+      "sha256": "bdf5ce890bcb0afefd29778e3661698af9414e938fb8e98b96c28d49718d9d1c",
+      "dimensions": [
+        800,
+        800
+      ],
+      "review": "一覧目視＋拡大確認",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "albums",
+      "index": 101,
+      "key": "song-chitose-1",
+      "path": "assets/art/dandol/song-chitose-1.webp",
+      "character": "不知火ぬい",
+      "title": "指切り",
+      "sha256": "1d0d7c9454cf9bcff28469eda4ffda7c430ad5e11d20b5fc198c6f4af028a52d",
+      "dimensions": [
+        800,
+        800
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "albums",
+      "index": 102,
+      "key": "song-chitose-2",
+      "path": "assets/art/dandol/song-chitose-2.webp",
+      "character": "不知火ぬい",
+      "title": "紫の悪戯",
+      "sha256": "da946edec9a2faabbd1f7e29f91b016b8b798ae3d303905ee2a483c239ed39f2",
+      "dimensions": [
+        800,
+        800
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "albums",
+      "index": 103,
+      "key": "song-chitose-3",
+      "path": "assets/art/dandol/song-chitose-3.webp",
+      "character": "不知火ぬい",
+      "title": "救世メリーゴーランド",
+      "sha256": "db3efb375dec916b1c8add47f94c18a2d5d5a4896fb48efe21473b13aa7f673b",
+      "dimensions": [
+        800,
+        800
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "albums",
+      "index": 104,
+      "key": "event-chitose",
+      "path": "assets/art/dandol/event-chitose.webp",
+      "character": "不知火ぬい",
+      "title": "0の復讐者",
+      "sha256": "631d9b1bf8823691ae509a85be045f987d1dec6e0c23c4ce451c9c2558e287ab",
+      "dimensions": [
+        800,
+        800
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "albums",
+      "index": 105,
+      "key": "song-kokone-1",
+      "path": "assets/art/dandol/song-kokone-1.webp",
+      "character": "暁烏渚左",
+      "title": "仮面回廊",
+      "sha256": "34158e9504c651855caa1d0c26a4229f614c14c291792197e87f311098f1a44b",
+      "dimensions": [
+        800,
+        800
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "albums",
+      "index": 106,
+      "key": "song-kokone-2",
+      "path": "assets/art/dandol/song-kokone-2.webp",
+      "character": "暁烏渚左",
+      "title": "漆黒アーカイブ",
+      "sha256": "22f1b034507791a6943c1298b3c9615bfccd6765e06068308354940904af9d99",
+      "dimensions": [
+        800,
+        800
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "albums",
+      "index": 107,
+      "key": "song-kokone-3",
+      "path": "assets/art/dandol/song-kokone-3.webp",
+      "character": "暁烏渚左",
+      "title": "シンソウノウラガワ",
+      "sha256": "71975383e8d9080662285a9706f56eeacb91b94b2794c5e74be53c2574fda8fd",
+      "dimensions": [
+        800,
+        800
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "albums",
+      "index": 108,
+      "key": "event-kokone",
+      "path": "assets/art/dandol/event-kokone.webp",
+      "character": "暁烏渚左",
+      "title": "極秘開示「NEVERMORE」",
+      "sha256": "bf2338bf4e11ae97b9bffaa2ac903bde835655f9bb4bec30bb58176fcb5c686e",
+      "dimensions": [
+        800,
+        800
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "albums",
+      "index": 109,
+      "key": "song-riri-1",
+      "path": "assets/art/dandol/song-riri-1.webp",
+      "character": "右京李櫻",
+      "title": "プラセボ",
+      "sha256": "efbba458e8f484f2795c0fc4cc78cbe1323f3818ea184c67267c4e11a3cac0b4",
+      "dimensions": [
+        800,
+        800
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "albums",
+      "index": 110,
+      "key": "song-riri-2",
+      "path": "assets/art/dandol/song-riri-2.webp",
+      "character": "右京李櫻",
+      "title": "幸福中毒作用",
+      "sha256": "43a20aec5f8ace0c905cb6fdb42ac6214abed8724ab328f3642660f14beb4078",
+      "dimensions": [
+        800,
+        800
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "albums",
+      "index": 111,
+      "key": "song-riri-3",
+      "path": "assets/art/dandol/song-riri-3.webp",
+      "character": "右京李櫻",
+      "title": "パラノイア・ポーション",
+      "sha256": "d57d9ed2bd5d33548148917dcadab0e36269d32c103683416a82cd1790a1bd21",
+      "dimensions": [
+        800,
+        800
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "albums",
+      "index": 112,
+      "key": "event-riri",
+      "path": "assets/art/dandol/event-riri.webp",
+      "character": "右京李櫻",
+      "title": "楽園ラボラトリ",
+      "sha256": "390ef5c8c57405481bd780e79d4daf69bca1e6d6cf68a6f4ef46b0d642224507",
+      "dimensions": [
+        800,
+        800
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "albums",
+      "index": 113,
+      "key": "song-rai-1",
+      "path": "assets/art/dandol/song-rai-1.webp",
+      "character": "不死川大斗",
+      "title": "契り",
+      "sha256": "2ab9bcb5272745c03d44e8bc5e58c8e64c2aa73a20b9a74114a19992ec15c6e6",
+      "dimensions": [
+        800,
+        800
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "albums",
+      "index": 114,
+      "key": "song-rai-2",
+      "path": "assets/art/dandol/song-rai-2.webp",
+      "character": "不死川大斗",
+      "title": "背負い牡丹",
+      "sha256": "5c20ba9a2a76a9dadd7659c9e0c7d58b03bf0e14e2704e3fa5ce5a56f3a3a562",
+      "dimensions": [
+        800,
+        800
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "albums",
+      "index": 115,
+      "key": "song-rai-3",
+      "path": "assets/art/dandol/song-rai-3.webp",
+      "character": "不死川大斗",
+      "title": "堕天修羅道花吹雪",
+      "sha256": "909f2e9c40aa55b5c10e5ce283f2101b79507ba113062928559ca671262ae3f9",
+      "dimensions": [
+        800,
+        800
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "albums",
+      "index": 116,
+      "key": "event-rai",
+      "path": "assets/art/dandol/event-rai.webp",
+      "character": "不死川大斗",
+      "title": "仁義不滅の大看板",
+      "sha256": "96f32ab608e6f6d121ebdd4a6c8a2091be40edd3fdf81a4f95698d095961292c",
+      "dimensions": [
+        800,
+        800
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "albums",
+      "index": 117,
+      "key": "song-kazuna-1",
+      "path": "assets/art/dandol/song-kazuna-1.webp",
+      "character": "二階堂葉月",
+      "title": "天の礼節",
+      "sha256": "ea2318e2a125740c8e798e40787bae5a0e92fcdaf0b9f358968653ef24805d25",
+      "dimensions": [
+        800,
+        800
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "albums",
+      "index": 118,
+      "key": "song-kazuna-2",
+      "path": "assets/art/dandol/song-kazuna-2.webp",
+      "character": "二階堂葉月",
+      "title": "シエル・クチュール",
+      "sha256": "c5b435f8573f36f0b9f70b96884e3cdb42e432fff03c803ebf03b3910fc451b6",
+      "dimensions": [
+        800,
+        800
+      ],
+      "review": "一覧目視＋拡大確認",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "albums",
+      "index": 119,
+      "key": "song-kazuna-3",
+      "path": "assets/art/dandol/song-kazuna-3.webp",
+      "character": "二階堂葉月",
+      "title": "白翼セラフィック・エレガンス",
+      "sha256": "cda5b7d2b688cfd056581d1130646da271178b66445d5704d6d4d3d9aefe99aa",
+      "dimensions": [
+        800,
+        800
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "albums",
+      "index": 120,
+      "key": "event-kazuna",
+      "path": "assets/art/dandol/event-kazuna.webp",
+      "character": "二階堂葉月",
+      "title": "GRACE",
+      "sha256": "5537f49dea2c0999281974f4980db27fd52165fdda1ecde5f87bcf74bfe22614",
+      "dimensions": [
+        800,
+        800
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "albums",
+      "index": 121,
+      "key": "song-hana-1",
+      "path": "assets/art/dandol/song-hana-1.webp",
+      "character": "兎見レナ",
+      "title": "らぶりぃ降臨",
+      "sha256": "e5a7c744247065d188b61481ad01c002cd3107135e23637076595ad53264bc51",
+      "dimensions": [
+        800,
+        800
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "albums",
+      "index": 122,
+      "key": "song-hana-2",
+      "path": "assets/art/dandol/song-hana-2.webp",
+      "character": "兎見レナ",
+      "title": "純情シュガートラップ",
+      "sha256": "b65beb90bb43694f0eb8958767a2c3435ddf40406e3445e68c95d541be892832",
+      "dimensions": [
+        800,
+        800
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "albums",
+      "index": 123,
+      "key": "song-hana-3",
+      "path": "assets/art/dandol/song-hana-3.webp",
+      "character": "兎見レナ",
+      "title": "ピンク・スイート・キューピッド",
+      "sha256": "a3cb20b46d66a84e9ec37b0795bd92f58569e3e5d2f3185d741b6d6183c0b5f6",
+      "dimensions": [
+        800,
+        800
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "albums",
+      "index": 124,
+      "key": "event-hana",
+      "path": "assets/art/dandol/event-hana.webp",
+      "character": "兎見レナ",
+      "title": "天使的寵愛！！",
+      "sha256": "50fe9b7bf41656102993d9c15641bce5d6647cb1be2afc93d2aa79b88790a2d5",
+      "dimensions": [
+        800,
+        800
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "albums",
+      "index": 125,
+      "key": "song-yuu-1",
+      "path": "assets/art/dandol/song-yuu-1.webp",
+      "character": "剣城結",
+      "title": "ひだまりの羽",
+      "sha256": "26233c607c645ac361d1672c7403f80453c57a390f769d0838594c2d37713802",
+      "dimensions": [
+        800,
+        800
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "albums",
+      "index": 126,
+      "key": "song-yuu-2",
+      "path": "assets/art/dandol/song-yuu-2.webp",
+      "character": "剣城結",
+      "title": "はればれハレルヤ",
+      "sha256": "2460a9aad654c30f58241b40d22b7268128b1a7a75ab5f91cf3da7ed137bfede",
+      "dimensions": [
+        800,
+        800
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "albums",
+      "index": 127,
+      "key": "song-yuu-3",
+      "path": "assets/art/dandol/song-yuu-3.webp",
+      "character": "剣城結",
+      "title": "天まで届けサンシャイン",
+      "sha256": "ed6116e3da4d3a2e998abe71bf22497b906da9727b3572d5a49733dbd9522532",
+      "dimensions": [
+        800,
+        800
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "albums",
+      "index": 128,
+      "key": "event-yuu",
+      "path": "assets/art/dandol/event-yuu.webp",
+      "character": "剣城結",
+      "title": "虹空スマイルアーチ",
+      "sha256": "1bfdb0306c700ba6f8bf5a90883778b020098a0d76922bd82b79f45e1c26fe4b",
+      "dimensions": [
+        800,
+        800
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "albums",
+      "index": 129,
+      "key": "song-mio-1",
+      "path": "assets/art/dandol/song-mio-1.webp",
+      "character": "美月真夜",
+      "title": "月明かりのベル",
+      "sha256": "f6b4c255bcb41006eb21ef65fe2b37693a97c8cc4abe714da2c7fd0bad38557d",
+      "dimensions": [
+        800,
+        800
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "albums",
+      "index": 130,
+      "key": "song-mio-2",
+      "path": "assets/art/dandol/song-mio-2.webp",
+      "character": "美月真夜",
+      "title": "星屑Sanctuary",
+      "sha256": "5144002f1c3e8b5a774149f57ddc4a4898383b79664c267852fb513347f874e3",
+      "dimensions": [
+        800,
+        800
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "albums",
+      "index": 131,
+      "key": "song-mio-3",
+      "path": "assets/art/dandol/song-mio-3.webp",
+      "character": "美月真夜",
+      "title": "小夜曲エンジェルケージ",
+      "sha256": "9d378220183651ab445549c6827d44b399365b2ae27c3a548954555e8918dc46",
+      "dimensions": [
+        800,
+        800
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "albums",
+      "index": 132,
+      "key": "event-mio",
+      "path": "assets/art/dandol/event-mio.webp",
+      "character": "美月真夜",
+      "title": "真夜中の奇跡",
+      "sha256": "501d2fa1b72944e27c9ccf32b36f0c81dd8f7f30ba7808ddc9e155bb70eb151d",
+      "dimensions": [
+        800,
+        800
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "albums",
+      "index": 133,
+      "key": "song-chris-1",
+      "path": "assets/art/dandol/song-chris-1.webp",
+      "character": "篝梗",
+      "title": "特権",
+      "sha256": "1b5002a66f3954eb24e43f2e375fa9af6926992c697b2af65b35df5e787e0a60",
+      "dimensions": [
+        800,
+        800
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "albums",
+      "index": 134,
+      "key": "song-chris-2",
+      "path": "assets/art/dandol/song-chris-2.webp",
+      "character": "篝梗",
+      "title": "無罪のウインク",
+      "sha256": "324f4e187bd7965f0b7973146aee5504853e31ea2c50858d7465abe1952906b0",
+      "dimensions": [
+        800,
+        800
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "albums",
+      "index": 135,
+      "key": "song-chris-3",
+      "path": "assets/art/dandol/song-chris-3.webp",
+      "character": "篝梗",
+      "title": "天真爛漫トリックスター",
+      "sha256": "bc371877452979158a6c05b588146661bb6175328ae5a795d49a149d27d60236",
+      "dimensions": [
+        800,
+        800
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "albums",
+      "index": 136,
+      "key": "event-chris",
+      "path": "assets/art/dandol/event-chris.webp",
+      "character": "篝梗",
+      "title": "極楽いたずらユートピア",
+      "sha256": "0230357ce704775beaa3216741d5efa5b3a9cee94f614f4d0880fc06dc14bfda",
+      "dimensions": [
+        800,
+        800
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "albums",
+      "index": 137,
+      "key": "song-nitro-1",
+      "path": "assets/art/dandol/song-nitro-1.webp",
+      "character": "極海",
+      "title": "板前ビート",
+      "sha256": "fb6b66b5a7e6de41fa080bc48e612ae4758bff557ae4e5f345c8bc405d2a9b92",
+      "dimensions": [
+        800,
+        800
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "albums",
+      "index": 138,
+      "key": "song-nitro-2",
+      "path": "assets/art/dandol/song-nitro-2.webp",
+      "character": "極海",
+      "title": "切れ味上々",
+      "sha256": "4bd078fae802fbd85f9a65f6242e8642c0594a80e27e26fd450f71daed4d6754",
+      "dimensions": [
+        800,
+        800
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "albums",
+      "index": 139,
+      "key": "song-nitro-3",
+      "path": "assets/art/dandol/song-nitro-3.webp",
+      "character": "極海",
+      "title": "至高の一皿、一枚上手",
+      "sha256": "a0a1ef7f6e16b9ab7dfb540dabc4f70405faa816859f189bbf9372b9adba412c",
+      "dimensions": [
+        800,
+        800
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "albums",
+      "index": 140,
+      "key": "event-nitro",
+      "path": "assets/art/dandol/event-nitro.webp",
+      "character": "極海",
+      "title": "料理長の独壇場",
+      "sha256": "49652325810e520a14f5472a387beef0fef9032dabb4a1730d76b5bbd6e08a94",
+      "dimensions": [
+        800,
+        800
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "albums",
+      "index": 141,
+      "key": "song-homura-1",
+      "path": "assets/art/dandol/song-homura-1.webp",
+      "character": "天鬼笑琉",
+      "title": "爆笑未遂",
+      "sha256": "5d1a4a63f3f91b47bf925b36850fb930dba47307816d7f6ae080f79f5a4ac8b3",
+      "dimensions": [
+        800,
+        800
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "albums",
+      "index": 142,
+      "key": "song-homura-2",
+      "path": "assets/art/dandol/song-homura-2.webp",
+      "character": "天鬼笑琉",
+      "title": "笑撃ダイブ",
+      "sha256": "a257a847ac190d09cee82a273c0be25357aae10c511371fcabf0495a23879409",
+      "dimensions": [
+        800,
+        800
+      ],
+      "review": "一覧目視＋拡大確認",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "albums",
+      "index": 143,
+      "key": "song-homura-3",
+      "path": "assets/art/dandol/song-homura-3.webp",
+      "character": "天鬼笑琉",
+      "title": "七転八倒笑タイム",
+      "sha256": "21ba53b65bc49a0e98a6c46056884f54071bdf1db86f936583b238b79fddee3c",
+      "dimensions": [
+        800,
+        800
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "albums",
+      "index": 144,
+      "key": "event-homura",
+      "path": "assets/art/dandol/event-homura.webp",
+      "character": "天鬼笑琉",
+      "title": "笑門来福バラエティ王",
+      "sha256": "2f05c1214b019fb53b71cbc4da13bfbcb27bafa5a699e1a67560c48aac049133",
+      "dimensions": [
+        800,
+        800
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "albums",
+      "index": 145,
+      "key": "song-kagami-1",
+      "path": "assets/art/dandol/song-kagami-1.webp",
+      "character": "四季薗雨",
+      "title": "ログイン",
+      "sha256": "eefada43031887c4fe46f96fee7fe4c40846f4ecef14e6bd0ab9cc9659cb4755",
+      "dimensions": [
+        800,
+        800
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "albums",
+      "index": 146,
+      "key": "song-kagami-2",
+      "path": "assets/art/dandol/song-kagami-2.webp",
+      "character": "四季薗雨",
+      "title": "匿名オーバーレイ",
+      "sha256": "bed2d1e5f2550be1ff3df33b734d8104e67e6bfbb56e63490b187a1708681220",
+      "dimensions": [
+        800,
+        800
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "albums",
+      "index": 147,
+      "key": "song-kagami-3",
+      "path": "assets/art/dandol/song-kagami-3.webp",
+      "character": "四季薗雨",
+      "title": "BLACKOUT・GG",
+      "sha256": "6a267d29b57944475facf9b6a599766b42a6d938d979f24b023a5c213fd0fb53",
+      "dimensions": [
+        800,
+        800
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "albums",
+      "index": 148,
+      "key": "event-kagami",
+      "path": "assets/art/dandol/event-kagami.webp",
+      "character": "四季薗雨",
+      "title": "電脳隠遁アンダーグラウンド",
+      "sha256": "63bd82f8e0edb8a18c8872f664a4a0a5dfda30456c5d78fc9930498430d4ab7e",
+      "dimensions": [
+        800,
+        800
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "albums",
+      "index": 149,
+      "key": "song-sickle-1",
+      "path": "assets/art/dandol/song-sickle-1.webp",
+      "character": "五六九十九",
+      "title": "夢見心地",
+      "sha256": "f130002c37c5fb14ba6b8b8d3cbfef869b65348b9b7ac1ac614b9fdc53d877eb",
+      "dimensions": [
+        800,
+        800
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "albums",
+      "index": 150,
+      "key": "song-sickle-2",
+      "path": "assets/art/dandol/song-sickle-2.webp",
+      "character": "五六九十九",
+      "title": "百年先の花束",
+      "sha256": "2a2c423fa8987237fbd59d91ee20f6c036845d6917d9c767cdc17a603ce75e1e",
+      "dimensions": [
+        800,
+        800
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "albums",
+      "index": 151,
+      "key": "song-sickle-3",
+      "path": "assets/art/dandol/song-sickle-3.webp",
+      "character": "五六九十九",
+      "title": "麗しき紳士の舞踏会",
+      "sha256": "3c137e57e0692103fa73bcc4c7bfff8b6293b28df5ac2e616f102833564df682",
+      "dimensions": [
+        800,
+        800
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "albums",
+      "index": 152,
+      "key": "event-sickle",
+      "path": "assets/art/dandol/event-sickle.webp",
+      "character": "五六九十九",
+      "title": "青薔薇宮殿ロイヤルウェディング",
+      "sha256": "aacff4490fe652243ea8fadfc2094447a6c5dfde03036e0d272efe7ac931c4d8",
+      "dimensions": [
+        800,
+        800
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "albums",
+      "index": 153,
+      "key": "song-maimai-1",
+      "path": "assets/art/dandol/song-maimai-1.webp",
+      "character": "上杉たづな",
+      "title": "若草の抱擁",
+      "sha256": "e780d72bd02324b2522ef4b18e7f0a8541acab53ecac81ebb17e6831f26a3f19",
+      "dimensions": [
+        800,
+        800
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "albums",
+      "index": 154,
+      "key": "song-maimai-2",
+      "path": "assets/art/dandol/song-maimai-2.webp",
+      "character": "上杉たづな",
+      "title": "分かち合う和らぎ",
+      "sha256": "75adbd0a9bc3a63711c1bae7578df5a40f838cdbfbfab4abd9c2c07f16a857f9",
+      "dimensions": [
+        800,
+        800
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "albums",
+      "index": 155,
+      "key": "song-maimai-3",
+      "path": "assets/art/dandol/song-maimai-3.webp",
+      "character": "上杉たづな",
+      "title": "実りのグリーンガーデン",
+      "sha256": "f80cc5a5637da6ec5bc28589d66ec21f0f0d64290fb7eb60998d1fb9bbe82c15",
+      "dimensions": [
+        800,
+        800
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "albums",
+      "index": 156,
+      "key": "event-maimai",
+      "path": "assets/art/dandol/event-maimai.webp",
+      "character": "上杉たづな",
+      "title": "世界をいただきます",
+      "sha256": "abd4674295f5d185b91c0969b419967c063c14a0abdbbd001f28e8884f81e12b",
+      "dimensions": [
+        800,
+        800
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "albums",
+      "index": 157,
+      "key": "song-ichiru-1",
+      "path": "assets/art/dandol/song-ichiru-1.webp",
+      "character": "篝薊",
+      "title": "NoBorder",
+      "sha256": "aacc12b79c915e5c2b4b1ae1f28833032326f3027a4ab9d7937ce3079a0d2d81",
+      "dimensions": [
+        800,
+        800
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "albums",
+      "index": 158,
+      "key": "song-ichiru-2",
+      "path": "assets/art/dandol/song-ichiru-2.webp",
+      "character": "篝薊",
+      "title": "気儘な交遊録",
+      "sha256": "4c4bdf86447087e9fe55eced059c3514c31c5d2139ddd0089742af2ba94a42bd",
+      "dimensions": [
+        800,
+        800
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "albums",
+      "index": 159,
+      "key": "song-ichiru-3",
+      "path": "assets/art/dandol/song-ichiru-3.webp",
+      "character": "篝薊",
+      "title": "十人十色の花束",
+      "sha256": "9240e737b702e81452862340a688cfab8c367338a7f845bac33c2bb7d9c5866a",
+      "dimensions": [
+        800,
+        800
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "albums",
+      "index": 160,
+      "key": "event-ichiru",
+      "path": "assets/art/dandol/event-ichiru.webp",
+      "character": "篝薊",
+      "title": "世界を繋ぐブーケトス",
+      "sha256": "5461f1214aa17f25db9a1f56a0cec5a1fbc2ca38676ddffdf7ad5d3bc00c07e5",
+      "dimensions": [
+        800,
+        800
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "albums",
+      "index": 161,
+      "key": "song-hataori-1",
+      "path": "assets/art/dandol/song-hataori-1.webp",
+      "character": "五十嵐灯濃",
+      "title": "盤上の花嫁",
+      "sha256": "3bd04cbab59c530b02487eb7b7f29ed5689fdc9d8eda3a4fcedb3fa7d2d2d4b5",
+      "dimensions": [
+        800,
+        800
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "albums",
+      "index": 162,
+      "key": "song-hataori-2",
+      "path": "assets/art/dandol/song-hataori-2.webp",
+      "character": "五十嵐灯濃",
+      "title": "クラウン・ギャンビット",
+      "sha256": "655e3286cf6fa2a858420adbf3983955f908c6f509513e9e857d5b2cd7b3e445",
+      "dimensions": [
+        800,
+        800
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "albums",
+      "index": 163,
+      "key": "song-hataori-3",
+      "path": "assets/art/dandol/song-hataori-3.webp",
+      "character": "五十嵐灯濃",
+      "title": "掌握ロイヤルゲーム",
+      "sha256": "fdd9850b64a31e79813f125b22cacf5b6a342c613f239c378e14b2be58fe8809",
+      "dimensions": [
+        800,
+        800
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "albums",
+      "index": 164,
+      "key": "event-hataori",
+      "path": "assets/art/dandol/event-hataori.webp",
+      "character": "五十嵐灯濃",
+      "title": "咲き誇るグランドデザイン",
+      "sha256": "96193c57659f0fd773d8e940eb0a95192d0f2c39a79af4a835fd3956d286e354",
+      "dimensions": [
+        800,
+        800
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "albums",
+      "index": 165,
+      "key": "song-mimino-1",
+      "path": "assets/art/dandol/song-mimino-1.webp",
+      "character": "甘露寺卯月",
+      "title": "はにかみ",
+      "sha256": "20cc228a641f73b6d1fb72d70c7581d8cebcc891430ab43096e1c6037b885fd0",
+      "dimensions": [
+        800,
+        800
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "albums",
+      "index": 166,
+      "key": "song-mimino-2",
+      "path": "assets/art/dandol/song-mimino-2.webp",
+      "character": "甘露寺卯月",
+      "title": "月兎ティータイム",
+      "sha256": "da7fc9117c588673933269374121abef9592ed501eaa53af4a744e9a6422b92c",
+      "dimensions": [
+        800,
+        800
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "albums",
+      "index": 167,
+      "key": "song-mimino-3",
+      "path": "assets/art/dandol/song-mimino-3.webp",
+      "character": "甘露寺卯月",
+      "title": "Cottontail Waltz",
+      "sha256": "fec8de915577c027d5df921239e417da3b93cdb7e5238a173350e84ce20604f7",
+      "dimensions": [
+        800,
+        800
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "albums",
+      "index": 168,
+      "key": "event-mimino",
+      "path": "assets/art/dandol/event-mimino.webp",
+      "character": "甘露寺卯月",
+      "title": "紅薔薇の贈り物",
+      "sha256": "d17ab22d7e9f2f53d619e48549278e4c8e28e669e5bec7a7867351f8d363a58a",
+      "dimensions": [
+        800,
+        800
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "albums",
+      "index": 169,
+      "key": "song-ageha-1",
+      "path": "assets/art/dandol/song-ageha-1.webp",
+      "character": "西園寺巳凪",
+      "title": "Holiday!",
+      "sha256": "9a7ae0c143465082f35e363eaacf8ef63935baa2c880d7d7c81d78a9186d59a5",
+      "dimensions": [
+        800,
+        800
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "albums",
+      "index": 170,
+      "key": "song-ageha-2",
+      "path": "assets/art/dandol/song-ageha-2.webp",
+      "character": "西園寺巳凪",
+      "title": "遊興Wonderland",
+      "sha256": "23a744a1092d62c6e037792482eaf2b7fb2caabf0d672588e10b68b3572975ff",
+      "dimensions": [
+        800,
+        800
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "albums",
+      "index": 171,
+      "key": "song-ageha-3",
+      "path": "assets/art/dandol/song-ageha-3.webp",
+      "character": "西園寺巳凪",
+      "title": "人生謳歌Bon Voyage",
+      "sha256": "a846977e26bf071bc0535d4c11dac4bfd7aa4beac76d8f52f5659283195e4f1f",
+      "dimensions": [
+        800,
+        800
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "albums",
+      "index": 172,
+      "key": "event-ageha",
+      "path": "assets/art/dandol/event-ageha.webp",
+      "character": "西園寺巳凪",
+      "title": "世界丸ごと貸切日和",
+      "sha256": "bce0acf9d504c93b426eb01e0279966c436d16cc1eba35f07172537792b7a8ea",
+      "dimensions": [
+        800,
+        800
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "albums",
+      "index": 173,
+      "key": "song-queen-1",
+      "path": "assets/art/dandol/song-queen-1.webp",
+      "character": "東条輝樹",
+      "title": "託された花束",
+      "sha256": "96b17793a61cb625b22196da80d58a16ac4eaf0ff91a9d466dfffcb8ff5007d3",
+      "dimensions": [
+        800,
+        800
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "albums",
+      "index": 174,
+      "key": "song-queen-2",
+      "path": "assets/art/dandol/song-queen-2.webp",
+      "character": "東条輝樹",
+      "title": "内緒のドールハウス",
+      "sha256": "cac309fe68b0b2ccf1989e2f7d53dd772b7d5669b2378df38c277e07df1fcb0a",
+      "dimensions": [
+        800,
+        800
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "albums",
+      "index": 175,
+      "key": "song-queen-3",
+      "path": "assets/art/dandol/song-queen-3.webp",
+      "character": "東条輝樹",
+      "title": "小さな勇気の仕立て屋さん",
+      "sha256": "b8bbc5afc90fb23738b3f95a05301ea50b61a4bdf956ebdbe30f797fa665be32",
+      "dimensions": [
+        800,
+        800
+      ],
+      "review": "一覧目視＋拡大確認",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "albums",
+      "index": 176,
+      "key": "event-queen",
+      "path": "assets/art/dandol/event-queen.webp",
+      "character": "東条輝樹",
+      "title": "黄色いリボンの約束",
+      "sha256": "833659e7f0edbe80d591ff4397ebddcf57663deaffeda5d551cdf0cae6d1a3f9",
+      "dimensions": [
+        800,
+        800
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "albums",
+      "index": 177,
+      "key": "song-nanaho-1",
+      "path": "assets/art/dandol/song-nanaho-1.webp",
+      "character": "夜桜雨竜",
+      "title": "悪戯エスコート",
+      "sha256": "818e65e39e4d97aa20218cb863176e1c343de852a6cf101d7c2d8f40436a6430",
+      "dimensions": [
+        800,
+        800
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "albums",
+      "index": 178,
+      "key": "song-nanaho-2",
+      "path": "assets/art/dandol/song-nanaho-2.webp",
+      "character": "夜桜雨竜",
+      "title": "ブルーローズ・ジョーカー",
+      "sha256": "f5781a3ddfbc3ee819398afcf4082f3fc3e68faec5e3a55341fa913f1c4b7ebf",
+      "dimensions": [
+        800,
+        800
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "albums",
+      "index": 179,
+      "key": "song-nanaho-3",
+      "path": "assets/art/dandol/song-nanaho-3.webp",
+      "character": "夜桜雨竜",
+      "title": "主役横取りサプライズ",
+      "sha256": "8d957e331f0d679921adec8145d03de5cfc3690cfbc66b497ca3a2308e822825",
+      "dimensions": [
+        800,
+        800
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "albums",
+      "index": 180,
+      "key": "event-nanaho",
+      "path": "assets/art/dandol/event-nanaho.webp",
+      "character": "夜桜雨竜",
+      "title": "アオバラ・イタズラ・カーニバル",
+      "sha256": "60ab50fdabca1149aad5c80ced73b02e597404ba6617868a9bc364872cf66d27",
+      "dimensions": [
+        800,
+        800
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "albums",
+      "index": 181,
+      "key": "song-dragon-1",
+      "path": "assets/art/dandol/song-dragon-1.webp",
+      "character": "綿貫心",
+      "title": "侵入-インベイジョン-",
+      "sha256": "344241cb5f4d5083db55b41a0701bc8ede6c56ddd930c44727c348f9e79b21e0",
+      "dimensions": [
+        800,
+        800
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "albums",
+      "index": 182,
+      "key": "song-dragon-2",
+      "path": "assets/art/dandol/song-dragon-2.webp",
+      "character": "綿貫心",
+      "title": "ブーケに潜むトゲ",
+      "sha256": "b636c04c440eeb9dff1f1892c53ce313b9dbab3e71c58db5ad1992efe776cfe5",
+      "dimensions": [
+        800,
+        800
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "albums",
+      "index": 183,
+      "key": "song-dragon-3",
+      "path": "assets/art/dandol/song-dragon-3.webp",
+      "character": "綿貫心",
+      "title": "永遠幸福のくちふうじ",
+      "sha256": "3a42f2242c9b40c0786205d558e799c27f8dbd3d3f1aab84ef4ceece24bb6949",
+      "dimensions": [
+        800,
+        800
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "albums",
+      "index": 184,
+      "key": "event-dragon",
+      "path": "assets/art/dandol/event-dragon.webp",
+      "character": "綿貫心",
+      "title": "花嫁未満",
+      "sha256": "283b5ab1e68aed977aafd8b5b6301eb9e8ae9651c3f80d6e881ab4be965045e5",
+      "dimensions": [
+        800,
+        800
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "albums",
+      "index": 185,
+      "key": "song-iehime-1",
+      "path": "assets/art/dandol/song-iehime-1.webp",
+      "character": "柏木雫夢",
+      "title": "タメイキ",
+      "sha256": "830ec54f8e29d3e4a5dba1a358ebfcddb2c917007287ea8fa7f2f8587ac08571",
+      "dimensions": [
+        800,
+        800
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "albums",
+      "index": 186,
+      "key": "song-iehime-2",
+      "path": "assets/art/dandol/song-iehime-2.webp",
+      "character": "柏木雫夢",
+      "title": "宵待ラベンダー",
+      "sha256": "caf828acaf62d404b1c4cd55ec8021de2101286e975cbc272c0ffa5693b90311",
+      "dimensions": [
+        800,
+        800
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "albums",
+      "index": 187,
+      "key": "song-iehime-3",
+      "path": "assets/art/dandol/song-iehime-3.webp",
+      "character": "柏木雫夢",
+      "title": "紫苑、雫となり墜ちる夢",
+      "sha256": "69010258e70157f7617b6ac1aa109f9117f08690651783805079d02a70841dfa",
+      "dimensions": [
+        800,
+        800
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "albums",
+      "index": 188,
+      "key": "event-iehime",
+      "path": "assets/art/dandol/event-iehime.webp",
+      "character": "柏木雫夢",
+      "title": "不承不承ESCORT",
+      "sha256": "f0074117a4a802444c94c17a2cfed1ff1d4aa134a3ac1cebaca127c420d84010",
+      "dimensions": [
+        800,
+        800
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "albums",
+      "index": 189,
+      "key": "song-hotaru-1",
+      "path": "assets/art/dandol/song-hotaru-1.webp",
+      "character": "紅羽玲苑",
+      "title": "最大級の愛",
+      "sha256": "bc3b294ba3e088ee677559472bad4f338d3fd6faa62317d139c2da604e34c398",
+      "dimensions": [
+        800,
+        800
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "albums",
+      "index": 190,
+      "key": "song-hotaru-2",
+      "path": "assets/art/dandol/song-hotaru-2.webp",
+      "character": "紅羽玲苑",
+      "title": "夢次元ロマンス",
+      "sha256": "169273e027dfee46f8495fac1853ae6c7d739522d54f85041073a36d709a98bd",
+      "dimensions": [
+        800,
+        800
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "albums",
+      "index": 191,
+      "key": "song-hotaru-3",
+      "path": "assets/art/dandol/song-hotaru-3.webp",
+      "character": "紅羽玲苑",
+      "title": "一世一代純情Bouquet",
+      "sha256": "89bb4b1363dee3873a5d5cbd076396afc394ed7fca4f05050115fc59339abfeb",
+      "dimensions": [
+        800,
+        800
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "albums",
+      "index": 192,
+      "key": "event-hotaru",
+      "path": "assets/art/dandol/event-hotaru.webp",
+      "character": "紅羽玲苑",
+      "title": "Tokimeki!!",
+      "sha256": "69515d5e4c15cd62ce1c1dd70924db9d3acc240fd65db768c80f0c19888b8ff6",
+      "dimensions": [
+        800,
+        800
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "albums",
+      "index": 193,
+      "key": "song-shion-1",
+      "path": "assets/art/dandol/song-shion-1.webp",
+      "character": "西園寺彩花",
+      "title": "Vanité",
+      "sha256": "15558978967ca03ad852907f8b15dc7a0145b1fc472110966f6d14cde2f4707b",
+      "dimensions": [
+        800,
+        800
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "albums",
+      "index": 194,
+      "key": "song-shion-2",
+      "path": "assets/art/dandol/song-shion-2.webp",
+      "character": "西園寺彩花",
+      "title": "Beauté Absolue",
+      "sha256": "bb615e058ca70caea39a7433ba3b45ea3936e7cea7b0c2a8e1dd3a35976f8022",
+      "dimensions": [
+        800,
+        800
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "albums",
+      "index": 195,
+      "key": "song-shion-3",
+      "path": "assets/art/dandol/song-shion-3.webp",
+      "character": "西園寺彩花",
+      "title": "Le Beau Idéal",
+      "sha256": "3f77e1c81d185233c279df5831b721c6994cbd4f05ac9b9bf5c10c12dc23782f",
+      "dimensions": [
+        800,
+        800
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "albums",
+      "index": 196,
+      "key": "event-shion",
+      "path": "assets/art/dandol/event-shion.webp",
+      "character": "西園寺彩花",
+      "title": "美術館",
+      "sha256": "9477fcc9cc756749390aa941b0b1c26df176e3d59742f0ac797205d35b188fee",
+      "dimensions": [
+        800,
+        800
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "albums",
+      "index": 197,
+      "key": "song-madoka-1",
+      "path": "assets/art/dandol/song-madoka-1.webp",
+      "character": "柿日翡翠",
+      "title": "WARNING",
+      "sha256": "1da5b5f98454ab232e0897699504c3faed18625b06292cec5852f0bf0d92298d",
+      "dimensions": [
+        800,
+        800
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "albums",
+      "index": 198,
+      "key": "song-madoka-2",
+      "path": "assets/art/dandol/song-madoka-2.webp",
+      "character": "柿日翡翠",
+      "title": "UNCHAIN",
+      "sha256": "4fe7cc0c10100c81a538a41dd4a0b75fcc9723c73e6f8f1a8d4a7d6136bcbda2",
+      "dimensions": [
+        800,
+        800
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "albums",
+      "index": 199,
+      "key": "song-madoka-3",
+      "path": "assets/art/dandol/song-madoka-3.webp",
+      "character": "柿日翡翠",
+      "title": "BAD BOY’S ORDER",
+      "sha256": "c73e5200134c54e310bcd68377570028a5e4c891b9f11207a2fd6137fdcaf4cb",
+      "dimensions": [
+        800,
+        800
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "albums",
+      "index": 200,
+      "key": "event-madoka",
+      "path": "assets/art/dandol/event-madoka.webp",
+      "character": "柿日翡翠",
+      "title": "監獄番長ROCK'N'ROLL",
+      "sha256": "a81c23e9e09b097d09171274cc9d7cb8c6305933c0b292891a57e855085aa48b",
+      "dimensions": [
+        800,
+        800
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "albums",
+      "index": 201,
+      "key": "song-urumi-1",
+      "path": "assets/art/dandol/song-urumi-1.webp",
+      "character": "二階堂玖音",
+      "title": "蒐集室",
+      "sha256": "3f3c3a6706fdc1685b73e6cb9d73a77cf57e177cf453d14b7d5d8f23de769c96",
+      "dimensions": [
+        800,
+        800
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "albums",
+      "index": 202,
+      "key": "song-urumi-2",
+      "path": "assets/art/dandol/song-urumi-2.webp",
+      "character": "二階堂玖音",
+      "title": "極秘保護対象",
+      "sha256": "b2cee8184771ab27859ee9240651aa6fd6900451309cd79b8df610268aea2bbb",
+      "dimensions": [
+        800,
+        800
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "albums",
+      "index": 203,
+      "key": "song-urumi-3",
+      "path": "assets/art/dandol/song-urumi-3.webp",
+      "character": "二階堂玖音",
+      "title": "硝子越しのユートピア",
+      "sha256": "54175e66d791074943fdd97dcb1ebe4ed4bf5b0134945d04a8a51422328aaa8d",
+      "dimensions": [
+        800,
+        800
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "albums",
+      "index": 204,
+      "key": "event-urumi",
+      "path": "assets/art/dandol/event-urumi.webp",
+      "character": "二階堂玖音",
+      "title": "理性陥落キュリオケース",
+      "sha256": "262021a75fea9cb6e2b4f0f02814da059a2da37156fb49c6077a8facc7a34560",
+      "dimensions": [
+        800,
+        800
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "albums",
+      "index": 205,
+      "key": "song-juliet-1",
+      "path": "assets/art/dandol/song-juliet-1.webp",
+      "character": "月音渉",
+      "title": "トルマリン",
+      "sha256": "26baa8fa889e8ef08a9b1049d6d7f020f96c137624fab8f4fd32809595762da9",
+      "dimensions": [
+        800,
+        800
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "albums",
+      "index": 206,
+      "key": "song-juliet-2",
+      "path": "assets/art/dandol/song-juliet-2.webp",
+      "character": "月音渉",
+      "title": "淡青の約束",
+      "sha256": "676d3bb6814e76a689903823844eb101850faddb86caf2575f5663c97beddfef",
+      "dimensions": [
+        800,
+        800
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "albums",
+      "index": 207,
+      "key": "song-juliet-3",
+      "path": "assets/art/dandol/song-juliet-3.webp",
+      "character": "月音渉",
+      "title": "蒼明RESONANCE",
+      "sha256": "19288ae186bf2a635ac5187fbba5151777272dcdd83d63d2ad04fc2f48e1af16",
+      "dimensions": [
+        800,
+        800
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "albums",
+      "index": 208,
+      "key": "event-juliet",
+      "path": "assets/art/dandol/event-juliet.webp",
+      "character": "月音渉",
+      "title": "勇気のカケラ",
+      "sha256": "274eaf48f27cd46bb15f3b9a80bc726d5ea3ca666e487abae1d95a377057a285",
+      "dimensions": [
+        800,
+        800
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "albums",
+      "index": 209,
+      "key": "song-mizuchi-1",
+      "path": "assets/art/dandol/song-mizuchi-1.webp",
+      "character": "茜",
+      "title": "ダイヤモンド",
+      "sha256": "1e9f37c16f0cbda0c37382f885d3106d236b5bc21216b22fe07a63c5a8b20d91",
+      "dimensions": [
+        800,
+        800
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "albums",
+      "index": 210,
+      "key": "song-mizuchi-2",
+      "path": "assets/art/dandol/song-mizuchi-2.webp",
+      "character": "茜",
+      "title": "クリア・ヴィジョン",
+      "sha256": "b7ef39bde0d8f9a4f1211045c8ecb7e8e8f695456ccb7c1758d048781253cb36",
+      "dimensions": [
+        800,
+        800
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "albums",
+      "index": 211,
+      "key": "song-mizuchi-3",
+      "path": "assets/art/dandol/song-mizuchi-3.webp",
+      "character": "茜",
+      "title": "君を照らす最適解",
+      "sha256": "13fa60e8bc365639d73050515067ca70ec23247dbe619567d31dfd24f80d5372",
+      "dimensions": [
+        800,
+        800
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "albums",
+      "index": 212,
+      "key": "event-mizuchi",
+      "path": "assets/art/dandol/event-mizuchi.webp",
+      "character": "茜",
+      "title": "無限スペクトラム",
+      "sha256": "4a6fa1d774d0ce2936690cae01d06ae7e9ea6eca999ba0d68e13e0903b64cdba",
+      "dimensions": [
+        800,
+        800
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "albums",
+      "index": 213,
+      "key": "song-minerva-1",
+      "path": "assets/art/dandol/song-minerva-1.webp",
+      "character": "東雲旭",
+      "title": "シトリン",
+      "sha256": "56aa6bb6cf2d0795054afe00c3f3ed219b1e26defd981457d3d82b278fe6c6e6",
+      "dimensions": [
+        800,
+        800
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "albums",
+      "index": 214,
+      "key": "song-minerva-2",
+      "path": "assets/art/dandol/song-minerva-2.webp",
+      "character": "東雲旭",
+      "title": "永遠のスターダム",
+      "sha256": "9d6480401f6a0a979a3747fcb2e2d52b6b453f78211eb84851a92c03ecc0491e",
+      "dimensions": [
+        800,
+        800
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "albums",
+      "index": 215,
+      "key": "song-minerva-3",
+      "path": "assets/art/dandol/song-minerva-3.webp",
+      "character": "東雲旭",
+      "title": "黄金不滅オーヴァーチュア",
+      "sha256": "e094f74774ed4d1551ad4c9dcf0840344df63f27132b5d45d24c3a12bbbd352a",
+      "dimensions": [
+        800,
+        800
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "albums",
+      "index": 216,
+      "key": "event-minerva",
+      "path": "assets/art/dandol/event-minerva.webp",
+      "character": "東雲旭",
+      "title": "ETERNAL IDOL 0",
+      "sha256": "29f15494b2dc10dd76db5ed3dbaff2e372f235be893d06b6d18bb9dee2380be3",
+      "dimensions": [
+        800,
+        800
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "specials",
+      "index": 1,
+      "key": "item-teddy",
+      "path": "assets/art/dandol/item-teddy.webp",
+      "character": null,
+      "title": "あんこちゃん人形",
+      "sha256": "72a816a8444e7168b45cf0c33d7340a1aac82f67533f3c7566a9ef848a1d246e",
+      "dimensions": [
+        800,
+        800
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "specials",
+      "index": 2,
+      "key": "item-drink-red",
+      "path": "assets/art/dandol/item-drink-red.webp",
+      "character": null,
+      "title": "バニラクッキー",
+      "sha256": "06a9004c99f4a5f6bb4c418c54eed42fe66721766c252013d0dc162ece0b1774",
+      "dimensions": [
+        800,
+        800
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "specials",
+      "index": 3,
+      "key": "item-drink-blue",
+      "path": "assets/art/dandol/item-drink-blue.webp",
+      "character": null,
+      "title": "ココアクッキー",
+      "sha256": "7bd2baacb7cac407ea7e1059943ab75b8fd9a020855b13151b80779038b691eb",
+      "dimensions": [
+        800,
+        800
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "specials",
+      "index": 4,
+      "key": "item-drink-purple",
+      "path": "assets/art/dandol/item-drink-purple.webp",
+      "character": null,
+      "title": "クッキー詰め合わせ",
+      "sha256": "bc8d3a3e3b3f75684e996b26f6220fc11335f09bf45e79429336c8b9e8013225",
+      "dimensions": [
+        800,
+        800
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "specials",
+      "index": 5,
+      "key": "item-cash",
+      "path": "assets/art/dandol/item-cash.webp",
+      "character": null,
+      "title": "ファンレター",
+      "sha256": "f509dcaa8bb314713927ff6fa9414b621699c9295095314cd5b9b9de9c19609c",
+      "dimensions": [
+        800,
+        800
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "specials",
+      "index": 6,
+      "key": "item-ticket",
+      "path": "assets/art/dandol/item-ticket.webp",
+      "character": null,
+      "title": "CRITICALCHANCE",
+      "sha256": "8bc7feb068d63c895c3cb8d1840aeccade611efd79b9939856311dc65eb105bf",
+      "dimensions": [
+        800,
+        800
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "specials",
+      "index": 7,
+      "key": "lottery-grand",
+      "path": "assets/art/dandol/lottery-grand.webp",
+      "character": null,
+      "title": "Excellent",
+      "sha256": "cd5d72776af0fc893a4b265779557517069b0d57cf1d5751b58e94b486d4e8ed",
+      "dimensions": [
+        800,
+        800
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "specials",
+      "index": 8,
+      "key": "lottery-medium",
+      "path": "assets/art/dandol/lottery-medium.webp",
+      "character": null,
+      "title": "Great",
+      "sha256": "081beb44cc7b8bb8f76eca3a34a700d6f894df3343b0ca6afeefa76e26e84a9a",
+      "dimensions": [
+        800,
+        800
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "specials",
+      "index": 9,
+      "key": "lottery-small",
+      "path": "assets/art/dandol/lottery-small.webp",
+      "character": null,
+      "title": "Nice",
+      "sha256": "31c50a248f28476158e383da7b6f04fa2552f39b2921a67c29d2b880d4151274",
+      "dimensions": [
+        800,
+        800
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "specials",
+      "index": 10,
+      "key": "lottery-miss",
+      "path": "assets/art/dandol/lottery-miss.webp",
+      "character": null,
+      "title": "Boo...",
+      "sha256": "13430f25971a335a3607d3e717f4f3df727afac9014d0adc5996464469fa71e0",
+      "dimensions": [
+        800,
+        800
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "specials",
+      "index": 11,
+      "key": "lottery-bomb",
+      "path": "assets/art/dandol/lottery-bomb.webp",
+      "character": null,
+      "title": "Panic!?",
+      "sha256": "507bbe1e495eaea6dffeb4248fa1c390bbb9bc596f1246a9aba90ff5203cbfb6",
+      "dimensions": [
+        800,
+        800
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "specials",
+      "index": 12,
+      "key": "special-painted",
+      "path": "assets/art/dandol/special-painted.webp",
+      "character": null,
+      "title": "汚れたカード",
+      "sha256": "5d551069eead98e5ac15d4fce59c085b5084ad3b28e0e499942e0b2926c2118a",
+      "dimensions": [
+        800,
+        800
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "specials",
+      "index": 13,
+      "key": "special-world",
+      "path": "assets/art/dandol/special-world.webp",
+      "character": null,
+      "title": "今日と言う日を生きる者",
+      "sha256": "ceea13d434307f3057c758c7921891e29b973463a0295661d0442591dd1d71a3",
+      "dimensions": [
+        800,
+        800
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "specials",
+      "index": 14,
+      "key": "special-curtain",
+      "path": "assets/art/dandol/special-curtain.webp",
+      "character": null,
+      "title": "完遂",
+      "sha256": "57d53bef740dfcd1a75ec553e39346c25685c74000e66a2c8b2e0dcef1ea70fb",
+      "dimensions": [
+        800,
+        800
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "specials",
+      "index": 15,
+      "key": "special-future",
+      "path": "assets/art/dandol/special-future.webp",
+      "character": null,
+      "title": "夢時代",
+      "sha256": "7a94842559a23270dec5645818dda5419b58d8c2df5d3b8b20001bf78b371e58",
+      "dimensions": [
+        800,
+        800
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "specials",
+      "index": 16,
+      "key": "fan-dream",
+      "path": "assets/art/dandol/fan-dream.webp",
+      "character": null,
+      "title": "奥様ファン",
+      "sha256": "ff1a49a1fab60545f8d1594ddacf4d5ac60e522b2befa0aeca1177217d6e12bd",
+      "dimensions": [
+        800,
+        800
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "specials",
+      "index": 17,
+      "key": "fan-anti",
+      "path": "assets/art/dandol/fan-anti.webp",
+      "character": null,
+      "title": "嫉妬民",
+      "sha256": "3be930a2c3bc24c0dab41925cee7aa8f97b1cadc4905d3b51bfd7436f0a391e9",
+      "dimensions": [
+        800,
+        800
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "specials",
+      "index": 18,
+      "key": "fan-believer",
+      "path": "assets/art/dandol/fan-believer.webp",
+      "character": null,
+      "title": "ガチ勢",
+      "sha256": "243f8aabefb71c1052e12b1ccdc9e1b3677b34ab7ddee9fd6313b87877a6461d",
+      "dimensions": [
+        800,
+        800
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    },
+    {
+      "group": "specials",
+      "index": 19,
+      "key": "fan-local",
+      "path": "assets/art/dandol/fan-local.webp",
+      "character": null,
+      "title": "従属者",
+      "sha256": "c3acc49d022dbe55e93b69f7cfefffec5287bd15331eb79fc84d902f12d3f442",
+      "dimensions": [
+        800,
+        800
+      ],
+      "review": "一覧目視",
+      "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
+    }
+  ],
+  "post_audit_revision": {
+    "key": "idol-ageha",
+    "sha256": "f7976f67948841da4b8365cd2bea9e3c96d655fa4e17c9d4bb5d6a04f6906157",
+    "reason": "眼鏡除去",
+    "face_enlargement_checked": true
+  }
+}

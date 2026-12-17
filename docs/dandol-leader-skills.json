@@ -1,0 +1,332 @@
+{
+  "status": "confirmed",
+  "confirmed_at": "2026-12-18",
+  "game_implemented": true,
+  "policy": "最初の54案にユーザー指定の11修正を反映。残り43案はそのまま採用。効果・数値は既存JODOLから変更しない。",
+  "leaders": [
+    {
+      "owner": "kayo",
+      "character": "昇日嘉",
+      "team": "MNEN",
+      "leader_skill_name": "キラキラは待ってくれない！"
+    },
+    {
+      "owner": "hikari",
+      "character": "薄白明夢",
+      "team": "MNEN",
+      "leader_skill_name": "世界はあと五分待って"
+    },
+    {
+      "owner": "aya",
+      "character": "烏間枝暮",
+      "team": "MNEN",
+      "leader_skill_name": "君の歩幅で帰ろう"
+    },
+    {
+      "owner": "emi",
+      "character": "終夜祢人",
+      "team": "MNEN",
+      "leader_skill_name": "言葉にできない音がある"
+    },
+    {
+      "owner": "nina",
+      "character": "朝永一",
+      "team": "ダイナマイト・ソーサラー",
+      "leader_skill_name": "あんこちゃんもそう言ってる"
+    },
+    {
+      "owner": "haru",
+      "character": "萩野触出",
+      "team": "ダイナマイト・ソーサラー",
+      "leader_skill_name": "常識は時に成長の邪魔となる"
+    },
+    {
+      "owner": "akina",
+      "character": "湯川即",
+      "team": "ダイナマイト・ソーサラー",
+      "leader_skill_name": "努力まで笑うな"
+    },
+    {
+      "owner": "moe",
+      "character": "南方発作",
+      "team": "ダイナマイト・ソーサラー",
+      "leader_skill_name": "ずっと見ていたから"
+    },
+    {
+      "owner": "machi",
+      "character": "五十嵐流星",
+      "team": "armeo",
+      "leader_skill_name": "この名に課された使命"
+    },
+    {
+      "owner": "mimizuku",
+      "character": "三森千早",
+      "team": "armeo",
+      "leader_skill_name": "捕まえてから聞きなよ"
+    },
+    {
+      "owner": "ayame",
+      "character": "東堂哲",
+      "team": "armeo",
+      "leader_skill_name": "命令なら仕方ないな！"
+    },
+    {
+      "owner": "fukurou",
+      "character": "九重偃月",
+      "team": "armeo",
+      "leader_skill_name": "我が身は忠義の城壁"
+    },
+    {
+      "owner": "shiro",
+      "character": "如月優里",
+      "team": "CarpeDiem",
+      "leader_skill_name": "気まぐれに付き合って"
+    },
+    {
+      "owner": "natsume",
+      "character": "皇龍司",
+      "team": "CarpeDiem",
+      "leader_skill_name": "何度でも、ここから！"
+    },
+    {
+      "owner": "hibiki",
+      "character": "小栗神楽",
+      "team": "CarpeDiem",
+      "leader_skill_name": "最高以外はお断り"
+    },
+    {
+      "owner": "misa",
+      "character": "一ノ瀬良",
+      "team": "CarpeDiem",
+      "leader_skill_name": "君の喜ぶ顔が見たいから"
+    },
+    {
+      "owner": "miyabi",
+      "character": "妃究",
+      "team": "ルカットココット",
+      "leader_skill_name": "妥協は君のためにならない"
+    },
+    {
+      "owner": "shio",
+      "character": "天王寺慶吾",
+      "team": "ルカットココット",
+      "leader_skill_name": "最強は涼しい顔をする"
+    },
+    {
+      "owner": "kono",
+      "character": "ペ・ジェイン",
+      "team": "ルカットココット",
+      "leader_skill_name": "今夜の恋人は君"
+    },
+    {
+      "owner": "chie",
+      "character": "第地英凪",
+      "team": "ルカットココット",
+      "leader_skill_name": "憧れの隣に立つために"
+    },
+    {
+      "owner": "hakka",
+      "character": "氷上真",
+      "team": "ベルセルク",
+      "leader_skill_name": "生きることは食べること"
+    },
+    {
+      "owner": "mitsuha",
+      "character": "乃木日向",
+      "team": "ベルセルク",
+      "leader_skill_name": "兄貴に任せとけ"
+    },
+    {
+      "owner": "tenko",
+      "character": "時雨かける",
+      "team": "ベルセルク",
+      "leader_skill_name": "我が眷属よ、集え！"
+    },
+    {
+      "owner": "mitama",
+      "character": "フェニックス味噌煮",
+      "team": "ベルセルク",
+      "leader_skill_name": "夕飯の準備ができていますよ"
+    },
+    {
+      "owner": "kana",
+      "character": "入間叶",
+      "team": "ベルセルク",
+      "leader_skill_name": "ぼくですか？おばけです！"
+    },
+    {
+      "owner": "chitose",
+      "character": "不知火ぬい",
+      "team": "DARKMESIA",
+      "leader_skill_name": "ぜんぶ、覚えてるよ"
+    },
+    {
+      "owner": "kokone",
+      "character": "暁烏渚左",
+      "team": "DARKMESIA",
+      "leader_skill_name": "知らないほうが幸せだった？"
+    },
+    {
+      "owner": "riri",
+      "character": "右京李櫻",
+      "team": "DARKMESIA",
+      "leader_skill_name": "効き目には個人差があります"
+    },
+    {
+      "owner": "rai",
+      "character": "不死川大斗",
+      "team": "DARKMESIA",
+      "leader_skill_name": "この背中に泥は塗らせねえ"
+    },
+    {
+      "owner": "kazuna",
+      "character": "二階堂葉月",
+      "team": "Innocent Angel",
+      "leader_skill_name": "優雅さは細部に宿る"
+    },
+    {
+      "owner": "hana",
+      "character": "兎見レナ",
+      "team": "Innocent Angel",
+      "leader_skill_name": "好きになっても別にいいけど？"
+    },
+    {
+      "owner": "yuu",
+      "character": "剣城結",
+      "team": "Innocent Angel",
+      "leader_skill_name": "元気のおすそわけ！"
+    },
+    {
+      "owner": "mio",
+      "character": "美月真夜",
+      "team": "Innocent Angel",
+      "leader_skill_name": "君だけの聖域"
+    },
+    {
+      "owner": "chris",
+      "character": "篝梗",
+      "team": "Innocent Angel",
+      "leader_skill_name": "天使だから許してね"
+    },
+    {
+      "owner": "nitro",
+      "character": "極海",
+      "team": "はにぃ笑タイム",
+      "leader_skill_name": "捌いてみせる、魚みたいに"
+    },
+    {
+      "owner": "homura",
+      "character": "天鬼笑琉",
+      "team": "はにぃ笑タイム",
+      "leader_skill_name": "スベってなんかねえよ！"
+    },
+    {
+      "owner": "kagami",
+      "character": "四季薗雨",
+      "team": "はにぃ笑タイム",
+      "leader_skill_name": "その反応は切り抜き確定"
+    },
+    {
+      "owner": "sickle",
+      "character": "五六九十九",
+      "team": "BOUQUET",
+      "leader_skill_name": "運命に遅刻はない"
+    },
+    {
+      "owner": "maimai",
+      "character": "上杉たづな",
+      "team": "BOUQUET",
+      "leader_skill_name": "君のぶんも用意したよ"
+    },
+    {
+      "owner": "ichiru",
+      "character": "篝薊",
+      "team": "BOUQUET",
+      "leader_skill_name": "知り合いの知り合いは友達"
+    },
+    {
+      "owner": "hataori",
+      "character": "五十嵐灯濃",
+      "team": "BOUQUET",
+      "leader_skill_name": "勝つのは最初から僕さ"
+    },
+    {
+      "owner": "mimino",
+      "character": "甘露寺卯月",
+      "team": "BOUQUET",
+      "leader_skill_name": "お隣にいてもいいですか"
+    },
+    {
+      "owner": "ageha",
+      "character": "西園寺巳凪",
+      "team": "BOUQUET",
+      "leader_skill_name": "面白そうなら即決さ"
+    },
+    {
+      "owner": "queen",
+      "character": "東条輝樹",
+      "team": "BOUQUET",
+      "leader_skill_name": "この子が背中を押してくれた"
+    },
+    {
+      "owner": "nanaho",
+      "character": "夜桜雨竜",
+      "team": "BOUQUET",
+      "leader_skill_name": "その顔が見たかったんだよね"
+    },
+    {
+      "owner": "dragon",
+      "character": "綿貫心",
+      "team": "BOUQUET",
+      "leader_skill_name": "可愛いだけだと思った？"
+    },
+    {
+      "owner": "iehime",
+      "character": "柏木雫夢",
+      "team": "BOUQUET",
+      "leader_skill_name": "放っとけないから困るんだ"
+    },
+    {
+      "owner": "hotaru",
+      "character": "紅羽玲苑",
+      "team": "BOUQUET",
+      "leader_skill_name": "好きなものには全力で"
+    },
+    {
+      "owner": "shion",
+      "character": "西園寺彩花",
+      "team": "Slay",
+      "leader_skill_name": "美しくなければ意味がない"
+    },
+    {
+      "owner": "madoka",
+      "character": "柿日翡翠",
+      "team": "Slay",
+      "leader_skill_name": "お行儀よくなんて無理だろ"
+    },
+    {
+      "owner": "urumi",
+      "character": "二階堂玖音",
+      "team": "Slay",
+      "leader_skill_name": "私的保護の必要性"
+    },
+    {
+      "owner": "juliet",
+      "character": "月音渉",
+      "team": "Precious Stone",
+      "leader_skill_name": "震えていても離さない"
+    },
+    {
+      "owner": "mizuchi",
+      "character": "茜",
+      "team": "Precious Stone",
+      "leader_skill_name": "君が望むなら、それが正解"
+    },
+    {
+      "owner": "minerva",
+      "character": "東雲旭",
+      "team": "Precious Stone",
+      "leader_skill_name": "憧れを過去にはさせない"
+    }
+  ]
+}

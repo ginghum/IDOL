@@ -1,0 +1,77 @@
+{
+  "note": "旧版は実装用に混ぜない。元ファイルは削除しない。",
+  "files": [
+    {
+      "file": "output/dandol-albums/event-chitose.png",
+      "sha256": "1e82ac68e63112127e95fde86b016659ba925e2b45a012abbf169b730c7e8753"
+    },
+    {
+      "file": "output/dandol-albums/event-nina-v2.png",
+      "sha256": "0e915354cb4d2564fbd0f7b43d2ad68a32ccab09d4df5421fdddcf1fe803e009"
+    },
+    {
+      "file": "output/dandol-albums/event-nina.png",
+      "sha256": "06fc9f2343e1fdd56967ff3b12ec11c7fb21cbd67ba5068408593b78743d9d60"
+    },
+    {
+      "file": "output/dandol-albums/event-tenko.png",
+      "sha256": "66a3367967ed5dfeb9de1a8da807d2006c1cf0f6c5cd5b11132569cc9306c79e"
+    },
+    {
+      "file": "output/dandol-albums/song-chitose-1.png",
+      "sha256": "658bf67c05af850a222bfbef2960911ba0896441e6cf628d1a96653caa5ac027"
+    },
+    {
+      "file": "output/dandol-albums/song-chitose-2.png",
+      "sha256": "c8910cbed04ac3744cb949c150a6d458a9bab7f2c14d77baa48dbe32ddb270b0"
+    },
+    {
+      "file": "output/dandol-albums/song-chitose-3.png",
+      "sha256": "284ab71d9d359e8535d6a6f8c71b597cab33ecce14cfa60da3a610e047968b92"
+    },
+    {
+      "file": "output/dandol-albums/song-haru-1-review-v2.png",
+      "sha256": "93aa3c4b28d404dbeefe4c464355a25e2e73a7b9ef5d25927f382fef74bfbf7f"
+    },
+    {
+      "file": "output/dandol-albums/song-haru-1.png",
+      "sha256": "3ce3d8f72193795f1f44aab7fcbb911b199fc1269343e62f373eec2c2e94f9af"
+    },
+    {
+      "file": "output/dandol-albums/song-nina-1-v2.png",
+      "sha256": "c4a093664feba8cdf64ffa60391bcc9a00293667a9a64f874d5aa3956edcf24c"
+    },
+    {
+      "file": "output/dandol-albums/song-nina-1.png",
+      "sha256": "ef80136a537c5a607a0e62195f66b2b57342da5975b0a7ddcf0c072fbb4e1ac4"
+    },
+    {
+      "file": "output/dandol-albums/song-nina-2-v2.png",
+      "sha256": "91a224beb486c59736b22ef5a2c1d0fdc240513815ff4ad68517e9a385e767f6"
+    },
+    {
+      "file": "output/dandol-albums/song-nina-2.png",
+      "sha256": "51224e3fdc44a94e699957a611f28d7f7865f69179da39c026ad46f8589c3c76"
+    },
+    {
+      "file": "output/dandol-albums/song-nina-3-v2.png",
+      "sha256": "7529c7d6668327905b6c890f282c78b9a426f57dce4654ede46998db1c8c7c87"
+    },
+    {
+      "file": "output/dandol-albums/song-nina-3.png",
+      "sha256": "a21607a510a641f996f213464a0b8881c157b1b210117503c315eacac6ebbb8d"
+    },
+    {
+      "file": "output/dandol-albums/song-tenko-1.png",
+      "sha256": "b80be44e8d9f2c1c130170964884bfb10170a90055de272887e1ef098096876c"
+    },
+    {
+      "file": "output/dandol-albums/song-tenko-2.png",
+      "sha256": "cbcafe580a2e29cf9975e1de309639254f36aaf3adc96cf88b266436a83e520e"
+    },
+    {
+      "file": "output/dandol-albums/song-tenko-3.png",
+      "sha256": "c7903a86592b046c55c6b8b231e7d7238ae9a3075621f809a740cefb7ac45789"
+    }
+  ]
+}

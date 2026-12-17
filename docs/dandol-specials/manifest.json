@@ -1,0 +1,413 @@
+{
+  "scope": "DANDOL renamed items, lottery, special songs, fans and cooking",
+  "assets": [
+    {
+      "key": "item-teddy",
+      "title": "あんこちゃん人形",
+      "references": [
+        "/workspace/scratch/2d41c98fc8c3/IDOL/assets/art/item-teddy.webp",
+        "/workspace/scratch/2d41c98fc8c3/IDOL/output/dandol-albums/song-nina-1-v3.png"
+      ],
+      "path": "assets/art/dandol/item-teddy.webp",
+      "source_file": "output/dandol-specials/item-teddy.png",
+      "dimensions": [
+        800,
+        800
+      ],
+      "sha256": "72a816a8444e7168b45cf0c33d7340a1aac82f67533f3c7566a9ef848a1d246e",
+      "status": "ready",
+      "published": false
+    },
+    {
+      "key": "item-drink-red",
+      "title": "バニラクッキー",
+      "transparent": true,
+      "references": [
+        "/workspace/scratch/2d41c98fc8c3/IDOL/assets/art/item-drink-red.webp"
+      ],
+      "path": "assets/art/dandol/item-drink-red.webp",
+      "source_file": "output/dandol-specials/item-drink-red.png",
+      "dimensions": [
+        800,
+        800
+      ],
+      "sha256": "06a9004c99f4a5f6bb4c418c54eed42fe66721766c252013d0dc162ece0b1774",
+      "status": "ready",
+      "published": false
+    },
+    {
+      "key": "item-drink-blue",
+      "title": "ココアクッキー",
+      "transparent": true,
+      "references": [
+        "/workspace/scratch/2d41c98fc8c3/IDOL/assets/art/item-drink-blue.webp",
+        "/workspace/scratch/2d41c98fc8c3/IDOL/output/dandol-specials/item-drink-red.png"
+      ],
+      "path": "assets/art/dandol/item-drink-blue.webp",
+      "source_file": "output/dandol-specials/item-drink-blue.png",
+      "dimensions": [
+        800,
+        800
+      ],
+      "sha256": "7bd2baacb7cac407ea7e1059943ab75b8fd9a020855b13151b80779038b691eb",
+      "status": "ready",
+      "published": false
+    },
+    {
+      "key": "item-drink-purple",
+      "title": "クッキー詰め合わせ",
+      "transparent": true,
+      "references": [
+        "/workspace/scratch/2d41c98fc8c3/IDOL/assets/art/item-drink-purple.webp",
+        "/workspace/scratch/2d41c98fc8c3/IDOL/output/dandol-specials/item-drink-red.png",
+        "/workspace/scratch/2d41c98fc8c3/IDOL/output/dandol-specials/item-drink-blue.png"
+      ],
+      "path": "assets/art/dandol/item-drink-purple.webp",
+      "source_file": "output/dandol-specials/item-drink-purple.png",
+      "dimensions": [
+        800,
+        800
+      ],
+      "sha256": "bc8d3a3e3b3f75684e996b26f6220fc11335f09bf45e79429336c8b9e8013225",
+      "status": "ready",
+      "published": false
+    },
+    {
+      "key": "item-cash",
+      "title": "ファンレター",
+      "references": [
+        "/workspace/scratch/2d41c98fc8c3/IDOL/assets/art/item-cash.webp"
+      ],
+      "path": "assets/art/dandol/item-cash.webp",
+      "source_file": "output/dandol-specials/item-cash.png",
+      "dimensions": [
+        800,
+        800
+      ],
+      "sha256": "f509dcaa8bb314713927ff6fa9414b621699c9295095314cd5b9b9de9c19609c",
+      "status": "ready",
+      "published": false
+    },
+    {
+      "key": "item-ticket",
+      "title": "CRITICALCHANCE",
+      "references": [
+        "/workspace/scratch/2d41c98fc8c3/IDOL/assets/art/item-ticket.webp"
+      ],
+      "path": "assets/art/dandol/item-ticket.webp",
+      "source_file": "output/dandol-specials/item-ticket.png",
+      "dimensions": [
+        800,
+        800
+      ],
+      "sha256": "8bc7feb068d63c895c3cb8d1840aeccade611efd79b9939856311dc65eb105bf",
+      "status": "ready",
+      "published": false
+    },
+    {
+      "key": "lottery-grand",
+      "title": "Excellent",
+      "references": [
+        "/workspace/scratch/2d41c98fc8c3/IDOL/assets/art/lottery-grand.webp",
+        "/workspace/scratch/2d41c98fc8c3/IDOL/assets/art/dandol/idol-ayame.webp"
+      ],
+      "path": "assets/art/dandol/lottery-grand.webp",
+      "source_file": "output/dandol-specials/lottery-grand.png",
+      "dimensions": [
+        800,
+        800
+      ],
+      "sha256": "cd5d72776af0fc893a4b265779557517069b0d57cf1d5751b58e94b486d4e8ed",
+      "status": "ready",
+      "published": false
+    },
+    {
+      "key": "lottery-medium",
+      "title": "Great",
+      "references": [
+        "/workspace/scratch/2d41c98fc8c3/IDOL/assets/art/lottery-medium.webp",
+        "/workspace/scratch/2d41c98fc8c3/IDOL/assets/art/dandol/idol-ayame.webp"
+      ],
+      "path": "assets/art/dandol/lottery-medium.webp",
+      "source_file": "output/dandol-specials/lottery-medium.png",
+      "dimensions": [
+        800,
+        800
+      ],
+      "sha256": "081beb44cc7b8bb8f76eca3a34a700d6f894df3343b0ca6afeefa76e26e84a9a",
+      "status": "ready",
+      "published": false
+    },
+    {
+      "key": "lottery-small",
+      "title": "Nice",
+      "references": [
+        "/workspace/scratch/2d41c98fc8c3/IDOL/assets/art/lottery-small.webp",
+        "/workspace/scratch/2d41c98fc8c3/IDOL/assets/art/dandol/idol-ayame.webp"
+      ],
+      "path": "assets/art/dandol/lottery-small.webp",
+      "source_file": "output/dandol-specials/lottery-small.png",
+      "dimensions": [
+        800,
+        800
+      ],
+      "sha256": "31c50a248f28476158e383da7b6f04fa2552f39b2921a67c29d2b880d4151274",
+      "status": "ready",
+      "published": false
+    },
+    {
+      "key": "lottery-miss",
+      "title": "Boo...",
+      "references": [
+        "/workspace/scratch/2d41c98fc8c3/IDOL/assets/art/lottery-miss.webp",
+        "/workspace/scratch/2d41c98fc8c3/IDOL/assets/art/dandol/idol-ayame.webp"
+      ],
+      "path": "assets/art/dandol/lottery-miss.webp",
+      "source_file": "output/dandol-specials/lottery-miss.png",
+      "dimensions": [
+        800,
+        800
+      ],
+      "sha256": "13430f25971a335a3607d3e717f4f3df727afac9014d0adc5996464469fa71e0",
+      "status": "ready",
+      "published": false
+    },
+    {
+      "key": "lottery-bomb",
+      "title": "Panic!?",
+      "references": [
+        "/workspace/scratch/2d41c98fc8c3/IDOL/assets/art/lottery-bomb.webp",
+        "/workspace/scratch/2d41c98fc8c3/IDOL/assets/art/dandol/idol-ayame.webp"
+      ],
+      "path": "assets/art/dandol/lottery-bomb.webp",
+      "source_file": "output/dandol-specials/lottery-bomb.png",
+      "dimensions": [
+        800,
+        800
+      ],
+      "sha256": "507bbe1e495eaea6dffeb4248fa1c390bbb9bc596f1246a9aba90ff5203cbfb6",
+      "status": "ready",
+      "published": false
+    },
+    {
+      "key": "special-painted",
+      "title": "汚れたカード",
+      "references": [
+        "/workspace/scratch/2d41c98fc8c3/IDOL/assets/art/special-painted.webp"
+      ],
+      "path": "assets/art/dandol/special-painted.webp",
+      "source_file": "output/dandol-specials/special-painted.png",
+      "dimensions": [
+        800,
+        800
+      ],
+      "sha256": "5d551069eead98e5ac15d4fce59c085b5084ad3b28e0e499942e0b2926c2118a",
+      "status": "ready",
+      "published": false
+    },
+    {
+      "key": "special-world",
+      "title": "今日と言う日を生きる者",
+      "references": [
+        "/workspace/scratch/2d41c98fc8c3/IDOL/assets/art/special-world.webp",
+        "/workspace/scratch/2d41c98fc8c3/IDOL/assets/art/dandol/idol-shiro.webp"
+      ],
+      "path": "assets/art/dandol/special-world.webp",
+      "source_file": "output/dandol-specials/special-world.png",
+      "dimensions": [
+        800,
+        800
+      ],
+      "sha256": "ceea13d434307f3057c758c7921891e29b973463a0295661d0442591dd1d71a3",
+      "status": "ready",
+      "published": false
+    },
+    {
+      "key": "special-curtain",
+      "title": "完遂",
+      "references": [
+        "/workspace/scratch/2d41c98fc8c3/IDOL/assets/art/special-curtain.webp"
+      ],
+      "path": "assets/art/dandol/special-curtain.webp",
+      "source_file": "output/dandol-specials/special-curtain.png",
+      "dimensions": [
+        800,
+        800
+      ],
+      "sha256": "57d53bef740dfcd1a75ec553e39346c25685c74000e66a2c8b2e0dcef1ea70fb",
+      "status": "ready",
+      "published": false
+    },
+    {
+      "key": "special-future",
+      "title": "夢時代",
+      "references": [
+        "/workspace/scratch/2d41c98fc8c3/IDOL/assets/art/special-future-ageha-20261212.webp",
+        "/workspace/scratch/2d41c98fc8c3/IDOL/output/dandol-albums/song-ageha-2.png"
+      ],
+      "path": "assets/art/dandol/special-future.webp",
+      "source_file": "output/dandol-specials/special-future.png",
+      "dimensions": [
+        800,
+        800
+      ],
+      "sha256": "7a94842559a23270dec5645818dda5419b58d8c2df5d3b8b20001bf78b371e58",
+      "status": "ready",
+      "published": false
+    },
+    {
+      "key": "fan-dream",
+      "title": "奥様ファン",
+      "references": [
+        "/workspace/scratch/2d41c98fc8c3/IDOL/assets/art/fan-dream.webp"
+      ],
+      "transparent": false,
+      "path": "assets/art/dandol/fan-dream.webp",
+      "source_file": "output/dandol-specials/fan-dream.png",
+      "dimensions": [
+        800,
+        800
+      ],
+      "sha256": "ff1a49a1fab60545f8d1594ddacf4d5ac60e522b2befa0aeca1177217d6e12bd",
+      "status": "ready",
+      "published": false
+    },
+    {
+      "key": "fan-anti",
+      "title": "嫉妬民",
+      "references": [
+        "/workspace/scratch/2d41c98fc8c3/IDOL/assets/art/dandol/fan-dream.webp"
+      ],
+      "transparent": false,
+      "path": "assets/art/dandol/fan-anti.webp",
+      "source_file": "output/dandol-specials/fan-anti.png",
+      "dimensions": [
+        800,
+        800
+      ],
+      "sha256": "3be930a2c3bc24c0dab41925cee7aa8f97b1cadc4905d3b51bfd7436f0a391e9",
+      "status": "ready",
+      "published": false
+    },
+    {
+      "key": "fan-believer",
+      "title": "ガチ勢",
+      "references": [
+        "/workspace/scratch/2d41c98fc8c3/IDOL/assets/art/dandol/fan-dream.webp"
+      ],
+      "transparent": false,
+      "path": "assets/art/dandol/fan-believer.webp",
+      "source_file": "output/dandol-specials/fan-believer.png",
+      "dimensions": [
+        800,
+        800
+      ],
+      "sha256": "243f8aabefb71c1052e12b1ccdc9e1b3677b34ab7ddee9fd6313b87877a6461d",
+      "status": "ready",
+      "published": false
+    },
+    {
+      "key": "fan-local",
+      "title": "従属者",
+      "references": [
+        "/workspace/scratch/2d41c98fc8c3/IDOL/assets/art/dandol/fan-dream.webp"
+      ],
+      "transparent": false,
+      "path": "assets/art/dandol/fan-local.webp",
+      "source_file": "output/dandol-specials/fan-local.png",
+      "dimensions": [
+        800,
+        800
+      ],
+      "sha256": "c3acc49d022dbe55e93b69f7cfefffec5287bd15331eb79fc84d902f12d3f442",
+      "status": "ready",
+      "published": false
+    },
+    {
+      "key": "mod-power",
+      "title": "強火仕上げ",
+      "original": "過剰出力",
+      "effect": "VOL＋20％",
+      "scene": "黒い鉄の中華鍋と赤橙の強い炎",
+      "framing": "斜め低い視点・中央大きく",
+      "color": "赤橙・黒",
+      "references": [
+        "/workspace/scratch/2d41c98fc8c3/IDOL/assets/art/mod-power.webp"
+      ],
+      "path": "assets/art/dandol/mod-power.webp",
+      "source_file": "output/dandol-specials/mod-power.png",
+      "dimensions": [
+        800,
+        800
+      ],
+      "sha256": "b52dd4142f31bc18f39cc8d3b77ec231f981e8262562e66b6aecf107091efebe",
+      "status": "ready",
+      "published": false
+    },
+    {
+      "key": "mod-cheer",
+      "title": "絶品味付け",
+      "original": "歪んだ喝采",
+      "effect": "FAN＋1",
+      "scene": "調味料瓶と美しく盛られた魚料理",
+      "framing": "やや俯瞰の静物・皿と調味料",
+      "color": "紫・琥珀",
+      "references": [
+        "/workspace/scratch/2d41c98fc8c3/IDOL/assets/art/mod-cheer.webp"
+      ],
+      "path": "assets/art/dandol/mod-cheer.webp",
+      "source_file": "output/dandol-specials/mod-cheer.png",
+      "dimensions": [
+        800,
+        800
+      ],
+      "sha256": "a78f332c41595bf7fae8514eef52fbdc0d433835a600ce3bf1920dc8695c7fd7",
+      "status": "ready",
+      "published": false
+    },
+    {
+      "key": "mod-shortcut",
+      "title": "時短仕込み",
+      "original": "禁じられた近道",
+      "effect": "必要VOL－20％",
+      "scene": "切り揃えられた食材・包丁・調理タイマー",
+      "framing": "上方から作業台を見下ろす",
+      "color": "青緑・白木",
+      "references": [
+        "/workspace/scratch/2d41c98fc8c3/IDOL/assets/art/mod-shortcut.webp"
+      ],
+      "path": "assets/art/dandol/mod-shortcut.webp",
+      "source_file": "output/dandol-specials/mod-shortcut.png",
+      "dimensions": [
+        800,
+        800
+      ],
+      "sha256": "fd8d40a36e5db2697b0f06ea9cc1714c255ae8099c837f28b5de4f6e907f992f",
+      "status": "ready",
+      "published": false
+    },
+    {
+      "key": "mod-encore",
+      "title": "まかない",
+      "original": "終われない舞台",
+      "effect": "使用後、参加者1人を未行動に戻す",
+      "scene": "炊きたてのご飯・汁物と小鉢の温かな一膳",
+      "framing": "食卓の高さに近い視点",
+      "color": "金・橙・焦茶",
+      "references": [
+        "/workspace/scratch/2d41c98fc8c3/IDOL/assets/art/mod-encore.webp"
+      ],
+      "path": "assets/art/dandol/mod-encore.webp",
+      "source_file": "output/dandol-specials/mod-encore.png",
+      "dimensions": [
+        800,
+        800
+      ],
+      "sha256": "77c88bfc0438b5139e37ea1bfbd959a19db38be0d36c148da0dea00d85518d4c",
+      "status": "ready",
+      "published": false
+    }
+  ],
+  "deferred": [],
+  "game_implemented": true
+}

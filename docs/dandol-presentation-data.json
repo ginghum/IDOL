@@ -1,0 +1,972 @@
+{
+  "characters": {
+    "kayo": {
+      "name": "昇日嘉",
+      "short": "日嘉",
+      "portrait": "assets/art/dandol/idol-kayo.webp",
+      "skillName": "キラキラは待ってくれない！",
+      "songs": [
+        "アオハル前線",
+        "ポップ晴レーション",
+        "ブランニューデイズ！"
+      ],
+      "event": "黄金灼熱サンライズアワー",
+      "theme": "青春"
+    },
+    "hikari": {
+      "name": "薄白明夢",
+      "short": "明夢",
+      "portrait": "assets/art/dandol/idol-hikari.webp",
+      "skillName": "世界はあと五分待って",
+      "songs": [
+        "夢うつつ",
+        "フロート・メロウ",
+        "雲間すりーぷうぉーく"
+      ],
+      "event": "レムリア",
+      "theme": "睡眠"
+    },
+    "aya": {
+      "name": "烏間枝暮",
+      "short": "枝暮",
+      "portrait": "assets/art/dandol/idol-aya.webp",
+      "skillName": "君の歩幅で帰ろう",
+      "songs": [
+        "木漏れ日和",
+        "琥珀の余韻",
+        "黄昏セッション"
+      ],
+      "event": "夕凪協奏曲",
+      "theme": "配慮"
+    },
+    "emi": {
+      "name": "終夜祢人",
+      "short": "祢人",
+      "portrait": "assets/art/dandol/idol-emi.webp",
+      "skillName": "言葉にできない音がある",
+      "songs": [
+        "微睡弦",
+        "BLUENOTE",
+        "マスターピース"
+      ],
+      "event": "月光Cadenza",
+      "theme": "音色"
+    },
+    "haru": {
+      "name": "萩野触出",
+      "short": "触出",
+      "portrait": "assets/art/dandol/idol-haru.webp",
+      "skillName": "常識は時に成長の邪魔となる",
+      "songs": [
+        "仮説A",
+        "禁断のエウレカ",
+        "ガラクタリアクタ"
+      ],
+      "event": "常識追放カーニバル",
+      "theme": "天才"
+    },
+    "akina": {
+      "name": "湯川即",
+      "short": "即",
+      "portrait": "assets/art/dandol/idol-akina.webp",
+      "skillName": "努力まで笑うな",
+      "songs": [
+        "青い果実",
+        "酸味注意報",
+        "優等生の自由解"
+      ],
+      "event": "予習復習完熟証明",
+      "theme": "勉強"
+    },
+    "moe": {
+      "name": "南方発作",
+      "short": "発作",
+      "portrait": "assets/art/dandol/idol-moe.webp",
+      "skillName": "ずっと見ていたから",
+      "songs": [
+        "定点観測",
+        "箱庭飼育",
+        "楽園培養"
+      ],
+      "event": "完全保存「BLACKBOX」",
+      "theme": "狂気"
+    },
+    "nina": {
+      "name": "朝永一",
+      "short": "一",
+      "portrait": "assets/art/dandol/idol-nina.webp",
+      "skillName": "あんこちゃんもそう言ってる",
+      "songs": [
+        "ひなたぼっこ",
+        "珍獣行進曲",
+        "パタパタパレード"
+      ],
+      "event": "あんこ観察記録",
+      "theme": "適当"
+    },
+    "machi": {
+      "name": "五十嵐流星",
+      "short": "流星",
+      "portrait": "assets/art/dandol/idol-machi.webp",
+      "skillName": "この名に課された使命",
+      "songs": [
+        "偽命",
+        "PERSONA",
+        "星竜軌道"
+      ],
+      "event": "Operation'0'",
+      "theme": "仮面"
+    },
+    "ayame": {
+      "name": "東堂哲",
+      "short": "哲",
+      "portrait": "assets/art/dandol/idol-ayame.webp",
+      "skillName": "命令なら仕方ないな！",
+      "songs": [
+        "セーフティオフ",
+        "トリガーハッピー",
+        "ファントムスター"
+      ],
+      "event": "LAST DANCE",
+      "theme": "兵器"
+    },
+    "fukurou": {
+      "name": "九重偃月",
+      "short": "偃月",
+      "portrait": "assets/art/dandol/idol-mimizuku.webp",
+      "skillName": "我が身は忠義の城壁",
+      "songs": [
+        "破城",
+        "不退転",
+        "金剛不壊"
+      ],
+      "event": "絶対軍律",
+      "theme": "規律"
+    },
+    "mimizuku": {
+      "name": "三森千早",
+      "short": "千早",
+      "portrait": "assets/art/dandol/idol-fukurou.webp",
+      "skillName": "捕まえてから聞きなよ",
+      "songs": [
+        "カゲワタリ",
+        "Catch Me!!",
+        "タービュランス"
+      ],
+      "event": "隼",
+      "theme": "漆黒"
+    },
+    "natsume": {
+      "name": "皇龍司",
+      "short": "龍司",
+      "portrait": "assets/art/dandol/idol-natsume.webp",
+      "skillName": "何度でも、ここから！",
+      "songs": [
+        "Hope",
+        "ライジング",
+        "Peaceful Days"
+      ],
+      "event": "カーペディウム・勇気の花束",
+      "theme": "博愛"
+    },
+    "shiro": {
+      "name": "如月優里",
+      "short": "優里",
+      "portrait": "assets/art/dandol/idol-shiro.webp",
+      "skillName": "気まぐれに付き合って",
+      "songs": [
+        "ねこの手",
+        "ミルククラウン",
+        "ムーンライトドリーミン"
+      ],
+      "event": "キャットナップ・ワンダーランド",
+      "theme": "器用"
+    },
+    "hibiki": {
+      "name": "小栗神楽",
+      "short": "神楽",
+      "portrait": "assets/art/dandol/idol-hibiki.webp",
+      "skillName": "最高以外はお断り",
+      "songs": [
+        "Never Settle",
+        "Allure Royale",
+        "比類なき存在"
+      ],
+      "event": "舞台神楽",
+      "theme": "努力"
+    },
+    "misa": {
+      "name": "一ノ瀬良",
+      "short": "良",
+      "portrait": "assets/art/dandol/idol-misa.webp",
+      "skillName": "君の喜ぶ顔が見たいから",
+      "songs": [
+        "砂糖ひとさじ",
+        "スイートマリアージュ",
+        "幸福の焼加減"
+      ],
+      "event": "ヒミツのかくし味",
+      "theme": "混沌"
+    },
+    "shio": {
+      "name": "天王寺慶吾",
+      "short": "慶吾",
+      "portrait": "assets/art/dandol/idol-shio.webp",
+      "skillName": "最強は涼しい顔をする",
+      "songs": [
+        "妖精の剣",
+        "ノーブルエッジ",
+        "極彩Excalibur"
+      ],
+      "event": "天上天下唯我独尊",
+      "theme": "存在"
+    },
+    "miyabi": {
+      "name": "妃究",
+      "short": "究",
+      "portrait": "assets/art/dandol/idol-miyabi.webp",
+      "skillName": "妥協は君のためにならない",
+      "songs": [
+        "一分の隙",
+        "不撓不屈",
+        "誓いのアイアンコード"
+      ],
+      "event": "揺るぎなき北極星",
+      "theme": "完璧"
+    },
+    "kono": {
+      "name": "ペ・ジェイン",
+      "short": "ジェイン",
+      "portrait": "assets/art/dandol/idol-kono.webp",
+      "skillName": "今夜の恋人は君",
+      "songs": [
+        "シークレット",
+        "Rendez-vous",
+        "客先のシンデレラ"
+      ],
+      "event": "Midnight Romance",
+      "theme": "恋愛"
+    },
+    "chie": {
+      "name": "第地英凪",
+      "short": "英凪",
+      "portrait": "assets/art/dandol/idol-chie.webp",
+      "skillName": "憧れの隣に立つために",
+      "songs": [
+        "一番星へ",
+        "ペンライト銀河",
+        "客席発ステージ行"
+      ],
+      "event": "追憶の煌めき",
+      "theme": "忠誠"
+    },
+    "tenko": {
+      "name": "時雨かける",
+      "short": "かける",
+      "portrait": "assets/art/dandol/idol-tenko.webp",
+      "skillName": "我が眷属よ、集え！",
+      "songs": [
+        "黒冠Majesty",
+        "禁忌のグリモワール",
+        "創生滅亡カタストロフィ"
+      ],
+      "event": "魔王降臨・最終楽章",
+      "theme": "魔力"
+    },
+    "hakka": {
+      "name": "氷上真",
+      "short": "真",
+      "portrait": "assets/art/dandol/idol-hakka.webp",
+      "skillName": "生きることは食べること",
+      "songs": [
+        "暴食圏",
+        "弱肉強食コース",
+        "牙剥くワイルドサイド"
+      ],
+      "event": "万物捕食Behemoth",
+      "theme": "暴食"
+    },
+    "kana": {
+      "name": "入間叶",
+      "short": "叶",
+      "portrait": "assets/art/dandol/idol-kana.webp",
+      "skillName": "ぼくですか？おばけです！",
+      "songs": [
+        "おばけごっこ",
+        "ごーすとすてっぷ",
+        "まよなかかくれんぼ"
+      ],
+      "event": "みんなでうらめしや！",
+      "theme": "純白"
+    },
+    "mitsuha": {
+      "name": "乃木日向",
+      "short": "日向",
+      "portrait": "assets/art/dandol/idol-mitsuha.webp",
+      "skillName": "兄貴に任せとけ",
+      "songs": [
+        "喧嘩上等",
+        "チェイン・ギャング",
+        "RIDE OR DIE"
+      ],
+      "event": "無頼派ロックンロール",
+      "theme": "一撃"
+    },
+    "mitama": {
+      "name": "フェニックス味噌煮",
+      "short": "味噌煮",
+      "portrait": "assets/art/dandol/idol-mitama.webp",
+      "skillName": "夕飯の準備ができていますよ",
+      "songs": [
+        "常夜灯",
+        "竈の守護者",
+        "輪廻転生の晩餐"
+      ],
+      "event": "天地再燃グランドキッチン",
+      "theme": "現在"
+    },
+    "rai": {
+      "name": "不死川大斗",
+      "short": "大斗",
+      "portrait": "assets/art/dandol/idol-rai.webp",
+      "skillName": "この背中に泥は塗らせねえ",
+      "songs": [
+        "契り",
+        "背負い牡丹",
+        "堕天修羅道花吹雪"
+      ],
+      "event": "仁義不滅の大看板",
+      "theme": "仁義"
+    },
+    "riri": {
+      "name": "右京李櫻",
+      "short": "李櫻",
+      "portrait": "assets/art/dandol/idol-riri.webp",
+      "skillName": "効き目には個人差があります",
+      "songs": [
+        "プラセボ",
+        "幸福中毒作用",
+        "パラノイア・ポーション"
+      ],
+      "event": "楽園ラボラトリ",
+      "theme": "幻覚"
+    },
+    "chitose": {
+      "name": "不知火ぬい",
+      "short": "ぬい",
+      "portrait": "assets/art/dandol/idol-chitose.webp",
+      "skillName": "ぜんぶ、覚えてるよ",
+      "songs": [
+        "指切り",
+        "紫の悪戯",
+        "救世メリーゴーランド"
+      ],
+      "event": "0の復讐者",
+      "theme": "復讐"
+    },
+    "kokone": {
+      "name": "暁烏渚左",
+      "short": "渚左",
+      "portrait": "assets/art/dandol/idol-kokone.webp",
+      "skillName": "知らないほうが幸せだった？",
+      "songs": [
+        "仮面回廊",
+        "漆黒アーカイブ",
+        "シンソウノウラガワ"
+      ],
+      "event": "極秘開示「NEVERMORE」",
+      "theme": "情報"
+    },
+    "hana": {
+      "name": "兎見レナ",
+      "short": "レナ",
+      "portrait": "assets/art/dandol/idol-hana.webp",
+      "skillName": "好きになっても別にいいけど？",
+      "songs": [
+        "らぶりぃ降臨",
+        "純情シュガートラップ",
+        "ピンク・スイート・キューピッド"
+      ],
+      "event": "天使的寵愛！！",
+      "theme": "振舞"
+    },
+    "mio": {
+      "name": "美月真夜",
+      "short": "真夜",
+      "portrait": "assets/art/dandol/idol-mio.webp",
+      "skillName": "君だけの聖域",
+      "songs": [
+        "月明かりのベル",
+        "星屑Sanctuary",
+        "小夜曲エンジェルケージ"
+      ],
+      "event": "真夜中の奇跡",
+      "theme": "恐怖"
+    },
+    "yuu": {
+      "name": "剣城結",
+      "short": "結",
+      "portrait": "assets/art/dandol/idol-yuu.webp",
+      "skillName": "元気のおすそわけ！",
+      "songs": [
+        "ひだまりの羽",
+        "はればれハレルヤ",
+        "天まで届けサンシャイン"
+      ],
+      "event": "虹空スマイルアーチ",
+      "theme": "活気"
+    },
+    "chris": {
+      "name": "篝梗",
+      "short": "梗",
+      "portrait": "assets/art/dandol/idol-chris.webp",
+      "skillName": "天使だから許してね",
+      "songs": [
+        "特権",
+        "無罪のウインク",
+        "天真爛漫トリックスター"
+      ],
+      "event": "極楽いたずらユートピア",
+      "theme": "変身"
+    },
+    "kazuna": {
+      "name": "二階堂葉月",
+      "short": "葉月",
+      "portrait": "assets/art/dandol/idol-kazuna.webp",
+      "skillName": "優雅さは細部に宿る",
+      "songs": [
+        "天の礼節",
+        "シエル・クチュール",
+        "白翼セラフィック・エレガンス"
+      ],
+      "event": "GRACE",
+      "theme": "瀟洒"
+    },
+    "homura": {
+      "name": "天鬼笑琉",
+      "short": "笑琉",
+      "portrait": "assets/art/dandol/idol-homura.webp",
+      "skillName": "スベってなんかねえよ！",
+      "songs": [
+        "爆笑未遂",
+        "笑撃ダイブ",
+        "七転八倒笑タイム"
+      ],
+      "event": "笑門来福バラエティ王",
+      "theme": "笑顔"
+    },
+    "kagami": {
+      "name": "四季薗雨",
+      "short": "薗雨",
+      "portrait": "assets/art/dandol/idol-kagami.webp",
+      "skillName": "その反応は切り抜き確定",
+      "songs": [
+        "ログイン",
+        "匿名オーバーレイ",
+        "BLACKOUT・GG"
+      ],
+      "event": "電脳隠遁アンダーグラウンド",
+      "theme": "怠惰"
+    },
+    "nitro": {
+      "name": "極海",
+      "short": "海",
+      "portrait": "assets/art/dandol/idol-nitro.webp",
+      "skillName": "捌いてみせる、魚みたいに",
+      "songs": [
+        "板前ビート",
+        "切れ味上々",
+        "至高の一皿、一枚上手"
+      ],
+      "event": "料理長の独壇場",
+      "theme": "技術"
+    },
+    "ageha": {
+      "name": "西園寺巳凪",
+      "short": "巳凪",
+      "portrait": "assets/art/dandol/idol-ageha.webp",
+      "skillName": "面白そうなら即決さ",
+      "songs": [
+        "Holiday!",
+        "遊興Wonderland",
+        "人生謳歌Bon Voyage"
+      ],
+      "event": "世界丸ごと貸切日和",
+      "theme": "興味"
+    },
+    "queen": {
+      "name": "東条輝樹",
+      "short": "輝樹",
+      "portrait": "assets/art/dandol/idol-queen.webp",
+      "skillName": "この子が背中を押してくれた",
+      "songs": [
+        "託された花束",
+        "内緒のドールハウス",
+        "小さな勇気の仕立て屋さん"
+      ],
+      "event": "黄色いリボンの約束",
+      "theme": "節制"
+    },
+    "nanaho": {
+      "name": "夜桜雨竜",
+      "short": "雨竜",
+      "portrait": "assets/art/dandol/idol-nanaho.webp",
+      "skillName": "その顔が見たかったんだよね",
+      "songs": [
+        "悪戯エスコート",
+        "ブルーローズ・ジョーカー",
+        "主役横取りサプライズ"
+      ],
+      "event": "アオバラ・イタズラ・カーニバル",
+      "theme": "名声"
+    },
+    "dragon": {
+      "name": "綿貫心",
+      "short": "心",
+      "portrait": "assets/art/dandol/idol-dragon.webp",
+      "skillName": "可愛いだけだと思った？",
+      "songs": [
+        "侵入-インベイジョン-",
+        "ブーケに潜むトゲ",
+        "永遠幸福のくちふうじ"
+      ],
+      "event": "花嫁未満",
+      "theme": "侵入"
+    },
+    "hataori": {
+      "name": "五十嵐灯濃",
+      "short": "灯濃",
+      "portrait": "assets/art/dandol/idol-hataori.webp",
+      "skillName": "勝つのは最初から僕さ",
+      "songs": [
+        "盤上の花嫁",
+        "クラウン・ギャンビット",
+        "掌握ロイヤルゲーム"
+      ],
+      "event": "咲き誇るグランドデザイン",
+      "theme": "戦争"
+    },
+    "ichiru": {
+      "name": "篝薊",
+      "short": "薊",
+      "portrait": "assets/art/dandol/idol-ichiru.webp",
+      "skillName": "知り合いの知り合いは友達",
+      "songs": [
+        "NoBorder",
+        "気儘な交遊録",
+        "十人十色の花束"
+      ],
+      "event": "世界を繋ぐブーケトス",
+      "theme": "調和"
+    },
+    "hotaru": {
+      "name": "紅羽玲苑",
+      "short": "玲苑",
+      "portrait": "assets/art/dandol/idol-hotaru.webp",
+      "skillName": "好きなものには全力で",
+      "songs": [
+        "最大級の愛",
+        "夢次元ロマンス",
+        "一世一代純情Bouquet"
+      ],
+      "event": "Tokimeki!!",
+      "theme": "気合"
+    },
+    "iehime": {
+      "name": "柏木雫夢",
+      "short": "雫夢",
+      "portrait": "assets/art/dandol/idol-iehime.webp",
+      "skillName": "放っとけないから困るんだ",
+      "songs": [
+        "タメイキ",
+        "宵待ラベンダー",
+        "紫苑、雫となり墜ちる夢"
+      ],
+      "event": "不承不承ESCORT",
+      "theme": "鏡面"
+    },
+    "maimai": {
+      "name": "上杉たづな",
+      "short": "たづな",
+      "portrait": "assets/art/dandol/idol-maimai.webp",
+      "skillName": "君のぶんも用意したよ",
+      "songs": [
+        "若草の抱擁",
+        "分かち合う和らぎ",
+        "実りのグリーンガーデン"
+      ],
+      "event": "世界をいただきます",
+      "theme": "親切"
+    },
+    "sickle": {
+      "name": "五六九十九",
+      "short": "九十九",
+      "portrait": "assets/art/dandol/idol-sickle.webp",
+      "skillName": "運命に遅刻はない",
+      "songs": [
+        "夢見心地",
+        "百年先の花束",
+        "麗しき紳士の舞踏会"
+      ],
+      "event": "青薔薇宮殿ロイヤルウェディング",
+      "theme": "運命"
+    },
+    "mimino": {
+      "name": "甘露寺卯月",
+      "short": "卯月",
+      "portrait": "assets/art/dandol/idol-mimino.webp",
+      "skillName": "お隣にいてもいいですか",
+      "songs": [
+        "はにかみ",
+        "月兎ティータイム",
+        "Cottontail Waltz"
+      ],
+      "event": "紅薔薇の贈り物",
+      "theme": "慈愛"
+    },
+    "mizuchi": {
+      "name": "茜",
+      "short": "茜",
+      "portrait": "assets/art/dandol/idol-mizuchi.webp",
+      "skillName": "君が望むなら、それが正解",
+      "songs": [
+        "ダイヤモンド",
+        "クリア・ヴィジョン",
+        "君を照らす最適解"
+      ],
+      "event": "無限スペクトラム",
+      "theme": "一途"
+    },
+    "juliet": {
+      "name": "月音渉",
+      "short": "渉",
+      "portrait": "assets/art/dandol/idol-juliet.webp",
+      "skillName": "震えていても離さない",
+      "songs": [
+        "トルマリン",
+        "淡青の約束",
+        "蒼明RESONANCE"
+      ],
+      "event": "勇気のカケラ",
+      "theme": "隠者"
+    },
+    "minerva": {
+      "name": "東雲旭",
+      "short": "旭",
+      "portrait": "assets/art/dandol/idol-minerva.webp",
+      "skillName": "憧れを過去にはさせない",
+      "songs": [
+        "シトリン",
+        "永遠のスターダム",
+        "黄金不滅オーヴァーチュア"
+      ],
+      "event": "ETERNAL IDOL 0",
+      "theme": "太陽"
+    },
+    "shion": {
+      "name": "西園寺彩花",
+      "short": "彩花",
+      "portrait": "assets/art/dandol/idol-shion.webp",
+      "skillName": "美しくなければ意味がない",
+      "songs": [
+        "Vanité",
+        "Beauté Absolue",
+        "Le Beau Idéal"
+      ],
+      "event": "美術館",
+      "theme": "美麗"
+    },
+    "madoka": {
+      "name": "柿日翡翠",
+      "short": "翡翠",
+      "portrait": "assets/art/dandol/idol-madoka.webp",
+      "skillName": "お行儀よくなんて無理だろ",
+      "songs": [
+        "WARNING",
+        "UNCHAIN",
+        "BAD BOY’S ORDER"
+      ],
+      "event": "監獄番長ROCK'N'ROLL",
+      "theme": "不屈"
+    },
+    "urumi": {
+      "name": "二階堂玖音",
+      "short": "玖音",
+      "portrait": "assets/art/dandol/idol-urumi.webp",
+      "skillName": "私的保護の必要性",
+      "songs": [
+        "蒐集室",
+        "極秘保護対象",
+        "硝子越しのユートピア"
+      ],
+      "event": "理性陥落キュリオケース",
+      "theme": "執着"
+    }
+  },
+  "artwork": {
+    "song-kayo-1": "assets/art/dandol/song-kayo-1.webp",
+    "song-kayo-2": "assets/art/dandol/song-kayo-2.webp",
+    "song-kayo-3": "assets/art/dandol/song-kayo-3.webp",
+    "event-kayo": "assets/art/dandol/event-kayo.webp",
+    "song-hikari-1": "assets/art/dandol/song-hikari-1.webp",
+    "song-hikari-2": "assets/art/dandol/song-hikari-2.webp",
+    "song-hikari-3": "assets/art/dandol/song-hikari-3.webp",
+    "event-hikari": "assets/art/dandol/event-hikari.webp",
+    "song-aya-1": "assets/art/dandol/song-aya-1.webp",
+    "song-aya-2": "assets/art/dandol/song-aya-2.webp",
+    "song-aya-3": "assets/art/dandol/song-aya-3.webp",
+    "event-aya": "assets/art/dandol/event-aya.webp",
+    "song-emi-1": "assets/art/dandol/song-emi-1.webp",
+    "song-emi-2": "assets/art/dandol/song-emi-2.webp",
+    "song-emi-3": "assets/art/dandol/song-emi-3.webp",
+    "event-emi": "assets/art/dandol/event-emi.webp",
+    "song-nina-1": "assets/art/dandol/song-nina-1.webp",
+    "song-nina-2": "assets/art/dandol/song-nina-2.webp",
+    "song-nina-3": "assets/art/dandol/song-nina-3.webp",
+    "event-nina": "assets/art/dandol/event-nina.webp",
+    "song-haru-1": "assets/art/dandol/song-haru-1.webp",
+    "song-haru-2": "assets/art/dandol/song-haru-2.webp",
+    "song-haru-3": "assets/art/dandol/song-haru-3.webp",
+    "event-haru": "assets/art/dandol/event-haru.webp",
+    "song-akina-1": "assets/art/dandol/song-akina-1.webp",
+    "song-akina-2": "assets/art/dandol/song-akina-2.webp",
+    "song-akina-3": "assets/art/dandol/song-akina-3.webp",
+    "event-akina": "assets/art/dandol/event-akina.webp",
+    "song-moe-1": "assets/art/dandol/song-moe-1.webp",
+    "song-moe-2": "assets/art/dandol/song-moe-2.webp",
+    "song-moe-3": "assets/art/dandol/song-moe-3.webp",
+    "event-moe": "assets/art/dandol/event-moe.webp",
+    "song-machi-1": "assets/art/dandol/song-machi-1.webp",
+    "song-machi-2": "assets/art/dandol/song-machi-2.webp",
+    "song-machi-3": "assets/art/dandol/song-machi-3.webp",
+    "event-machi": "assets/art/dandol/event-machi.webp",
+    "song-mimizuku-1": "assets/art/dandol/song-mimizuku-1.webp",
+    "song-mimizuku-2": "assets/art/dandol/song-mimizuku-2.webp",
+    "song-mimizuku-3": "assets/art/dandol/song-mimizuku-3.webp",
+    "event-mimizuku": "assets/art/dandol/event-mimizuku.webp",
+    "song-ayame-1": "assets/art/dandol/song-ayame-1.webp",
+    "song-ayame-2": "assets/art/dandol/song-ayame-2.webp",
+    "song-ayame-3": "assets/art/dandol/song-ayame-3.webp",
+    "event-ayame": "assets/art/dandol/event-ayame.webp",
+    "song-fukurou-1": "assets/art/dandol/song-fukurou-1.webp",
+    "song-fukurou-2": "assets/art/dandol/song-fukurou-2.webp",
+    "song-fukurou-3": "assets/art/dandol/song-fukurou-3.webp",
+    "event-fukurou": "assets/art/dandol/event-fukurou.webp",
+    "song-shiro-1": "assets/art/dandol/song-shiro-1.webp",
+    "song-shiro-2": "assets/art/dandol/song-shiro-2.webp",
+    "song-shiro-3": "assets/art/dandol/song-shiro-3.webp",
+    "event-shiro": "assets/art/dandol/event-shiro.webp",
+    "song-natsume-1": "assets/art/dandol/song-natsume-1.webp",
+    "song-natsume-2": "assets/art/dandol/song-natsume-2.webp",
+    "song-natsume-3": "assets/art/dandol/song-natsume-3.webp",
+    "event-natsume": "assets/art/dandol/event-natsume.webp",
+    "song-hibiki-1": "assets/art/dandol/song-hibiki-1.webp",
+    "song-hibiki-2": "assets/art/dandol/song-hibiki-2.webp",
+    "song-hibiki-3": "assets/art/dandol/song-hibiki-3.webp",
+    "event-hibiki": "assets/art/dandol/event-hibiki.webp",
+    "song-misa-1": "assets/art/dandol/song-misa-1.webp",
+    "song-misa-2": "assets/art/dandol/song-misa-2.webp",
+    "song-misa-3": "assets/art/dandol/song-misa-3.webp",
+    "event-misa": "assets/art/dandol/event-misa.webp",
+    "song-miyabi-1": "assets/art/dandol/song-miyabi-1.webp",
+    "song-miyabi-2": "assets/art/dandol/song-miyabi-2.webp",
+    "song-miyabi-3": "assets/art/dandol/song-miyabi-3.webp",
+    "event-miyabi": "assets/art/dandol/event-miyabi.webp",
+    "song-shio-1": "assets/art/dandol/song-shio-1.webp",
+    "song-shio-2": "assets/art/dandol/song-shio-2.webp",
+    "song-shio-3": "assets/art/dandol/song-shio-3.webp",
+    "event-shio": "assets/art/dandol/event-shio.webp",
+    "song-kono-1": "assets/art/dandol/song-kono-1.webp",
+    "song-kono-2": "assets/art/dandol/song-kono-2.webp",
+    "song-kono-3": "assets/art/dandol/song-kono-3.webp",
+    "event-kono": "assets/art/dandol/event-kono.webp",
+    "song-chie-1": "assets/art/dandol/song-chie-1.webp",
+    "song-chie-2": "assets/art/dandol/song-chie-2.webp",
+    "song-chie-3": "assets/art/dandol/song-chie-3.webp",
+    "event-chie": "assets/art/dandol/event-chie.webp",
+    "song-hakka-1": "assets/art/dandol/song-hakka-1.webp",
+    "song-hakka-2": "assets/art/dandol/song-hakka-2.webp",
+    "song-hakka-3": "assets/art/dandol/song-hakka-3.webp",
+    "event-hakka": "assets/art/dandol/event-hakka.webp",
+    "song-mitsuha-1": "assets/art/dandol/song-mitsuha-1.webp",
+    "song-mitsuha-2": "assets/art/dandol/song-mitsuha-2.webp",
+    "song-mitsuha-3": "assets/art/dandol/song-mitsuha-3.webp",
+    "event-mitsuha": "assets/art/dandol/event-mitsuha.webp",
+    "song-tenko-1": "assets/art/dandol/song-tenko-1.webp",
+    "song-tenko-2": "assets/art/dandol/song-tenko-2.webp",
+    "song-tenko-3": "assets/art/dandol/song-tenko-3.webp",
+    "event-tenko": "assets/art/dandol/event-tenko.webp",
+    "song-mitama-1": "assets/art/dandol/song-mitama-1.webp",
+    "song-mitama-2": "assets/art/dandol/song-mitama-2.webp",
+    "song-mitama-3": "assets/art/dandol/song-mitama-3.webp",
+    "event-mitama": "assets/art/dandol/event-mitama.webp",
+    "song-kana-1": "assets/art/dandol/song-kana-1.webp",
+    "song-kana-2": "assets/art/dandol/song-kana-2.webp",
+    "song-kana-3": "assets/art/dandol/song-kana-3.webp",
+    "event-kana": "assets/art/dandol/event-kana.webp",
+    "song-chitose-1": "assets/art/dandol/song-chitose-1.webp",
+    "song-chitose-2": "assets/art/dandol/song-chitose-2.webp",
+    "song-chitose-3": "assets/art/dandol/song-chitose-3.webp",
+    "event-chitose": "assets/art/dandol/event-chitose.webp",
+    "song-kokone-1": "assets/art/dandol/song-kokone-1.webp",
+    "song-kokone-2": "assets/art/dandol/song-kokone-2.webp",
+    "song-kokone-3": "assets/art/dandol/song-kokone-3.webp",
+    "event-kokone": "assets/art/dandol/event-kokone.webp",
+    "song-riri-1": "assets/art/dandol/song-riri-1.webp",
+    "song-riri-2": "assets/art/dandol/song-riri-2.webp",
+    "song-riri-3": "assets/art/dandol/song-riri-3.webp",
+    "event-riri": "assets/art/dandol/event-riri.webp",
+    "song-rai-1": "assets/art/dandol/song-rai-1.webp",
+    "song-rai-2": "assets/art/dandol/song-rai-2.webp",
+    "song-rai-3": "assets/art/dandol/song-rai-3.webp",
+    "event-rai": "assets/art/dandol/event-rai.webp",
+    "song-kazuna-1": "assets/art/dandol/song-kazuna-1.webp",
+    "song-kazuna-2": "assets/art/dandol/song-kazuna-2.webp",
+    "song-kazuna-3": "assets/art/dandol/song-kazuna-3.webp",
+    "event-kazuna": "assets/art/dandol/event-kazuna.webp",
+    "song-hana-1": "assets/art/dandol/song-hana-1.webp",
+    "song-hana-2": "assets/art/dandol/song-hana-2.webp",
+    "song-hana-3": "assets/art/dandol/song-hana-3.webp",
+    "event-hana": "assets/art/dandol/event-hana.webp",
+    "song-yuu-1": "assets/art/dandol/song-yuu-1.webp",
+    "song-yuu-2": "assets/art/dandol/song-yuu-2.webp",
+    "song-yuu-3": "assets/art/dandol/song-yuu-3.webp",
+    "event-yuu": "assets/art/dandol/event-yuu.webp",
+    "song-mio-1": "assets/art/dandol/song-mio-1.webp",
+    "song-mio-2": "assets/art/dandol/song-mio-2.webp",
+    "song-mio-3": "assets/art/dandol/song-mio-3.webp",
+    "event-mio": "assets/art/dandol/event-mio.webp",
+    "song-chris-1": "assets/art/dandol/song-chris-1.webp",
+    "song-chris-2": "assets/art/dandol/song-chris-2.webp",
+    "song-chris-3": "assets/art/dandol/song-chris-3.webp",
+    "event-chris": "assets/art/dandol/event-chris.webp",
+    "song-nitro-1": "assets/art/dandol/song-nitro-1.webp",
+    "song-nitro-2": "assets/art/dandol/song-nitro-2.webp",
+    "song-nitro-3": "assets/art/dandol/song-nitro-3.webp",
+    "event-nitro": "assets/art/dandol/event-nitro.webp",
+    "song-homura-1": "assets/art/dandol/song-homura-1.webp",
+    "song-homura-2": "assets/art/dandol/song-homura-2.webp",
+    "song-homura-3": "assets/art/dandol/song-homura-3.webp",
+    "event-homura": "assets/art/dandol/event-homura.webp",
+    "song-kagami-1": "assets/art/dandol/song-kagami-1.webp",
+    "song-kagami-2": "assets/art/dandol/song-kagami-2.webp",
+    "song-kagami-3": "assets/art/dandol/song-kagami-3.webp",
+    "event-kagami": "assets/art/dandol/event-kagami.webp",
+    "song-sickle-1": "assets/art/dandol/song-sickle-1.webp",
+    "song-sickle-2": "assets/art/dandol/song-sickle-2.webp",
+    "song-sickle-3": "assets/art/dandol/song-sickle-3.webp",
+    "event-sickle": "assets/art/dandol/event-sickle.webp",
+    "song-maimai-1": "assets/art/dandol/song-maimai-1.webp",
+    "song-maimai-2": "assets/art/dandol/song-maimai-2.webp",
+    "song-maimai-3": "assets/art/dandol/song-maimai-3.webp",
+    "event-maimai": "assets/art/dandol/event-maimai.webp",
+    "song-ichiru-1": "assets/art/dandol/song-ichiru-1.webp",
+    "song-ichiru-2": "assets/art/dandol/song-ichiru-2.webp",
+    "song-ichiru-3": "assets/art/dandol/song-ichiru-3.webp",
+    "event-ichiru": "assets/art/dandol/event-ichiru.webp",
+    "song-hataori-1": "assets/art/dandol/song-hataori-1.webp",
+    "song-hataori-2": "assets/art/dandol/song-hataori-2.webp",
+    "song-hataori-3": "assets/art/dandol/song-hataori-3.webp",
+    "event-hataori": "assets/art/dandol/event-hataori.webp",
+    "song-mimino-1": "assets/art/dandol/song-mimino-1.webp",
+    "song-mimino-2": "assets/art/dandol/song-mimino-2.webp",
+    "song-mimino-3": "assets/art/dandol/song-mimino-3.webp",
+    "event-mimino": "assets/art/dandol/event-mimino.webp",
+    "song-ageha-1": "assets/art/dandol/song-ageha-1.webp",
+    "song-ageha-2": "assets/art/dandol/song-ageha-2.webp",
+    "song-ageha-3": "assets/art/dandol/song-ageha-3.webp",
+    "event-ageha": "assets/art/dandol/event-ageha.webp",
+    "song-queen-1": "assets/art/dandol/song-queen-1.webp",
+    "song-queen-2": "assets/art/dandol/song-queen-2.webp",
+    "song-queen-3": "assets/art/dandol/song-queen-3.webp",
+    "event-queen": "assets/art/dandol/event-queen.webp",
+    "song-nanaho-1": "assets/art/dandol/song-nanaho-1.webp",
+    "song-nanaho-2": "assets/art/dandol/song-nanaho-2.webp",
+    "song-nanaho-3": "assets/art/dandol/song-nanaho-3.webp",
+    "event-nanaho": "assets/art/dandol/event-nanaho.webp",
+    "song-dragon-1": "assets/art/dandol/song-dragon-1.webp",
+    "song-dragon-2": "assets/art/dandol/song-dragon-2.webp",
+    "song-dragon-3": "assets/art/dandol/song-dragon-3.webp",
+    "event-dragon": "assets/art/dandol/event-dragon.webp",
+    "song-iehime-1": "assets/art/dandol/song-iehime-1.webp",
+    "song-iehime-2": "assets/art/dandol/song-iehime-2.webp",
+    "song-iehime-3": "assets/art/dandol/song-iehime-3.webp",
+    "event-iehime": "assets/art/dandol/event-iehime.webp",
+    "song-hotaru-1": "assets/art/dandol/song-hotaru-1.webp",
+    "song-hotaru-2": "assets/art/dandol/song-hotaru-2.webp",
+    "song-hotaru-3": "assets/art/dandol/song-hotaru-3.webp",
+    "event-hotaru": "assets/art/dandol/event-hotaru.webp",
+    "song-shion-1": "assets/art/dandol/song-shion-1.webp",
+    "song-shion-2": "assets/art/dandol/song-shion-2.webp",
+    "song-shion-3": "assets/art/dandol/song-shion-3.webp",
+    "event-shion": "assets/art/dandol/event-shion.webp",
+    "song-madoka-1": "assets/art/dandol/song-madoka-1.webp",
+    "song-madoka-2": "assets/art/dandol/song-madoka-2.webp",
+    "song-madoka-3": "assets/art/dandol/song-madoka-3.webp",
+    "event-madoka": "assets/art/dandol/event-madoka.webp",
+    "song-urumi-1": "assets/art/dandol/song-urumi-1.webp",
+    "song-urumi-2": "assets/art/dandol/song-urumi-2.webp",
+    "song-urumi-3": "assets/art/dandol/song-urumi-3.webp",
+    "event-urumi": "assets/art/dandol/event-urumi.webp",
+    "song-juliet-1": "assets/art/dandol/song-juliet-1.webp",
+    "song-juliet-2": "assets/art/dandol/song-juliet-2.webp",
+    "song-juliet-3": "assets/art/dandol/song-juliet-3.webp",
+    "event-juliet": "assets/art/dandol/event-juliet.webp",
+    "song-mizuchi-1": "assets/art/dandol/song-mizuchi-1.webp",
+    "song-mizuchi-2": "assets/art/dandol/song-mizuchi-2.webp",
+    "song-mizuchi-3": "assets/art/dandol/song-mizuchi-3.webp",
+    "event-mizuchi": "assets/art/dandol/event-mizuchi.webp",
+    "song-minerva-1": "assets/art/dandol/song-minerva-1.webp",
+    "song-minerva-2": "assets/art/dandol/song-minerva-2.webp",
+    "song-minerva-3": "assets/art/dandol/song-minerva-3.webp",
+    "event-minerva": "assets/art/dandol/event-minerva.webp",
+    "item-teddy": "assets/art/dandol/item-teddy.webp",
+    "item-drink-red": "assets/art/dandol/item-drink-red.webp",
+    "item-drink-blue": "assets/art/dandol/item-drink-blue.webp",
+    "item-drink-purple": "assets/art/dandol/item-drink-purple.webp",
+    "item-cash": "assets/art/dandol/item-cash.webp",
+    "item-ticket": "assets/art/dandol/item-ticket.webp",
+    "lottery-grand": "assets/art/dandol/lottery-grand.webp",
+    "lottery-medium": "assets/art/dandol/lottery-medium.webp",
+    "lottery-small": "assets/art/dandol/lottery-small.webp",
+    "lottery-miss": "assets/art/dandol/lottery-miss.webp",
+    "lottery-bomb": "assets/art/dandol/lottery-bomb.webp",
+    "special-painted": "assets/art/dandol/special-painted.webp",
+    "special-world": "assets/art/dandol/special-world.webp",
+    "special-curtain": "assets/art/dandol/special-curtain.webp",
+    "special-future": "assets/art/dandol/special-future.webp",
+    "fan-dream": "assets/art/dandol/fan-dream.webp",
+    "fan-anti": "assets/art/dandol/fan-anti.webp",
+    "fan-believer": "assets/art/dandol/fan-believer.webp",
+    "fan-local": "assets/art/dandol/fan-local.webp",
+    "mod-power": "assets/art/dandol/mod-power.webp",
+    "mod-cheer": "assets/art/dandol/mod-cheer.webp",
+    "mod-shortcut": "assets/art/dandol/mod-shortcut.webp",
+    "mod-encore": "assets/art/dandol/mod-encore.webp"
+  },
+  "special_titles": {
+    "item-teddy": "あんこちゃん人形",
+    "item-drink-red": "バニラクッキー",
+    "item-drink-blue": "ココアクッキー",
+    "item-drink-purple": "クッキー詰め合わせ",
+    "item-cash": "ファンレター",
+    "item-ticket": "CRITICALCHANCE",
+    "lottery-grand": "Excellent",
+    "lottery-medium": "Great",
+    "lottery-small": "Nice",
+    "lottery-miss": "Boo...",
+    "lottery-bomb": "Panic!?",
+    "special-painted": "汚れたカード",
+    "special-world": "今日と言う日を生きる者",
+    "special-curtain": "完遂",
+    "special-future": "夢時代",
+    "fan-dream": "奥様ファン",
+    "fan-anti": "嫉妬民",
+    "fan-believer": "ガチ勢",
+    "fan-local": "従属者",
+    "mod-power": "強火仕上げ",
+    "mod-cheer": "絶品味付け",
+    "mod-shortcut": "時短仕込み",
+    "mod-encore": "まかない"
+  }
+}

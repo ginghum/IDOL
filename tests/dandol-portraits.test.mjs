@@ -20,7 +20,7 @@ idolMode='dandol';
 assert.equal(CHAR.kayo.name,'昇日嘉');assert.equal(CHAR.hana.short,'レナ');
 assert.equal(CHAR.ageha.name,'西園寺巳凪');assert.equal(CHAR.queen.name,'東条輝樹');
 assert.equal(Object.keys(DANDOL).length,54);
-for(const id of IDS){assert.equal(CHAR[id].name,DANDOL[id].name);assert(art('idol-'+id).includes(DANDOL[id].portrait));assert.equal(artworkSource('song-'+id+'-1'),ARTWORK['song-'+id+'-1']);assert.equal(CHAR[id].skill,IDOL.CHAR[id].skill);assert.equal(CHAR[id].event,IDOL.CHAR[id].event);}
+for(const id of IDS){assert.equal(CHAR[id].name,DANDOL[id].name);assert(art('idol-'+id).includes(DANDOL[id].portrait));assert.equal(artworkSource('song-'+id+'-1'),DANDOL_ARTWORK['song-'+id+'-1']);assert.equal(CHAR[id].skill,presentationText(IDOL.CHAR[id].skill));assert.equal(CHAR[id].event,DANDOL[id].event);}
 rosterQuery='巳凪';assert.deepEqual(rosterIDs(),['ageha']);rosterQuery='';
 state=IDOL.create(['kayo','hikari','aya'],'kayo',['kayo','hikari','aya'],'kayo',0,123);screen='match';
 assert.match(tableMembers(state.players[0],0),/昇日嘉|嘉/);assert.match(tableMembers(state.players[1],1),/assets\/art\/dandol/);
@@ -38,7 +38,7 @@ idolMode='dandol';
 assert.equal(CHAR.mimizuku.name,'三森千早');assert.equal(CHAR.fukurou.name,'九重偃月');
 assert.equal(artworkSource('idol-mimizuku'),'assets/art/dandol/idol-fukurou.webp');
 assert.equal(artworkSource('idol-fukurou'),'assets/art/dandol/idol-mimizuku.webp');
-assert.equal(CHAR.mimizuku.skill,IDOL.CHAR.mimizuku.skill);assert.equal(CHAR.fukurou.effect,IDOL.CHAR.fukurou.effect);
+assert.equal(CHAR.mimizuku.skill,presentationText(IDOL.CHAR.mimizuku.skill));assert.equal(CHAR.fukurou.effect,presentationText(IDOL.CHAR.fukurou.effect));
 assert.deepEqual(idolGroups().map(g=>g.name),['MNEN','ダイナマイト・ソーサラー','armeo','CarpeDiem','ルカットココット','ベルセルク','DARKMESIA','Innocent Angel','はにぃ笑タイム','BOUQUET','Slay','Precious Stone']);
 const grouped=idolGroups().flatMap(g=>g.members);assert.equal(grouped.length,54);assert.equal(new Set(grouped).size,54);assert.deepEqual([...grouped].sort(),[...IDS].sort());
 assert.deepEqual(idolGroups().map(g=>g.members.length),[4,4,4,4,4,5,4,5,3,11,3,3]);
