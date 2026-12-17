@@ -12,8 +12,8 @@
     "crop": false
   },
   "counts": {
-    "ready": 190,
-    "not-created": 16,
+    "ready": 194,
+    "not-created": 12,
     "generated-unrecovered": 10
   },
   "portraits": [
@@ -5603,11 +5603,23 @@
       "slot": 1,
       "artwork_key": "song-nanaho-1",
       "title": "悪戯エスコート",
-      "path": null,
+      "path": "assets/art/dandol/song-nanaho-1.webp",
       "planned_path": "assets/art/dandol/song-nanaho-1.webp",
-      "status": "not-created",
+      "status": "ready",
       "implemented": false,
-      "published": false
+      "published": false,
+      "source_file": "output/dandol-albums/song-nanaho-1.png",
+      "source_sha256": "cc886efc2203a34995669728b4285160692161773f5f630b61227be17587f9cb",
+      "original_dimensions": [
+        1254,
+        1254
+      ],
+      "sha256": "818e65e39e4d97aa20218cb863176e1c343de852a6cf101d7c2d8f40436a6430",
+      "dimensions": [
+        800,
+        800
+      ],
+      "bytes": 189836
     },
     {
       "owner": "nanaho",
@@ -5617,11 +5629,23 @@
       "slot": 2,
       "artwork_key": "song-nanaho-2",
       "title": "ブルーローズ・ジョーカー",
-      "path": null,
+      "path": "assets/art/dandol/song-nanaho-2.webp",
       "planned_path": "assets/art/dandol/song-nanaho-2.webp",
-      "status": "not-created",
+      "status": "ready",
       "implemented": false,
-      "published": false
+      "published": false,
+      "source_file": "output/dandol-albums/song-nanaho-2.png",
+      "source_sha256": "4f122a589438ad4c843697c4fc8d4ac7f19826b5de89954fcf7cd35602e692a8",
+      "original_dimensions": [
+        1254,
+        1254
+      ],
+      "sha256": "f5781a3ddfbc3ee819398afcf4082f3fc3e68faec5e3a55341fa913f1c4b7ebf",
+      "dimensions": [
+        800,
+        800
+      ],
+      "bytes": 230694
     },
     {
       "owner": "nanaho",
@@ -5631,11 +5655,23 @@
       "slot": 3,
       "artwork_key": "song-nanaho-3",
       "title": "主役横取りサプライズ",
-      "path": null,
+      "path": "assets/art/dandol/song-nanaho-3.webp",
       "planned_path": "assets/art/dandol/song-nanaho-3.webp",
-      "status": "not-created",
+      "status": "ready",
       "implemented": false,
-      "published": false
+      "published": false,
+      "source_file": "output/dandol-albums/song-nanaho-3.png",
+      "source_sha256": "8f8a058510c5a8f6563eb7e612494a7772d14b32e3e4dcef575db63308a6d777",
+      "original_dimensions": [
+        1254,
+        1254
+      ],
+      "sha256": "8d957e331f0d679921adec8145d03de5cfc3690cfbc66b497ca3a2308e822825",
+      "dimensions": [
+        800,
+        800
+      ],
+      "bytes": 176076
     },
     {
       "owner": "nanaho",
@@ -5645,11 +5681,23 @@
       "slot": null,
       "artwork_key": "event-nanaho",
       "title": "アオバラ・イタズラ・カーニバル",
-      "path": null,
+      "path": "assets/art/dandol/event-nanaho.webp",
       "planned_path": "assets/art/dandol/event-nanaho.webp",
-      "status": "not-created",
+      "status": "ready",
       "implemented": false,
-      "published": false
+      "published": false,
+      "source_file": "output/dandol-albums/event-nanaho.png",
+      "source_sha256": "eae09b328b3fd6987d520cb1391fb9f4f9e8a503fee654080251f02912a549bd",
+      "original_dimensions": [
+        1254,
+        1254
+      ],
+      "sha256": "60ab50fdabca1149aad5c80ced73b02e597404ba6617868a9bc364872cf66d27",
+      "dimensions": [
+        800,
+        800
+      ],
+      "bytes": 226778
     },
     {
       "owner": "dragon",
