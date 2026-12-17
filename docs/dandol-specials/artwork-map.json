@@ -1,6 +1,6 @@
 {
   "mode": "dandol",
-  "game_implemented": false,
+  "game_implemented": true,
   "assets": {
     "item-teddy": {
       "title": "あんこちゃん人形",

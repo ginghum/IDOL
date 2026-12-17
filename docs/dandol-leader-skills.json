@@ -1,7 +1,7 @@
 {
   "status": "confirmed",
   "confirmed_at": "2026-12-18",
-  "game_implemented": false,
+  "game_implemented": true,
   "policy": "最初の54案にユーザー指定の11修正を反映。残り43案はそのまま採用。効果・数値は既存JODOLから変更しない。",
   "leaders": [
     {

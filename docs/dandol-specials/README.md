@@ -1,6 +1,6 @@
 # DANDOL 特殊カード素材
 
-名称確定済み23枚を制作。ゲーム組み込み・mainマージ・公開は未実施。
+名称確定済み23枚を制作し、DANDOL表示層へ登録。公開状況は `../dandol-presentation-20261218.md` を参照。
 JODOL元画像の正方形構図、描写、文字の有無、透過の有無を参照。配信用画像は800×800 WebP、原寸PNGは `output/dandol-specials`。各生成プロンプトに参照元を記録。
 
 [画像一覧](gallery.html) / [素材台帳](manifest.json) / [実装用対応表](artwork-map.json)
