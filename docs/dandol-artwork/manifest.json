@@ -12,8 +12,8 @@
     "crop": false
   },
   "counts": {
-    "ready": 208,
-    "generated-unrecovered": 8
+    "ready": 212,
+    "generated-unrecovered": 4
   },
   "portraits": [
     {
@@ -6126,11 +6126,23 @@
       "slot": 1,
       "artwork_key": "song-madoka-1",
       "title": "WARNING",
-      "path": null,
+      "path": "assets/art/dandol/song-madoka-1.webp",
       "planned_path": "assets/art/dandol/song-madoka-1.webp",
-      "status": "generated-unrecovered",
+      "status": "ready",
       "implemented": false,
-      "published": false
+      "published": false,
+      "source_file": "output/dandol-albums/song-madoka-1.png",
+      "source_sha256": "0f9f9b24f731542576163ef1801d164733186d201014d2d38fc4f9da0e3e7606",
+      "original_dimensions": [
+        1254,
+        1254
+      ],
+      "sha256": "1da5b5f98454ab232e0897699504c3faed18625b06292cec5852f0bf0d92298d",
+      "dimensions": [
+        800,
+        800
+      ],
+      "bytes": 196902
     },
     {
       "owner": "madoka",
@@ -6140,11 +6152,23 @@
       "slot": 2,
       "artwork_key": "song-madoka-2",
       "title": "UNCHAIN",
-      "path": null,
+      "path": "assets/art/dandol/song-madoka-2.webp",
       "planned_path": "assets/art/dandol/song-madoka-2.webp",
-      "status": "generated-unrecovered",
+      "status": "ready",
       "implemented": false,
-      "published": false
+      "published": false,
+      "source_file": "output/dandol-albums/song-madoka-2.png",
+      "source_sha256": "55ef4722edbe26ba5a4419ec7c0c91036aab07802e1abb275fe390c4e5ebf7f0",
+      "original_dimensions": [
+        1254,
+        1254
+      ],
+      "sha256": "4fe7cc0c10100c81a538a41dd4a0b75fcc9723c73e6f8f1a8d4a7d6136bcbda2",
+      "dimensions": [
+        800,
+        800
+      ],
+      "bytes": 213924
     },
     {
       "owner": "madoka",
@@ -6154,11 +6178,23 @@
       "slot": 3,
       "artwork_key": "song-madoka-3",
       "title": "BAD BOY’S ORDER",
-      "path": null,
+      "path": "assets/art/dandol/song-madoka-3.webp",
       "planned_path": "assets/art/dandol/song-madoka-3.webp",
-      "status": "generated-unrecovered",
+      "status": "ready",
       "implemented": false,
-      "published": false
+      "published": false,
+      "source_file": "output/dandol-albums/song-madoka-3.png",
+      "source_sha256": "ecc88da710df3aa9fd8a11b6c38ee6291a96b3479430f2d75f1c0e5c77df47c7",
+      "original_dimensions": [
+        1254,
+        1254
+      ],
+      "sha256": "c73e5200134c54e310bcd68377570028a5e4c891b9f11207a2fd6137fdcaf4cb",
+      "dimensions": [
+        800,
+        800
+      ],
+      "bytes": 187862
     },
     {
       "owner": "madoka",
@@ -6168,11 +6204,23 @@
       "slot": null,
       "artwork_key": "event-madoka",
       "title": "監獄番長ROCK'N'ROLL",
-      "path": null,
+      "path": "assets/art/dandol/event-madoka.webp",
       "planned_path": "assets/art/dandol/event-madoka.webp",
-      "status": "generated-unrecovered",
+      "status": "ready",
       "implemented": false,
-      "published": false
+      "published": false,
+      "source_file": "output/dandol-albums/event-madoka.png",
+      "source_sha256": "b3ef5b24a875ea04aa2b98d884d14612b5620a88ba781e9c14a2ad5208a3d314",
+      "original_dimensions": [
+        1254,
+        1254
+      ],
+      "sha256": "a81c23e9e09b097d09171274cc9d7cb8c6305933c0b292891a57e855085aa48b",
+      "dimensions": [
+        800,
+        800
+      ],
+      "bytes": 237816
     },
     {
       "owner": "urumi",
