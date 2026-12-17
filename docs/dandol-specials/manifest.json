@@ -103,6 +103,91 @@
       "sha256": "8bc7feb068d63c895c3cb8d1840aeccade611efd79b9939856311dc65eb105bf",
       "status": "ready",
       "published": false
+    },
+    {
+      "key": "lottery-grand",
+      "title": "Excellent",
+      "references": [
+        "/workspace/scratch/2d41c98fc8c3/IDOL/assets/art/lottery-grand.webp",
+        "/workspace/scratch/2d41c98fc8c3/IDOL/assets/art/dandol/idol-ayame.webp"
+      ],
+      "path": "assets/art/dandol/lottery-grand.webp",
+      "source_file": "output/dandol-specials/lottery-grand.png",
+      "dimensions": [
+        800,
+        800
+      ],
+      "sha256": "cd5d72776af0fc893a4b265779557517069b0d57cf1d5751b58e94b486d4e8ed",
+      "status": "ready",
+      "published": false
+    },
+    {
+      "key": "lottery-medium",
+      "title": "Great",
+      "references": [
+        "/workspace/scratch/2d41c98fc8c3/IDOL/assets/art/lottery-medium.webp",
+        "/workspace/scratch/2d41c98fc8c3/IDOL/assets/art/dandol/idol-ayame.webp"
+      ],
+      "path": "assets/art/dandol/lottery-medium.webp",
+      "source_file": "output/dandol-specials/lottery-medium.png",
+      "dimensions": [
+        800,
+        800
+      ],
+      "sha256": "081beb44cc7b8bb8f76eca3a34a700d6f894df3343b0ca6afeefa76e26e84a9a",
+      "status": "ready",
+      "published": false
+    },
+    {
+      "key": "lottery-small",
+      "title": "Nice",
+      "references": [
+        "/workspace/scratch/2d41c98fc8c3/IDOL/assets/art/lottery-small.webp",
+        "/workspace/scratch/2d41c98fc8c3/IDOL/assets/art/dandol/idol-ayame.webp"
+      ],
+      "path": "assets/art/dandol/lottery-small.webp",
+      "source_file": "output/dandol-specials/lottery-small.png",
+      "dimensions": [
+        800,
+        800
+      ],
+      "sha256": "31c50a248f28476158e383da7b6f04fa2552f39b2921a67c29d2b880d4151274",
+      "status": "ready",
+      "published": false
+    },
+    {
+      "key": "lottery-miss",
+      "title": "Boo...",
+      "references": [
+        "/workspace/scratch/2d41c98fc8c3/IDOL/assets/art/lottery-miss.webp",
+        "/workspace/scratch/2d41c98fc8c3/IDOL/assets/art/dandol/idol-ayame.webp"
+      ],
+      "path": "assets/art/dandol/lottery-miss.webp",
+      "source_file": "output/dandol-specials/lottery-miss.png",
+      "dimensions": [
+        800,
+        800
+      ],
+      "sha256": "13430f25971a335a3607d3e717f4f3df727afac9014d0adc5996464469fa71e0",
+      "status": "ready",
+      "published": false
+    },
+    {
+      "key": "lottery-bomb",
+      "title": "Panic!?",
+      "references": [
+        "/workspace/scratch/2d41c98fc8c3/IDOL/assets/art/lottery-bomb.webp",
+        "/workspace/scratch/2d41c98fc8c3/IDOL/assets/art/dandol/idol-ayame.webp"
+      ],
+      "path": "assets/art/dandol/lottery-bomb.webp",
+      "source_file": "output/dandol-specials/lottery-bomb.png",
+      "dimensions": [
+        800,
+        800
+      ],
+      "sha256": "507bbe1e495eaea6dffeb4248fa1c390bbb9bc596f1246a9aba90ff5203cbfb6",
+      "status": "ready",
+      "published": false
     }
   ],
   "deferred": [
