@@ -12,8 +12,8 @@
     "crop": false
   },
   "counts": {
-    "ready": 194,
-    "not-created": 12,
+    "ready": 198,
+    "not-created": 8,
     "generated-unrecovered": 10
   },
   "portraits": [
@@ -5707,11 +5707,23 @@
       "slot": 1,
       "artwork_key": "song-dragon-1",
       "title": "侵入-インベイジョン-",
-      "path": null,
+      "path": "assets/art/dandol/song-dragon-1.webp",
       "planned_path": "assets/art/dandol/song-dragon-1.webp",
-      "status": "not-created",
+      "status": "ready",
       "implemented": false,
-      "published": false
+      "published": false,
+      "source_file": "output/dandol-albums/song-dragon-1.png",
+      "source_sha256": "f3754fad8f2454505d15d5d4d4afd3e538835cd7d6cd428379f8d2a9309aa09c",
+      "original_dimensions": [
+        1254,
+        1254
+      ],
+      "sha256": "344241cb5f4d5083db55b41a0701bc8ede6c56ddd930c44727c348f9e79b21e0",
+      "dimensions": [
+        800,
+        800
+      ],
+      "bytes": 177594
     },
     {
       "owner": "dragon",
@@ -5721,11 +5733,23 @@
       "slot": 2,
       "artwork_key": "song-dragon-2",
       "title": "ブーケに潜むトゲ",
-      "path": null,
+      "path": "assets/art/dandol/song-dragon-2.webp",
       "planned_path": "assets/art/dandol/song-dragon-2.webp",
-      "status": "not-created",
+      "status": "ready",
       "implemented": false,
-      "published": false
+      "published": false,
+      "source_file": "output/dandol-albums/song-dragon-2.png",
+      "source_sha256": "b0445faf99ba23c2d7060e6f47f3fce45e1268a18b216dddd3d30dc6abef11d9",
+      "original_dimensions": [
+        1254,
+        1254
+      ],
+      "sha256": "b636c04c440eeb9dff1f1892c53ce313b9dbab3e71c58db5ad1992efe776cfe5",
+      "dimensions": [
+        800,
+        800
+      ],
+      "bytes": 163120
     },
     {
       "owner": "dragon",
@@ -5735,11 +5759,23 @@
       "slot": 3,
       "artwork_key": "song-dragon-3",
       "title": "永遠幸福のくちふうじ",
-      "path": null,
+      "path": "assets/art/dandol/song-dragon-3.webp",
       "planned_path": "assets/art/dandol/song-dragon-3.webp",
-      "status": "not-created",
+      "status": "ready",
       "implemented": false,
-      "published": false
+      "published": false,
+      "source_file": "output/dandol-albums/song-dragon-3.png",
+      "source_sha256": "a7718a876ded9d9640171727d4f8339526f1deead701a182cf7138a41d0db18e",
+      "original_dimensions": [
+        1254,
+        1254
+      ],
+      "sha256": "3a42f2242c9b40c0786205d558e799c27f8dbd3d3f1aab84ef4ceece24bb6949",
+      "dimensions": [
+        800,
+        800
+      ],
+      "bytes": 226942
     },
     {
       "owner": "dragon",
@@ -5749,11 +5785,23 @@
       "slot": null,
       "artwork_key": "event-dragon",
       "title": "花嫁未満",
-      "path": null,
+      "path": "assets/art/dandol/event-dragon.webp",
       "planned_path": "assets/art/dandol/event-dragon.webp",
-      "status": "not-created",
+      "status": "ready",
       "implemented": false,
-      "published": false
+      "published": false,
+      "source_file": "output/dandol-albums/event-dragon.png",
+      "source_sha256": "92011997804c69e136586c5d1a25d21d2a6ef05068d93b6457dc5bad4283eb77",
+      "original_dimensions": [
+        1254,
+        1254
+      ],
+      "sha256": "283b5ab1e68aed977aafd8b5b6301eb9e8ae9651c3f80d6e881ab4be965045e5",
+      "dimensions": [
+        800,
+        800
+      ],
+      "bytes": 189310
     },
     {
       "owner": "iehime",
