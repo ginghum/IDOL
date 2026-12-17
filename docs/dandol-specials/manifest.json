@@ -16,7 +16,7 @@
       ],
       "sha256": "72a816a8444e7168b45cf0c33d7340a1aac82f67533f3c7566a9ef848a1d246e",
       "status": "ready",
-      "published": false
+      "published": true
     },
     {
       "key": "item-drink-red",
@@ -33,7 +33,7 @@
       ],
       "sha256": "06a9004c99f4a5f6bb4c418c54eed42fe66721766c252013d0dc162ece0b1774",
       "status": "ready",
-      "published": false
+      "published": true
     },
     {
       "key": "item-drink-blue",
@@ -51,7 +51,7 @@
       ],
       "sha256": "7bd2baacb7cac407ea7e1059943ab75b8fd9a020855b13151b80779038b691eb",
       "status": "ready",
-      "published": false
+      "published": true
     },
     {
       "key": "item-drink-purple",
@@ -70,7 +70,7 @@
       ],
       "sha256": "bc8d3a3e3b3f75684e996b26f6220fc11335f09bf45e79429336c8b9e8013225",
       "status": "ready",
-      "published": false
+      "published": true
     },
     {
       "key": "item-cash",
@@ -86,7 +86,7 @@
       ],
       "sha256": "f509dcaa8bb314713927ff6fa9414b621699c9295095314cd5b9b9de9c19609c",
       "status": "ready",
-      "published": false
+      "published": true
     },
     {
       "key": "item-ticket",
@@ -102,7 +102,7 @@
       ],
       "sha256": "8bc7feb068d63c895c3cb8d1840aeccade611efd79b9939856311dc65eb105bf",
       "status": "ready",
-      "published": false
+      "published": true
     },
     {
       "key": "lottery-grand",
@@ -119,7 +119,7 @@
       ],
       "sha256": "cd5d72776af0fc893a4b265779557517069b0d57cf1d5751b58e94b486d4e8ed",
       "status": "ready",
-      "published": false
+      "published": true
     },
     {
       "key": "lottery-medium",
@@ -136,7 +136,7 @@
       ],
       "sha256": "081beb44cc7b8bb8f76eca3a34a700d6f894df3343b0ca6afeefa76e26e84a9a",
       "status": "ready",
-      "published": false
+      "published": true
     },
     {
       "key": "lottery-small",
@@ -153,7 +153,7 @@
       ],
       "sha256": "31c50a248f28476158e383da7b6f04fa2552f39b2921a67c29d2b880d4151274",
       "status": "ready",
-      "published": false
+      "published": true
     },
     {
       "key": "lottery-miss",
@@ -170,7 +170,7 @@
       ],
       "sha256": "13430f25971a335a3607d3e717f4f3df727afac9014d0adc5996464469fa71e0",
       "status": "ready",
-      "published": false
+      "published": true
     },
     {
       "key": "lottery-bomb",
@@ -187,7 +187,7 @@
       ],
       "sha256": "507bbe1e495eaea6dffeb4248fa1c390bbb9bc596f1246a9aba90ff5203cbfb6",
       "status": "ready",
-      "published": false
+      "published": true
     },
     {
       "key": "special-painted",
@@ -203,7 +203,7 @@
       ],
       "sha256": "5d551069eead98e5ac15d4fce59c085b5084ad3b28e0e499942e0b2926c2118a",
       "status": "ready",
-      "published": false
+      "published": true
     },
     {
       "key": "special-world",
@@ -220,7 +220,7 @@
       ],
       "sha256": "ceea13d434307f3057c758c7921891e29b973463a0295661d0442591dd1d71a3",
       "status": "ready",
-      "published": false
+      "published": true
     },
     {
       "key": "special-curtain",
@@ -236,7 +236,7 @@
       ],
       "sha256": "57d53bef740dfcd1a75ec553e39346c25685c74000e66a2c8b2e0dcef1ea70fb",
       "status": "ready",
-      "published": false
+      "published": true
     },
     {
       "key": "special-future",
@@ -253,7 +253,7 @@
       ],
       "sha256": "7a94842559a23270dec5645818dda5419b58d8c2df5d3b8b20001bf78b371e58",
       "status": "ready",
-      "published": false
+      "published": true
     },
     {
       "key": "fan-dream",
@@ -270,7 +270,7 @@
       ],
       "sha256": "ff1a49a1fab60545f8d1594ddacf4d5ac60e522b2befa0aeca1177217d6e12bd",
       "status": "ready",
-      "published": false
+      "published": true
     },
     {
       "key": "fan-anti",
@@ -287,7 +287,7 @@
       ],
       "sha256": "3be930a2c3bc24c0dab41925cee7aa8f97b1cadc4905d3b51bfd7436f0a391e9",
       "status": "ready",
-      "published": false
+      "published": true
     },
     {
       "key": "fan-believer",
@@ -304,7 +304,7 @@
       ],
       "sha256": "243f8aabefb71c1052e12b1ccdc9e1b3677b34ab7ddee9fd6313b87877a6461d",
       "status": "ready",
-      "published": false
+      "published": true
     },
     {
       "key": "fan-local",
@@ -321,7 +321,7 @@
       ],
       "sha256": "c3acc49d022dbe55e93b69f7cfefffec5287bd15331eb79fc84d902f12d3f442",
       "status": "ready",
-      "published": false
+      "published": true
     },
     {
       "key": "mod-power",
@@ -342,7 +342,7 @@
       ],
       "sha256": "b52dd4142f31bc18f39cc8d3b77ec231f981e8262562e66b6aecf107091efebe",
       "status": "ready",
-      "published": false
+      "published": true
     },
     {
       "key": "mod-cheer",
@@ -363,7 +363,7 @@
       ],
       "sha256": "a78f332c41595bf7fae8514eef52fbdc0d433835a600ce3bf1920dc8695c7fd7",
       "status": "ready",
-      "published": false
+      "published": true
     },
     {
       "key": "mod-shortcut",
@@ -384,7 +384,7 @@
       ],
       "sha256": "fd8d40a36e5db2697b0f06ea9cc1714c255ae8099c837f28b5de4f6e907f992f",
       "status": "ready",
-      "published": false
+      "published": true
     },
     {
       "key": "mod-encore",
@@ -405,9 +405,10 @@
       ],
       "sha256": "77c88bfc0438b5139e37ea1bfbd959a19db38be0d36c148da0dea00d85518d4c",
       "status": "ready",
-      "published": false
+      "published": true
     }
   ],
   "deferred": [],
-  "game_implemented": true
+  "game_implemented": true,
+  "published_commit": "1151c7a3ec057fa3a9f63fe5fb37d90ae7b0a55b"
 }

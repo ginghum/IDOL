@@ -26,7 +26,8 @@
         1536
       ],
       "sha256": "51c309474d94a0009490436cf3a727d03e72e53022dc2238850f895bebdc19fd",
-      "status": "implemented"
+      "status": "implemented",
+      "published": true
     },
     {
       "owner": "hikari",
@@ -39,7 +40,8 @@
         1536
       ],
       "sha256": "877f5d239cc0f3947a5a9dbab210cb0f90c0c861b650b3e78ce78ac90f9e1735",
-      "status": "implemented"
+      "status": "implemented",
+      "published": true
     },
     {
       "owner": "aya",
@@ -52,7 +54,8 @@
         1536
       ],
       "sha256": "ee0018d580212b4d8bedeb33e3d8f26071caffc2c751e0718e0b35e423027b4c",
-      "status": "implemented"
+      "status": "implemented",
+      "published": true
     },
     {
       "owner": "emi",
@@ -65,7 +68,8 @@
         1536
       ],
       "sha256": "7c4a70100927d0be4bab8224f36444bd5359821c0876c779df1a434afdc1aba1",
-      "status": "implemented"
+      "status": "implemented",
+      "published": true
     },
     {
       "owner": "nina",
@@ -78,7 +82,8 @@
         1536
       ],
       "sha256": "e04d1f64584ef9f396a7f3ddf66e246cf4236e9655787f2d615a5e0ed4e08c4e",
-      "status": "implemented"
+      "status": "implemented",
+      "published": true
     },
     {
       "owner": "haru",
@@ -91,7 +96,8 @@
         1536
       ],
       "sha256": "5ed750c1c92d8c2bb591e79b6a41e0be1bb70a26b4e1a3166771ad6ab63496a7",
-      "status": "implemented"
+      "status": "implemented",
+      "published": true
     },
     {
       "owner": "akina",
@@ -104,7 +110,8 @@
         1536
       ],
       "sha256": "ac0162016dd5d61eb520524c9973b74b50f8236f9043fd8e0a3e496878201dd0",
-      "status": "implemented"
+      "status": "implemented",
+      "published": true
     },
     {
       "owner": "moe",
@@ -117,7 +124,8 @@
         1536
       ],
       "sha256": "c2ef501fbecf91d9e395f3c39c8bc9d69c0f9ae5a2ce6e036b28c87d9470255a",
-      "status": "implemented"
+      "status": "implemented",
+      "published": true
     },
     {
       "owner": "machi",
@@ -130,7 +138,8 @@
         1536
       ],
       "sha256": "5641c4495a9d95c8e9d80d5ac14d1efb9fb81f2cf8d4eca85f8ee17e8187a6c6",
-      "status": "implemented"
+      "status": "implemented",
+      "published": true
     },
     {
       "owner": "mimizuku",
@@ -143,7 +152,8 @@
         1536
       ],
       "sha256": "75648a62e8286d1f71fc8fbe41cebba22f8feaeeebf5a22721ee86b451c73b95",
-      "status": "implemented"
+      "status": "implemented",
+      "published": true
     },
     {
       "owner": "ayame",
@@ -156,7 +166,8 @@
         1536
       ],
       "sha256": "613f43786610fb04d9eba61982e571ce288c215a7677ee218aee14de32c79989",
-      "status": "implemented"
+      "status": "implemented",
+      "published": true
     },
     {
       "owner": "fukurou",
@@ -169,7 +180,8 @@
         1536
       ],
       "sha256": "16d9255f0b9523882e47a0899c74c64ec51b5a025b8da8406ce29d1a8f0e2491",
-      "status": "implemented"
+      "status": "implemented",
+      "published": true
     },
     {
       "owner": "shiro",
@@ -182,7 +194,8 @@
         1536
       ],
       "sha256": "7e60e51abc904c1444555c159b4a18f7c6bb3d7719abbdb88a6857655487c0e2",
-      "status": "implemented"
+      "status": "implemented",
+      "published": true
     },
     {
       "owner": "natsume",
@@ -195,7 +208,8 @@
         1536
       ],
       "sha256": "1648ef42b832018e8fcbbfaa20022ab4a61d7a1e11f3434a7c42422a17f1fdcb",
-      "status": "implemented"
+      "status": "implemented",
+      "published": true
     },
     {
       "owner": "hibiki",
@@ -208,7 +222,8 @@
         1536
       ],
       "sha256": "fb89549ee699dcb87354432c9d4e3540bfb6feb5d4922d6db2aac92acbb173e5",
-      "status": "implemented"
+      "status": "implemented",
+      "published": true
     },
     {
       "owner": "misa",
@@ -221,7 +236,8 @@
         1536
       ],
       "sha256": "d489bf469381432126aee90d49eca6cba847554d5b17be529d9c914846a517be",
-      "status": "implemented"
+      "status": "implemented",
+      "published": true
     },
     {
       "owner": "miyabi",
@@ -234,7 +250,8 @@
         1536
       ],
       "sha256": "fddba8117f0d9c108d15f5eb2de3ca55d55ce45fa94d15e4d4436c028cccec2a",
-      "status": "implemented"
+      "status": "implemented",
+      "published": true
     },
     {
       "owner": "shio",
@@ -247,7 +264,8 @@
         1536
       ],
       "sha256": "8fbcc4ae6de863fb67128e42364eb00e0cad410a0d7682a880be7f44ebfe38af",
-      "status": "implemented"
+      "status": "implemented",
+      "published": true
     },
     {
       "owner": "kono",
@@ -260,7 +278,8 @@
         1536
       ],
       "sha256": "01f04548e2e44be14b1575093e7a01a86019dc6c3e135a04dae036c3cfb99ded",
-      "status": "implemented"
+      "status": "implemented",
+      "published": true
     },
     {
       "owner": "chie",
@@ -273,7 +292,8 @@
         1536
       ],
       "sha256": "1b7ac7369d368208a472f13bf848222ebafc639a06bf6d1a0a88c45dc8466a8e",
-      "status": "implemented"
+      "status": "implemented",
+      "published": true
     },
     {
       "owner": "hakka",
@@ -286,7 +306,8 @@
         1536
       ],
       "sha256": "6d08a7af609e62b9d1a22010d02e2bc66e98bc77ffce8275b3f1d61e349ec032",
-      "status": "implemented"
+      "status": "implemented",
+      "published": true
     },
     {
       "owner": "mitsuha",
@@ -299,7 +320,8 @@
         1536
       ],
       "sha256": "5f63fd983423866d81c1cd557c1ed314fb358996a351e412308ea3466006e03a",
-      "status": "implemented"
+      "status": "implemented",
+      "published": true
     },
     {
       "owner": "tenko",
@@ -312,7 +334,8 @@
         1536
       ],
       "sha256": "5a5ae7dec0f65c2481542b6b8d3865cbd1e48540080370ebfbd3c4462ed4454f",
-      "status": "implemented"
+      "status": "implemented",
+      "published": true
     },
     {
       "owner": "mitama",
@@ -325,7 +348,8 @@
         1536
       ],
       "sha256": "83af4cbe7a087ea67330242116920e5f236b9265a843380f7920f9aa9f4437d1",
-      "status": "implemented"
+      "status": "implemented",
+      "published": true
     },
     {
       "owner": "kana",
@@ -338,7 +362,8 @@
         1536
       ],
       "sha256": "eb1fb521da0db715ac4c9c2757f30a6d241b00d5c2575f3aa67fefc72aeb9b2c",
-      "status": "implemented"
+      "status": "implemented",
+      "published": true
     },
     {
       "owner": "chitose",
@@ -351,7 +376,8 @@
         1536
       ],
       "sha256": "16b6021925f66865af595e808cb32809cf74bfa6024e8f1e81f4e9f068742527",
-      "status": "implemented"
+      "status": "implemented",
+      "published": true
     },
     {
       "owner": "kokone",
@@ -364,7 +390,8 @@
         1536
       ],
       "sha256": "b98431e731467b18a56b8c356e0be2c9145910f0315d6ed2623f89543a72e0a3",
-      "status": "implemented"
+      "status": "implemented",
+      "published": true
     },
     {
       "owner": "riri",
@@ -377,7 +404,8 @@
         1536
       ],
       "sha256": "11f5d414058a82bf68b3a7383d29d682b5daab5ee9df0b5ba806fc29c59397f6",
-      "status": "implemented"
+      "status": "implemented",
+      "published": true
     },
     {
       "owner": "rai",
@@ -390,7 +418,8 @@
         1536
       ],
       "sha256": "cfb07a59265d9092b4d233d602cc09833d6ce62b2ccb331b5ce3ffa981bdb0d8",
-      "status": "implemented"
+      "status": "implemented",
+      "published": true
     },
     {
       "owner": "kazuna",
@@ -403,7 +432,8 @@
         1536
       ],
       "sha256": "e81d29a16574c5d8a3dbc9b0c747eb38d300da4198705d728323eef1b03ef14f",
-      "status": "implemented"
+      "status": "implemented",
+      "published": true
     },
     {
       "owner": "hana",
@@ -416,7 +446,8 @@
         1536
       ],
       "sha256": "cb82dddf92f23403210a55d3d152013ee59e7eca3821afb3b0e3480cd578a5a1",
-      "status": "implemented"
+      "status": "implemented",
+      "published": true
     },
     {
       "owner": "yuu",
@@ -429,7 +460,8 @@
         1536
       ],
       "sha256": "a7cf51a084f8a3d9c51b2a3ca4c6b820497f51db2892cf787bc70ad0139e2e24",
-      "status": "implemented"
+      "status": "implemented",
+      "published": true
     },
     {
       "owner": "mio",
@@ -442,7 +474,8 @@
         1536
       ],
       "sha256": "22226af3941f5efb5a7ada94f199055efd8d9522c0b102df59f2b5360af10f07",
-      "status": "implemented"
+      "status": "implemented",
+      "published": true
     },
     {
       "owner": "chris",
@@ -455,7 +488,8 @@
         1536
       ],
       "sha256": "ffd60279f3e71850e2a9c0d3fe4504d7492db9b913dce271e3d7f300d2fd0fb6",
-      "status": "implemented"
+      "status": "implemented",
+      "published": true
     },
     {
       "owner": "nitro",
@@ -468,7 +502,8 @@
         1536
       ],
       "sha256": "bcced37d79fd0a4db142381b9f0bb0c1e2d12ca4a863c534fc372600d741492b",
-      "status": "implemented"
+      "status": "implemented",
+      "published": true
     },
     {
       "owner": "homura",
@@ -481,7 +516,8 @@
         1536
       ],
       "sha256": "1be5c8f44a929ca691383d90e850559b9f67f90a571d2fb6baa39046ef84ea33",
-      "status": "implemented"
+      "status": "implemented",
+      "published": true
     },
     {
       "owner": "kagami",
@@ -494,7 +530,8 @@
         1536
       ],
       "sha256": "c6b271118003b593fafdf66ff3a0fe5b5b91942d17bb8af9400b7a307abc6ccd",
-      "status": "implemented"
+      "status": "implemented",
+      "published": true
     },
     {
       "owner": "sickle",
@@ -507,7 +544,8 @@
         1536
       ],
       "sha256": "e68188bb2e398ac9ad96841b683aeeef237393d2588f75658ef11840d275b005",
-      "status": "implemented"
+      "status": "implemented",
+      "published": true
     },
     {
       "owner": "maimai",
@@ -520,7 +558,8 @@
         1536
       ],
       "sha256": "d897768035a35a3e82f28a7c8d431902129c11236b370b7ff326f528dc902f8d",
-      "status": "implemented"
+      "status": "implemented",
+      "published": true
     },
     {
       "owner": "ichiru",
@@ -533,7 +572,8 @@
         1536
       ],
       "sha256": "410c3e1b0e231635c160e671f9d22b2b626db056df6824a5729d54dfcdeb905b",
-      "status": "implemented"
+      "status": "implemented",
+      "published": true
     },
     {
       "owner": "hataori",
@@ -546,7 +586,8 @@
         1536
       ],
       "sha256": "f665a6eb0cdf22d41d8fe0489470911d8aba0578bd8abcd5f3e66314e4319339",
-      "status": "implemented"
+      "status": "implemented",
+      "published": true
     },
     {
       "owner": "mimino",
@@ -561,7 +602,8 @@
       "sha256": "979ec8a0ce8e1ab8f633347628d3b4a4fa3ec68f817dc5d416447f424a4c3f87",
       "status": "approved-pending-deployment",
       "source_library_file_id": "libfile_b6e1187ff3448191a61495477ab4839c",
-      "approval_note": "2026-12-17 ユーザー添付を正式立ち絵として採用。実装時このファイルを使用。卯月の楽曲3枚とイベントもこの髪型・毛量を基準に再作成。"
+      "approval_note": "2026-12-17 ユーザー添付を正式立ち絵として採用。実装時このファイルを使用。卯月の楽曲3枚とイベントもこの髪型・毛量を基準に再作成。",
+      "published": true
     },
     {
       "owner": "ageha",
@@ -575,7 +617,8 @@
       ],
       "sha256": "f7976f67948841da4b8365cd2bea9e3c96d655fa4e17c9d4bb5d6a04f6906157",
       "status": "implemented",
-      "source_file": "output/dandol-portraits/idol-ageha-no-glasses.png"
+      "source_file": "output/dandol-portraits/idol-ageha-no-glasses.png",
+      "published": true
     },
     {
       "owner": "queen",
@@ -588,7 +631,8 @@
         1536
       ],
       "sha256": "e195f13124864cdfe3db6787c5f82dd5a4266eab2116f85575fc8994ff8c531e",
-      "status": "implemented"
+      "status": "implemented",
+      "published": true
     },
     {
       "owner": "nanaho",
@@ -601,7 +645,8 @@
         1536
       ],
       "sha256": "38a2b6e00dca6c0e19b296f9b21cc2e90f7144a2a7b26ce26db1bf870b2eb732",
-      "status": "implemented"
+      "status": "implemented",
+      "published": true
     },
     {
       "owner": "dragon",
@@ -614,7 +659,8 @@
         1536
       ],
       "sha256": "3e387197201990d47e4efc2f1f1d8054d4db81abd207b90a3ff66549119441a7",
-      "status": "implemented"
+      "status": "implemented",
+      "published": true
     },
     {
       "owner": "iehime",
@@ -627,7 +673,8 @@
         1536
       ],
       "sha256": "cd7d3f0a7b0234dae1ef77bd9d994d334aa86e8cae0ce22ed9f453af2c08181a",
-      "status": "implemented"
+      "status": "implemented",
+      "published": true
     },
     {
       "owner": "hotaru",
@@ -640,7 +687,8 @@
         1536
       ],
       "sha256": "90056149f1290b5624afb473a98b115a3610034b0437e046490f7f3ab7f42530",
-      "status": "implemented"
+      "status": "implemented",
+      "published": true
     },
     {
       "owner": "shion",
@@ -653,7 +701,8 @@
         1536
       ],
       "sha256": "ad6ee8d3235749433f57b6e430fe7449035b9746236f04150e12def76b3d30ef",
-      "status": "implemented"
+      "status": "implemented",
+      "published": true
     },
     {
       "owner": "madoka",
@@ -666,7 +715,8 @@
         1536
       ],
       "sha256": "060f430c972b5f769565e9945970d3bc09102ae2cb794dc4d0d11d73a190b916",
-      "status": "implemented"
+      "status": "implemented",
+      "published": true
     },
     {
       "owner": "urumi",
@@ -679,7 +729,8 @@
         1536
       ],
       "sha256": "5706f26e07b1b464b2e0b0c78aef9e78fb06a8124aa8669294c2c2873711912d",
-      "status": "implemented"
+      "status": "implemented",
+      "published": true
     },
     {
       "owner": "juliet",
@@ -692,7 +743,8 @@
         1536
       ],
       "sha256": "95cf5ae7c3c2bad442e71435a07d6121ec8b43402bcb5c5e2a682f043c71e854",
-      "status": "implemented"
+      "status": "implemented",
+      "published": true
     },
     {
       "owner": "mizuchi",
@@ -705,7 +757,8 @@
         1536
       ],
       "sha256": "232fa56659673d45c8c3fa15b0212f4c8a9df8f80c285c0194397ee47d8b7a1b",
-      "status": "implemented"
+      "status": "implemented",
+      "published": true
     },
     {
       "owner": "minerva",
@@ -718,7 +771,8 @@
         1536
       ],
       "sha256": "8e5f28bcf5714d9ad0ead2cb8bc0eb66d3331325aa8e3625b33816e34c96e04c",
-      "status": "implemented"
+      "status": "implemented",
+      "published": true
     }
   ],
   "albums": [
@@ -734,7 +788,7 @@
       "planned_path": "assets/art/dandol/song-kayo-1.webp",
       "status": "ready",
       "implemented": true,
-      "published": false,
+      "published": true,
       "source_file": "output/dandol-albums/song-kayo-1.png",
       "source_sha256": "4ae9bf82fb04c2234d0f472544e33c6b84355a88263442b687af57aaed3c8d97",
       "original_dimensions": [
@@ -762,7 +816,7 @@
       "planned_path": "assets/art/dandol/song-kayo-2.webp",
       "status": "ready",
       "implemented": true,
-      "published": false,
+      "published": true,
       "source_file": "output/dandol-albums/song-kayo-2.png",
       "source_sha256": "891518555f8d6fd58c0e206a0805dc839c4519a541c428e53b3857bb46eb8544",
       "original_dimensions": [
@@ -790,7 +844,7 @@
       "planned_path": "assets/art/dandol/song-kayo-3.webp",
       "status": "ready",
       "implemented": true,
-      "published": false,
+      "published": true,
       "source_file": "output/dandol-albums/song-kayo-3.png",
       "source_sha256": "63a84e8a909f708de0c44a0d5775180aad3fd1f4e0b89d1b002a1c0fd36912a3",
       "original_dimensions": [
@@ -818,7 +872,7 @@
       "planned_path": "assets/art/dandol/event-kayo.webp",
       "status": "ready",
       "implemented": true,
-      "published": false,
+      "published": true,
       "source_file": "output/dandol-albums/event-kayo.png",
       "source_sha256": "5f9824713efc49830296013ee5104b26098c93e9025a4b1834b564d792678e12",
       "original_dimensions": [
@@ -846,7 +900,7 @@
       "planned_path": "assets/art/dandol/song-hikari-1.webp",
       "status": "ready",
       "implemented": true,
-      "published": false,
+      "published": true,
       "source_file": "output/dandol-albums/song-hikari-1.png",
       "source_sha256": "44108646c5764a39a2b261e01bd08e2d77f247e7330935952f951e9bc7ee8fb9",
       "original_dimensions": [
@@ -874,7 +928,7 @@
       "planned_path": "assets/art/dandol/song-hikari-2.webp",
       "status": "ready",
       "implemented": true,
-      "published": false,
+      "published": true,
       "source_file": "output/dandol-albums/song-hikari-2.png",
       "source_sha256": "ffae1a7191e47145253f5d8d821c097003ab42351f0bfebb927b5b5ef903a059",
       "original_dimensions": [
@@ -902,7 +956,7 @@
       "planned_path": "assets/art/dandol/song-hikari-3.webp",
       "status": "ready",
       "implemented": true,
-      "published": false,
+      "published": true,
       "source_file": "output/dandol-albums/song-hikari-3.png",
       "source_sha256": "598fb5e4826576236401b51a4148c08f020b80bd247e211b0f00aa34f84ea9d7",
       "original_dimensions": [
@@ -930,7 +984,7 @@
       "planned_path": "assets/art/dandol/event-hikari.webp",
       "status": "ready",
       "implemented": true,
-      "published": false,
+      "published": true,
       "source_file": "output/dandol-albums/event-hikari.png",
       "source_sha256": "6d8b41ad41f1edbd2243aa7c53d9c089b79365da89d36f72b9237c95f5ba6254",
       "original_dimensions": [
@@ -958,7 +1012,7 @@
       "planned_path": "assets/art/dandol/song-aya-1.webp",
       "status": "ready",
       "implemented": true,
-      "published": false,
+      "published": true,
       "source_file": "output/dandol-albums/song-aya-1.png",
       "source_sha256": "1350e335190924050b220f5e5ee73290b7e3941231cc5121891a97be9542ec27",
       "original_dimensions": [
@@ -986,7 +1040,7 @@
       "planned_path": "assets/art/dandol/song-aya-2.webp",
       "status": "ready",
       "implemented": true,
-      "published": false,
+      "published": true,
       "source_file": "output/dandol-albums/song-aya-2.png",
       "source_sha256": "da62c719668d2735694d14afc7377901ee86a6f972758d33aad28b31b7fe2d4e",
       "original_dimensions": [
@@ -1014,7 +1068,7 @@
       "planned_path": "assets/art/dandol/song-aya-3.webp",
       "status": "ready",
       "implemented": true,
-      "published": false,
+      "published": true,
       "source_file": "output/dandol-albums/song-aya-3.png",
       "source_sha256": "ba5b63361dc5f7a9ab14795b372dac1540d1fa1ddf73c720aa130acad3229314",
       "original_dimensions": [
@@ -1042,7 +1096,7 @@
       "planned_path": "assets/art/dandol/event-aya.webp",
       "status": "ready",
       "implemented": true,
-      "published": false,
+      "published": true,
       "source_file": "output/dandol-albums/event-aya.png",
       "source_sha256": "4831117272998354020d3da93fa92479642afc9c7cd0a23ee729a4a5ef3d3403",
       "original_dimensions": [
@@ -1070,7 +1124,7 @@
       "planned_path": "assets/art/dandol/song-emi-1.webp",
       "status": "ready",
       "implemented": true,
-      "published": false,
+      "published": true,
       "source_file": "output/dandol-albums/song-emi-1.png",
       "source_sha256": "027ba42c777641652ae47ff9696ffd24e078cba3ab9f9d6ddc37ebc6ced53acd",
       "original_dimensions": [
@@ -1098,7 +1152,7 @@
       "planned_path": "assets/art/dandol/song-emi-2.webp",
       "status": "ready",
       "implemented": true,
-      "published": false,
+      "published": true,
       "source_file": "output/dandol-albums/song-emi-2.png",
       "source_sha256": "ec3f69adc553bce91254211d1fdb843599be44e5199ba0fe2c7bae49b9ea276e",
       "original_dimensions": [
@@ -1126,7 +1180,7 @@
       "planned_path": "assets/art/dandol/song-emi-3.webp",
       "status": "ready",
       "implemented": true,
-      "published": false,
+      "published": true,
       "source_file": "output/dandol-albums/song-emi-3.png",
       "source_sha256": "5275370c077a5d088e73ebf52c574882717b2dc69fde6031267ba88dd0cbb59e",
       "original_dimensions": [
@@ -1154,7 +1208,7 @@
       "planned_path": "assets/art/dandol/event-emi.webp",
       "status": "ready",
       "implemented": true,
-      "published": false,
+      "published": true,
       "source_file": "output/dandol-albums/event-emi.png",
       "source_sha256": "266f620f118ea36093e708e9b2f4496c61ef1631fccaaad224db786298a2523b",
       "original_dimensions": [
@@ -1182,7 +1236,7 @@
       "planned_path": "assets/art/dandol/song-nina-1.webp",
       "status": "ready",
       "implemented": true,
-      "published": false,
+      "published": true,
       "source_file": "output/dandol-albums/song-nina-1-v3.png",
       "source_sha256": "f80dcbf2dda3e8e218be619e768d645d4a8ddcac4b20f6023fc999fd9e14be84",
       "original_dimensions": [
@@ -1210,7 +1264,7 @@
       "planned_path": "assets/art/dandol/song-nina-2.webp",
       "status": "ready",
       "implemented": true,
-      "published": false,
+      "published": true,
       "source_file": "output/dandol-albums/song-nina-2-v3.png",
       "source_sha256": "0a0820f666370c8c2b6b9ce747e8d8589cb256fdc4f130699e1956fe584e7f09",
       "original_dimensions": [
@@ -1238,7 +1292,7 @@
       "planned_path": "assets/art/dandol/song-nina-3.webp",
       "status": "ready",
       "implemented": true,
-      "published": false,
+      "published": true,
       "source_file": "output/dandol-albums/song-nina-3-v3.png",
       "source_sha256": "34576e78f02868cd2c7942dff205b759981f6d8946f2980cc65b574e258744a4",
       "original_dimensions": [
@@ -1266,7 +1320,7 @@
       "planned_path": "assets/art/dandol/event-nina.webp",
       "status": "ready",
       "implemented": true,
-      "published": false,
+      "published": true,
       "source_file": "output/dandol-albums/event-nina-v3.png",
       "source_sha256": "9131dbc07e9b3d9bee33b1d778e1c180d3c222d4eb41669b8666c8080948f946",
       "original_dimensions": [
@@ -1294,7 +1348,7 @@
       "planned_path": "assets/art/dandol/song-haru-1.webp",
       "status": "ready",
       "implemented": true,
-      "published": false,
+      "published": true,
       "source_file": "output/dandol-albums/song-haru-1-review-v3.png",
       "source_sha256": "5f7dec849781f1e85edbe3c6c91adc15ff909f7cc68b61ed625451948df5f877",
       "original_dimensions": [
@@ -1322,7 +1376,7 @@
       "planned_path": "assets/art/dandol/song-haru-2.webp",
       "status": "ready",
       "implemented": true,
-      "published": false,
+      "published": true,
       "source_file": "output/dandol-albums/song-haru-2.png",
       "source_sha256": "09acf0565a61d417001837e907c6d43d224c784bc12f3d74b4b88ba54c1e6196",
       "original_dimensions": [
@@ -1350,7 +1404,7 @@
       "planned_path": "assets/art/dandol/song-haru-3.webp",
       "status": "ready",
       "implemented": true,
-      "published": false,
+      "published": true,
       "source_file": "output/dandol-albums/song-haru-3.png",
       "source_sha256": "3c8c436f295de320f5167ac9bde4483237673b88a3b23b73817c1019789e4d9f",
       "original_dimensions": [
@@ -1378,7 +1432,7 @@
       "planned_path": "assets/art/dandol/event-haru.webp",
       "status": "ready",
       "implemented": true,
-      "published": false,
+      "published": true,
       "source_file": "output/dandol-albums/event-haru.png",
       "source_sha256": "074da10fa2a3654d73f0eeffcb0c659fe6cb89a14d4a8a3c5afbdc43da4c7131",
       "original_dimensions": [
@@ -1406,7 +1460,7 @@
       "planned_path": "assets/art/dandol/song-akina-1.webp",
       "status": "ready",
       "implemented": true,
-      "published": false,
+      "published": true,
       "source_file": "output/dandol-albums/song-akina-1.png",
       "source_sha256": "ccfc5b7ddb235ed2934286b0d822dd18e95f5cf3dd02bc2aff01cb4d72a7f7ec",
       "original_dimensions": [
@@ -1434,7 +1488,7 @@
       "planned_path": "assets/art/dandol/song-akina-2.webp",
       "status": "ready",
       "implemented": true,
-      "published": false,
+      "published": true,
       "source_file": "output/dandol-albums/song-akina-2.png",
       "source_sha256": "f2693c1e3f745c7d320135f59cc1be717f6bc1d78cecabddcdc6cc1917ebff9a",
       "original_dimensions": [
@@ -1462,7 +1516,7 @@
       "planned_path": "assets/art/dandol/song-akina-3.webp",
       "status": "ready",
       "implemented": true,
-      "published": false,
+      "published": true,
       "source_file": "output/dandol-albums/song-akina-3.png",
       "source_sha256": "0c0bef3c938f98138174d841943321c798e7e5929ce30751d48faa8e8c884a01",
       "original_dimensions": [
@@ -1490,7 +1544,7 @@
       "planned_path": "assets/art/dandol/event-akina.webp",
       "status": "ready",
       "implemented": true,
-      "published": false,
+      "published": true,
       "source_file": "output/dandol-albums/event-akina.png",
       "source_sha256": "48aa36e21b5343484b14d27925392e4687255b9f6906a6f439f74d839319ad40",
       "original_dimensions": [
@@ -1518,7 +1572,7 @@
       "planned_path": "assets/art/dandol/song-moe-1.webp",
       "status": "ready",
       "implemented": true,
-      "published": false,
+      "published": true,
       "source_file": "output/dandol-albums/song-moe-1.png",
       "source_sha256": "be591ef9a4e81a1115815153ef6cc18e173973204d966a9963e68498a4556cbc",
       "original_dimensions": [
@@ -1546,7 +1600,7 @@
       "planned_path": "assets/art/dandol/song-moe-2.webp",
       "status": "ready",
       "implemented": true,
-      "published": false,
+      "published": true,
       "source_file": "output/dandol-albums/song-moe-2.png",
       "source_sha256": "74086af2919544928ec8ae74ed7256be8687aa5bc1ef27043688de161cecf210",
       "original_dimensions": [
@@ -1574,7 +1628,7 @@
       "planned_path": "assets/art/dandol/song-moe-3.webp",
       "status": "ready",
       "implemented": true,
-      "published": false,
+      "published": true,
       "source_file": "output/dandol-albums/song-moe-3.png",
       "source_sha256": "a6929b9729cd398a8fc11bdc3d066042fd7f4748f4de2c6bbe22440b001fe6a9",
       "original_dimensions": [
@@ -1602,7 +1656,7 @@
       "planned_path": "assets/art/dandol/event-moe.webp",
       "status": "ready",
       "implemented": true,
-      "published": false,
+      "published": true,
       "source_file": "output/dandol-albums/event-moe.png",
       "source_sha256": "72b124afd868eb3cda11ead4a68b972964fa16ccc6501b0bb74cd008357236a6",
       "original_dimensions": [
@@ -1630,7 +1684,7 @@
       "planned_path": "assets/art/dandol/song-machi-1.webp",
       "status": "ready",
       "implemented": true,
-      "published": false,
+      "published": true,
       "source_file": "output/dandol-albums/song-machi-1.png",
       "source_sha256": "edc8fa55cc58059e89639e6d60bb458f658149c405d5a032fbe08fbc51a0d74c",
       "original_dimensions": [
@@ -1658,7 +1712,7 @@
       "planned_path": "assets/art/dandol/song-machi-2.webp",
       "status": "ready",
       "implemented": true,
-      "published": false,
+      "published": true,
       "source_file": "output/dandol-albums/song-machi-2.png",
       "source_sha256": "cd1db3a162fe876c51a86e6a515255a2a992bc1790d0397acda79840addd2d24",
       "original_dimensions": [
@@ -1686,7 +1740,7 @@
       "planned_path": "assets/art/dandol/song-machi-3.webp",
       "status": "ready",
       "implemented": true,
-      "published": false,
+      "published": true,
       "source_file": "output/dandol-albums/song-machi-3.png",
       "source_sha256": "d99d69f361754472fb9b3e97f060ee6e35d99be06d5d7695ce40b74e42017298",
       "original_dimensions": [
@@ -1714,7 +1768,7 @@
       "planned_path": "assets/art/dandol/event-machi.webp",
       "status": "ready",
       "implemented": true,
-      "published": false,
+      "published": true,
       "source_file": "output/dandol-albums/event-machi.png",
       "source_sha256": "9730927063fe85bf7a92cac2e943f8b53956e174b9132bf26d862ce8b58b4692",
       "original_dimensions": [
@@ -1742,7 +1796,7 @@
       "planned_path": "assets/art/dandol/song-mimizuku-1.webp",
       "status": "ready",
       "implemented": true,
-      "published": false,
+      "published": true,
       "source_file": "output/dandol-albums/song-mimizuku-1.png",
       "source_sha256": "95eb624adbda616630347f99d36cb2a93a95482224e3f998cc4e08d0288f534a",
       "original_dimensions": [
@@ -1770,7 +1824,7 @@
       "planned_path": "assets/art/dandol/song-mimizuku-2.webp",
       "status": "ready",
       "implemented": true,
-      "published": false,
+      "published": true,
       "source_file": "output/dandol-albums/song-mimizuku-2.png",
       "source_sha256": "977a5692df71e6e9ffda519b781809e51937aa285df5b7f47e4caec340347b40",
       "original_dimensions": [
@@ -1798,7 +1852,7 @@
       "planned_path": "assets/art/dandol/song-mimizuku-3.webp",
       "status": "ready",
       "implemented": true,
-      "published": false,
+      "published": true,
       "source_file": "output/dandol-albums/song-mimizuku-3.png",
       "source_sha256": "68b007d53039f988e141f56a7c6aa4ab4bf8b8dce99f1fad486b17ff21b53d16",
       "original_dimensions": [
@@ -1826,7 +1880,7 @@
       "planned_path": "assets/art/dandol/event-mimizuku.webp",
       "status": "ready",
       "implemented": true,
-      "published": false,
+      "published": true,
       "source_file": "output/dandol-albums/event-mimizuku.png",
       "source_sha256": "ba7696bf7b876d26f00e7c1dc2faeb87c2756abbfff8d7ceefd1c5cf5ff899cd",
       "original_dimensions": [
@@ -1854,7 +1908,7 @@
       "planned_path": "assets/art/dandol/song-ayame-1.webp",
       "status": "ready",
       "implemented": true,
-      "published": false,
+      "published": true,
       "source_file": "output/dandol-albums/song-ayame-1.png",
       "source_sha256": "c3789aa9e08ba12a5aab7a3054a51472864d23d8112f5c20e960b7400d5ce6d7",
       "original_dimensions": [
@@ -1882,7 +1936,7 @@
       "planned_path": "assets/art/dandol/song-ayame-2.webp",
       "status": "ready",
       "implemented": true,
-      "published": false,
+      "published": true,
       "source_file": "output/dandol-albums/song-ayame-2.png",
       "source_sha256": "d80e522391e04cf07bed71c0d552c8175e609576b0345c745e6f55b64934c8bb",
       "original_dimensions": [
@@ -1910,7 +1964,7 @@
       "planned_path": "assets/art/dandol/song-ayame-3.webp",
       "status": "ready",
       "implemented": true,
-      "published": false,
+      "published": true,
       "source_file": "output/dandol-albums/song-ayame-3.png",
       "source_sha256": "0823cfd1b6db2e28b88484f6a579683835c2d1e7aa4db5eb7c75381956bb3750",
       "original_dimensions": [
@@ -1938,7 +1992,7 @@
       "planned_path": "assets/art/dandol/event-ayame.webp",
       "status": "ready",
       "implemented": true,
-      "published": false,
+      "published": true,
       "source_file": "output/dandol-albums/event-ayame.png",
       "source_sha256": "0610fa4d4aafe52ce66395ed24d31f898c32e29aa2c14340d46fd5931ee636b4",
       "original_dimensions": [
@@ -1966,7 +2020,7 @@
       "planned_path": "assets/art/dandol/song-fukurou-1.webp",
       "status": "ready",
       "implemented": true,
-      "published": false,
+      "published": true,
       "source_file": "output/dandol-albums/song-fukurou-1.png",
       "source_sha256": "a14edc73e15066d418c10f2648c105227f7c4a3c1b15ce5d31e5783cd071446e",
       "original_dimensions": [
@@ -1994,7 +2048,7 @@
       "planned_path": "assets/art/dandol/song-fukurou-2.webp",
       "status": "ready",
       "implemented": true,
-      "published": false,
+      "published": true,
       "source_file": "output/dandol-albums/song-fukurou-2.png",
       "source_sha256": "f32aed2e2c99258b68164c4a2ffe610175989bfd94d34c54e7d62ba92811a6e6",
       "original_dimensions": [
@@ -2022,7 +2076,7 @@
       "planned_path": "assets/art/dandol/song-fukurou-3.webp",
       "status": "ready",
       "implemented": true,
-      "published": false,
+      "published": true,
       "source_file": "output/dandol-albums/song-fukurou-3.png",
       "source_sha256": "84ef17b6f9ed629531d8768febea5338b5be08eaa5cd2c81c3555bcab8c536e9",
       "original_dimensions": [
@@ -2050,7 +2104,7 @@
       "planned_path": "assets/art/dandol/event-fukurou.webp",
       "status": "ready",
       "implemented": true,
-      "published": false,
+      "published": true,
       "source_file": "output/dandol-albums/event-fukurou.png",
       "source_sha256": "2146ca7644702b1d93c7b59075153944f74bf087a10a9b78715fc339395a53cd",
       "original_dimensions": [
@@ -2078,7 +2132,7 @@
       "planned_path": "assets/art/dandol/song-shiro-1.webp",
       "status": "ready",
       "implemented": true,
-      "published": false,
+      "published": true,
       "source_file": "output/dandol-albums/song-shiro-1.png",
       "source_sha256": "87adc1b7db987a14aa6b70a5a95422950d97e61223985da363e74eca7f140724",
       "original_dimensions": [
@@ -2106,7 +2160,7 @@
       "planned_path": "assets/art/dandol/song-shiro-2.webp",
       "status": "ready",
       "implemented": true,
-      "published": false,
+      "published": true,
       "source_file": "output/dandol-albums/song-shiro-2.png",
       "source_sha256": "abf2bd0b29670bbd4589965f07615796a533bbaf52bc616a5b47995018cbe8be",
       "original_dimensions": [
@@ -2134,7 +2188,7 @@
       "planned_path": "assets/art/dandol/song-shiro-3.webp",
       "status": "ready",
       "implemented": true,
-      "published": false,
+      "published": true,
       "source_file": "output/dandol-albums/song-shiro-3.png",
       "source_sha256": "4d596c540540ea232ba45b1a780eb6591e0429125a791d63f10151a785b6c829",
       "original_dimensions": [
@@ -2162,7 +2216,7 @@
       "planned_path": "assets/art/dandol/event-shiro.webp",
       "status": "ready",
       "implemented": true,
-      "published": false,
+      "published": true,
       "source_file": "output/dandol-albums/event-shiro.png",
       "source_sha256": "14d3023eef1512c4c9ef37b8cde8c630c7722ca8d3b1c4d7a32a0ddc870e85d3",
       "original_dimensions": [
@@ -2190,7 +2244,7 @@
       "planned_path": "assets/art/dandol/song-natsume-1.webp",
       "status": "ready",
       "implemented": true,
-      "published": false,
+      "published": true,
       "source_file": "output/dandol-albums/song-natsume-1.png",
       "source_sha256": "08d08a99490f25b3cb4811ffdde3bef45fea554de2ce5e8f51349aa206d6e3c1",
       "original_dimensions": [
@@ -2218,7 +2272,7 @@
       "planned_path": "assets/art/dandol/song-natsume-2.webp",
       "status": "ready",
       "implemented": true,
-      "published": false,
+      "published": true,
       "source_file": "output/dandol-albums/song-natsume-2.png",
       "source_sha256": "290a1a1a8bd75249178d1231ce5d2beaedba70000d485fc73a966cfe7db87a66",
       "original_dimensions": [
@@ -2246,7 +2300,7 @@
       "planned_path": "assets/art/dandol/song-natsume-3.webp",
       "status": "ready",
       "implemented": true,
-      "published": false,
+      "published": true,
       "source_file": "output/dandol-albums/song-natsume-3.png",
       "source_sha256": "1cd0f2a902f96b849549c1f13e7e6984eca278ac699a0ea1215d80db0c328c72",
       "original_dimensions": [
@@ -2274,7 +2328,7 @@
       "planned_path": "assets/art/dandol/event-natsume.webp",
       "status": "ready",
       "implemented": true,
-      "published": false,
+      "published": true,
       "source_file": "output/dandol-albums/event-natsume.png",
       "source_sha256": "80adb8f50977809a7b10b04cb5b851af2994f02d617aecf86098bd2a233603c1",
       "original_dimensions": [
@@ -2302,7 +2356,7 @@
       "planned_path": "assets/art/dandol/song-hibiki-1.webp",
       "status": "ready",
       "implemented": true,
-      "published": false,
+      "published": true,
       "source_file": "output/dandol-albums/song-hibiki-1.png",
       "source_sha256": "89c1c1c762c4c4ebefcd8b688514abf3021e96bba6eb0126ff69ebba500c4b84",
       "original_dimensions": [
@@ -2330,7 +2384,7 @@
       "planned_path": "assets/art/dandol/song-hibiki-2.webp",
       "status": "ready",
       "implemented": true,
-      "published": false,
+      "published": true,
       "source_file": "output/dandol-albums/song-hibiki-2.png",
       "source_sha256": "12184b3632fc560bb6fa268801b469c1ed5c3ee63a651bda6ec862d6a33cf397",
       "original_dimensions": [
@@ -2358,7 +2412,7 @@
       "planned_path": "assets/art/dandol/song-hibiki-3.webp",
       "status": "ready",
       "implemented": true,
-      "published": false,
+      "published": true,
       "source_file": "output/dandol-albums/song-hibiki-3.png",
       "source_sha256": "04152ad98f44a6ab4458d76f5d249a834023466594c2b38139aa2dc058c43013",
       "original_dimensions": [
@@ -2386,7 +2440,7 @@
       "planned_path": "assets/art/dandol/event-hibiki.webp",
       "status": "ready",
       "implemented": true,
-      "published": false,
+      "published": true,
       "source_file": "output/dandol-albums/event-hibiki.png",
       "source_sha256": "4a55dd8a12fdb1ad67d192e4a05276fcd7f2b97edfd61f46520fd0f690cae3ef",
       "original_dimensions": [
@@ -2414,7 +2468,7 @@
       "planned_path": "assets/art/dandol/song-misa-1.webp",
       "status": "ready",
       "implemented": true,
-      "published": false,
+      "published": true,
       "source_file": "output/dandol-albums/song-misa-1.png",
       "source_sha256": "e3e4be402b3bdf39e46b31a35bde74d1bd381cce976dbce841bb0f576aa9b5b4",
       "original_dimensions": [
@@ -2442,7 +2496,7 @@
       "planned_path": "assets/art/dandol/song-misa-2.webp",
       "status": "ready",
       "implemented": true,
-      "published": false,
+      "published": true,
       "source_file": "output/dandol-albums/song-misa-2.png",
       "source_sha256": "d64df3df6aa90947b27f89376cea086e561f2f9aa6481c166a30569590214285",
       "original_dimensions": [
@@ -2470,7 +2524,7 @@
       "planned_path": "assets/art/dandol/song-misa-3.webp",
       "status": "ready",
       "implemented": true,
-      "published": false,
+      "published": true,
       "source_file": "output/dandol-albums/song-misa-3.png",
       "source_sha256": "c44d02ff1b92b93b451429b8bdcaca74fcbbb79111f88a8420443c549daf8e2a",
       "original_dimensions": [
@@ -2498,7 +2552,7 @@
       "planned_path": "assets/art/dandol/event-misa.webp",
       "status": "ready",
       "implemented": true,
-      "published": false,
+      "published": true,
       "source_file": "output/dandol-albums/event-misa.png",
       "source_sha256": "e1480a4015c5f95b287872549517f1f8b9355ec6853929ce49262965d0841818",
       "original_dimensions": [
@@ -2526,7 +2580,7 @@
       "planned_path": "assets/art/dandol/song-miyabi-1.webp",
       "status": "ready",
       "implemented": true,
-      "published": false,
+      "published": true,
       "source_file": "output/dandol-albums/song-miyabi-1.png",
       "source_sha256": "2fc31b82c06699adff6d9854c452063f9d96258e7bd9bb7e3ebd2d6e7f5f161d",
       "original_dimensions": [
@@ -2554,7 +2608,7 @@
       "planned_path": "assets/art/dandol/song-miyabi-2.webp",
       "status": "ready",
       "implemented": true,
-      "published": false,
+      "published": true,
       "source_file": "output/dandol-albums/song-miyabi-2.png",
       "source_sha256": "15b6ee35b12dda97dc648dda658ac8399df214482fd01cebaa971095ee689d0d",
       "original_dimensions": [
@@ -2582,7 +2636,7 @@
       "planned_path": "assets/art/dandol/song-miyabi-3.webp",
       "status": "ready",
       "implemented": true,
-      "published": false,
+      "published": true,
       "source_file": "output/dandol-albums/song-miyabi-3.png",
       "source_sha256": "410d4e28e812e40a0c6024633447abced71f91c58cecf1f00c2d5b615d427a9e",
       "original_dimensions": [
@@ -2610,7 +2664,7 @@
       "planned_path": "assets/art/dandol/event-miyabi.webp",
       "status": "ready",
       "implemented": true,
-      "published": false,
+      "published": true,
       "source_file": "output/dandol-albums/event-miyabi.png",
       "source_sha256": "51aa01ab8410b27afc230fb80a8c0cd607551f709976176db9e64be694363846",
       "original_dimensions": [
@@ -2638,7 +2692,7 @@
       "planned_path": "assets/art/dandol/song-shio-1.webp",
       "status": "ready",
       "implemented": true,
-      "published": false,
+      "published": true,
       "source_file": "output/dandol-albums/song-shio-1.png",
       "source_sha256": "da065cf4f2b80c3ba0de87fabb0936790a0416fde858306f8116ac28701f757d",
       "original_dimensions": [
@@ -2666,7 +2720,7 @@
       "planned_path": "assets/art/dandol/song-shio-2.webp",
       "status": "ready",
       "implemented": true,
-      "published": false,
+      "published": true,
       "source_file": "output/dandol-albums/song-shio-2.png",
       "source_sha256": "1a73af74514e36c77a5d31302494232dc96fc11bfd33352872c3c7f25494dcbb",
       "original_dimensions": [
@@ -2694,7 +2748,7 @@
       "planned_path": "assets/art/dandol/song-shio-3.webp",
       "status": "ready",
       "implemented": true,
-      "published": false,
+      "published": true,
       "source_file": "output/dandol-albums/song-shio-3.png",
       "source_sha256": "6fb30b437ec46feb5e125004c633d578c8f7645a0d88d7544fa49ca7b932fa24",
       "original_dimensions": [
@@ -2722,7 +2776,7 @@
       "planned_path": "assets/art/dandol/event-shio.webp",
       "status": "ready",
       "implemented": true,
-      "published": false,
+      "published": true,
       "source_file": "output/dandol-albums/event-shio.png",
       "source_sha256": "4f41e5565a379c13358a53b3d5a76b31324fb56e4260da43e054e4916aa38960",
       "original_dimensions": [
@@ -2750,7 +2804,7 @@
       "planned_path": "assets/art/dandol/song-kono-1.webp",
       "status": "ready",
       "implemented": true,
-      "published": false,
+      "published": true,
       "source_file": "output/dandol-albums/song-kono-1.png",
       "source_sha256": "aabc7d924a8c62bee0c692d7e42f43ffcf8b664a4a4940947682c51bd4ba3f79",
       "original_dimensions": [
@@ -2778,7 +2832,7 @@
       "planned_path": "assets/art/dandol/song-kono-2.webp",
       "status": "ready",
       "implemented": true,
-      "published": false,
+      "published": true,
       "source_file": "output/dandol-albums/song-kono-2.png",
       "source_sha256": "1320383c73d9ee462c9c911fcafe5f7bb01e5f73bc12a79eb37c574b086ce56c",
       "original_dimensions": [
@@ -2806,7 +2860,7 @@
       "planned_path": "assets/art/dandol/song-kono-3.webp",
       "status": "ready",
       "implemented": true,
-      "published": false,
+      "published": true,
       "source_file": "output/dandol-albums/song-kono-3.png",
       "source_sha256": "d00e9df8af672db5d769be1a9b69e8b8440b8fb20ad5b81f4581c3302ca1e034",
       "original_dimensions": [
@@ -2834,7 +2888,7 @@
       "planned_path": "assets/art/dandol/event-kono.webp",
       "status": "ready",
       "implemented": true,
-      "published": false,
+      "published": true,
       "source_file": "output/dandol-albums/event-kono.png",
       "source_sha256": "f67126236692e0617fe6ba53ebb6f1d23e270e65e4b04974c290cb3526f2834d",
       "original_dimensions": [
@@ -2862,7 +2916,7 @@
       "planned_path": "assets/art/dandol/song-chie-1.webp",
       "status": "ready",
       "implemented": true,
-      "published": false,
+      "published": true,
       "source_file": "output/dandol-albums/song-chie-1.png",
       "source_sha256": "d7a904410ea13bf2411bfe52627c3360fc3cf3a8f59c7dbb6c5594f6c1027abc",
       "original_dimensions": [
@@ -2890,7 +2944,7 @@
       "planned_path": "assets/art/dandol/song-chie-2.webp",
       "status": "ready",
       "implemented": true,
-      "published": false,
+      "published": true,
       "source_file": "output/dandol-albums/song-chie-2.png",
       "source_sha256": "c8415f9d3452845ebed7c4f2659fae654d3145df5300463d8222ebce6f94d80a",
       "original_dimensions": [
@@ -2918,7 +2972,7 @@
       "planned_path": "assets/art/dandol/song-chie-3.webp",
       "status": "ready",
       "implemented": true,
-      "published": false,
+      "published": true,
       "source_file": "output/dandol-albums/song-chie-3.png",
       "source_sha256": "a755883ec89ba5333136af46373b10b6c681921fe7201cc2b142c95750498a9f",
       "original_dimensions": [
@@ -2946,7 +3000,7 @@
       "planned_path": "assets/art/dandol/event-chie.webp",
       "status": "ready",
       "implemented": true,
-      "published": false,
+      "published": true,
       "source_file": "output/dandol-albums/event-chie.png",
       "source_sha256": "96f2f23c07dbee52fd37d7bc56d0fbf1aeb125d9180ba1e2b1e0061305266f6a",
       "original_dimensions": [
@@ -2974,7 +3028,7 @@
       "planned_path": "assets/art/dandol/song-hakka-1.webp",
       "status": "ready",
       "implemented": true,
-      "published": false,
+      "published": true,
       "source_file": "output/dandol-albums/song-hakka-1.png",
       "source_sha256": "f31f54af9eaf121b9d3c5f5958f62b22e6e01117f78c0423a70312bf6738c29e",
       "original_dimensions": [
@@ -3002,7 +3056,7 @@
       "planned_path": "assets/art/dandol/song-hakka-2.webp",
       "status": "ready",
       "implemented": true,
-      "published": false,
+      "published": true,
       "source_file": "output/dandol-albums/song-hakka-2.png",
       "source_sha256": "9d864ac3267bc6a73a29dbf50fe5946069b24aa51f652b9b9f53a226aa28e4ec",
       "original_dimensions": [
@@ -3030,7 +3084,7 @@
       "planned_path": "assets/art/dandol/song-hakka-3.webp",
       "status": "ready",
       "implemented": true,
-      "published": false,
+      "published": true,
       "source_file": "output/dandol-albums/song-hakka-3.png",
       "source_sha256": "abe1c8b63d0b7a92bf2c6a3e90ddead29ffd476efcc1cdd47bce305f5461b085",
       "original_dimensions": [
@@ -3058,7 +3112,7 @@
       "planned_path": "assets/art/dandol/event-hakka.webp",
       "status": "ready",
       "implemented": true,
-      "published": false,
+      "published": true,
       "source_file": "output/dandol-albums/event-hakka.png",
       "source_sha256": "878f611455d23543552f296bef567530aab9b191b5af4b40bf3c8ffbc46cc9c5",
       "original_dimensions": [
@@ -3086,7 +3140,7 @@
       "planned_path": "assets/art/dandol/song-mitsuha-1.webp",
       "status": "ready",
       "implemented": true,
-      "published": false,
+      "published": true,
       "source_file": "output/dandol-albums/song-mitsuha-1.png",
       "source_sha256": "f12203e0bbbc04a3406de962c69b9a9315e4645767bd90de8701994356a62e1c",
       "original_dimensions": [
@@ -3114,7 +3168,7 @@
       "planned_path": "assets/art/dandol/song-mitsuha-2.webp",
       "status": "ready",
       "implemented": true,
-      "published": false,
+      "published": true,
       "source_file": "output/dandol-albums/song-mitsuha-2.png",
       "source_sha256": "583bf448ef155b45f94e79af2ffc6735184668d1868ef18ac0639df2222de0ca",
       "original_dimensions": [
@@ -3142,7 +3196,7 @@
       "planned_path": "assets/art/dandol/song-mitsuha-3.webp",
       "status": "ready",
       "implemented": true,
-      "published": false,
+      "published": true,
       "source_file": "output/dandol-albums/song-mitsuha-3.png",
       "source_sha256": "e4505d3880bac176f2b6e2933ac66ae1532d368949e3f13786e08b56570e3f98",
       "original_dimensions": [
@@ -3170,7 +3224,7 @@
       "planned_path": "assets/art/dandol/event-mitsuha.webp",
       "status": "ready",
       "implemented": true,
-      "published": false,
+      "published": true,
       "source_file": "output/dandol-albums/event-mitsuha.png",
       "source_sha256": "a8fd41e9e79232d1a8499a2e742b6d62b4c2248f33b0c82be1ccd39a9e88ded0",
       "original_dimensions": [
@@ -3198,7 +3252,7 @@
       "planned_path": "assets/art/dandol/song-tenko-1.webp",
       "status": "ready",
       "implemented": true,
-      "published": false,
+      "published": true,
       "source_file": "output/dandol-albums/song-tenko-1-review-v2.png",
       "source_sha256": "d072e8f5b864a6b49f565f16af7a43c9dffa9df450b031ec5c2b2b4b84e0f7ee",
       "original_dimensions": [
@@ -3226,7 +3280,7 @@
       "planned_path": "assets/art/dandol/song-tenko-2.webp",
       "status": "ready",
       "implemented": true,
-      "published": false,
+      "published": true,
       "source_file": "output/dandol-albums/song-tenko-2-review-v2.png",
       "source_sha256": "21b4a868de1b40cd3d5a8b36cca05f568f88e77bb04d9652befacf78e8ee9278",
       "original_dimensions": [
@@ -3254,7 +3308,7 @@
       "planned_path": "assets/art/dandol/song-tenko-3.webp",
       "status": "ready",
       "implemented": true,
-      "published": false,
+      "published": true,
       "source_file": "output/dandol-albums/song-tenko-3-review-v2.png",
       "source_sha256": "4c412c5d941d803d48c7a5138523ee5bde77b2f3436f2503b5a0def418d0e0f1",
       "original_dimensions": [
@@ -3282,7 +3336,7 @@
       "planned_path": "assets/art/dandol/event-tenko.webp",
       "status": "ready",
       "implemented": true,
-      "published": false,
+      "published": true,
       "source_file": "output/dandol-albums/event-tenko-review-v2.png",
       "source_sha256": "5d7d5c1d25c1eb9f15392fcf8b23f22646e00381f205e924b12750cd67f6fc1f",
       "original_dimensions": [
@@ -3310,7 +3364,7 @@
       "planned_path": "assets/art/dandol/song-mitama-1.webp",
       "status": "ready",
       "implemented": true,
-      "published": false,
+      "published": true,
       "source_file": "output/dandol-albums/song-mitama-1.png",
       "source_sha256": "b82bfc928eaa061f746eb3b4c994da1fb3e68e5fbe2af6a10bba8934bee86ab3",
       "original_dimensions": [
@@ -3338,7 +3392,7 @@
       "planned_path": "assets/art/dandol/song-mitama-2.webp",
       "status": "ready",
       "implemented": true,
-      "published": false,
+      "published": true,
       "source_file": "output/dandol-albums/song-mitama-2.png",
       "source_sha256": "6a6804493a6c3273280aea5eb57e2b8e3291cdbf5080625d210d19c05a1206fe",
       "original_dimensions": [
@@ -3366,7 +3420,7 @@
       "planned_path": "assets/art/dandol/song-mitama-3.webp",
       "status": "ready",
       "implemented": true,
-      "published": false,
+      "published": true,
       "source_file": "output/dandol-albums/song-mitama-3.png",
       "source_sha256": "16492cd048d98a53901a2b3eac7af1cf4f08fc283ea3278166fc3716d9ca0d99",
       "original_dimensions": [
@@ -3394,7 +3448,7 @@
       "planned_path": "assets/art/dandol/event-mitama.webp",
       "status": "ready",
       "implemented": true,
-      "published": false,
+      "published": true,
       "source_file": "output/dandol-albums/event-mitama.png",
       "source_sha256": "6fd84b2ba049d01a2340e02a14f905bb871d627c7288b84e5df5e410a6bd080d",
       "original_dimensions": [
@@ -3422,7 +3476,7 @@
       "planned_path": "assets/art/dandol/song-kana-1.webp",
       "status": "ready",
       "implemented": true,
-      "published": false,
+      "published": true,
       "source_file": "output/dandol-albums/song-kana-1.png",
       "source_sha256": "449ea3f62cfb8bd643335a91d542991f0e18514f9661979855cb3c968d1a0bbf",
       "original_dimensions": [
@@ -3450,7 +3504,7 @@
       "planned_path": "assets/art/dandol/song-kana-2.webp",
       "status": "ready",
       "implemented": true,
-      "published": false,
+      "published": true,
       "source_file": "output/dandol-albums/song-kana-2.png",
       "source_sha256": "56a9d6202b8392d44bf5d378ed1a19e7ce0786c2527f8de56f3cd2b80af05094",
       "original_dimensions": [
@@ -3478,7 +3532,7 @@
       "planned_path": "assets/art/dandol/song-kana-3.webp",
       "status": "ready",
       "implemented": true,
-      "published": false,
+      "published": true,
       "source_file": "output/dandol-albums/song-kana-3.png",
       "source_sha256": "cc26d7810915078a12f412797c0384c24d3c353e7b2304525cb6acdc2172f11c",
       "original_dimensions": [
@@ -3506,7 +3560,7 @@
       "planned_path": "assets/art/dandol/event-kana.webp",
       "status": "ready",
       "implemented": true,
-      "published": false,
+      "published": true,
       "source_file": "output/dandol-albums/event-kana.png",
       "source_sha256": "18556cc3865d90df884b3dcae62cb9fa69fafef744cd8d3e97d14c1b07051fbd",
       "original_dimensions": [
@@ -3534,7 +3588,7 @@
       "planned_path": "assets/art/dandol/song-chitose-1.webp",
       "status": "ready",
       "implemented": true,
-      "published": false,
+      "published": true,
       "source_file": "output/dandol-albums/song-chitose-1-review-v2.png",
       "source_sha256": "061d3c99a60d6af5868879c633913161ac4f4b9fd551188081ae19d90ddfb3ae",
       "original_dimensions": [
@@ -3562,7 +3616,7 @@
       "planned_path": "assets/art/dandol/song-chitose-2.webp",
       "status": "ready",
       "implemented": true,
-      "published": false,
+      "published": true,
       "source_file": "output/dandol-albums/song-chitose-2-review-v2.png",
       "source_sha256": "e44ccbbc3ac62acd4555c55f259b8b98f04d2835bffcc3129e9568f591c66101",
       "original_dimensions": [
@@ -3590,7 +3644,7 @@
       "planned_path": "assets/art/dandol/song-chitose-3.webp",
       "status": "ready",
       "implemented": true,
-      "published": false,
+      "published": true,
       "source_file": "output/dandol-albums/song-chitose-3-review-v2.png",
       "source_sha256": "529333e4324f609b1ee04d7fe0553aa025877626167fcc911bec6463ea0bc87d",
       "original_dimensions": [
@@ -3618,7 +3672,7 @@
       "planned_path": "assets/art/dandol/event-chitose.webp",
       "status": "ready",
       "implemented": true,
-      "published": false,
+      "published": true,
       "source_file": "output/dandol-albums/event-chitose-review-v2.png",
       "source_sha256": "329c540f4394291cf58c9746a4a622596653bf00e3dcb4ce0543ce66eac5c31e",
       "original_dimensions": [
@@ -3646,7 +3700,7 @@
       "planned_path": "assets/art/dandol/song-kokone-1.webp",
       "status": "ready",
       "implemented": true,
-      "published": false,
+      "published": true,
       "source_file": "output/dandol-albums/song-kokone-1.png",
       "source_sha256": "921ea800d547237a786706cea943a62c6a08c878ff6c61e453f211e5c5726573",
       "original_dimensions": [
@@ -3674,7 +3728,7 @@
       "planned_path": "assets/art/dandol/song-kokone-2.webp",
       "status": "ready",
       "implemented": true,
-      "published": false,
+      "published": true,
       "source_file": "output/dandol-albums/song-kokone-2.png",
       "source_sha256": "0072c593a52161f357932f88069c169a742047f78c601960ff4a385fdbf5ce85",
       "original_dimensions": [
@@ -3702,7 +3756,7 @@
       "planned_path": "assets/art/dandol/song-kokone-3.webp",
       "status": "ready",
       "implemented": true,
-      "published": false,
+      "published": true,
       "source_file": "output/dandol-albums/song-kokone-3.png",
       "source_sha256": "a9be78be5fa5a8ae1e45f35903d2cd7301b59cad0583d512ddc41b0f62117da2",
       "original_dimensions": [
@@ -3730,7 +3784,7 @@
       "planned_path": "assets/art/dandol/event-kokone.webp",
       "status": "ready",
       "implemented": true,
-      "published": false,
+      "published": true,
       "source_file": "output/dandol-albums/event-kokone.png",
       "source_sha256": "e3178d544d83ef7b2b685a9723dc0fb7d9464bf17873716683f21cc9ac4b2eb3",
       "original_dimensions": [
@@ -3758,7 +3812,7 @@
       "planned_path": "assets/art/dandol/song-riri-1.webp",
       "status": "ready",
       "implemented": true,
-      "published": false,
+      "published": true,
       "source_file": "output/dandol-albums/song-riri-1.png",
       "source_sha256": "f100ec21298856768d3015c9b39ae7e552a2537c5e18bbd74a32679bf0a2dcaa",
       "original_dimensions": [
@@ -3786,7 +3840,7 @@
       "planned_path": "assets/art/dandol/song-riri-2.webp",
       "status": "ready",
       "implemented": true,
-      "published": false,
+      "published": true,
       "source_file": "output/dandol-albums/song-riri-2.png",
       "source_sha256": "9df35c0cc5dd0e2fa346885d7ed6222bc5f7c3deedbeeb27046011cd1dd15a87",
       "original_dimensions": [
@@ -3814,7 +3868,7 @@
       "planned_path": "assets/art/dandol/song-riri-3.webp",
       "status": "ready",
       "implemented": true,
-      "published": false,
+      "published": true,
       "source_file": "output/dandol-albums/song-riri-3.png",
       "source_sha256": "718d3ae9fda86580e8ccbe5fe4d9086ebdb0cfe01a99f2d6c473148fa9e78669",
       "original_dimensions": [
@@ -3842,7 +3896,7 @@
       "planned_path": "assets/art/dandol/event-riri.webp",
       "status": "ready",
       "implemented": true,
-      "published": false,
+      "published": true,
       "source_file": "output/dandol-albums/event-riri.png",
       "source_sha256": "ef1bfd9fbffa2ec433565747d23c96d173eaab64188466a57f5f49ae2ba833bb",
       "original_dimensions": [
@@ -3870,7 +3924,7 @@
       "planned_path": "assets/art/dandol/song-rai-1.webp",
       "status": "ready",
       "implemented": true,
-      "published": false,
+      "published": true,
       "source_file": "output/dandol-albums/song-rai-1.png",
       "source_sha256": "f896fc97e130fc1c70265a02075b6484bd210dc731e6c7a371154c1fe54d26bb",
       "original_dimensions": [
@@ -3898,7 +3952,7 @@
       "planned_path": "assets/art/dandol/song-rai-2.webp",
       "status": "ready",
       "implemented": true,
-      "published": false,
+      "published": true,
       "source_file": "output/dandol-albums/song-rai-2.png",
       "source_sha256": "bbc32874a5b42a72a11d3ac47e4a56309b44be5c923d477b95ff31a9a7d72cc7",
       "original_dimensions": [
@@ -3926,7 +3980,7 @@
       "planned_path": "assets/art/dandol/song-rai-3.webp",
       "status": "ready",
       "implemented": true,
-      "published": false,
+      "published": true,
       "source_file": "output/dandol-albums/song-rai-3.png",
       "source_sha256": "39394dee473a9452fd562821772fd2a6dcd2f708d75f40a0916b499379a58eca",
       "original_dimensions": [
@@ -3954,7 +4008,7 @@
       "planned_path": "assets/art/dandol/event-rai.webp",
       "status": "ready",
       "implemented": true,
-      "published": false,
+      "published": true,
       "source_file": "output/dandol-albums/event-rai.png",
       "source_sha256": "b4b26513ca314f5e453582c5da0c96ee408c815c1f042d6071338e7cca7bbba0",
       "original_dimensions": [
@@ -3982,7 +4036,7 @@
       "planned_path": "assets/art/dandol/song-kazuna-1.webp",
       "status": "ready",
       "implemented": true,
-      "published": false,
+      "published": true,
       "source_file": "output/dandol-albums/song-kazuna-1.png",
       "source_sha256": "54b5d2c46be6bd217ac5edecc7b8100ce28521fa705f12a40b7b97ae5438ab38",
       "original_dimensions": [
@@ -4010,7 +4064,7 @@
       "planned_path": "assets/art/dandol/song-kazuna-2.webp",
       "status": "ready",
       "implemented": true,
-      "published": false,
+      "published": true,
       "source_file": "output/dandol-albums/song-kazuna-2.png",
       "source_sha256": "89b617eda4e5f08dcc26c3ee5c02dfba48d8fbadc600de31de51eca37ba46729",
       "original_dimensions": [
@@ -4038,7 +4092,7 @@
       "planned_path": "assets/art/dandol/song-kazuna-3.webp",
       "status": "ready",
       "implemented": true,
-      "published": false,
+      "published": true,
       "source_file": "output/dandol-albums/song-kazuna-3.png",
       "source_sha256": "fc93679494119d453217452f6f19b40d6f4994979de2442f1d6fe56c595f87ca",
       "original_dimensions": [
@@ -4066,7 +4120,7 @@
       "planned_path": "assets/art/dandol/event-kazuna.webp",
       "status": "ready",
       "implemented": true,
-      "published": false,
+      "published": true,
       "source_file": "output/dandol-albums/event-kazuna.png",
       "source_sha256": "c1f1859a2c2084394ee73dfc692e900a47115ced03c095f3082a84221e860a0f",
       "original_dimensions": [
@@ -4094,7 +4148,7 @@
       "planned_path": "assets/art/dandol/song-hana-1.webp",
       "status": "ready",
       "implemented": true,
-      "published": false,
+      "published": true,
       "source_file": "output/dandol-albums/song-hana-1.png",
       "source_sha256": "5221c5c4a16407cd5394c017687c54e645a5b11243bc3d08f015e73364f86729",
       "original_dimensions": [
@@ -4122,7 +4176,7 @@
       "planned_path": "assets/art/dandol/song-hana-2.webp",
       "status": "ready",
       "implemented": true,
-      "published": false,
+      "published": true,
       "source_file": "output/dandol-albums/song-hana-2.png",
       "source_sha256": "1d53ec2df0734950d6153501eb5e53569d85547f3dde97061244c4a5ec3844f6",
       "original_dimensions": [
@@ -4150,7 +4204,7 @@
       "planned_path": "assets/art/dandol/song-hana-3.webp",
       "status": "ready",
       "implemented": true,
-      "published": false,
+      "published": true,
       "source_file": "output/dandol-albums/song-hana-3.png",
       "source_sha256": "1157b5be7955b9717e40b4eb4a7eeccb5b2a8eb5cf78934ddb09ce66db123699",
       "original_dimensions": [
@@ -4178,7 +4232,7 @@
       "planned_path": "assets/art/dandol/event-hana.webp",
       "status": "ready",
       "implemented": true,
-      "published": false,
+      "published": true,
       "source_file": "output/dandol-albums/event-hana.png",
       "source_sha256": "8949241c52431194a4501882f6df7f95df0eb9703e4cb04f1090b79e4304292a",
       "original_dimensions": [
@@ -4206,7 +4260,7 @@
       "planned_path": "assets/art/dandol/song-yuu-1.webp",
       "status": "ready",
       "implemented": true,
-      "published": false,
+      "published": true,
       "source_file": "output/dandol-albums/song-yuu-1.png",
       "source_sha256": "9e22429abec3a82fbbe0c0b0d618aef231580b55621ff2f75f4e2c8e7c1a45bc",
       "original_dimensions": [
@@ -4234,7 +4288,7 @@
       "planned_path": "assets/art/dandol/song-yuu-2.webp",
       "status": "ready",
       "implemented": true,
-      "published": false,
+      "published": true,
       "source_file": "output/dandol-albums/song-yuu-2.png",
       "source_sha256": "3ce1e37744a9a9ab3c71b2b8a401b638f7fcaad0a6472a4b2347a5ee8ba79daa",
       "original_dimensions": [
@@ -4262,7 +4316,7 @@
       "planned_path": "assets/art/dandol/song-yuu-3.webp",
       "status": "ready",
       "implemented": true,
-      "published": false,
+      "published": true,
       "source_file": "output/dandol-albums/song-yuu-3.png",
       "source_sha256": "4b4dd85e5cbd946b71d609d75337c244789ba5c6df0531808325fc7cc2bd4eec",
       "original_dimensions": [
@@ -4290,7 +4344,7 @@
       "planned_path": "assets/art/dandol/event-yuu.webp",
       "status": "ready",
       "implemented": true,
-      "published": false,
+      "published": true,
       "source_file": "output/dandol-albums/event-yuu.png",
       "source_sha256": "e0a32b104e50207db44f900904dcb919735ae1c39befe3e21f08ac1f1cd45293",
       "original_dimensions": [
@@ -4318,7 +4372,7 @@
       "planned_path": "assets/art/dandol/song-mio-1.webp",
       "status": "ready",
       "implemented": true,
-      "published": false,
+      "published": true,
       "source_file": "output/dandol-albums/song-mio-1.png",
       "source_sha256": "d0a529478b401572400441f2e4ac21687514a3dfe667ae21809406961a21ae1c",
       "original_dimensions": [
@@ -4346,7 +4400,7 @@
       "planned_path": "assets/art/dandol/song-mio-2.webp",
       "status": "ready",
       "implemented": true,
-      "published": false,
+      "published": true,
       "source_file": "output/dandol-albums/song-mio-2.png",
       "source_sha256": "cca64a844928fe819a0cdb4c3eaf323206ee218e5835258e153c8a58cb669091",
       "original_dimensions": [
@@ -4374,7 +4428,7 @@
       "planned_path": "assets/art/dandol/song-mio-3.webp",
       "status": "ready",
       "implemented": true,
-      "published": false,
+      "published": true,
       "source_file": "output/dandol-albums/song-mio-3.png",
       "source_sha256": "8e2babdd3f2b8c76df4983de66933978855668589e5a4793a8f61b9ba3afc0a8",
       "original_dimensions": [
@@ -4402,7 +4456,7 @@
       "planned_path": "assets/art/dandol/event-mio.webp",
       "status": "ready",
       "implemented": true,
-      "published": false,
+      "published": true,
       "source_file": "output/dandol-albums/event-mio.png",
       "source_sha256": "08667f7f0d16ee07a1b9c527f2baaa5751568853e801738e168fa6fd0271d0d3",
       "original_dimensions": [
@@ -4430,7 +4484,7 @@
       "planned_path": "assets/art/dandol/song-chris-1.webp",
       "status": "ready",
       "implemented": true,
-      "published": false,
+      "published": true,
       "source_file": "output/dandol-albums/song-chris-1.png",
       "source_sha256": "a4efe3e16620d3e735e9db35a8ed71828d883fce6826910d61556f5810b91021",
       "original_dimensions": [
@@ -4458,7 +4512,7 @@
       "planned_path": "assets/art/dandol/song-chris-2.webp",
       "status": "ready",
       "implemented": true,
-      "published": false,
+      "published": true,
       "source_file": "output/dandol-albums/song-chris-2.png",
       "source_sha256": "449da917e63c55a31c0fd7e05019ba8a976a56df80fc1af1c89947937f4cc0a2",
       "original_dimensions": [
@@ -4486,7 +4540,7 @@
       "planned_path": "assets/art/dandol/song-chris-3.webp",
       "status": "ready",
       "implemented": true,
-      "published": false,
+      "published": true,
       "source_file": "output/dandol-albums/song-chris-3.png",
       "source_sha256": "9ed83e62e2e318cb77b51ad426da5f7c825aee7785a4c9666cfe334872e27e1b",
       "original_dimensions": [
@@ -4514,7 +4568,7 @@
       "planned_path": "assets/art/dandol/event-chris.webp",
       "status": "ready",
       "implemented": true,
-      "published": false,
+      "published": true,
       "source_file": "output/dandol-albums/event-chris.png",
       "source_sha256": "1b0f5989c38e785d9cb4236c9c4eda8ba6160e4d1f054cc530c8fca6ca1cdce8",
       "original_dimensions": [
@@ -4542,7 +4596,7 @@
       "planned_path": "assets/art/dandol/song-nitro-1.webp",
       "status": "ready",
       "implemented": true,
-      "published": false,
+      "published": true,
       "source_file": "output/dandol-albums/song-nitro-1.png",
       "source_sha256": "7125b267f4fea3943d46834d0d183574da3d91fa0ceee6153e29761f42084bfa",
       "original_dimensions": [
@@ -4570,7 +4624,7 @@
       "planned_path": "assets/art/dandol/song-nitro-2.webp",
       "status": "ready",
       "implemented": true,
-      "published": false,
+      "published": true,
       "source_file": "output/dandol-albums/song-nitro-2.png",
       "source_sha256": "c7134212130b5f87f3fa083a8cb0eceb1a495adbe606ff10fbffab06e26d6491",
       "original_dimensions": [
@@ -4598,7 +4652,7 @@
       "planned_path": "assets/art/dandol/song-nitro-3.webp",
       "status": "ready",
       "implemented": true,
-      "published": false,
+      "published": true,
       "source_file": "output/dandol-albums/song-nitro-3.png",
       "source_sha256": "53e3b961f27b34a45ba90926cbc43badfd55126e20557558fe962d59ec960cd5",
       "original_dimensions": [
@@ -4626,7 +4680,7 @@
       "planned_path": "assets/art/dandol/event-nitro.webp",
       "status": "ready",
       "implemented": true,
-      "published": false,
+      "published": true,
       "source_file": "output/dandol-albums/event-nitro.png",
       "source_sha256": "8e60a80a9bff13159f0f8d1912e70ec9fc5b68cd316fd29e65656fe89d7f6907",
       "original_dimensions": [
@@ -4654,7 +4708,7 @@
       "planned_path": "assets/art/dandol/song-homura-1.webp",
       "status": "ready",
       "implemented": true,
-      "published": false,
+      "published": true,
       "source_file": "output/dandol-albums/song-homura-1.png",
       "source_sha256": "80b7163c91418fbede81a897bb247362cdff68c5c946b812f5e0afd0b1025ec9",
       "original_dimensions": [
@@ -4682,7 +4736,7 @@
       "planned_path": "assets/art/dandol/song-homura-2.webp",
       "status": "ready",
       "implemented": true,
-      "published": false,
+      "published": true,
       "source_file": "output/dandol-albums/song-homura-2.png",
       "source_sha256": "8f4a7c471b5c1ea397ee6839b737f7563475742976db871c512762d3d8fa6e57",
       "original_dimensions": [
@@ -4710,7 +4764,7 @@
       "planned_path": "assets/art/dandol/song-homura-3.webp",
       "status": "ready",
       "implemented": true,
-      "published": false,
+      "published": true,
       "source_file": "output/dandol-albums/song-homura-3.png",
       "source_sha256": "60929e2c038df3f30a554da9bf1604b82a13daa56d2296b9dfeeee8f1257d9ff",
       "original_dimensions": [
@@ -4738,7 +4792,7 @@
       "planned_path": "assets/art/dandol/event-homura.webp",
       "status": "ready",
       "implemented": true,
-      "published": false,
+      "published": true,
       "source_file": "output/dandol-albums/event-homura.png",
       "source_sha256": "eefd57061ce0a2c9ef48f7707da34c00a86a795c8df0c1df5c0d8e21f22618a6",
       "original_dimensions": [
@@ -4766,7 +4820,7 @@
       "planned_path": "assets/art/dandol/song-kagami-1.webp",
       "status": "ready",
       "implemented": true,
-      "published": false,
+      "published": true,
       "source_file": "output/dandol-albums/song-kagami-1.png",
       "source_sha256": "9f73d1bdeedd9915ec435bb814d00d5ac59e0755f1ca92aa1c7eb66255f43e05",
       "original_dimensions": [
@@ -4794,7 +4848,7 @@
       "planned_path": "assets/art/dandol/song-kagami-2.webp",
       "status": "ready",
       "implemented": true,
-      "published": false,
+      "published": true,
       "source_file": "output/dandol-albums/song-kagami-2.png",
       "source_sha256": "9527767964b5df218b54f08b320979c05b478f56494fd1ba51c5991c89a8b0a7",
       "original_dimensions": [
@@ -4822,7 +4876,7 @@
       "planned_path": "assets/art/dandol/song-kagami-3.webp",
       "status": "ready",
       "implemented": true,
-      "published": false,
+      "published": true,
       "source_file": "output/dandol-albums/song-kagami-3.png",
       "source_sha256": "d2ebe83108a6b539b63dd639a033142b38113bc6dc0278825ec26af02946ef2f",
       "original_dimensions": [
@@ -4850,7 +4904,7 @@
       "planned_path": "assets/art/dandol/event-kagami.webp",
       "status": "ready",
       "implemented": true,
-      "published": false,
+      "published": true,
       "source_file": "output/dandol-albums/event-kagami.png",
       "source_sha256": "c5a4edbcb3b291b53612d2e1786f0240c8c5f7f1a30c7f6aacbde72876c5300a",
       "original_dimensions": [
@@ -4878,7 +4932,7 @@
       "planned_path": "assets/art/dandol/song-sickle-1.webp",
       "status": "ready",
       "implemented": true,
-      "published": false,
+      "published": true,
       "source_file": "output/dandol-albums/song-sickle-1.png",
       "source_sha256": "2aac5ecf4a4ef9ea4bb2d08a21a17994c0369bbe8d9c170e3749f20bf007f593",
       "original_dimensions": [
@@ -4904,7 +4958,7 @@
       "planned_path": "assets/art/dandol/song-sickle-2.webp",
       "status": "ready",
       "implemented": true,
-      "published": false,
+      "published": true,
       "source_file": "output/dandol-albums/song-sickle-2.png",
       "source_sha256": "6a24f514326ce4c5231eb45bb30b20cd8a78436a1a05735f99e1fa0a56696995",
       "original_dimensions": [
@@ -4930,7 +4984,7 @@
       "planned_path": "assets/art/dandol/song-sickle-3.webp",
       "status": "ready",
       "implemented": true,
-      "published": false,
+      "published": true,
       "source_file": "output/dandol-albums/song-sickle-3.png",
       "source_sha256": "d8e97d14ebe9641f4ced5f71c372fdf6c38c73fb8c93011516c63d05f4f412c9",
       "original_dimensions": [
@@ -4956,7 +5010,7 @@
       "planned_path": "assets/art/dandol/event-sickle.webp",
       "status": "ready",
       "implemented": true,
-      "published": false,
+      "published": true,
       "source_file": "output/dandol-albums/event-sickle.png",
       "source_sha256": "89a367f492ca64adc299cc4c56a99ebda11d04f9474d3ca20274a08d58529f3c",
       "original_dimensions": [
@@ -4982,7 +5036,7 @@
       "planned_path": "assets/art/dandol/song-maimai-1.webp",
       "status": "ready",
       "implemented": true,
-      "published": false,
+      "published": true,
       "source_file": "output/dandol-albums/song-maimai-1.png",
       "source_sha256": "40f3ffa6fb8a6034c0006f1caad26ceb1a90b82249afb2563da370561412256b",
       "original_dimensions": [
@@ -5008,7 +5062,7 @@
       "planned_path": "assets/art/dandol/song-maimai-2.webp",
       "status": "ready",
       "implemented": true,
-      "published": false,
+      "published": true,
       "source_file": "output/dandol-albums/song-maimai-2.png",
       "source_sha256": "79f617ff851d389b24d9ab7a030b81dd0d16633d5cc58fdc3354a94af22d2b39",
       "original_dimensions": [
@@ -5034,7 +5088,7 @@
       "planned_path": "assets/art/dandol/song-maimai-3.webp",
       "status": "ready",
       "implemented": true,
-      "published": false,
+      "published": true,
       "source_file": "output/dandol-albums/song-maimai-3.png",
       "source_sha256": "55602438f6366fea9711956b47e52cacf85a9b1a03c989f2d4553098a90ead27",
       "original_dimensions": [
@@ -5060,7 +5114,7 @@
       "planned_path": "assets/art/dandol/event-maimai.webp",
       "status": "ready",
       "implemented": true,
-      "published": false,
+      "published": true,
       "source_file": "output/dandol-albums/event-maimai.png",
       "source_sha256": "047f8b02b3dd7ea137ea1b2ed973a3a796f82cc3c5fae25845cee057e655856f",
       "original_dimensions": [
@@ -5086,7 +5140,7 @@
       "planned_path": "assets/art/dandol/song-ichiru-1.webp",
       "status": "ready",
       "implemented": true,
-      "published": false,
+      "published": true,
       "source_file": "output/dandol-albums/song-ichiru-1.png",
       "source_sha256": "fe77ecd1467cc69446d4e23ccd9bc4cba3962d319ef51cd92102c5a9ee27690b",
       "original_dimensions": [
@@ -5112,7 +5166,7 @@
       "planned_path": "assets/art/dandol/song-ichiru-2.webp",
       "status": "ready",
       "implemented": true,
-      "published": false,
+      "published": true,
       "source_file": "output/dandol-albums/song-ichiru-2.png",
       "source_sha256": "1193df480abd2a91d7356e915d98612942379888f67a2a14c4f1a80cb4594988",
       "original_dimensions": [
@@ -5138,7 +5192,7 @@
       "planned_path": "assets/art/dandol/song-ichiru-3.webp",
       "status": "ready",
       "implemented": true,
-      "published": false,
+      "published": true,
       "source_file": "output/dandol-albums/song-ichiru-3.png",
       "source_sha256": "9a384bb1d9f06b8caad476aef2288a2d3bd4e73c1cc2c4f7fd96cb467a2df0ca",
       "original_dimensions": [
@@ -5164,7 +5218,7 @@
       "planned_path": "assets/art/dandol/event-ichiru.webp",
       "status": "ready",
       "implemented": true,
-      "published": false,
+      "published": true,
       "source_file": "output/dandol-albums/event-ichiru.png",
       "source_sha256": "9b71dd7ad08ad256cccd144d95123e22efeff7ce23a8d32d0540a776443c3293",
       "original_dimensions": [
@@ -5190,7 +5244,7 @@
       "planned_path": "assets/art/dandol/song-hataori-1.webp",
       "status": "ready",
       "implemented": true,
-      "published": false,
+      "published": true,
       "source_file": "output/dandol-albums/song-hataori-1.png",
       "source_sha256": "d3586f22195dfdc3fdb31f17482897a7e99915a7085478be7770cd2cfa2ea298",
       "original_dimensions": [
@@ -5216,7 +5270,7 @@
       "planned_path": "assets/art/dandol/song-hataori-2.webp",
       "status": "ready",
       "implemented": true,
-      "published": false,
+      "published": true,
       "source_file": "output/dandol-albums/song-hataori-2.png",
       "source_sha256": "bedbf3141459d51b3e2e6b38d329285e039d69769a824c8bc10f1ac76c6df2b0",
       "original_dimensions": [
@@ -5242,7 +5296,7 @@
       "planned_path": "assets/art/dandol/song-hataori-3.webp",
       "status": "ready",
       "implemented": true,
-      "published": false,
+      "published": true,
       "source_file": "output/dandol-albums/song-hataori-3.png",
       "source_sha256": "28e9d35ea5a65e6bfa31d5a3100015e8bdaf6e070117d3471550f61b76318ff6",
       "original_dimensions": [
@@ -5268,7 +5322,7 @@
       "planned_path": "assets/art/dandol/event-hataori.webp",
       "status": "ready",
       "implemented": true,
-      "published": false,
+      "published": true,
       "source_file": "output/dandol-albums/event-hataori.png",
       "source_sha256": "fee5a1f91d0d02f1d12cd801aa3a6ea4151cbdb6fb905766551363171e079324",
       "original_dimensions": [
@@ -5294,7 +5348,7 @@
       "planned_path": "assets/art/dandol/song-mimino-1.webp",
       "status": "ready",
       "implemented": true,
-      "published": false,
+      "published": true,
       "source_file": "output/dandol-albums/song-mimino-1.png",
       "source_sha256": "05be6eafc10bf56fc25ad17174464482197e7fdbf8672c5f537d885478410d7a",
       "original_dimensions": [
@@ -5320,7 +5374,7 @@
       "planned_path": "assets/art/dandol/song-mimino-2.webp",
       "status": "ready",
       "implemented": true,
-      "published": false,
+      "published": true,
       "source_file": "output/dandol-albums/song-mimino-2.png",
       "source_sha256": "0b8ba38e17f685fe6481feb14daf850fadc2d312f962d9df4b364efcdbedb58c",
       "original_dimensions": [
@@ -5346,7 +5400,7 @@
       "planned_path": "assets/art/dandol/song-mimino-3.webp",
       "status": "ready",
       "implemented": true,
-      "published": false,
+      "published": true,
       "source_file": "output/dandol-albums/song-mimino-3.png",
       "source_sha256": "8d4e9944bf034576a52688af0b1f9c038ed102386eefba876fa9bfe2d3b37ff6",
       "original_dimensions": [
@@ -5372,7 +5426,7 @@
       "planned_path": "assets/art/dandol/event-mimino.webp",
       "status": "ready",
       "implemented": true,
-      "published": false,
+      "published": true,
       "source_file": "output/dandol-albums/event-mimino.png",
       "source_sha256": "943aae8c0d59a06ebc0e1536226db0c018d860a0915d88553a3dc87fed17e094",
       "original_dimensions": [
@@ -5398,7 +5452,7 @@
       "planned_path": "assets/art/dandol/song-ageha-1.webp",
       "status": "ready",
       "implemented": true,
-      "published": false,
+      "published": true,
       "source_file": "output/dandol-albums/song-ageha-1.png",
       "source_sha256": "b3c6d942a3a3acb91039146acff08954e377c468665e573302fe56a6ab2603ac",
       "original_dimensions": [
@@ -5424,7 +5478,7 @@
       "planned_path": "assets/art/dandol/song-ageha-2.webp",
       "status": "ready",
       "implemented": true,
-      "published": false,
+      "published": true,
       "source_file": "output/dandol-albums/song-ageha-2.png",
       "source_sha256": "2f4f31e5d9ca335833f5b135dc328877ea1a07ad6ad024863809058488b4f185",
       "original_dimensions": [
@@ -5450,7 +5504,7 @@
       "planned_path": "assets/art/dandol/song-ageha-3.webp",
       "status": "ready",
       "implemented": true,
-      "published": false,
+      "published": true,
       "source_file": "output/dandol-albums/song-ageha-3.png",
       "source_sha256": "cb329bd1b4b56607568a03887aac99563b98a484f069542b32da8d454df08806",
       "original_dimensions": [
@@ -5476,7 +5530,7 @@
       "planned_path": "assets/art/dandol/event-ageha.webp",
       "status": "ready",
       "implemented": true,
-      "published": false,
+      "published": true,
       "source_file": "output/dandol-albums/event-ageha.png",
       "source_sha256": "548b67e605d2b7034071db7ee8c6903ed49cbc66a44695a72577afd4d22d00c7",
       "original_dimensions": [
@@ -5502,7 +5556,7 @@
       "planned_path": "assets/art/dandol/song-queen-1.webp",
       "status": "ready",
       "implemented": true,
-      "published": false,
+      "published": true,
       "source_file": "output/dandol-albums/song-queen-1.png",
       "source_sha256": "84509e41c4e557d4be757968be215a6e002e37ca23e1cfdb1f273072710112ba",
       "original_dimensions": [
@@ -5528,7 +5582,7 @@
       "planned_path": "assets/art/dandol/song-queen-2.webp",
       "status": "ready",
       "implemented": true,
-      "published": false,
+      "published": true,
       "source_file": "output/dandol-albums/song-queen-2.png",
       "source_sha256": "49368fde06a14d4749d2d76576891fec34a6037ce274b4cebcbd50164de0ae06",
       "original_dimensions": [
@@ -5554,7 +5608,7 @@
       "planned_path": "assets/art/dandol/song-queen-3.webp",
       "status": "ready",
       "implemented": true,
-      "published": false,
+      "published": true,
       "source_file": "output/dandol-albums/song-queen-3.png",
       "source_sha256": "82381d9a5582122904d24f3b651b6b293501aa5fae3320d1cff3febaa945d3c2",
       "original_dimensions": [
@@ -5580,7 +5634,7 @@
       "planned_path": "assets/art/dandol/event-queen.webp",
       "status": "ready",
       "implemented": true,
-      "published": false,
+      "published": true,
       "source_file": "output/dandol-albums/event-queen.png",
       "source_sha256": "1d4a6a692447519da8c82ec65baaec91c92dd4efff37c43366befdab078e2021",
       "original_dimensions": [
@@ -5606,7 +5660,7 @@
       "planned_path": "assets/art/dandol/song-nanaho-1.webp",
       "status": "ready",
       "implemented": true,
-      "published": false,
+      "published": true,
       "source_file": "output/dandol-albums/song-nanaho-1.png",
       "source_sha256": "cc886efc2203a34995669728b4285160692161773f5f630b61227be17587f9cb",
       "original_dimensions": [
@@ -5632,7 +5686,7 @@
       "planned_path": "assets/art/dandol/song-nanaho-2.webp",
       "status": "ready",
       "implemented": true,
-      "published": false,
+      "published": true,
       "source_file": "output/dandol-albums/song-nanaho-2.png",
       "source_sha256": "4f122a589438ad4c843697c4fc8d4ac7f19826b5de89954fcf7cd35602e692a8",
       "original_dimensions": [
@@ -5658,7 +5712,7 @@
       "planned_path": "assets/art/dandol/song-nanaho-3.webp",
       "status": "ready",
       "implemented": true,
-      "published": false,
+      "published": true,
       "source_file": "output/dandol-albums/song-nanaho-3.png",
       "source_sha256": "8f8a058510c5a8f6563eb7e612494a7772d14b32e3e4dcef575db63308a6d777",
       "original_dimensions": [
@@ -5684,7 +5738,7 @@
       "planned_path": "assets/art/dandol/event-nanaho.webp",
       "status": "ready",
       "implemented": true,
-      "published": false,
+      "published": true,
       "source_file": "output/dandol-albums/event-nanaho.png",
       "source_sha256": "eae09b328b3fd6987d520cb1391fb9f4f9e8a503fee654080251f02912a549bd",
       "original_dimensions": [
@@ -5710,7 +5764,7 @@
       "planned_path": "assets/art/dandol/song-dragon-1.webp",
       "status": "ready",
       "implemented": true,
-      "published": false,
+      "published": true,
       "source_file": "output/dandol-albums/song-dragon-1.png",
       "source_sha256": "f3754fad8f2454505d15d5d4d4afd3e538835cd7d6cd428379f8d2a9309aa09c",
       "original_dimensions": [
@@ -5736,7 +5790,7 @@
       "planned_path": "assets/art/dandol/song-dragon-2.webp",
       "status": "ready",
       "implemented": true,
-      "published": false,
+      "published": true,
       "source_file": "output/dandol-albums/song-dragon-2.png",
       "source_sha256": "b0445faf99ba23c2d7060e6f47f3fce45e1268a18b216dddd3d30dc6abef11d9",
       "original_dimensions": [
@@ -5762,7 +5816,7 @@
       "planned_path": "assets/art/dandol/song-dragon-3.webp",
       "status": "ready",
       "implemented": true,
-      "published": false,
+      "published": true,
       "source_file": "output/dandol-albums/song-dragon-3.png",
       "source_sha256": "a7718a876ded9d9640171727d4f8339526f1deead701a182cf7138a41d0db18e",
       "original_dimensions": [
@@ -5788,7 +5842,7 @@
       "planned_path": "assets/art/dandol/event-dragon.webp",
       "status": "ready",
       "implemented": true,
-      "published": false,
+      "published": true,
       "source_file": "output/dandol-albums/event-dragon.png",
       "source_sha256": "92011997804c69e136586c5d1a25d21d2a6ef05068d93b6457dc5bad4283eb77",
       "original_dimensions": [
@@ -5814,7 +5868,7 @@
       "planned_path": "assets/art/dandol/song-iehime-1.webp",
       "status": "ready",
       "implemented": true,
-      "published": false,
+      "published": true,
       "source_file": "output/dandol-albums/song-iehime-1.png",
       "source_sha256": "2ad4a55c6860d97656f345c8ad24debe1f86bcc05793a270a14a5022cb9ba9be",
       "original_dimensions": [
@@ -5840,7 +5894,7 @@
       "planned_path": "assets/art/dandol/song-iehime-2.webp",
       "status": "ready",
       "implemented": true,
-      "published": false,
+      "published": true,
       "source_file": "output/dandol-albums/song-iehime-2.png",
       "source_sha256": "7097c49d22fa2639575a0146ae9210979bddd1dacae74bbce4c1a28749a3d305",
       "original_dimensions": [
@@ -5866,7 +5920,7 @@
       "planned_path": "assets/art/dandol/song-iehime-3.webp",
       "status": "ready",
       "implemented": true,
-      "published": false,
+      "published": true,
       "source_file": "output/dandol-albums/song-iehime-3.png",
       "source_sha256": "aeebb26aa1ae9705a4647ca11da4e29bd21fbd15523b97814ff2d300bd27877a",
       "original_dimensions": [
@@ -5892,7 +5946,7 @@
       "planned_path": "assets/art/dandol/event-iehime.webp",
       "status": "ready",
       "implemented": true,
-      "published": false,
+      "published": true,
       "source_file": "output/dandol-albums/event-iehime.png",
       "source_sha256": "34b66bec67496dbb4bd2605eef81418b735d05da49756f3d90f9fa34774d44ee",
       "original_dimensions": [
@@ -5918,7 +5972,7 @@
       "planned_path": "assets/art/dandol/song-hotaru-1.webp",
       "status": "ready",
       "implemented": true,
-      "published": false,
+      "published": true,
       "source_file": "output/dandol-albums/song-hotaru-1.png",
       "source_sha256": "1946fe8e8acfaafd4db0797032f0e380a68bba810eee38df62c8e843866b3494",
       "original_dimensions": [
@@ -5944,7 +5998,7 @@
       "planned_path": "assets/art/dandol/song-hotaru-2.webp",
       "status": "ready",
       "implemented": true,
-      "published": false,
+      "published": true,
       "source_file": "output/dandol-albums/song-hotaru-2.png",
       "source_sha256": "8d1dc44df5883fbb0c3468eecef5aec939e5945f025d9b966625c5bdecf63a97",
       "original_dimensions": [
@@ -5970,7 +6024,7 @@
       "planned_path": "assets/art/dandol/song-hotaru-3.webp",
       "status": "ready",
       "implemented": true,
-      "published": false,
+      "published": true,
       "source_file": "output/dandol-albums/song-hotaru-3.png",
       "source_sha256": "c2d754dadf8444f67630d65e663135bcdda3776fc1eb7e5c93900b4eadd19599",
       "original_dimensions": [
@@ -5996,7 +6050,7 @@
       "planned_path": "assets/art/dandol/event-hotaru.webp",
       "status": "ready",
       "implemented": true,
-      "published": false,
+      "published": true,
       "source_file": "output/dandol-albums/event-hotaru.png",
       "source_sha256": "3714c3c40b4d2f787efdd3ef35a35dd52ea1b3b5fc5582b521694bc5f5cb1123",
       "original_dimensions": [
@@ -6022,7 +6076,7 @@
       "planned_path": "assets/art/dandol/song-shion-1.webp",
       "status": "ready",
       "implemented": true,
-      "published": false,
+      "published": true,
       "source_file": "output/dandol-albums/song-shion-1.png",
       "source_sha256": "dd22aa2cc6a024734c421f7a478fd9f88e7b402491e1741d15848b0073015335",
       "original_dimensions": [
@@ -6050,7 +6104,7 @@
       "planned_path": "assets/art/dandol/song-shion-2.webp",
       "status": "ready",
       "implemented": true,
-      "published": false,
+      "published": true,
       "source_file": "output/dandol-albums/song-shion-2.png",
       "source_sha256": "b75d65f5ff53b6dcbc119bdd7ff7313ab242d58ac0b2d10333f8a6d2126e16da",
       "original_dimensions": [
@@ -6078,7 +6132,7 @@
       "planned_path": "assets/art/dandol/song-shion-3.webp",
       "status": "ready",
       "implemented": true,
-      "published": false,
+      "published": true,
       "source_file": "output/dandol-albums/song-shion-3.png",
       "source_sha256": "baa805b627e7f2e2bc05a68b03fa9ce3e26fd219d9304cacc6d08cc72cea2532",
       "original_dimensions": [
@@ -6106,7 +6160,7 @@
       "planned_path": "assets/art/dandol/event-shion.webp",
       "status": "ready",
       "implemented": true,
-      "published": false,
+      "published": true,
       "source_file": "output/dandol-albums/event-shion.png",
       "source_sha256": "ef5e32e6f1032557de7f683e15dfde35348ec9d128ee00fef20be58fc347f918",
       "original_dimensions": [
@@ -6134,7 +6188,7 @@
       "planned_path": "assets/art/dandol/song-madoka-1.webp",
       "status": "ready",
       "implemented": true,
-      "published": false,
+      "published": true,
       "source_file": "output/dandol-albums/song-madoka-1.png",
       "source_sha256": "0f9f9b24f731542576163ef1801d164733186d201014d2d38fc4f9da0e3e7606",
       "original_dimensions": [
@@ -6162,7 +6216,7 @@
       "planned_path": "assets/art/dandol/song-madoka-2.webp",
       "status": "ready",
       "implemented": true,
-      "published": false,
+      "published": true,
       "source_file": "output/dandol-albums/song-madoka-2.png",
       "source_sha256": "55ef4722edbe26ba5a4419ec7c0c91036aab07802e1abb275fe390c4e5ebf7f0",
       "original_dimensions": [
@@ -6190,7 +6244,7 @@
       "planned_path": "assets/art/dandol/song-madoka-3.webp",
       "status": "ready",
       "implemented": true,
-      "published": false,
+      "published": true,
       "source_file": "output/dandol-albums/song-madoka-3.png",
       "source_sha256": "ecc88da710df3aa9fd8a11b6c38ee6291a96b3479430f2d75f1c0e5c77df47c7",
       "original_dimensions": [
@@ -6218,7 +6272,7 @@
       "planned_path": "assets/art/dandol/event-madoka.webp",
       "status": "ready",
       "implemented": true,
-      "published": false,
+      "published": true,
       "source_file": "output/dandol-albums/event-madoka.png",
       "source_sha256": "b3ef5b24a875ea04aa2b98d884d14612b5620a88ba781e9c14a2ad5208a3d314",
       "original_dimensions": [
@@ -6246,7 +6300,7 @@
       "planned_path": "assets/art/dandol/song-urumi-1.webp",
       "status": "ready",
       "implemented": true,
-      "published": false,
+      "published": true,
       "source_file": "output/dandol-albums/song-urumi-1.png",
       "source_sha256": "930be6d3bd8d1a1754073a1189fa334026dd379616296e9610cbb622eb4d6389",
       "original_dimensions": [
@@ -6274,7 +6328,7 @@
       "planned_path": "assets/art/dandol/song-urumi-2.webp",
       "status": "ready",
       "implemented": true,
-      "published": false,
+      "published": true,
       "source_file": "output/dandol-albums/song-urumi-2.png",
       "source_sha256": "abb408c90c6a778c6c527c06ea112281ec0ae2ed70925cdf414178d482d18647",
       "original_dimensions": [
@@ -6302,7 +6356,7 @@
       "planned_path": "assets/art/dandol/song-urumi-3.webp",
       "status": "ready",
       "implemented": true,
-      "published": false,
+      "published": true,
       "source_file": "output/dandol-albums/song-urumi-3.png",
       "source_sha256": "7bbd4f8e77846eacba4182b07d04f3cffe367bf041e626ae710db5e7e0dc3270",
       "original_dimensions": [
@@ -6330,7 +6384,7 @@
       "planned_path": "assets/art/dandol/event-urumi.webp",
       "status": "ready",
       "implemented": true,
-      "published": false,
+      "published": true,
       "source_file": "output/dandol-albums/event-urumi.png",
       "source_sha256": "2a03316ea07a9fdb366eb55bab210f0ad665f0044ba3bbca40f9143275e1f170",
       "original_dimensions": [
@@ -6358,7 +6412,7 @@
       "planned_path": "assets/art/dandol/song-juliet-1.webp",
       "status": "ready",
       "implemented": true,
-      "published": false,
+      "published": true,
       "source_file": "output/dandol-albums/song-juliet-1.png",
       "source_sha256": "055e4092161fca07b012f859bb6f45095bfe720ef617d6f7e5418f062a0d1496",
       "original_dimensions": [
@@ -6384,7 +6438,7 @@
       "planned_path": "assets/art/dandol/song-juliet-2.webp",
       "status": "ready",
       "implemented": true,
-      "published": false,
+      "published": true,
       "source_file": "output/dandol-albums/song-juliet-2.png",
       "source_sha256": "00b0421dc8b79e7249e856cab8b5b3850706a6f7cb016e6f569d7035800ad4e7",
       "original_dimensions": [
@@ -6410,7 +6464,7 @@
       "planned_path": "assets/art/dandol/song-juliet-3.webp",
       "status": "ready",
       "implemented": true,
-      "published": false,
+      "published": true,
       "source_file": "output/dandol-albums/song-juliet-3.png",
       "source_sha256": "432d6be750fd24788f1d7faa946698d19d71170c55a805346bc922dda2a4659d",
       "original_dimensions": [
@@ -6436,7 +6490,7 @@
       "planned_path": "assets/art/dandol/event-juliet.webp",
       "status": "ready",
       "implemented": true,
-      "published": false,
+      "published": true,
       "source_file": "output/dandol-albums/event-juliet.png",
       "source_sha256": "daa6dfc7d99882e3f408b2fa32e3da928ad5977b8497d78219288090b8525d1d",
       "original_dimensions": [
@@ -6462,7 +6516,7 @@
       "planned_path": "assets/art/dandol/song-mizuchi-1.webp",
       "status": "ready",
       "implemented": true,
-      "published": false,
+      "published": true,
       "source_file": "output/dandol-albums/song-mizuchi-1.png",
       "source_sha256": "90fe2e56e65cd327706e0cf70e3c6c8581ffed540dd45dd6b1451ee3ab4bf99d",
       "original_dimensions": [
@@ -6488,7 +6542,7 @@
       "planned_path": "assets/art/dandol/song-mizuchi-2.webp",
       "status": "ready",
       "implemented": true,
-      "published": false,
+      "published": true,
       "source_file": "output/dandol-albums/song-mizuchi-2.png",
       "source_sha256": "ac2c13f81d7dfaaf0460127a0500eecdb234f478c2e15dcd463b29faa4e0c224",
       "original_dimensions": [
@@ -6514,7 +6568,7 @@
       "planned_path": "assets/art/dandol/song-mizuchi-3.webp",
       "status": "ready",
       "implemented": true,
-      "published": false,
+      "published": true,
       "source_file": "output/dandol-albums/song-mizuchi-3.png",
       "source_sha256": "2be2748a4756104be53c3a5ee243f216afdb7f97d6cf41c83e957d696f19c8e4",
       "original_dimensions": [
@@ -6540,7 +6594,7 @@
       "planned_path": "assets/art/dandol/event-mizuchi.webp",
       "status": "ready",
       "implemented": true,
-      "published": false,
+      "published": true,
       "source_file": "output/dandol-albums/event-mizuchi.png",
       "source_sha256": "91499ab54ff47d59556003af7f5051489e5e4f455261ebd8cc0fae0354a531f5",
       "original_dimensions": [
@@ -6566,7 +6620,7 @@
       "planned_path": "assets/art/dandol/song-minerva-1.webp",
       "status": "ready",
       "implemented": true,
-      "published": false,
+      "published": true,
       "source_file": "output/dandol-albums/song-minerva-1.png",
       "source_sha256": "34fe9efc4cf3917827dfe1c88af34ff6bb9faf10bf79421300a79e9980b50dec",
       "original_dimensions": [
@@ -6592,7 +6646,7 @@
       "planned_path": "assets/art/dandol/song-minerva-2.webp",
       "status": "ready",
       "implemented": true,
-      "published": false,
+      "published": true,
       "source_file": "output/dandol-albums/song-minerva-2.png",
       "source_sha256": "d75480bbf35262d2ca9874a46993374bcd91e7793b8ee506aff647e70d45f56e",
       "original_dimensions": [
@@ -6618,7 +6672,7 @@
       "planned_path": "assets/art/dandol/song-minerva-3.webp",
       "status": "ready",
       "implemented": true,
-      "published": false,
+      "published": true,
       "source_file": "output/dandol-albums/song-minerva-3.png",
       "source_sha256": "15e3d7eafc187521b98776fac28a1340d746335399e18620857918541d6dce7a",
       "original_dimensions": [
@@ -6644,7 +6698,7 @@
       "planned_path": "assets/art/dandol/event-minerva.webp",
       "status": "ready",
       "implemented": true,
-      "published": false,
+      "published": true,
       "source_file": "output/dandol-albums/event-minerva.png",
       "source_sha256": "8f1028145a3feaa8d39009e5c8f27ba87707b0ef388dcf9b15be2e609f87edad",
       "original_dimensions": [
@@ -6658,5 +6712,6 @@
       ],
       "bytes": 280606
     }
-  ]
+  ],
+  "published_commit": "1151c7a3ec057fa3a9f63fe5fb37d90ae7b0a55b"
 }

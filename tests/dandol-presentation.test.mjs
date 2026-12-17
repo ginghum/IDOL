@@ -25,9 +25,11 @@ for(const [id,alias] of Object.entries(data.characters)){
   for(const key of ['vol','fan','need'])assert.equal(shown[key],original[key]);
   assert.equal(artworkSource('song-'+id+'-'+n),DANDOL_ARTWORK['song-'+id+'-'+n]);
  }
- for(const text of [alias.name,alias.short,alias.skillName,alias.event,...alias.songs])assert.equal(presentationText(text),text,'Accepted text remains intact: '+text);
+ for(const text of [alias.name,alias.short,alias.skillName,alias.event,alias.theme,...alias.songs])assert.equal(presentationText(text),text,'Accepted text remains intact: '+text);
  assert.equal(presentationText(presentationText(IDOL.CHAR[id].skill)),presentationText(IDOL.CHAR[id].skill),'Nested projection is stable: '+id);
 }
+assert.equal(presentationText('青春・豪華・100円'),'青春・豪華・100円');
+assert.equal(presentationText('春がメンバーなら1PT'),'触出がメンバーなら1PT');
 assert.equal(FAN.dream.name,'奥様ファン');assert.equal(FAN.local.name,'従属者');
 assert.equal(presentationText('愛情・経験・刺激・家族'), '積立・勇気・反撃・認定');
 assert.equal(costLabel(EVENTS.mizuchi),'任意7メモリー（蛟採用時は5枚）');

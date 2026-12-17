@@ -1558,9 +1558,9 @@ for(const [key,title] of Object.entries(DANDOL_TITLES)){
  const [kind,id]=key.split('-');if(kind==='lottery')DANDOL_REPLACEMENTS.set(IDOL.LOTTERY[id].name,title);
 }
 // Protect complete accepted names/titles during repeated nested rendering.
-const DANDOL_PROTECTED=new Set([...DANDOL_REPLACEMENTS.values(),...Object.values(DANDOL).flatMap(a=>[a.name,a.short,a.skillName,a.event,...a.songs])]);
+const DANDOL_PROTECTED=new Set([...DANDOL_REPLACEMENTS.values(),...Object.values(DANDOL).flatMap(a=>[a.name,a.short,a.skillName,a.event,a.theme,...a.songs])]);
 const presentationEscape=s=>s.replace(/[.*+?^${}()|[\]\\]/g,'\\$&');
-const DANDOL_PATTERN=new RegExp([...new Set([...DANDOL_PROTECTED,...DANDOL_REPLACEMENTS.keys()])].sort((a,b)=>b.length-a.length).map(word=>presentationEscape(word)+(word.length===1&&!DANDOL_PROTECTED.has(word)?'(?=$|[\\s、。・「」『』（）()：:/]|は|が|を|の|に|と|で|も|本人|スキル|採用|以外|専用|編成|使用|参加|通常|楽曲|限定|FAN|VOL)':'')).join('|'),'g');
+const DANDOL_PATTERN=new RegExp([...new Set([...DANDOL_PROTECTED,...DANDOL_REPLACEMENTS.keys()])].sort((a,b)=>b.length-a.length).map(word=>(word.length===1&&!DANDOL_PROTECTED.has(word)?'(?<![一-龯々0-9])':'')+presentationEscape(word)+(word.length===1&&!DANDOL_PROTECTED.has(word)?'(?=$|[\\s、。・「」『』（）()：:/]|は|が|を|の|に|と|で|も|本人|スキル|採用|以外|専用|編成|使用|参加|通常|楽曲|限定|FAN|VOL)':'')).join('|'),'g');
 function presentationText(value,mode=playerPresentation(presentationPlayer)){
  if(typeof value!=='string'||mode!=='dandol')return value;
  return value.replace(DANDOL_PATTERN,word=>DANDOL_PROTECTED.has(word)?word:DANDOL_REPLACEMENTS.get(word)||word);
