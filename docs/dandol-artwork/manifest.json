@@ -12,8 +12,8 @@
     "crop": false
   },
   "counts": {
-    "ready": 187,
-    "not-created": 19,
+    "ready": 190,
+    "not-created": 16,
     "generated-unrecovered": 10
   },
   "portraits": [
@@ -5525,11 +5525,23 @@
       "slot": 2,
       "artwork_key": "song-queen-2",
       "title": "内緒のドールハウス",
-      "path": null,
+      "path": "assets/art/dandol/song-queen-2.webp",
       "planned_path": "assets/art/dandol/song-queen-2.webp",
-      "status": "not-created",
+      "status": "ready",
       "implemented": false,
-      "published": false
+      "published": false,
+      "source_file": "output/dandol-albums/song-queen-2.png",
+      "source_sha256": "49368fde06a14d4749d2d76576891fec34a6037ce274b4cebcbd50164de0ae06",
+      "original_dimensions": [
+        1254,
+        1254
+      ],
+      "sha256": "cac309fe68b0b2ccf1989e2f7d53dd772b7d5669b2378df38c277e07df1fcb0a",
+      "dimensions": [
+        800,
+        800
+      ],
+      "bytes": 216096
     },
     {
       "owner": "queen",
@@ -5539,11 +5551,23 @@
       "slot": 3,
       "artwork_key": "song-queen-3",
       "title": "小さな勇気の仕立て屋さん",
-      "path": null,
+      "path": "assets/art/dandol/song-queen-3.webp",
       "planned_path": "assets/art/dandol/song-queen-3.webp",
-      "status": "not-created",
+      "status": "ready",
       "implemented": false,
-      "published": false
+      "published": false,
+      "source_file": "output/dandol-albums/song-queen-3.png",
+      "source_sha256": "82381d9a5582122904d24f3b651b6b293501aa5fae3320d1cff3febaa945d3c2",
+      "original_dimensions": [
+        1254,
+        1254
+      ],
+      "sha256": "b8bbc5afc90fb23738b3f95a05301ea50b61a4bdf956ebdbe30f797fa665be32",
+      "dimensions": [
+        800,
+        800
+      ],
+      "bytes": 236720
     },
     {
       "owner": "queen",
@@ -5553,11 +5577,23 @@
       "slot": null,
       "artwork_key": "event-queen",
       "title": "黄色いリボンの約束",
-      "path": null,
+      "path": "assets/art/dandol/event-queen.webp",
       "planned_path": "assets/art/dandol/event-queen.webp",
-      "status": "not-created",
+      "status": "ready",
       "implemented": false,
-      "published": false
+      "published": false,
+      "source_file": "output/dandol-albums/event-queen.png",
+      "source_sha256": "1d4a6a692447519da8c82ec65baaec91c92dd4efff37c43366befdab078e2021",
+      "original_dimensions": [
+        1254,
+        1254
+      ],
+      "sha256": "833659e7f0edbe80d591ff4397ebddcf57663deaffeda5d551cdf0cae6d1a3f9",
+      "dimensions": [
+        800,
+        800
+      ],
+      "bytes": 233582
     },
     {
       "owner": "nanaho",
