@@ -12,8 +12,8 @@
     "crop": false
   },
   "counts": {
-    "ready": 162,
-    "not-created": 44,
+    "ready": 166,
+    "not-created": 40,
     "generated-unrecovered": 10
   },
   "portraits": [
@@ -4873,11 +4873,23 @@
       "slot": 1,
       "artwork_key": "song-sickle-1",
       "title": "夢見心地",
-      "path": null,
+      "path": "assets/art/dandol/song-sickle-1.webp",
       "planned_path": "assets/art/dandol/song-sickle-1.webp",
-      "status": "not-created",
+      "status": "ready",
       "implemented": false,
-      "published": false
+      "published": false,
+      "source_file": "output/dandol-albums/song-sickle-1.png",
+      "source_sha256": "2aac5ecf4a4ef9ea4bb2d08a21a17994c0369bbe8d9c170e3749f20bf007f593",
+      "original_dimensions": [
+        1254,
+        1254
+      ],
+      "sha256": "f130002c37c5fb14ba6b8b8d3cbfef869b65348b9b7ac1ac614b9fdc53d877eb",
+      "dimensions": [
+        800,
+        800
+      ],
+      "bytes": 172410
     },
     {
       "owner": "sickle",
@@ -4887,11 +4899,23 @@
       "slot": 2,
       "artwork_key": "song-sickle-2",
       "title": "百年先の花束",
-      "path": null,
+      "path": "assets/art/dandol/song-sickle-2.webp",
       "planned_path": "assets/art/dandol/song-sickle-2.webp",
-      "status": "not-created",
+      "status": "ready",
       "implemented": false,
-      "published": false
+      "published": false,
+      "source_file": "output/dandol-albums/song-sickle-2.png",
+      "source_sha256": "6a24f514326ce4c5231eb45bb30b20cd8a78436a1a05735f99e1fa0a56696995",
+      "original_dimensions": [
+        1254,
+        1254
+      ],
+      "sha256": "2a2c423fa8987237fbd59d91ee20f6c036845d6917d9c767cdc17a603ce75e1e",
+      "dimensions": [
+        800,
+        800
+      ],
+      "bytes": 256384
     },
     {
       "owner": "sickle",
@@ -4901,11 +4925,23 @@
       "slot": 3,
       "artwork_key": "song-sickle-3",
       "title": "麗しき紳士の舞踏会",
-      "path": null,
+      "path": "assets/art/dandol/song-sickle-3.webp",
       "planned_path": "assets/art/dandol/song-sickle-3.webp",
-      "status": "not-created",
+      "status": "ready",
       "implemented": false,
-      "published": false
+      "published": false,
+      "source_file": "output/dandol-albums/song-sickle-3.png",
+      "source_sha256": "d8e97d14ebe9641f4ced5f71c372fdf6c38c73fb8c93011516c63d05f4f412c9",
+      "original_dimensions": [
+        1254,
+        1254
+      ],
+      "sha256": "3c137e57e0692103fa73bcc4c7bfff8b6293b28df5ac2e616f102833564df682",
+      "dimensions": [
+        800,
+        800
+      ],
+      "bytes": 225590
     },
     {
       "owner": "sickle",
@@ -4915,11 +4951,23 @@
       "slot": null,
       "artwork_key": "event-sickle",
       "title": "青薔薇宮殿ロイヤルウェディング",
-      "path": null,
+      "path": "assets/art/dandol/event-sickle.webp",
       "planned_path": "assets/art/dandol/event-sickle.webp",
-      "status": "not-created",
+      "status": "ready",
       "implemented": false,
-      "published": false
+      "published": false,
+      "source_file": "output/dandol-albums/event-sickle.png",
+      "source_sha256": "89a367f492ca64adc299cc4c56a99ebda11d04f9474d3ca20274a08d58529f3c",
+      "original_dimensions": [
+        1254,
+        1254
+      ],
+      "sha256": "aacff4490fe652243ea8fadfc2094447a6c5dfde03036e0d272efe7ac931c4d8",
+      "dimensions": [
+        800,
+        800
+      ],
+      "bytes": 281270
     },
     {
       "owner": "maimai",
