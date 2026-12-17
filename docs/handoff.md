@@ -1,5 +1,11 @@
 # IDOL 作業引き継ぎ
 
+## 2026-12-18 巳凪立ち絵の眼鏡を除去
+
+- ユーザー依頼によりidol-agehaの眼鏡のみを除去。最初の生成では細線が残り、再度局所修正して目元を拡大確認。眼鏡の縁・ブリッジ・つるのない版を採用。顔・髪・衣装・全身ポーズは維持。
+- 原寸PNGはoutput/dandol-portraits/idol-ageha-no-glasses.png。配信用WebP・manifestのハッシュ・portrait-overrides・監査の解消状況を更新。生成ツールで作成、Pillowデコードとサイズ確認成功。
+- 素材ブランチassets/dandol-album-preparation-20261217へ保存。ゲーム組み込み・mainマージ・公開は今回未実施。実装では卯月と巳凪のportrait-overridesを必ず反映する。
+
 ## 2026-12-18 DANDOL全289画像の手足を再確認
 
 - 立ち絵54・楽曲イベント216・特殊19枚を一覧27枚で目視し、14候補を個別拡大。明確な余分な腕・手や接続破綻は発見せず。詳細は dandol-artwork/anatomy-audit-20261218.md と同JSON。細部の完全保証ではない。

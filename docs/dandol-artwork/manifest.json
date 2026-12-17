@@ -573,8 +573,9 @@
         1024,
         1536
       ],
-      "sha256": "4d3cadcdb4678929d800f01ec4f2c0ede22a74082aa8470536e188d46c21c442",
-      "status": "implemented"
+      "sha256": "f7976f67948841da4b8365cd2bea9e3c96d655fa4e17c9d4bb5d6a04f6906157",
+      "status": "implemented",
+      "source_file": "output/dandol-portraits/idol-ageha-no-glasses.png"
     },
     {
       "owner": "queen",

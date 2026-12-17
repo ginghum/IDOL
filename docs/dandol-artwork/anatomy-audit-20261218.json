@@ -14,7 +14,9 @@
     {
       "key": "idol-ageha",
       "finding": "巳凪の立ち絵に眼鏡が残存",
-      "status": "未修正"
+      "status": "修整済み",
+      "resolved_at": "2026-12-18",
+      "replacement_sha256": "f7976f67948841da4b8365cd2bea9e3c96d655fa4e17c9d4bb5d6a04f6906157"
     }
   ],
   "assets": [
@@ -4354,5 +4356,11 @@
       "review": "一覧目視",
       "limb_finding": "明らかな腕・手の増殖や接続破綻を認めず"
     }
-  ]
+  ],
+  "post_audit_revision": {
+    "key": "idol-ageha",
+    "sha256": "f7976f67948841da4b8365cd2bea9e3c96d655fa4e17c9d4bb5d6a04f6906157",
+    "reason": "眼鏡除去",
+    "face_enlargement_checked": true
+  }
 }

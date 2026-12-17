@@ -7,5 +7,14 @@
     "sha256": "979ec8a0ce8e1ab8f633347628d3b4a4fa3ec68f817dc5d416447f424a4c3f87",
     "required_for_implementation": true,
     "notes": "2026-12-17 ユーザー添付を正式立ち絵として採用。実装時このファイルを使用。卯月の楽曲3枚とイベントもこの髪型・毛量を基準に再作成。"
+  },
+  "ageha": {
+    "character": "西園寺巳凪",
+    "updated_at": "2026-12-18",
+    "path": "assets/art/dandol/idol-ageha.webp",
+    "source_file": "output/dandol-portraits/idol-ageha-no-glasses.png",
+    "sha256": "f7976f67948841da4b8365cd2bea9e3c96d655fa4e17c9d4bb5d6a04f6906157",
+    "required_for_implementation": true,
+    "notes": "眼鏡のみ除去。白銀髪・灰色の目・白花の新郎服・全身ポーズ維持。目元を拡大してレンズ縁・ブリッジ・つるが残っていないことを確認。"
   }
 }
