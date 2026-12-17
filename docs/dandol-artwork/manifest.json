@@ -12,8 +12,7 @@
     "crop": false
   },
   "counts": {
-    "ready": 202,
-    "not-created": 4,
+    "ready": 206,
     "generated-unrecovered": 10
   },
   "portraits": [
@@ -5915,11 +5914,23 @@
       "slot": 1,
       "artwork_key": "song-hotaru-1",
       "title": "最大級の愛",
-      "path": null,
+      "path": "assets/art/dandol/song-hotaru-1.webp",
       "planned_path": "assets/art/dandol/song-hotaru-1.webp",
-      "status": "not-created",
+      "status": "ready",
       "implemented": false,
-      "published": false
+      "published": false,
+      "source_file": "output/dandol-albums/song-hotaru-1.png",
+      "source_sha256": "1946fe8e8acfaafd4db0797032f0e380a68bba810eee38df62c8e843866b3494",
+      "original_dimensions": [
+        1254,
+        1254
+      ],
+      "sha256": "bc3b294ba3e088ee677559472bad4f338d3fd6faa62317d139c2da604e34c398",
+      "dimensions": [
+        800,
+        800
+      ],
+      "bytes": 257608
     },
     {
       "owner": "hotaru",
@@ -5929,11 +5940,23 @@
       "slot": 2,
       "artwork_key": "song-hotaru-2",
       "title": "夢次元ロマンス",
-      "path": null,
+      "path": "assets/art/dandol/song-hotaru-2.webp",
       "planned_path": "assets/art/dandol/song-hotaru-2.webp",
-      "status": "not-created",
+      "status": "ready",
       "implemented": false,
-      "published": false
+      "published": false,
+      "source_file": "output/dandol-albums/song-hotaru-2.png",
+      "source_sha256": "8d1dc44df5883fbb0c3468eecef5aec939e5945f025d9b966625c5bdecf63a97",
+      "original_dimensions": [
+        1254,
+        1254
+      ],
+      "sha256": "169273e027dfee46f8495fac1853ae6c7d739522d54f85041073a36d709a98bd",
+      "dimensions": [
+        800,
+        800
+      ],
+      "bytes": 224744
     },
     {
       "owner": "hotaru",
@@ -5943,11 +5966,23 @@
       "slot": 3,
       "artwork_key": "song-hotaru-3",
       "title": "一世一代純情Bouquet",
-      "path": null,
+      "path": "assets/art/dandol/song-hotaru-3.webp",
       "planned_path": "assets/art/dandol/song-hotaru-3.webp",
-      "status": "not-created",
+      "status": "ready",
       "implemented": false,
-      "published": false
+      "published": false,
+      "source_file": "output/dandol-albums/song-hotaru-3.png",
+      "source_sha256": "c2d754dadf8444f67630d65e663135bcdda3776fc1eb7e5c93900b4eadd19599",
+      "original_dimensions": [
+        1254,
+        1254
+      ],
+      "sha256": "89bb4b1363dee3873a5d5cbd076396afc394ed7fca4f05050115fc59339abfeb",
+      "dimensions": [
+        800,
+        800
+      ],
+      "bytes": 227872
     },
     {
       "owner": "hotaru",
@@ -5957,11 +5992,23 @@
       "slot": null,
       "artwork_key": "event-hotaru",
       "title": "Tokimeki!!",
-      "path": null,
+      "path": "assets/art/dandol/event-hotaru.webp",
       "planned_path": "assets/art/dandol/event-hotaru.webp",
-      "status": "not-created",
+      "status": "ready",
       "implemented": false,
-      "published": false
+      "published": false,
+      "source_file": "output/dandol-albums/event-hotaru.png",
+      "source_sha256": "3714c3c40b4d2f787efdd3ef35a35dd52ea1b3b5fc5582b521694bc5f5cb1123",
+      "original_dimensions": [
+        1254,
+        1254
+      ],
+      "sha256": "69515d5e4c15cd62ce1c1dd70924db9d3acc240fd65db768c80f0c19888b8ff6",
+      "dimensions": [
+        800,
+        800
+      ],
+      "bytes": 255200
     },
     {
       "owner": "shion",
