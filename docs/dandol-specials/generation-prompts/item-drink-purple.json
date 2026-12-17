@@ -1,0 +1,11 @@
+{
+  "key": "item-drink-purple",
+  "title": "クッキー詰め合わせ",
+  "transparent": true,
+  "references": [
+    "/workspace/scratch/2d41c98fc8c3/IDOL/assets/art/item-drink-purple.webp",
+    "/workspace/scratch/2d41c98fc8c3/IDOL/output/dandol-specials/item-drink-red.png",
+    "/workspace/scratch/2d41c98fc8c3/IDOL/output/dandol-specials/item-drink-blue.png"
+  ],
+  "prompt": "正方形1:1のゲーム用アイテム画像『クッキー詰め合わせ』。参照1は元JODOL透過アイテムの規格、参照2と3は同シリーズのバニラとココアクッキーの質感。クリーム色と濃茶色のクッキーが仕切りに整然と入った、小さな開いた高級ギフト箱を斜め上から中央に大きく。丸形と花形のバニラ・ココアの2種、8枚ほど。箱は淡いアイボリーで細い金縁、外側に紫のサテンリボン、蓋は描かず中身を明確に。美味しそうな焼き目と砂糖、繊細な立体イラスト。全周に余白、アルファ透過背景。文字・ラベル・ブランド・人物・カード枠・効果文なし。"
+}

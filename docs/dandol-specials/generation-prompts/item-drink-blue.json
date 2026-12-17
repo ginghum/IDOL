@@ -1,0 +1,10 @@
+{
+  "key": "item-drink-blue",
+  "title": "ココアクッキー",
+  "transparent": true,
+  "references": [
+    "/workspace/scratch/2d41c98fc8c3/IDOL/assets/art/item-drink-blue.webp",
+    "/workspace/scratch/2d41c98fc8c3/IDOL/output/dandol-specials/item-drink-red.png"
+  ],
+  "prompt": "正方形1:1のゲーム用アイテム画像『ココアクッキー』。画像1は元JODOLの透過アイテム規格、画像2は同シリーズのバニラクッキーの質感参照。濃いココアブラウンのサクサクしたクッキー4枚の小さな山を中央に大きく、丸いサブレ3枚と花形1枚、1枚に小さな割れ断面。ココア粒子と細かい砂糖、濃茶の縁と中の軽い気泡が美味しそう。光沢を控えた上質なゲーム用リアル寄りイラスト、暖かな明かり。バニラクッキーや花飾りや皿を混ぜずココアクッキーだけ。全周に余白、アルファ透過背景。文字、タイトル、人物、効果文、カード枠なし。"
+}

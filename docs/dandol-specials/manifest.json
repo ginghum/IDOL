@@ -1,0 +1,112 @@
+{
+  "scope": "DANDOL renamed items, lottery, special songs and fans",
+  "assets": [
+    {
+      "key": "item-teddy",
+      "title": "あんこちゃん人形",
+      "references": [
+        "/workspace/scratch/2d41c98fc8c3/IDOL/assets/art/item-teddy.webp",
+        "/workspace/scratch/2d41c98fc8c3/IDOL/output/dandol-albums/song-nina-1-v3.png"
+      ],
+      "path": "assets/art/dandol/item-teddy.webp",
+      "source_file": "output/dandol-specials/item-teddy.png",
+      "dimensions": [
+        800,
+        800
+      ],
+      "sha256": "72a816a8444e7168b45cf0c33d7340a1aac82f67533f3c7566a9ef848a1d246e",
+      "status": "ready",
+      "published": false
+    },
+    {
+      "key": "item-drink-red",
+      "title": "バニラクッキー",
+      "transparent": true,
+      "references": [
+        "/workspace/scratch/2d41c98fc8c3/IDOL/assets/art/item-drink-red.webp"
+      ],
+      "path": "assets/art/dandol/item-drink-red.webp",
+      "source_file": "output/dandol-specials/item-drink-red.png",
+      "dimensions": [
+        800,
+        800
+      ],
+      "sha256": "06a9004c99f4a5f6bb4c418c54eed42fe66721766c252013d0dc162ece0b1774",
+      "status": "ready",
+      "published": false
+    },
+    {
+      "key": "item-drink-blue",
+      "title": "ココアクッキー",
+      "transparent": true,
+      "references": [
+        "/workspace/scratch/2d41c98fc8c3/IDOL/assets/art/item-drink-blue.webp",
+        "/workspace/scratch/2d41c98fc8c3/IDOL/output/dandol-specials/item-drink-red.png"
+      ],
+      "path": "assets/art/dandol/item-drink-blue.webp",
+      "source_file": "output/dandol-specials/item-drink-blue.png",
+      "dimensions": [
+        800,
+        800
+      ],
+      "sha256": "7bd2baacb7cac407ea7e1059943ab75b8fd9a020855b13151b80779038b691eb",
+      "status": "ready",
+      "published": false
+    },
+    {
+      "key": "item-drink-purple",
+      "title": "クッキー詰め合わせ",
+      "transparent": true,
+      "references": [
+        "/workspace/scratch/2d41c98fc8c3/IDOL/assets/art/item-drink-purple.webp",
+        "/workspace/scratch/2d41c98fc8c3/IDOL/output/dandol-specials/item-drink-red.png",
+        "/workspace/scratch/2d41c98fc8c3/IDOL/output/dandol-specials/item-drink-blue.png"
+      ],
+      "path": "assets/art/dandol/item-drink-purple.webp",
+      "source_file": "output/dandol-specials/item-drink-purple.png",
+      "dimensions": [
+        800,
+        800
+      ],
+      "sha256": "bc8d3a3e3b3f75684e996b26f6220fc11335f09bf45e79429336c8b9e8013225",
+      "status": "ready",
+      "published": false
+    },
+    {
+      "key": "item-cash",
+      "title": "ファンレター",
+      "references": [
+        "/workspace/scratch/2d41c98fc8c3/IDOL/assets/art/item-cash.webp"
+      ],
+      "path": "assets/art/dandol/item-cash.webp",
+      "source_file": "output/dandol-specials/item-cash.png",
+      "dimensions": [
+        800,
+        800
+      ],
+      "sha256": "f509dcaa8bb314713927ff6fa9414b621699c9295095314cd5b9b9de9c19609c",
+      "status": "ready",
+      "published": false
+    },
+    {
+      "key": "item-ticket",
+      "title": "CRITICALCHANCE",
+      "references": [
+        "/workspace/scratch/2d41c98fc8c3/IDOL/assets/art/item-ticket.webp"
+      ],
+      "path": "assets/art/dandol/item-ticket.webp",
+      "source_file": "output/dandol-specials/item-ticket.png",
+      "dimensions": [
+        800,
+        800
+      ],
+      "sha256": "8bc7feb068d63c895c3cb8d1840aeccade611efd79b9939856311dc65eb105bf",
+      "status": "ready",
+      "published": false
+    }
+  ],
+  "deferred": [
+    "調理4種：名称未決定"
+  ],
+  "game_implemented": false
+}
