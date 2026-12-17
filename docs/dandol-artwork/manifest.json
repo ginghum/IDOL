@@ -12,8 +12,8 @@
     "crop": false
   },
   "counts": {
-    "ready": 170,
-    "not-created": 36,
+    "ready": 174,
+    "not-created": 32,
     "generated-unrecovered": 10
   },
   "portraits": [
@@ -5081,11 +5081,23 @@
       "slot": 1,
       "artwork_key": "song-ichiru-1",
       "title": "NoBorder",
-      "path": null,
+      "path": "assets/art/dandol/song-ichiru-1.webp",
       "planned_path": "assets/art/dandol/song-ichiru-1.webp",
-      "status": "not-created",
+      "status": "ready",
       "implemented": false,
-      "published": false
+      "published": false,
+      "source_file": "output/dandol-albums/song-ichiru-1.png",
+      "source_sha256": "fe77ecd1467cc69446d4e23ccd9bc4cba3962d319ef51cd92102c5a9ee27690b",
+      "original_dimensions": [
+        1254,
+        1254
+      ],
+      "sha256": "aacc12b79c915e5c2b4b1ae1f28833032326f3027a4ab9d7937ce3079a0d2d81",
+      "dimensions": [
+        800,
+        800
+      ],
+      "bytes": 247022
     },
     {
       "owner": "ichiru",
@@ -5095,11 +5107,23 @@
       "slot": 2,
       "artwork_key": "song-ichiru-2",
       "title": "気儘な交遊録",
-      "path": null,
+      "path": "assets/art/dandol/song-ichiru-2.webp",
       "planned_path": "assets/art/dandol/song-ichiru-2.webp",
-      "status": "not-created",
+      "status": "ready",
       "implemented": false,
-      "published": false
+      "published": false,
+      "source_file": "output/dandol-albums/song-ichiru-2.png",
+      "source_sha256": "1193df480abd2a91d7356e915d98612942379888f67a2a14c4f1a80cb4594988",
+      "original_dimensions": [
+        1254,
+        1254
+      ],
+      "sha256": "4c4bdf86447087e9fe55eced059c3514c31c5d2139ddd0089742af2ba94a42bd",
+      "dimensions": [
+        800,
+        800
+      ],
+      "bytes": 254144
     },
     {
       "owner": "ichiru",
@@ -5109,11 +5133,23 @@
       "slot": 3,
       "artwork_key": "song-ichiru-3",
       "title": "十人十色の花束",
-      "path": null,
+      "path": "assets/art/dandol/song-ichiru-3.webp",
       "planned_path": "assets/art/dandol/song-ichiru-3.webp",
-      "status": "not-created",
+      "status": "ready",
       "implemented": false,
-      "published": false
+      "published": false,
+      "source_file": "output/dandol-albums/song-ichiru-3.png",
+      "source_sha256": "9a384bb1d9f06b8caad476aef2288a2d3bd4e73c1cc2c4f7fd96cb467a2df0ca",
+      "original_dimensions": [
+        1254,
+        1254
+      ],
+      "sha256": "9240e737b702e81452862340a688cfab8c367338a7f845bac33c2bb7d9c5866a",
+      "dimensions": [
+        800,
+        800
+      ],
+      "bytes": 197454
     },
     {
       "owner": "ichiru",
@@ -5123,11 +5159,23 @@
       "slot": null,
       "artwork_key": "event-ichiru",
       "title": "世界を繋ぐブーケトス",
-      "path": null,
+      "path": "assets/art/dandol/event-ichiru.webp",
       "planned_path": "assets/art/dandol/event-ichiru.webp",
-      "status": "not-created",
+      "status": "ready",
       "implemented": false,
-      "published": false
+      "published": false,
+      "source_file": "output/dandol-albums/event-ichiru.png",
+      "source_sha256": "9b71dd7ad08ad256cccd144d95123e22efeff7ce23a8d32d0540a776443c3293",
+      "original_dimensions": [
+        1254,
+        1254
+      ],
+      "sha256": "5461f1214aa17f25db9a1f56a0cec5a1fbc2ca38676ddffdf7ad5d3bc00c07e5",
+      "dimensions": [
+        800,
+        800
+      ],
+      "bytes": 285486
     },
     {
       "owner": "hataori",
