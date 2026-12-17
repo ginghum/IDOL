@@ -12,8 +12,8 @@
     "crop": false
   },
   "counts": {
-    "ready": 206,
-    "generated-unrecovered": 10
+    "ready": 208,
+    "generated-unrecovered": 8
   },
   "portraits": [
     {
@@ -6074,11 +6074,23 @@
       "slot": 3,
       "artwork_key": "song-shion-3",
       "title": "Le Beau Idéal",
-      "path": null,
+      "path": "assets/art/dandol/song-shion-3.webp",
       "planned_path": "assets/art/dandol/song-shion-3.webp",
-      "status": "generated-unrecovered",
+      "status": "ready",
       "implemented": false,
-      "published": false
+      "published": false,
+      "source_file": "output/dandol-albums/song-shion-3.png",
+      "source_sha256": "baa805b627e7f2e2bc05a68b03fa9ce3e26fd219d9304cacc6d08cc72cea2532",
+      "original_dimensions": [
+        1254,
+        1254
+      ],
+      "sha256": "3f77e1c81d185233c279df5831b721c6994cbd4f05ac9b9bf5c10c12dc23782f",
+      "dimensions": [
+        800,
+        800
+      ],
+      "bytes": 162488
     },
     {
       "owner": "shion",
@@ -6088,11 +6100,23 @@
       "slot": null,
       "artwork_key": "event-shion",
       "title": "美術館",
-      "path": null,
+      "path": "assets/art/dandol/event-shion.webp",
       "planned_path": "assets/art/dandol/event-shion.webp",
-      "status": "generated-unrecovered",
+      "status": "ready",
       "implemented": false,
-      "published": false
+      "published": false,
+      "source_file": "output/dandol-albums/event-shion.png",
+      "source_sha256": "ef5e32e6f1032557de7f683e15dfde35348ec9d128ee00fef20be58fc347f918",
+      "original_dimensions": [
+        1254,
+        1254
+      ],
+      "sha256": "9477fcc9cc756749390aa941b0b1c26df176e3d59742f0ac797205d35b188fee",
+      "dimensions": [
+        800,
+        800
+      ],
+      "bytes": 204564
     },
     {
       "owner": "madoka",
