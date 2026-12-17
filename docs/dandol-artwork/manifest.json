@@ -12,8 +12,8 @@
     "crop": false
   },
   "counts": {
-    "ready": 174,
-    "not-created": 32,
+    "ready": 178,
+    "not-created": 28,
     "generated-unrecovered": 10
   },
   "portraits": [
@@ -5185,11 +5185,23 @@
       "slot": 1,
       "artwork_key": "song-hataori-1",
       "title": "盤上の花嫁",
-      "path": null,
+      "path": "assets/art/dandol/song-hataori-1.webp",
       "planned_path": "assets/art/dandol/song-hataori-1.webp",
-      "status": "not-created",
+      "status": "ready",
       "implemented": false,
-      "published": false
+      "published": false,
+      "source_file": "output/dandol-albums/song-hataori-1.png",
+      "source_sha256": "d3586f22195dfdc3fdb31f17482897a7e99915a7085478be7770cd2cfa2ea298",
+      "original_dimensions": [
+        1254,
+        1254
+      ],
+      "sha256": "3bd04cbab59c530b02487eb7b7f29ed5689fdc9d8eda3a4fcedb3fa7d2d2d4b5",
+      "dimensions": [
+        800,
+        800
+      ],
+      "bytes": 179220
     },
     {
       "owner": "hataori",
@@ -5199,11 +5211,23 @@
       "slot": 2,
       "artwork_key": "song-hataori-2",
       "title": "クラウン・ギャンビット",
-      "path": null,
+      "path": "assets/art/dandol/song-hataori-2.webp",
       "planned_path": "assets/art/dandol/song-hataori-2.webp",
-      "status": "not-created",
+      "status": "ready",
       "implemented": false,
-      "published": false
+      "published": false,
+      "source_file": "output/dandol-albums/song-hataori-2.png",
+      "source_sha256": "bedbf3141459d51b3e2e6b38d329285e039d69769a824c8bc10f1ac76c6df2b0",
+      "original_dimensions": [
+        1254,
+        1254
+      ],
+      "sha256": "655e3286cf6fa2a858420adbf3983955f908c6f509513e9e857d5b2cd7b3e445",
+      "dimensions": [
+        800,
+        800
+      ],
+      "bytes": 193566
     },
     {
       "owner": "hataori",
@@ -5213,11 +5237,23 @@
       "slot": 3,
       "artwork_key": "song-hataori-3",
       "title": "掌握ロイヤルゲーム",
-      "path": null,
+      "path": "assets/art/dandol/song-hataori-3.webp",
       "planned_path": "assets/art/dandol/song-hataori-3.webp",
-      "status": "not-created",
+      "status": "ready",
       "implemented": false,
-      "published": false
+      "published": false,
+      "source_file": "output/dandol-albums/song-hataori-3.png",
+      "source_sha256": "28e9d35ea5a65e6bfa31d5a3100015e8bdaf6e070117d3471550f61b76318ff6",
+      "original_dimensions": [
+        1254,
+        1254
+      ],
+      "sha256": "fdd9850b64a31e79813f125b22cacf5b6a342c613f239c378e14b2be58fe8809",
+      "dimensions": [
+        800,
+        800
+      ],
+      "bytes": 234796
     },
     {
       "owner": "hataori",
@@ -5227,11 +5263,23 @@
       "slot": null,
       "artwork_key": "event-hataori",
       "title": "咲き誇るグランドデザイン",
-      "path": null,
+      "path": "assets/art/dandol/event-hataori.webp",
       "planned_path": "assets/art/dandol/event-hataori.webp",
-      "status": "not-created",
+      "status": "ready",
       "implemented": false,
-      "published": false
+      "published": false,
+      "source_file": "output/dandol-albums/event-hataori.png",
+      "source_sha256": "fee5a1f91d0d02f1d12cd801aa3a6ea4151cbdb6fb905766551363171e079324",
+      "original_dimensions": [
+        1254,
+        1254
+      ],
+      "sha256": "96193c57659f0fd773d8e940eb0a95192d0f2c39a79af4a835fd3956d286e354",
+      "dimensions": [
+        800,
+        800
+      ],
+      "bytes": 265946
     },
     {
       "owner": "mimino",
