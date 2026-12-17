@@ -12,8 +12,8 @@
     "crop": false
   },
   "counts": {
-    "ready": 182,
-    "not-created": 24,
+    "ready": 186,
+    "not-created": 20,
     "generated-unrecovered": 10
   },
   "portraits": [
@@ -5393,11 +5393,23 @@
       "slot": 1,
       "artwork_key": "song-ageha-1",
       "title": "Holiday!",
-      "path": null,
+      "path": "assets/art/dandol/song-ageha-1.webp",
       "planned_path": "assets/art/dandol/song-ageha-1.webp",
-      "status": "not-created",
+      "status": "ready",
       "implemented": false,
-      "published": false
+      "published": false,
+      "source_file": "output/dandol-albums/song-ageha-1.png",
+      "source_sha256": "b3c6d942a3a3acb91039146acff08954e377c468665e573302fe56a6ab2603ac",
+      "original_dimensions": [
+        1254,
+        1254
+      ],
+      "sha256": "9a7ae0c143465082f35e363eaacf8ef63935baa2c880d7d7c81d78a9186d59a5",
+      "dimensions": [
+        800,
+        800
+      ],
+      "bytes": 218666
     },
     {
       "owner": "ageha",
@@ -5407,11 +5419,23 @@
       "slot": 2,
       "artwork_key": "song-ageha-2",
       "title": "遊興Wonderland",
-      "path": null,
+      "path": "assets/art/dandol/song-ageha-2.webp",
       "planned_path": "assets/art/dandol/song-ageha-2.webp",
-      "status": "not-created",
+      "status": "ready",
       "implemented": false,
-      "published": false
+      "published": false,
+      "source_file": "output/dandol-albums/song-ageha-2.png",
+      "source_sha256": "2f4f31e5d9ca335833f5b135dc328877ea1a07ad6ad024863809058488b4f185",
+      "original_dimensions": [
+        1254,
+        1254
+      ],
+      "sha256": "23a744a1092d62c6e037792482eaf2b7fb2caabf0d672588e10b68b3572975ff",
+      "dimensions": [
+        800,
+        800
+      ],
+      "bytes": 291552
     },
     {
       "owner": "ageha",
@@ -5421,11 +5445,23 @@
       "slot": 3,
       "artwork_key": "song-ageha-3",
       "title": "人生謳歌Bon Voyage",
-      "path": null,
+      "path": "assets/art/dandol/song-ageha-3.webp",
       "planned_path": "assets/art/dandol/song-ageha-3.webp",
-      "status": "not-created",
+      "status": "ready",
       "implemented": false,
-      "published": false
+      "published": false,
+      "source_file": "output/dandol-albums/song-ageha-3.png",
+      "source_sha256": "cb329bd1b4b56607568a03887aac99563b98a484f069542b32da8d454df08806",
+      "original_dimensions": [
+        1254,
+        1254
+      ],
+      "sha256": "a846977e26bf071bc0535d4c11dac4bfd7aa4beac76d8f52f5659283195e4f1f",
+      "dimensions": [
+        800,
+        800
+      ],
+      "bytes": 293080
     },
     {
       "owner": "ageha",
@@ -5435,11 +5471,23 @@
       "slot": null,
       "artwork_key": "event-ageha",
       "title": "世界丸ごと貸切日和",
-      "path": null,
+      "path": "assets/art/dandol/event-ageha.webp",
       "planned_path": "assets/art/dandol/event-ageha.webp",
-      "status": "not-created",
+      "status": "ready",
       "implemented": false,
-      "published": false
+      "published": false,
+      "source_file": "output/dandol-albums/event-ageha.png",
+      "source_sha256": "548b67e605d2b7034071db7ee8c6903ed49cbc66a44695a72577afd4d22d00c7",
+      "original_dimensions": [
+        1254,
+        1254
+      ],
+      "sha256": "bce0acf9d504c93b426eb01e0279966c436d16cc1eba35f07172537792b7a8ea",
+      "dimensions": [
+        800,
+        800
+      ],
+      "bytes": 337586
     },
     {
       "owner": "queen",
