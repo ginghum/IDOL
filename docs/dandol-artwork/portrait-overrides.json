@@ -1,0 +1,11 @@
+{
+  "mimino": {
+    "character": "甘露寺卯月",
+    "approved_at": "2026-12-17",
+    "path": "assets/art/dandol/idol-mimino.webp",
+    "source_library_file_id": "libfile_b6e1187ff3448191a61495477ab4839c",
+    "sha256": "979ec8a0ce8e1ab8f633347628d3b4a4fa3ec68f817dc5d416447f424a4c3f87",
+    "required_for_implementation": true,
+    "notes": "2026-12-17 ユーザー添付を正式立ち絵として採用。実装時このファイルを使用。卯月の楽曲3枚とイベントもこの髪型・毛量を基準に再作成。"
+  }
+}

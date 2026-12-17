@@ -1,5 +1,15 @@
 # IDOL 作業引き継ぎ
 
+## 2026-12-17 卯月の正式立ち絵差替とアルバム再作成（採用済み・未公開）
+
+- ユーザーが添付した「白い花婿と深紅のバラ.webp」を甘露寺卯月の正式立ち絵として採用。`assets/art/dandol/idol-mimino.webp` は添付とバイト単位で同一。実装・次の素材統合では必ずこのファイルを使用し、以前の毛量が少ない立ち絵へ戻さない。
+- 採用元のLibrary ID、SHA256、実装必須フラグは `docs/dandol-artwork/portrait-overrides.json` と `manifest.json` に記録。
+- この正式立ち絵を直接参照し「はにかみ」「月兎ティータイム」「Cottontail Waltz」「紅薔薇の贈り物」を4枚とも再作成。`song-mimino-1.webp`～`song-mimino-3.webp` と `event-mimino.webp` を更新。顔、白銀髪の毛量・丸み・外ハネ、赤眼、白銀新郎衣装と赤薔薇を基準に統一。
+- PNG原画は `output/dandol-albums/`、プロンプトは `docs/dandol-artwork/generation-prompts/`。旧版はローカル `output/dandol-albums/superseded-uzuki/` に退避。内蔵画像生成を使用。題名と手の向きを目視確認し、Pillow読込・画像寸法・対応表のハッシュを確認。
+- 保存先ブランチ: `assets/dandol-album-preparation-20261217`。今回の依頼は素材の更新であり、mainへのマージ・公開は未実施。
+- 前の連続生成は渉・茜・旭、BOUQUET九十九～巳凪の各4枚と輝樹の技1まで完成。輝樹の技2は生成中断のため未完。再開は「内緒のドールハウス」から。今回の卯月4枚は旧版を置換するため総枚数は増えない。現存ready187枚、未作成19枚、以前生成したがファイル未回収10枚。古い画像一覧HTML/CSVは150枚時点のため未更新。
+
+
 ChatGPT・Codexや別の担当が、`ginghum/IDOL` のGitHubリポジトリから作業を再開するための台帳です。[AGENTS.md](../AGENTS.md)に沿って、作業前に該当項目と参照先を読み、終了時に進行中の項目と作業記録を更新してください。
 
 ## DANDOL画像の実装前整理（2026-12-17 素材準備・未実装）

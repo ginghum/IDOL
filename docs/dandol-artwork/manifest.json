@@ -12,8 +12,8 @@
     "crop": false
   },
   "counts": {
-    "ready": 186,
-    "not-created": 20,
+    "ready": 187,
+    "not-created": 19,
     "generated-unrecovered": 10
   },
   "portraits": [
@@ -560,8 +560,10 @@
         1024,
         1536
       ],
-      "sha256": "ba86ec1039d1fdd6133704d020f7fbde4256da9d87cdb55330ef8615f3946bc8",
-      "status": "implemented"
+      "sha256": "979ec8a0ce8e1ab8f633347628d3b4a4fa3ec68f817dc5d416447f424a4c3f87",
+      "status": "approved-pending-deployment",
+      "source_library_file_id": "libfile_b6e1187ff3448191a61495477ab4839c",
+      "approval_note": "2026-12-17 ユーザー添付を正式立ち絵として採用。実装時このファイルを使用。卯月の楽曲3枚とイベントもこの髪型・毛量を基準に再作成。"
     },
     {
       "owner": "ageha",
@@ -5295,17 +5297,17 @@
       "implemented": false,
       "published": false,
       "source_file": "output/dandol-albums/song-mimino-1.png",
-      "source_sha256": "d4a82821a6492fcaccb0a84f367814f06258876d1e628f42c2dc606cb3452834",
+      "source_sha256": "05be6eafc10bf56fc25ad17174464482197e7fdbf8672c5f537d885478410d7a",
       "original_dimensions": [
         1254,
         1254
       ],
-      "sha256": "fb45b7314f08af0eeb586891f81538530988c9184e0b1f54e9e744e0e3c1cd29",
+      "sha256": "20cc228a641f73b6d1fb72d70c7581d8cebcc891430ab43096e1c6037b885fd0",
       "dimensions": [
         800,
         800
       ],
-      "bytes": 148540
+      "bytes": 151246
     },
     {
       "owner": "mimino",
@@ -5321,17 +5323,17 @@
       "implemented": false,
       "published": false,
       "source_file": "output/dandol-albums/song-mimino-2.png",
-      "source_sha256": "37d958582adbb48d8509b2921d838999b33e6155d53c1f9ca1fc154b95009103",
+      "source_sha256": "0b8ba38e17f685fe6481feb14daf850fadc2d312f962d9df4b364efcdbedb58c",
       "original_dimensions": [
         1254,
         1254
       ],
-      "sha256": "e756a9e4048eb5ddf46aaa411891abe9fd1b89f2e98423c5cd51a05aec5022d4",
+      "sha256": "da7fc9117c588673933269374121abef9592ed501eaa53af4a744e9a6422b92c",
       "dimensions": [
         800,
         800
       ],
-      "bytes": 226966
+      "bytes": 221278
     },
     {
       "owner": "mimino",
@@ -5347,17 +5349,17 @@
       "implemented": false,
       "published": false,
       "source_file": "output/dandol-albums/song-mimino-3.png",
-      "source_sha256": "3e0cb56d12a662f796a602b0fd371efa0c11b092c2409c89ea4e8ab347fef468",
+      "source_sha256": "8d4e9944bf034576a52688af0b1f9c038ed102386eefba876fa9bfe2d3b37ff6",
       "original_dimensions": [
         1254,
         1254
       ],
-      "sha256": "baeb1a3d01e321216106991ed7b1c2a4463d7f2d683527b7d62d8e1f37c47bae",
+      "sha256": "fec8de915577c027d5df921239e417da3b93cdb7e5238a173350e84ce20604f7",
       "dimensions": [
         800,
         800
       ],
-      "bytes": 217722
+      "bytes": 245428
     },
     {
       "owner": "mimino",
@@ -5373,17 +5375,17 @@
       "implemented": false,
       "published": false,
       "source_file": "output/dandol-albums/event-mimino.png",
-      "source_sha256": "66cdf648e5caf5fc3ba9ab6df790946fafd87b3f67d50734d5eba3000275a796",
+      "source_sha256": "943aae8c0d59a06ebc0e1536226db0c018d860a0915d88553a3dc87fed17e094",
       "original_dimensions": [
         1254,
         1254
       ],
-      "sha256": "93aec374e167dff0b05c84884bf446a7a10548b9b8ea793f198ed10d0d076219",
+      "sha256": "d17ab22d7e9f2f53d619e48549278e4c8e28e669e5bec7a7867351f8d363a58a",
       "dimensions": [
         800,
         800
       ],
-      "bytes": 264858
+      "bytes": 245108
     },
     {
       "owner": "ageha",
@@ -5497,11 +5499,23 @@
       "slot": 1,
       "artwork_key": "song-queen-1",
       "title": "託された花束",
-      "path": null,
+      "path": "assets/art/dandol/song-queen-1.webp",
       "planned_path": "assets/art/dandol/song-queen-1.webp",
-      "status": "not-created",
+      "status": "ready",
       "implemented": false,
-      "published": false
+      "published": false,
+      "source_file": "output/dandol-albums/song-queen-1.png",
+      "source_sha256": "84509e41c4e557d4be757968be215a6e002e37ca23e1cfdb1f273072710112ba",
+      "original_dimensions": [
+        1254,
+        1254
+      ],
+      "sha256": "96b17793a61cb625b22196da80d58a16ac4eaf0ff91a9d466dfffcb8ff5007d3",
+      "dimensions": [
+        800,
+        800
+      ],
+      "bytes": 161830
     },
     {
       "owner": "queen",
