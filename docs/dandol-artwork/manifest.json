@@ -12,9 +12,9 @@
     "crop": false
   },
   "counts": {
-    "ready": 154,
-    "not-created": 51,
-    "generated-unrecovered": 11
+    "ready": 158,
+    "not-created": 48,
+    "generated-unrecovered": 10
   },
   "portraits": [
     {
@@ -5789,11 +5789,23 @@
       "slot": 1,
       "artwork_key": "song-mizuchi-1",
       "title": "ダイヤモンド",
-      "path": null,
+      "path": "assets/art/dandol/song-mizuchi-1.webp",
       "planned_path": "assets/art/dandol/song-mizuchi-1.webp",
-      "status": "generated-unrecovered",
+      "status": "ready",
       "implemented": false,
-      "published": false
+      "published": false,
+      "source_file": "output/dandol-albums/song-mizuchi-1.png",
+      "source_sha256": "90fe2e56e65cd327706e0cf70e3c6c8581ffed540dd45dd6b1451ee3ab4bf99d",
+      "original_dimensions": [
+        1254,
+        1254
+      ],
+      "sha256": "1e9f37c16f0cbda0c37382f885d3106d236b5bc21216b22fe07a63c5a8b20d91",
+      "dimensions": [
+        800,
+        800
+      ],
+      "bytes": 198702
     },
     {
       "owner": "mizuchi",
@@ -5803,11 +5815,23 @@
       "slot": 2,
       "artwork_key": "song-mizuchi-2",
       "title": "クリア・ヴィジョン",
-      "path": null,
+      "path": "assets/art/dandol/song-mizuchi-2.webp",
       "planned_path": "assets/art/dandol/song-mizuchi-2.webp",
-      "status": "not-created",
+      "status": "ready",
       "implemented": false,
-      "published": false
+      "published": false,
+      "source_file": "output/dandol-albums/song-mizuchi-2.png",
+      "source_sha256": "ac2c13f81d7dfaaf0460127a0500eecdb234f478c2e15dcd463b29faa4e0c224",
+      "original_dimensions": [
+        1254,
+        1254
+      ],
+      "sha256": "b7ef39bde0d8f9a4f1211045c8ecb7e8e8f695456ccb7c1758d048781253cb36",
+      "dimensions": [
+        800,
+        800
+      ],
+      "bytes": 148858
     },
     {
       "owner": "mizuchi",
@@ -5817,11 +5841,23 @@
       "slot": 3,
       "artwork_key": "song-mizuchi-3",
       "title": "君を照らす最適解",
-      "path": null,
+      "path": "assets/art/dandol/song-mizuchi-3.webp",
       "planned_path": "assets/art/dandol/song-mizuchi-3.webp",
-      "status": "not-created",
+      "status": "ready",
       "implemented": false,
-      "published": false
+      "published": false,
+      "source_file": "output/dandol-albums/song-mizuchi-3.png",
+      "source_sha256": "2be2748a4756104be53c3a5ee243f216afdb7f97d6cf41c83e957d696f19c8e4",
+      "original_dimensions": [
+        1254,
+        1254
+      ],
+      "sha256": "13fa60e8bc365639d73050515067ca70ec23247dbe619567d31dfd24f80d5372",
+      "dimensions": [
+        800,
+        800
+      ],
+      "bytes": 245316
     },
     {
       "owner": "mizuchi",
@@ -5831,11 +5867,23 @@
       "slot": null,
       "artwork_key": "event-mizuchi",
       "title": "無限スペクトラム",
-      "path": null,
+      "path": "assets/art/dandol/event-mizuchi.webp",
       "planned_path": "assets/art/dandol/event-mizuchi.webp",
-      "status": "not-created",
+      "status": "ready",
       "implemented": false,
-      "published": false
+      "published": false,
+      "source_file": "output/dandol-albums/event-mizuchi.png",
+      "source_sha256": "91499ab54ff47d59556003af7f5051489e5e4f455261ebd8cc0fae0354a531f5",
+      "original_dimensions": [
+        1254,
+        1254
+      ],
+      "sha256": "4a6fa1d774d0ce2936690cae01d06ae7e9ea6eca999ba0d68e13e0903b64cdba",
+      "dimensions": [
+        800,
+        800
+      ],
+      "bytes": 237064
     },
     {
       "owner": "minerva",
