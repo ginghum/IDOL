@@ -1,5 +1,5 @@
 {
-  "scope": "DANDOL renamed items, lottery, special songs and fans",
+  "scope": "DANDOL renamed items, lottery, special songs, fans and cooking",
   "assets": [
     {
       "key": "item-teddy",
@@ -322,10 +322,92 @@
       "sha256": "c3acc49d022dbe55e93b69f7cfefffec5287bd15331eb79fc84d902f12d3f442",
       "status": "ready",
       "published": false
+    },
+    {
+      "key": "mod-power",
+      "title": "強火仕上げ",
+      "original": "過剰出力",
+      "effect": "VOL＋20％",
+      "scene": "黒い鉄の中華鍋と赤橙の強い炎",
+      "framing": "斜め低い視点・中央大きく",
+      "color": "赤橙・黒",
+      "references": [
+        "/workspace/scratch/2d41c98fc8c3/IDOL/assets/art/mod-power.webp"
+      ],
+      "path": "assets/art/dandol/mod-power.webp",
+      "source_file": "output/dandol-specials/mod-power.png",
+      "dimensions": [
+        800,
+        800
+      ],
+      "sha256": "b52dd4142f31bc18f39cc8d3b77ec231f981e8262562e66b6aecf107091efebe",
+      "status": "ready",
+      "published": false
+    },
+    {
+      "key": "mod-cheer",
+      "title": "絶品味付け",
+      "original": "歪んだ喝采",
+      "effect": "FAN＋1",
+      "scene": "調味料瓶と美しく盛られた魚料理",
+      "framing": "やや俯瞰の静物・皿と調味料",
+      "color": "紫・琥珀",
+      "references": [
+        "/workspace/scratch/2d41c98fc8c3/IDOL/assets/art/mod-cheer.webp"
+      ],
+      "path": "assets/art/dandol/mod-cheer.webp",
+      "source_file": "output/dandol-specials/mod-cheer.png",
+      "dimensions": [
+        800,
+        800
+      ],
+      "sha256": "a78f332c41595bf7fae8514eef52fbdc0d433835a600ce3bf1920dc8695c7fd7",
+      "status": "ready",
+      "published": false
+    },
+    {
+      "key": "mod-shortcut",
+      "title": "時短仕込み",
+      "original": "禁じられた近道",
+      "effect": "必要VOL－20％",
+      "scene": "切り揃えられた食材・包丁・調理タイマー",
+      "framing": "上方から作業台を見下ろす",
+      "color": "青緑・白木",
+      "references": [
+        "/workspace/scratch/2d41c98fc8c3/IDOL/assets/art/mod-shortcut.webp"
+      ],
+      "path": "assets/art/dandol/mod-shortcut.webp",
+      "source_file": "output/dandol-specials/mod-shortcut.png",
+      "dimensions": [
+        800,
+        800
+      ],
+      "sha256": "fd8d40a36e5db2697b0f06ea9cc1714c255ae8099c837f28b5de4f6e907f992f",
+      "status": "ready",
+      "published": false
+    },
+    {
+      "key": "mod-encore",
+      "title": "まかない",
+      "original": "終われない舞台",
+      "effect": "使用後、参加者1人を未行動に戻す",
+      "scene": "炊きたてのご飯・汁物と小鉢の温かな一膳",
+      "framing": "食卓の高さに近い視点",
+      "color": "金・橙・焦茶",
+      "references": [
+        "/workspace/scratch/2d41c98fc8c3/IDOL/assets/art/mod-encore.webp"
+      ],
+      "path": "assets/art/dandol/mod-encore.webp",
+      "source_file": "output/dandol-specials/mod-encore.png",
+      "dimensions": [
+        800,
+        800
+      ],
+      "sha256": "77c88bfc0438b5139e37ea1bfbd959a19db38be0d36c148da0dea00d85518d4c",
+      "status": "ready",
+      "published": false
     }
   ],
-  "deferred": [
-    "調理4種：名称未決定"
-  ],
+  "deferred": [],
   "game_implemented": false
 }

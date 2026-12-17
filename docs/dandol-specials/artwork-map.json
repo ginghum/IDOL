@@ -77,6 +77,22 @@
     "fan-local": {
       "title": "従属者",
       "path": "assets/art/dandol/fan-local.webp"
+    },
+    "mod-power": {
+      "title": "強火仕上げ",
+      "path": "assets/art/dandol/mod-power.webp"
+    },
+    "mod-cheer": {
+      "title": "絶品味付け",
+      "path": "assets/art/dandol/mod-cheer.webp"
+    },
+    "mod-shortcut": {
+      "title": "時短仕込み",
+      "path": "assets/art/dandol/mod-shortcut.webp"
+    },
+    "mod-encore": {
+      "title": "まかない",
+      "path": "assets/art/dandol/mod-encore.webp"
     }
   }
 }
