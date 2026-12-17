@@ -12,9 +12,9 @@
     "crop": false
   },
   "counts": {
-    "ready": 150,
+    "ready": 154,
     "not-created": 51,
-    "generated-unrecovered": 15
+    "generated-unrecovered": 11
   },
   "portraits": [
     {
@@ -5685,11 +5685,23 @@
       "slot": 1,
       "artwork_key": "song-juliet-1",
       "title": "トルマリン",
-      "path": null,
+      "path": "assets/art/dandol/song-juliet-1.webp",
       "planned_path": "assets/art/dandol/song-juliet-1.webp",
-      "status": "generated-unrecovered",
+      "status": "ready",
       "implemented": false,
-      "published": false
+      "published": false,
+      "source_file": "output/dandol-albums/song-juliet-1.png",
+      "source_sha256": "055e4092161fca07b012f859bb6f45095bfe720ef617d6f7e5418f062a0d1496",
+      "original_dimensions": [
+        1254,
+        1254
+      ],
+      "sha256": "26baa8fa889e8ef08a9b1049d6d7f020f96c137624fab8f4fd32809595762da9",
+      "dimensions": [
+        800,
+        800
+      ],
+      "bytes": 204050
     },
     {
       "owner": "juliet",
@@ -5699,11 +5711,23 @@
       "slot": 2,
       "artwork_key": "song-juliet-2",
       "title": "淡青の約束",
-      "path": null,
+      "path": "assets/art/dandol/song-juliet-2.webp",
       "planned_path": "assets/art/dandol/song-juliet-2.webp",
-      "status": "generated-unrecovered",
+      "status": "ready",
       "implemented": false,
-      "published": false
+      "published": false,
+      "source_file": "output/dandol-albums/song-juliet-2.png",
+      "source_sha256": "00b0421dc8b79e7249e856cab8b5b3850706a6f7cb016e6f569d7035800ad4e7",
+      "original_dimensions": [
+        1254,
+        1254
+      ],
+      "sha256": "676d3bb6814e76a689903823844eb101850faddb86caf2575f5663c97beddfef",
+      "dimensions": [
+        800,
+        800
+      ],
+      "bytes": 220814
     },
     {
       "owner": "juliet",
@@ -5713,11 +5737,23 @@
       "slot": 3,
       "artwork_key": "song-juliet-3",
       "title": "蒼明RESONANCE",
-      "path": null,
+      "path": "assets/art/dandol/song-juliet-3.webp",
       "planned_path": "assets/art/dandol/song-juliet-3.webp",
-      "status": "generated-unrecovered",
+      "status": "ready",
       "implemented": false,
-      "published": false
+      "published": false,
+      "source_file": "output/dandol-albums/song-juliet-3.png",
+      "source_sha256": "432d6be750fd24788f1d7faa946698d19d71170c55a805346bc922dda2a4659d",
+      "original_dimensions": [
+        1254,
+        1254
+      ],
+      "sha256": "19288ae186bf2a635ac5187fbba5151777272dcdd83d63d2ad04fc2f48e1af16",
+      "dimensions": [
+        800,
+        800
+      ],
+      "bytes": 252204
     },
     {
       "owner": "juliet",
@@ -5727,11 +5763,23 @@
       "slot": null,
       "artwork_key": "event-juliet",
       "title": "勇気のカケラ",
-      "path": null,
+      "path": "assets/art/dandol/event-juliet.webp",
       "planned_path": "assets/art/dandol/event-juliet.webp",
-      "status": "generated-unrecovered",
+      "status": "ready",
       "implemented": false,
-      "published": false
+      "published": false,
+      "source_file": "output/dandol-albums/event-juliet.png",
+      "source_sha256": "daa6dfc7d99882e3f408b2fa32e3da928ad5977b8497d78219288090b8525d1d",
+      "original_dimensions": [
+        1254,
+        1254
+      ],
+      "sha256": "274eaf48f27cd46bb15f3b9a80bc726d5ea3ca666e487abae1d95a377057a285",
+      "dimensions": [
+        800,
+        800
+      ],
+      "bytes": 176350
     },
     {
       "owner": "mizuchi",
