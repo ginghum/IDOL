@@ -1,217 +1,217 @@
-﻿team,character,owner,kind,slot,artwork_key,title,status,path,planned_path
-MNEN,昇日嘉,kayo,song,1,song-kayo-1,アオハル前線,ready,assets/art/dandol/song-kayo-1.webp,assets/art/dandol/song-kayo-1.webp
-MNEN,昇日嘉,kayo,song,2,song-kayo-2,ポップ晴レーション,ready,assets/art/dandol/song-kayo-2.webp,assets/art/dandol/song-kayo-2.webp
-MNEN,昇日嘉,kayo,song,3,song-kayo-3,ブランニューデイズ！,ready,assets/art/dandol/song-kayo-3.webp,assets/art/dandol/song-kayo-3.webp
-MNEN,昇日嘉,kayo,event,,event-kayo,黄金灼熱サンライズアワー,ready,assets/art/dandol/event-kayo.webp,assets/art/dandol/event-kayo.webp
-MNEN,薄白明夢,hikari,song,1,song-hikari-1,夢うつつ,ready,assets/art/dandol/song-hikari-1.webp,assets/art/dandol/song-hikari-1.webp
-MNEN,薄白明夢,hikari,song,2,song-hikari-2,フロート・メロウ,ready,assets/art/dandol/song-hikari-2.webp,assets/art/dandol/song-hikari-2.webp
-MNEN,薄白明夢,hikari,song,3,song-hikari-3,雲間すりーぷうぉーく,ready,assets/art/dandol/song-hikari-3.webp,assets/art/dandol/song-hikari-3.webp
-MNEN,薄白明夢,hikari,event,,event-hikari,レムリア,ready,assets/art/dandol/event-hikari.webp,assets/art/dandol/event-hikari.webp
-MNEN,烏間枝暮,aya,song,1,song-aya-1,木漏れ日和,ready,assets/art/dandol/song-aya-1.webp,assets/art/dandol/song-aya-1.webp
-MNEN,烏間枝暮,aya,song,2,song-aya-2,琥珀の余韻,ready,assets/art/dandol/song-aya-2.webp,assets/art/dandol/song-aya-2.webp
-MNEN,烏間枝暮,aya,song,3,song-aya-3,黄昏セッション,ready,assets/art/dandol/song-aya-3.webp,assets/art/dandol/song-aya-3.webp
-MNEN,烏間枝暮,aya,event,,event-aya,夕凪協奏曲,ready,assets/art/dandol/event-aya.webp,assets/art/dandol/event-aya.webp
-MNEN,終夜祢人,emi,song,1,song-emi-1,微睡弦,ready,assets/art/dandol/song-emi-1.webp,assets/art/dandol/song-emi-1.webp
-MNEN,終夜祢人,emi,song,2,song-emi-2,BLUENOTE,ready,assets/art/dandol/song-emi-2.webp,assets/art/dandol/song-emi-2.webp
-MNEN,終夜祢人,emi,song,3,song-emi-3,マスターピース,ready,assets/art/dandol/song-emi-3.webp,assets/art/dandol/song-emi-3.webp
-MNEN,終夜祢人,emi,event,,event-emi,月光Cadenza,ready,assets/art/dandol/event-emi.webp,assets/art/dandol/event-emi.webp
-ダイナマイト・ソーサラー,朝永一,nina,song,1,song-nina-1,ひなたぼっこ,ready,assets/art/dandol/song-nina-1.webp,assets/art/dandol/song-nina-1.webp
-ダイナマイト・ソーサラー,朝永一,nina,song,2,song-nina-2,珍獣行進曲,ready,assets/art/dandol/song-nina-2.webp,assets/art/dandol/song-nina-2.webp
-ダイナマイト・ソーサラー,朝永一,nina,song,3,song-nina-3,パタパタパレード,ready,assets/art/dandol/song-nina-3.webp,assets/art/dandol/song-nina-3.webp
-ダイナマイト・ソーサラー,朝永一,nina,event,,event-nina,あんこ観察記録,ready,assets/art/dandol/event-nina.webp,assets/art/dandol/event-nina.webp
-ダイナマイト・ソーサラー,萩野触出,haru,song,1,song-haru-1,仮説A,ready,assets/art/dandol/song-haru-1.webp,assets/art/dandol/song-haru-1.webp
-ダイナマイト・ソーサラー,萩野触出,haru,song,2,song-haru-2,禁断のエウレカ,ready,assets/art/dandol/song-haru-2.webp,assets/art/dandol/song-haru-2.webp
-ダイナマイト・ソーサラー,萩野触出,haru,song,3,song-haru-3,ガラクタリアクタ,ready,assets/art/dandol/song-haru-3.webp,assets/art/dandol/song-haru-3.webp
-ダイナマイト・ソーサラー,萩野触出,haru,event,,event-haru,常識追放カーニバル,ready,assets/art/dandol/event-haru.webp,assets/art/dandol/event-haru.webp
-ダイナマイト・ソーサラー,湯川即,akina,song,1,song-akina-1,青い果実,ready,assets/art/dandol/song-akina-1.webp,assets/art/dandol/song-akina-1.webp
-ダイナマイト・ソーサラー,湯川即,akina,song,2,song-akina-2,酸味注意報,ready,assets/art/dandol/song-akina-2.webp,assets/art/dandol/song-akina-2.webp
-ダイナマイト・ソーサラー,湯川即,akina,song,3,song-akina-3,優等生の自由解,ready,assets/art/dandol/song-akina-3.webp,assets/art/dandol/song-akina-3.webp
-ダイナマイト・ソーサラー,湯川即,akina,event,,event-akina,予習復習完熟証明,ready,assets/art/dandol/event-akina.webp,assets/art/dandol/event-akina.webp
-ダイナマイト・ソーサラー,南方発作,moe,song,1,song-moe-1,定点観測,ready,assets/art/dandol/song-moe-1.webp,assets/art/dandol/song-moe-1.webp
-ダイナマイト・ソーサラー,南方発作,moe,song,2,song-moe-2,箱庭飼育,ready,assets/art/dandol/song-moe-2.webp,assets/art/dandol/song-moe-2.webp
-ダイナマイト・ソーサラー,南方発作,moe,song,3,song-moe-3,楽園培養,ready,assets/art/dandol/song-moe-3.webp,assets/art/dandol/song-moe-3.webp
-ダイナマイト・ソーサラー,南方発作,moe,event,,event-moe,完全保存「BLACKBOX」,ready,assets/art/dandol/event-moe.webp,assets/art/dandol/event-moe.webp
-armeo,五十嵐流星,machi,song,1,song-machi-1,偽命,ready,assets/art/dandol/song-machi-1.webp,assets/art/dandol/song-machi-1.webp
-armeo,五十嵐流星,machi,song,2,song-machi-2,PERSONA,ready,assets/art/dandol/song-machi-2.webp,assets/art/dandol/song-machi-2.webp
-armeo,五十嵐流星,machi,song,3,song-machi-3,星竜軌道,ready,assets/art/dandol/song-machi-3.webp,assets/art/dandol/song-machi-3.webp
-armeo,五十嵐流星,machi,event,,event-machi,Operation'0',ready,assets/art/dandol/event-machi.webp,assets/art/dandol/event-machi.webp
-armeo,三森千早,mimizuku,song,1,song-mimizuku-1,カゲワタリ,ready,assets/art/dandol/song-mimizuku-1.webp,assets/art/dandol/song-mimizuku-1.webp
-armeo,三森千早,mimizuku,song,2,song-mimizuku-2,Catch Me!!,ready,assets/art/dandol/song-mimizuku-2.webp,assets/art/dandol/song-mimizuku-2.webp
-armeo,三森千早,mimizuku,song,3,song-mimizuku-3,タービュランス,ready,assets/art/dandol/song-mimizuku-3.webp,assets/art/dandol/song-mimizuku-3.webp
-armeo,三森千早,mimizuku,event,,event-mimizuku,隼,ready,assets/art/dandol/event-mimizuku.webp,assets/art/dandol/event-mimizuku.webp
-armeo,東堂哲,ayame,song,1,song-ayame-1,セーフティオフ,ready,assets/art/dandol/song-ayame-1.webp,assets/art/dandol/song-ayame-1.webp
-armeo,東堂哲,ayame,song,2,song-ayame-2,トリガーハッピー,ready,assets/art/dandol/song-ayame-2.webp,assets/art/dandol/song-ayame-2.webp
-armeo,東堂哲,ayame,song,3,song-ayame-3,ファントムスター,ready,assets/art/dandol/song-ayame-3.webp,assets/art/dandol/song-ayame-3.webp
-armeo,東堂哲,ayame,event,,event-ayame,LAST DANCE,ready,assets/art/dandol/event-ayame.webp,assets/art/dandol/event-ayame.webp
-armeo,九重偃月,fukurou,song,1,song-fukurou-1,破城,ready,assets/art/dandol/song-fukurou-1.webp,assets/art/dandol/song-fukurou-1.webp
-armeo,九重偃月,fukurou,song,2,song-fukurou-2,不退転,ready,assets/art/dandol/song-fukurou-2.webp,assets/art/dandol/song-fukurou-2.webp
-armeo,九重偃月,fukurou,song,3,song-fukurou-3,金剛不壊,ready,assets/art/dandol/song-fukurou-3.webp,assets/art/dandol/song-fukurou-3.webp
-armeo,九重偃月,fukurou,event,,event-fukurou,絶対軍律,ready,assets/art/dandol/event-fukurou.webp,assets/art/dandol/event-fukurou.webp
-CarpeDiem,如月優里,shiro,song,1,song-shiro-1,ねこの手,ready,assets/art/dandol/song-shiro-1.webp,assets/art/dandol/song-shiro-1.webp
-CarpeDiem,如月優里,shiro,song,2,song-shiro-2,ミルククラウン,ready,assets/art/dandol/song-shiro-2.webp,assets/art/dandol/song-shiro-2.webp
-CarpeDiem,如月優里,shiro,song,3,song-shiro-3,ムーンライトドリーミン,ready,assets/art/dandol/song-shiro-3.webp,assets/art/dandol/song-shiro-3.webp
-CarpeDiem,如月優里,shiro,event,,event-shiro,キャットナップ・ワンダーランド,ready,assets/art/dandol/event-shiro.webp,assets/art/dandol/event-shiro.webp
-CarpeDiem,皇龍司,natsume,song,1,song-natsume-1,Hope,ready,assets/art/dandol/song-natsume-1.webp,assets/art/dandol/song-natsume-1.webp
-CarpeDiem,皇龍司,natsume,song,2,song-natsume-2,ライジング,ready,assets/art/dandol/song-natsume-2.webp,assets/art/dandol/song-natsume-2.webp
-CarpeDiem,皇龍司,natsume,song,3,song-natsume-3,Peaceful Days,ready,assets/art/dandol/song-natsume-3.webp,assets/art/dandol/song-natsume-3.webp
-CarpeDiem,皇龍司,natsume,event,,event-natsume,カーペディウム・勇気の花束,ready,assets/art/dandol/event-natsume.webp,assets/art/dandol/event-natsume.webp
-CarpeDiem,小栗神楽,hibiki,song,1,song-hibiki-1,Never Settle,ready,assets/art/dandol/song-hibiki-1.webp,assets/art/dandol/song-hibiki-1.webp
-CarpeDiem,小栗神楽,hibiki,song,2,song-hibiki-2,Allure Royale,ready,assets/art/dandol/song-hibiki-2.webp,assets/art/dandol/song-hibiki-2.webp
-CarpeDiem,小栗神楽,hibiki,song,3,song-hibiki-3,比類なき存在,ready,assets/art/dandol/song-hibiki-3.webp,assets/art/dandol/song-hibiki-3.webp
-CarpeDiem,小栗神楽,hibiki,event,,event-hibiki,舞台神楽,ready,assets/art/dandol/event-hibiki.webp,assets/art/dandol/event-hibiki.webp
-CarpeDiem,一ノ瀬良,misa,song,1,song-misa-1,砂糖ひとさじ,ready,assets/art/dandol/song-misa-1.webp,assets/art/dandol/song-misa-1.webp
-CarpeDiem,一ノ瀬良,misa,song,2,song-misa-2,スイートマリアージュ,ready,assets/art/dandol/song-misa-2.webp,assets/art/dandol/song-misa-2.webp
-CarpeDiem,一ノ瀬良,misa,song,3,song-misa-3,幸福の焼加減,ready,assets/art/dandol/song-misa-3.webp,assets/art/dandol/song-misa-3.webp
-CarpeDiem,一ノ瀬良,misa,event,,event-misa,ヒミツのかくし味,ready,assets/art/dandol/event-misa.webp,assets/art/dandol/event-misa.webp
-ルカットココット,妃究,miyabi,song,1,song-miyabi-1,一分の隙,ready,assets/art/dandol/song-miyabi-1.webp,assets/art/dandol/song-miyabi-1.webp
-ルカットココット,妃究,miyabi,song,2,song-miyabi-2,不撓不屈,ready,assets/art/dandol/song-miyabi-2.webp,assets/art/dandol/song-miyabi-2.webp
-ルカットココット,妃究,miyabi,song,3,song-miyabi-3,誓いのアイアンコード,ready,assets/art/dandol/song-miyabi-3.webp,assets/art/dandol/song-miyabi-3.webp
-ルカットココット,妃究,miyabi,event,,event-miyabi,揺るぎなき北極星,ready,assets/art/dandol/event-miyabi.webp,assets/art/dandol/event-miyabi.webp
-ルカットココット,天王寺慶吾,shio,song,1,song-shio-1,妖精の剣,ready,assets/art/dandol/song-shio-1.webp,assets/art/dandol/song-shio-1.webp
-ルカットココット,天王寺慶吾,shio,song,2,song-shio-2,ノーブルエッジ,ready,assets/art/dandol/song-shio-2.webp,assets/art/dandol/song-shio-2.webp
-ルカットココット,天王寺慶吾,shio,song,3,song-shio-3,極彩Excalibur,ready,assets/art/dandol/song-shio-3.webp,assets/art/dandol/song-shio-3.webp
-ルカットココット,天王寺慶吾,shio,event,,event-shio,天上天下唯我独尊,ready,assets/art/dandol/event-shio.webp,assets/art/dandol/event-shio.webp
-ルカットココット,ペ・ジェイン,kono,song,1,song-kono-1,シークレット,ready,assets/art/dandol/song-kono-1.webp,assets/art/dandol/song-kono-1.webp
-ルカットココット,ペ・ジェイン,kono,song,2,song-kono-2,Rendez-vous,ready,assets/art/dandol/song-kono-2.webp,assets/art/dandol/song-kono-2.webp
-ルカットココット,ペ・ジェイン,kono,song,3,song-kono-3,客先のシンデレラ,ready,assets/art/dandol/song-kono-3.webp,assets/art/dandol/song-kono-3.webp
-ルカットココット,ペ・ジェイン,kono,event,,event-kono,Midnight Romance,ready,assets/art/dandol/event-kono.webp,assets/art/dandol/event-kono.webp
-ルカットココット,第地英凪,chie,song,1,song-chie-1,一番星へ,ready,assets/art/dandol/song-chie-1.webp,assets/art/dandol/song-chie-1.webp
-ルカットココット,第地英凪,chie,song,2,song-chie-2,ペンライト銀河,ready,assets/art/dandol/song-chie-2.webp,assets/art/dandol/song-chie-2.webp
-ルカットココット,第地英凪,chie,song,3,song-chie-3,客席発ステージ行,ready,assets/art/dandol/song-chie-3.webp,assets/art/dandol/song-chie-3.webp
-ルカットココット,第地英凪,chie,event,,event-chie,追憶の煌めき,ready,assets/art/dandol/event-chie.webp,assets/art/dandol/event-chie.webp
-ベルセルク,氷上真,hakka,song,1,song-hakka-1,暴食圏,ready,assets/art/dandol/song-hakka-1.webp,assets/art/dandol/song-hakka-1.webp
-ベルセルク,氷上真,hakka,song,2,song-hakka-2,弱肉強食コース,ready,assets/art/dandol/song-hakka-2.webp,assets/art/dandol/song-hakka-2.webp
-ベルセルク,氷上真,hakka,song,3,song-hakka-3,牙剥くワイルドサイド,ready,assets/art/dandol/song-hakka-3.webp,assets/art/dandol/song-hakka-3.webp
-ベルセルク,氷上真,hakka,event,,event-hakka,万物捕食Behemoth,ready,assets/art/dandol/event-hakka.webp,assets/art/dandol/event-hakka.webp
-ベルセルク,乃木日向,mitsuha,song,1,song-mitsuha-1,喧嘩上等,ready,assets/art/dandol/song-mitsuha-1.webp,assets/art/dandol/song-mitsuha-1.webp
-ベルセルク,乃木日向,mitsuha,song,2,song-mitsuha-2,チェイン・ギャング,ready,assets/art/dandol/song-mitsuha-2.webp,assets/art/dandol/song-mitsuha-2.webp
-ベルセルク,乃木日向,mitsuha,song,3,song-mitsuha-3,RIDE OR DIE,ready,assets/art/dandol/song-mitsuha-3.webp,assets/art/dandol/song-mitsuha-3.webp
-ベルセルク,乃木日向,mitsuha,event,,event-mitsuha,無頼派ロックンロール,ready,assets/art/dandol/event-mitsuha.webp,assets/art/dandol/event-mitsuha.webp
-ベルセルク,時雨かける,tenko,song,1,song-tenko-1,黒冠Majesty,ready,assets/art/dandol/song-tenko-1.webp,assets/art/dandol/song-tenko-1.webp
-ベルセルク,時雨かける,tenko,song,2,song-tenko-2,禁忌のグリモワール,ready,assets/art/dandol/song-tenko-2.webp,assets/art/dandol/song-tenko-2.webp
-ベルセルク,時雨かける,tenko,song,3,song-tenko-3,創生滅亡カタストロフィ,ready,assets/art/dandol/song-tenko-3.webp,assets/art/dandol/song-tenko-3.webp
-ベルセルク,時雨かける,tenko,event,,event-tenko,魔王降臨・最終楽章,ready,assets/art/dandol/event-tenko.webp,assets/art/dandol/event-tenko.webp
-ベルセルク,フェニックス味噌煮,mitama,song,1,song-mitama-1,常夜灯,ready,assets/art/dandol/song-mitama-1.webp,assets/art/dandol/song-mitama-1.webp
-ベルセルク,フェニックス味噌煮,mitama,song,2,song-mitama-2,竈の守護者,ready,assets/art/dandol/song-mitama-2.webp,assets/art/dandol/song-mitama-2.webp
-ベルセルク,フェニックス味噌煮,mitama,song,3,song-mitama-3,輪廻転生の晩餐,ready,assets/art/dandol/song-mitama-3.webp,assets/art/dandol/song-mitama-3.webp
-ベルセルク,フェニックス味噌煮,mitama,event,,event-mitama,天地再燃グランドキッチン,ready,assets/art/dandol/event-mitama.webp,assets/art/dandol/event-mitama.webp
-ベルセルク,入間叶,kana,song,1,song-kana-1,おばけごっこ,ready,assets/art/dandol/song-kana-1.webp,assets/art/dandol/song-kana-1.webp
-ベルセルク,入間叶,kana,song,2,song-kana-2,ごーすとすてっぷ,ready,assets/art/dandol/song-kana-2.webp,assets/art/dandol/song-kana-2.webp
-ベルセルク,入間叶,kana,song,3,song-kana-3,まよなかかくれんぼ,ready,assets/art/dandol/song-kana-3.webp,assets/art/dandol/song-kana-3.webp
-ベルセルク,入間叶,kana,event,,event-kana,みんなでうらめしや！,ready,assets/art/dandol/event-kana.webp,assets/art/dandol/event-kana.webp
-DARKMESIA,不知火ぬい,chitose,song,1,song-chitose-1,指切り,ready,assets/art/dandol/song-chitose-1.webp,assets/art/dandol/song-chitose-1.webp
-DARKMESIA,不知火ぬい,chitose,song,2,song-chitose-2,紫の悪戯,ready,assets/art/dandol/song-chitose-2.webp,assets/art/dandol/song-chitose-2.webp
-DARKMESIA,不知火ぬい,chitose,song,3,song-chitose-3,救世メリーゴーランド,ready,assets/art/dandol/song-chitose-3.webp,assets/art/dandol/song-chitose-3.webp
-DARKMESIA,不知火ぬい,chitose,event,,event-chitose,0の復讐者,ready,assets/art/dandol/event-chitose.webp,assets/art/dandol/event-chitose.webp
-DARKMESIA,暁烏渚左,kokone,song,1,song-kokone-1,仮面回廊,ready,assets/art/dandol/song-kokone-1.webp,assets/art/dandol/song-kokone-1.webp
-DARKMESIA,暁烏渚左,kokone,song,2,song-kokone-2,漆黒アーカイブ,ready,assets/art/dandol/song-kokone-2.webp,assets/art/dandol/song-kokone-2.webp
-DARKMESIA,暁烏渚左,kokone,song,3,song-kokone-3,シンソウノウラガワ,ready,assets/art/dandol/song-kokone-3.webp,assets/art/dandol/song-kokone-3.webp
-DARKMESIA,暁烏渚左,kokone,event,,event-kokone,極秘開示「NEVERMORE」,ready,assets/art/dandol/event-kokone.webp,assets/art/dandol/event-kokone.webp
-DARKMESIA,右京李櫻,riri,song,1,song-riri-1,プラセボ,ready,assets/art/dandol/song-riri-1.webp,assets/art/dandol/song-riri-1.webp
-DARKMESIA,右京李櫻,riri,song,2,song-riri-2,幸福中毒作用,ready,assets/art/dandol/song-riri-2.webp,assets/art/dandol/song-riri-2.webp
-DARKMESIA,右京李櫻,riri,song,3,song-riri-3,パラノイア・ポーション,ready,assets/art/dandol/song-riri-3.webp,assets/art/dandol/song-riri-3.webp
-DARKMESIA,右京李櫻,riri,event,,event-riri,楽園ラボラトリ,ready,assets/art/dandol/event-riri.webp,assets/art/dandol/event-riri.webp
-DARKMESIA,不死川大斗,rai,song,1,song-rai-1,契り,ready,assets/art/dandol/song-rai-1.webp,assets/art/dandol/song-rai-1.webp
-DARKMESIA,不死川大斗,rai,song,2,song-rai-2,背負い牡丹,ready,assets/art/dandol/song-rai-2.webp,assets/art/dandol/song-rai-2.webp
-DARKMESIA,不死川大斗,rai,song,3,song-rai-3,堕天修羅道花吹雪,ready,assets/art/dandol/song-rai-3.webp,assets/art/dandol/song-rai-3.webp
-DARKMESIA,不死川大斗,rai,event,,event-rai,仁義不滅の大看板,ready,assets/art/dandol/event-rai.webp,assets/art/dandol/event-rai.webp
-Innocent Angel,二階堂葉月,kazuna,song,1,song-kazuna-1,天の礼節,ready,assets/art/dandol/song-kazuna-1.webp,assets/art/dandol/song-kazuna-1.webp
-Innocent Angel,二階堂葉月,kazuna,song,2,song-kazuna-2,シエル・クチュール,ready,assets/art/dandol/song-kazuna-2.webp,assets/art/dandol/song-kazuna-2.webp
-Innocent Angel,二階堂葉月,kazuna,song,3,song-kazuna-3,白翼セラフィック・エレガンス,ready,assets/art/dandol/song-kazuna-3.webp,assets/art/dandol/song-kazuna-3.webp
-Innocent Angel,二階堂葉月,kazuna,event,,event-kazuna,GRACE,ready,assets/art/dandol/event-kazuna.webp,assets/art/dandol/event-kazuna.webp
-Innocent Angel,兎見レナ,hana,song,1,song-hana-1,らぶりぃ降臨,ready,assets/art/dandol/song-hana-1.webp,assets/art/dandol/song-hana-1.webp
-Innocent Angel,兎見レナ,hana,song,2,song-hana-2,純情シュガートラップ,ready,assets/art/dandol/song-hana-2.webp,assets/art/dandol/song-hana-2.webp
-Innocent Angel,兎見レナ,hana,song,3,song-hana-3,ピンク・スイート・キューピッド,ready,assets/art/dandol/song-hana-3.webp,assets/art/dandol/song-hana-3.webp
-Innocent Angel,兎見レナ,hana,event,,event-hana,天使的寵愛！！,ready,assets/art/dandol/event-hana.webp,assets/art/dandol/event-hana.webp
-Innocent Angel,剣城結,yuu,song,1,song-yuu-1,ひだまりの羽,ready,assets/art/dandol/song-yuu-1.webp,assets/art/dandol/song-yuu-1.webp
-Innocent Angel,剣城結,yuu,song,2,song-yuu-2,はればれハレルヤ,ready,assets/art/dandol/song-yuu-2.webp,assets/art/dandol/song-yuu-2.webp
-Innocent Angel,剣城結,yuu,song,3,song-yuu-3,天まで届けサンシャイン,ready,assets/art/dandol/song-yuu-3.webp,assets/art/dandol/song-yuu-3.webp
-Innocent Angel,剣城結,yuu,event,,event-yuu,虹空スマイルアーチ,ready,assets/art/dandol/event-yuu.webp,assets/art/dandol/event-yuu.webp
-Innocent Angel,美月真夜,mio,song,1,song-mio-1,月明かりのベル,ready,assets/art/dandol/song-mio-1.webp,assets/art/dandol/song-mio-1.webp
-Innocent Angel,美月真夜,mio,song,2,song-mio-2,星屑Sanctuary,ready,assets/art/dandol/song-mio-2.webp,assets/art/dandol/song-mio-2.webp
-Innocent Angel,美月真夜,mio,song,3,song-mio-3,小夜曲エンジェルケージ,ready,assets/art/dandol/song-mio-3.webp,assets/art/dandol/song-mio-3.webp
-Innocent Angel,美月真夜,mio,event,,event-mio,真夜中の奇跡,ready,assets/art/dandol/event-mio.webp,assets/art/dandol/event-mio.webp
-Innocent Angel,篝梗,chris,song,1,song-chris-1,特権,ready,assets/art/dandol/song-chris-1.webp,assets/art/dandol/song-chris-1.webp
-Innocent Angel,篝梗,chris,song,2,song-chris-2,無罪のウインク,ready,assets/art/dandol/song-chris-2.webp,assets/art/dandol/song-chris-2.webp
-Innocent Angel,篝梗,chris,song,3,song-chris-3,天真爛漫トリックスター,ready,assets/art/dandol/song-chris-3.webp,assets/art/dandol/song-chris-3.webp
-Innocent Angel,篝梗,chris,event,,event-chris,極楽いたずらユートピア,ready,assets/art/dandol/event-chris.webp,assets/art/dandol/event-chris.webp
-はにぃ笑タイム,極海,nitro,song,1,song-nitro-1,板前ビート,ready,assets/art/dandol/song-nitro-1.webp,assets/art/dandol/song-nitro-1.webp
-はにぃ笑タイム,極海,nitro,song,2,song-nitro-2,切れ味上々,ready,assets/art/dandol/song-nitro-2.webp,assets/art/dandol/song-nitro-2.webp
-はにぃ笑タイム,極海,nitro,song,3,song-nitro-3,至高の一皿、一枚上手,ready,assets/art/dandol/song-nitro-3.webp,assets/art/dandol/song-nitro-3.webp
-はにぃ笑タイム,極海,nitro,event,,event-nitro,料理長の独壇場,ready,assets/art/dandol/event-nitro.webp,assets/art/dandol/event-nitro.webp
-はにぃ笑タイム,天鬼笑琉,homura,song,1,song-homura-1,爆笑未遂,ready,assets/art/dandol/song-homura-1.webp,assets/art/dandol/song-homura-1.webp
-はにぃ笑タイム,天鬼笑琉,homura,song,2,song-homura-2,笑撃ダイブ,ready,assets/art/dandol/song-homura-2.webp,assets/art/dandol/song-homura-2.webp
-はにぃ笑タイム,天鬼笑琉,homura,song,3,song-homura-3,七転八倒笑タイム,ready,assets/art/dandol/song-homura-3.webp,assets/art/dandol/song-homura-3.webp
-はにぃ笑タイム,天鬼笑琉,homura,event,,event-homura,笑門来福バラエティ王,ready,assets/art/dandol/event-homura.webp,assets/art/dandol/event-homura.webp
-はにぃ笑タイム,四季薗雨,kagami,song,1,song-kagami-1,ログイン,ready,assets/art/dandol/song-kagami-1.webp,assets/art/dandol/song-kagami-1.webp
-はにぃ笑タイム,四季薗雨,kagami,song,2,song-kagami-2,匿名オーバーレイ,ready,assets/art/dandol/song-kagami-2.webp,assets/art/dandol/song-kagami-2.webp
-はにぃ笑タイム,四季薗雨,kagami,song,3,song-kagami-3,BLACKOUT・GG,ready,assets/art/dandol/song-kagami-3.webp,assets/art/dandol/song-kagami-3.webp
-はにぃ笑タイム,四季薗雨,kagami,event,,event-kagami,電脳隠遁アンダーグラウンド,ready,assets/art/dandol/event-kagami.webp,assets/art/dandol/event-kagami.webp
-BOUQUET,五六九十九,sickle,song,1,song-sickle-1,夢見心地,not-created,,assets/art/dandol/song-sickle-1.webp
-BOUQUET,五六九十九,sickle,song,2,song-sickle-2,百年先の花束,not-created,,assets/art/dandol/song-sickle-2.webp
-BOUQUET,五六九十九,sickle,song,3,song-sickle-3,麗しき紳士の舞踏会,not-created,,assets/art/dandol/song-sickle-3.webp
-BOUQUET,五六九十九,sickle,event,,event-sickle,青薔薇宮殿ロイヤルウェディング,not-created,,assets/art/dandol/event-sickle.webp
-BOUQUET,上杉たづな,maimai,song,1,song-maimai-1,若草の抱擁,not-created,,assets/art/dandol/song-maimai-1.webp
-BOUQUET,上杉たづな,maimai,song,2,song-maimai-2,分かち合う和らぎ,not-created,,assets/art/dandol/song-maimai-2.webp
-BOUQUET,上杉たづな,maimai,song,3,song-maimai-3,実りのグリーンガーデン,not-created,,assets/art/dandol/song-maimai-3.webp
-BOUQUET,上杉たづな,maimai,event,,event-maimai,世界をいただきます,not-created,,assets/art/dandol/event-maimai.webp
-BOUQUET,篝薊,ichiru,song,1,song-ichiru-1,NoBorder,not-created,,assets/art/dandol/song-ichiru-1.webp
-BOUQUET,篝薊,ichiru,song,2,song-ichiru-2,気儘な交遊録,not-created,,assets/art/dandol/song-ichiru-2.webp
-BOUQUET,篝薊,ichiru,song,3,song-ichiru-3,十人十色の花束,not-created,,assets/art/dandol/song-ichiru-3.webp
-BOUQUET,篝薊,ichiru,event,,event-ichiru,世界を繋ぐブーケトス,not-created,,assets/art/dandol/event-ichiru.webp
-BOUQUET,五十嵐灯濃,hataori,song,1,song-hataori-1,盤上の花嫁,not-created,,assets/art/dandol/song-hataori-1.webp
-BOUQUET,五十嵐灯濃,hataori,song,2,song-hataori-2,クラウン・ギャンビット,not-created,,assets/art/dandol/song-hataori-2.webp
-BOUQUET,五十嵐灯濃,hataori,song,3,song-hataori-3,掌握ロイヤルゲーム,not-created,,assets/art/dandol/song-hataori-3.webp
-BOUQUET,五十嵐灯濃,hataori,event,,event-hataori,咲き誇るグランドデザイン,not-created,,assets/art/dandol/event-hataori.webp
-BOUQUET,甘露寺卯月,mimino,song,1,song-mimino-1,はにかみ,not-created,,assets/art/dandol/song-mimino-1.webp
-BOUQUET,甘露寺卯月,mimino,song,2,song-mimino-2,月兎ティータイム,not-created,,assets/art/dandol/song-mimino-2.webp
-BOUQUET,甘露寺卯月,mimino,song,3,song-mimino-3,Cottontail Waltz,not-created,,assets/art/dandol/song-mimino-3.webp
-BOUQUET,甘露寺卯月,mimino,event,,event-mimino,紅薔薇の贈り物,not-created,,assets/art/dandol/event-mimino.webp
-BOUQUET,西園寺巳凪,ageha,song,1,song-ageha-1,Holiday!,not-created,,assets/art/dandol/song-ageha-1.webp
-BOUQUET,西園寺巳凪,ageha,song,2,song-ageha-2,遊興Wonderland,not-created,,assets/art/dandol/song-ageha-2.webp
-BOUQUET,西園寺巳凪,ageha,song,3,song-ageha-3,人生謳歌Bon Voyage,not-created,,assets/art/dandol/song-ageha-3.webp
-BOUQUET,西園寺巳凪,ageha,event,,event-ageha,世界丸ごと貸切日和,not-created,,assets/art/dandol/event-ageha.webp
-BOUQUET,東条輝樹,queen,song,1,song-queen-1,託された花束,not-created,,assets/art/dandol/song-queen-1.webp
-BOUQUET,東条輝樹,queen,song,2,song-queen-2,内緒のドールハウス,not-created,,assets/art/dandol/song-queen-2.webp
-BOUQUET,東条輝樹,queen,song,3,song-queen-3,小さな勇気の仕立て屋さん,not-created,,assets/art/dandol/song-queen-3.webp
-BOUQUET,東条輝樹,queen,event,,event-queen,黄色いリボンの約束,not-created,,assets/art/dandol/event-queen.webp
-BOUQUET,夜桜雨竜,nanaho,song,1,song-nanaho-1,悪戯エスコート,not-created,,assets/art/dandol/song-nanaho-1.webp
-BOUQUET,夜桜雨竜,nanaho,song,2,song-nanaho-2,ブルーローズ・ジョーカー,not-created,,assets/art/dandol/song-nanaho-2.webp
-BOUQUET,夜桜雨竜,nanaho,song,3,song-nanaho-3,主役横取りサプライズ,not-created,,assets/art/dandol/song-nanaho-3.webp
-BOUQUET,夜桜雨竜,nanaho,event,,event-nanaho,アオバラ・イタズラ・カーニバル,not-created,,assets/art/dandol/event-nanaho.webp
-BOUQUET,綿貫心,dragon,song,1,song-dragon-1,侵入-インベイジョン-,not-created,,assets/art/dandol/song-dragon-1.webp
-BOUQUET,綿貫心,dragon,song,2,song-dragon-2,ブーケに潜むトゲ,not-created,,assets/art/dandol/song-dragon-2.webp
-BOUQUET,綿貫心,dragon,song,3,song-dragon-3,永遠幸福のくちふうじ,not-created,,assets/art/dandol/song-dragon-3.webp
-BOUQUET,綿貫心,dragon,event,,event-dragon,花嫁未満,not-created,,assets/art/dandol/event-dragon.webp
-BOUQUET,柏木雫夢,iehime,song,1,song-iehime-1,タメイキ,not-created,,assets/art/dandol/song-iehime-1.webp
-BOUQUET,柏木雫夢,iehime,song,2,song-iehime-2,宵待ラベンダー,not-created,,assets/art/dandol/song-iehime-2.webp
-BOUQUET,柏木雫夢,iehime,song,3,song-iehime-3,紫苑、雫となり墜ちる夢,not-created,,assets/art/dandol/song-iehime-3.webp
-BOUQUET,柏木雫夢,iehime,event,,event-iehime,不承不承ESCORT,not-created,,assets/art/dandol/event-iehime.webp
-BOUQUET,紅羽玲苑,hotaru,song,1,song-hotaru-1,最大級の愛,not-created,,assets/art/dandol/song-hotaru-1.webp
-BOUQUET,紅羽玲苑,hotaru,song,2,song-hotaru-2,夢次元ロマンス,not-created,,assets/art/dandol/song-hotaru-2.webp
-BOUQUET,紅羽玲苑,hotaru,song,3,song-hotaru-3,一世一代純情Bouquet,not-created,,assets/art/dandol/song-hotaru-3.webp
-BOUQUET,紅羽玲苑,hotaru,event,,event-hotaru,Tokimeki!!,not-created,,assets/art/dandol/event-hotaru.webp
-Slay,西園寺彩花,shion,song,1,song-shion-1,Vanité,ready,assets/art/dandol/song-shion-1.webp,assets/art/dandol/song-shion-1.webp
-Slay,西園寺彩花,shion,song,2,song-shion-2,Beauté Absolue,ready,assets/art/dandol/song-shion-2.webp,assets/art/dandol/song-shion-2.webp
-Slay,西園寺彩花,shion,song,3,song-shion-3,Le Beau Idéal,generated-unrecovered,,assets/art/dandol/song-shion-3.webp
-Slay,西園寺彩花,shion,event,,event-shion,美術館,generated-unrecovered,,assets/art/dandol/event-shion.webp
-Slay,柿日翡翠,madoka,song,1,song-madoka-1,WARNING,generated-unrecovered,,assets/art/dandol/song-madoka-1.webp
-Slay,柿日翡翠,madoka,song,2,song-madoka-2,UNCHAIN,generated-unrecovered,,assets/art/dandol/song-madoka-2.webp
-Slay,柿日翡翠,madoka,song,3,song-madoka-3,BAD BOY’S ORDER,generated-unrecovered,,assets/art/dandol/song-madoka-3.webp
-Slay,柿日翡翠,madoka,event,,event-madoka,監獄番長ROCK'N'ROLL,generated-unrecovered,,assets/art/dandol/event-madoka.webp
-Slay,二階堂玖音,urumi,song,1,song-urumi-1,蒐集室,generated-unrecovered,,assets/art/dandol/song-urumi-1.webp
-Slay,二階堂玖音,urumi,song,2,song-urumi-2,極秘保護対象,generated-unrecovered,,assets/art/dandol/song-urumi-2.webp
-Slay,二階堂玖音,urumi,song,3,song-urumi-3,硝子越しのユートピア,generated-unrecovered,,assets/art/dandol/song-urumi-3.webp
-Slay,二階堂玖音,urumi,event,,event-urumi,理性陥落キュリオケース,generated-unrecovered,,assets/art/dandol/event-urumi.webp
-Precious Stone,月音渉,juliet,song,1,song-juliet-1,トルマリン,generated-unrecovered,,assets/art/dandol/song-juliet-1.webp
-Precious Stone,月音渉,juliet,song,2,song-juliet-2,淡青の約束,generated-unrecovered,,assets/art/dandol/song-juliet-2.webp
-Precious Stone,月音渉,juliet,song,3,song-juliet-3,蒼明RESONANCE,generated-unrecovered,,assets/art/dandol/song-juliet-3.webp
-Precious Stone,月音渉,juliet,event,,event-juliet,勇気のカケラ,generated-unrecovered,,assets/art/dandol/event-juliet.webp
-Precious Stone,茜,mizuchi,song,1,song-mizuchi-1,ダイヤモンド,generated-unrecovered,,assets/art/dandol/song-mizuchi-1.webp
-Precious Stone,茜,mizuchi,song,2,song-mizuchi-2,クリア・ヴィジョン,not-created,,assets/art/dandol/song-mizuchi-2.webp
-Precious Stone,茜,mizuchi,song,3,song-mizuchi-3,君を照らす最適解,not-created,,assets/art/dandol/song-mizuchi-3.webp
-Precious Stone,茜,mizuchi,event,,event-mizuchi,無限スペクトラム,not-created,,assets/art/dandol/event-mizuchi.webp
-Precious Stone,東雲旭,minerva,song,1,song-minerva-1,シトリン,not-created,,assets/art/dandol/song-minerva-1.webp
-Precious Stone,東雲旭,minerva,song,2,song-minerva-2,永遠のスターダム,not-created,,assets/art/dandol/song-minerva-2.webp
-Precious Stone,東雲旭,minerva,song,3,song-minerva-3,黄金不滅オーヴァーチュア,not-created,,assets/art/dandol/song-minerva-3.webp
-Precious Stone,東雲旭,minerva,event,,event-minerva,ETERNAL IDOL 0,not-created,,assets/art/dandol/event-minerva.webp
+﻿team,character,owner,kind,slot,artwork_key,title,status,path,source_file
+MNEN,昇日嘉,kayo,song,1,song-kayo-1,アオハル前線,ready,assets/art/dandol/song-kayo-1.webp,output/dandol-albums/song-kayo-1.png
+MNEN,昇日嘉,kayo,song,2,song-kayo-2,ポップ晴レーション,ready,assets/art/dandol/song-kayo-2.webp,output/dandol-albums/song-kayo-2.png
+MNEN,昇日嘉,kayo,song,3,song-kayo-3,ブランニューデイズ！,ready,assets/art/dandol/song-kayo-3.webp,output/dandol-albums/song-kayo-3.png
+MNEN,昇日嘉,kayo,event,,event-kayo,黄金灼熱サンライズアワー,ready,assets/art/dandol/event-kayo.webp,output/dandol-albums/event-kayo.png
+MNEN,薄白明夢,hikari,song,1,song-hikari-1,夢うつつ,ready,assets/art/dandol/song-hikari-1.webp,output/dandol-albums/song-hikari-1.png
+MNEN,薄白明夢,hikari,song,2,song-hikari-2,フロート・メロウ,ready,assets/art/dandol/song-hikari-2.webp,output/dandol-albums/song-hikari-2.png
+MNEN,薄白明夢,hikari,song,3,song-hikari-3,雲間すりーぷうぉーく,ready,assets/art/dandol/song-hikari-3.webp,output/dandol-albums/song-hikari-3.png
+MNEN,薄白明夢,hikari,event,,event-hikari,レムリア,ready,assets/art/dandol/event-hikari.webp,output/dandol-albums/event-hikari.png
+MNEN,烏間枝暮,aya,song,1,song-aya-1,木漏れ日和,ready,assets/art/dandol/song-aya-1.webp,output/dandol-albums/song-aya-1.png
+MNEN,烏間枝暮,aya,song,2,song-aya-2,琥珀の余韻,ready,assets/art/dandol/song-aya-2.webp,output/dandol-albums/song-aya-2.png
+MNEN,烏間枝暮,aya,song,3,song-aya-3,黄昏セッション,ready,assets/art/dandol/song-aya-3.webp,output/dandol-albums/song-aya-3.png
+MNEN,烏間枝暮,aya,event,,event-aya,夕凪協奏曲,ready,assets/art/dandol/event-aya.webp,output/dandol-albums/event-aya.png
+MNEN,終夜祢人,emi,song,1,song-emi-1,微睡弦,ready,assets/art/dandol/song-emi-1.webp,output/dandol-albums/song-emi-1.png
+MNEN,終夜祢人,emi,song,2,song-emi-2,BLUENOTE,ready,assets/art/dandol/song-emi-2.webp,output/dandol-albums/song-emi-2.png
+MNEN,終夜祢人,emi,song,3,song-emi-3,マスターピース,ready,assets/art/dandol/song-emi-3.webp,output/dandol-albums/song-emi-3.png
+MNEN,終夜祢人,emi,event,,event-emi,月光Cadenza,ready,assets/art/dandol/event-emi.webp,output/dandol-albums/event-emi.png
+ダイナマイト・ソーサラー,朝永一,nina,song,1,song-nina-1,ひなたぼっこ,ready,assets/art/dandol/song-nina-1.webp,output/dandol-albums/song-nina-1-v3.png
+ダイナマイト・ソーサラー,朝永一,nina,song,2,song-nina-2,珍獣行進曲,ready,assets/art/dandol/song-nina-2.webp,output/dandol-albums/song-nina-2-v3.png
+ダイナマイト・ソーサラー,朝永一,nina,song,3,song-nina-3,パタパタパレード,ready,assets/art/dandol/song-nina-3.webp,output/dandol-albums/song-nina-3-v3.png
+ダイナマイト・ソーサラー,朝永一,nina,event,,event-nina,あんこ観察記録,ready,assets/art/dandol/event-nina.webp,output/dandol-albums/event-nina-v3.png
+ダイナマイト・ソーサラー,萩野触出,haru,song,1,song-haru-1,仮説A,ready,assets/art/dandol/song-haru-1.webp,output/dandol-albums/song-haru-1-review-v3.png
+ダイナマイト・ソーサラー,萩野触出,haru,song,2,song-haru-2,禁断のエウレカ,ready,assets/art/dandol/song-haru-2.webp,output/dandol-albums/song-haru-2.png
+ダイナマイト・ソーサラー,萩野触出,haru,song,3,song-haru-3,ガラクタリアクタ,ready,assets/art/dandol/song-haru-3.webp,output/dandol-albums/song-haru-3.png
+ダイナマイト・ソーサラー,萩野触出,haru,event,,event-haru,常識追放カーニバル,ready,assets/art/dandol/event-haru.webp,output/dandol-albums/event-haru.png
+ダイナマイト・ソーサラー,湯川即,akina,song,1,song-akina-1,青い果実,ready,assets/art/dandol/song-akina-1.webp,output/dandol-albums/song-akina-1.png
+ダイナマイト・ソーサラー,湯川即,akina,song,2,song-akina-2,酸味注意報,ready,assets/art/dandol/song-akina-2.webp,output/dandol-albums/song-akina-2.png
+ダイナマイト・ソーサラー,湯川即,akina,song,3,song-akina-3,優等生の自由解,ready,assets/art/dandol/song-akina-3.webp,output/dandol-albums/song-akina-3.png
+ダイナマイト・ソーサラー,湯川即,akina,event,,event-akina,予習復習完熟証明,ready,assets/art/dandol/event-akina.webp,output/dandol-albums/event-akina.png
+ダイナマイト・ソーサラー,南方発作,moe,song,1,song-moe-1,定点観測,ready,assets/art/dandol/song-moe-1.webp,output/dandol-albums/song-moe-1.png
+ダイナマイト・ソーサラー,南方発作,moe,song,2,song-moe-2,箱庭飼育,ready,assets/art/dandol/song-moe-2.webp,output/dandol-albums/song-moe-2.png
+ダイナマイト・ソーサラー,南方発作,moe,song,3,song-moe-3,楽園培養,ready,assets/art/dandol/song-moe-3.webp,output/dandol-albums/song-moe-3.png
+ダイナマイト・ソーサラー,南方発作,moe,event,,event-moe,完全保存「BLACKBOX」,ready,assets/art/dandol/event-moe.webp,output/dandol-albums/event-moe.png
+armeo,五十嵐流星,machi,song,1,song-machi-1,偽命,ready,assets/art/dandol/song-machi-1.webp,output/dandol-albums/song-machi-1.png
+armeo,五十嵐流星,machi,song,2,song-machi-2,PERSONA,ready,assets/art/dandol/song-machi-2.webp,output/dandol-albums/song-machi-2.png
+armeo,五十嵐流星,machi,song,3,song-machi-3,星竜軌道,ready,assets/art/dandol/song-machi-3.webp,output/dandol-albums/song-machi-3.png
+armeo,五十嵐流星,machi,event,,event-machi,Operation'0',ready,assets/art/dandol/event-machi.webp,output/dandol-albums/event-machi.png
+armeo,三森千早,mimizuku,song,1,song-mimizuku-1,カゲワタリ,ready,assets/art/dandol/song-mimizuku-1.webp,output/dandol-albums/song-mimizuku-1.png
+armeo,三森千早,mimizuku,song,2,song-mimizuku-2,Catch Me!!,ready,assets/art/dandol/song-mimizuku-2.webp,output/dandol-albums/song-mimizuku-2.png
+armeo,三森千早,mimizuku,song,3,song-mimizuku-3,タービュランス,ready,assets/art/dandol/song-mimizuku-3.webp,output/dandol-albums/song-mimizuku-3.png
+armeo,三森千早,mimizuku,event,,event-mimizuku,隼,ready,assets/art/dandol/event-mimizuku.webp,output/dandol-albums/event-mimizuku.png
+armeo,東堂哲,ayame,song,1,song-ayame-1,セーフティオフ,ready,assets/art/dandol/song-ayame-1.webp,output/dandol-albums/song-ayame-1.png
+armeo,東堂哲,ayame,song,2,song-ayame-2,トリガーハッピー,ready,assets/art/dandol/song-ayame-2.webp,output/dandol-albums/song-ayame-2.png
+armeo,東堂哲,ayame,song,3,song-ayame-3,ファントムスター,ready,assets/art/dandol/song-ayame-3.webp,output/dandol-albums/song-ayame-3.png
+armeo,東堂哲,ayame,event,,event-ayame,LAST DANCE,ready,assets/art/dandol/event-ayame.webp,output/dandol-albums/event-ayame.png
+armeo,九重偃月,fukurou,song,1,song-fukurou-1,破城,ready,assets/art/dandol/song-fukurou-1.webp,output/dandol-albums/song-fukurou-1.png
+armeo,九重偃月,fukurou,song,2,song-fukurou-2,不退転,ready,assets/art/dandol/song-fukurou-2.webp,output/dandol-albums/song-fukurou-2.png
+armeo,九重偃月,fukurou,song,3,song-fukurou-3,金剛不壊,ready,assets/art/dandol/song-fukurou-3.webp,output/dandol-albums/song-fukurou-3.png
+armeo,九重偃月,fukurou,event,,event-fukurou,絶対軍律,ready,assets/art/dandol/event-fukurou.webp,output/dandol-albums/event-fukurou.png
+CarpeDiem,如月優里,shiro,song,1,song-shiro-1,ねこの手,ready,assets/art/dandol/song-shiro-1.webp,output/dandol-albums/song-shiro-1.png
+CarpeDiem,如月優里,shiro,song,2,song-shiro-2,ミルククラウン,ready,assets/art/dandol/song-shiro-2.webp,output/dandol-albums/song-shiro-2.png
+CarpeDiem,如月優里,shiro,song,3,song-shiro-3,ムーンライトドリーミン,ready,assets/art/dandol/song-shiro-3.webp,output/dandol-albums/song-shiro-3.png
+CarpeDiem,如月優里,shiro,event,,event-shiro,キャットナップ・ワンダーランド,ready,assets/art/dandol/event-shiro.webp,output/dandol-albums/event-shiro.png
+CarpeDiem,皇龍司,natsume,song,1,song-natsume-1,Hope,ready,assets/art/dandol/song-natsume-1.webp,output/dandol-albums/song-natsume-1.png
+CarpeDiem,皇龍司,natsume,song,2,song-natsume-2,ライジング,ready,assets/art/dandol/song-natsume-2.webp,output/dandol-albums/song-natsume-2.png
+CarpeDiem,皇龍司,natsume,song,3,song-natsume-3,Peaceful Days,ready,assets/art/dandol/song-natsume-3.webp,output/dandol-albums/song-natsume-3.png
+CarpeDiem,皇龍司,natsume,event,,event-natsume,カーペディウム・勇気の花束,ready,assets/art/dandol/event-natsume.webp,output/dandol-albums/event-natsume.png
+CarpeDiem,小栗神楽,hibiki,song,1,song-hibiki-1,Never Settle,ready,assets/art/dandol/song-hibiki-1.webp,output/dandol-albums/song-hibiki-1.png
+CarpeDiem,小栗神楽,hibiki,song,2,song-hibiki-2,Allure Royale,ready,assets/art/dandol/song-hibiki-2.webp,output/dandol-albums/song-hibiki-2.png
+CarpeDiem,小栗神楽,hibiki,song,3,song-hibiki-3,比類なき存在,ready,assets/art/dandol/song-hibiki-3.webp,output/dandol-albums/song-hibiki-3.png
+CarpeDiem,小栗神楽,hibiki,event,,event-hibiki,舞台神楽,ready,assets/art/dandol/event-hibiki.webp,output/dandol-albums/event-hibiki.png
+CarpeDiem,一ノ瀬良,misa,song,1,song-misa-1,砂糖ひとさじ,ready,assets/art/dandol/song-misa-1.webp,output/dandol-albums/song-misa-1.png
+CarpeDiem,一ノ瀬良,misa,song,2,song-misa-2,スイートマリアージュ,ready,assets/art/dandol/song-misa-2.webp,output/dandol-albums/song-misa-2.png
+CarpeDiem,一ノ瀬良,misa,song,3,song-misa-3,幸福の焼加減,ready,assets/art/dandol/song-misa-3.webp,output/dandol-albums/song-misa-3.png
+CarpeDiem,一ノ瀬良,misa,event,,event-misa,ヒミツのかくし味,ready,assets/art/dandol/event-misa.webp,output/dandol-albums/event-misa.png
+ルカットココット,妃究,miyabi,song,1,song-miyabi-1,一分の隙,ready,assets/art/dandol/song-miyabi-1.webp,output/dandol-albums/song-miyabi-1.png
+ルカットココット,妃究,miyabi,song,2,song-miyabi-2,不撓不屈,ready,assets/art/dandol/song-miyabi-2.webp,output/dandol-albums/song-miyabi-2.png
+ルカットココット,妃究,miyabi,song,3,song-miyabi-3,誓いのアイアンコード,ready,assets/art/dandol/song-miyabi-3.webp,output/dandol-albums/song-miyabi-3.png
+ルカットココット,妃究,miyabi,event,,event-miyabi,揺るぎなき北極星,ready,assets/art/dandol/event-miyabi.webp,output/dandol-albums/event-miyabi.png
+ルカットココット,天王寺慶吾,shio,song,1,song-shio-1,妖精の剣,ready,assets/art/dandol/song-shio-1.webp,output/dandol-albums/song-shio-1.png
+ルカットココット,天王寺慶吾,shio,song,2,song-shio-2,ノーブルエッジ,ready,assets/art/dandol/song-shio-2.webp,output/dandol-albums/song-shio-2.png
+ルカットココット,天王寺慶吾,shio,song,3,song-shio-3,極彩Excalibur,ready,assets/art/dandol/song-shio-3.webp,output/dandol-albums/song-shio-3.png
+ルカットココット,天王寺慶吾,shio,event,,event-shio,天上天下唯我独尊,ready,assets/art/dandol/event-shio.webp,output/dandol-albums/event-shio.png
+ルカットココット,ペ・ジェイン,kono,song,1,song-kono-1,シークレット,ready,assets/art/dandol/song-kono-1.webp,output/dandol-albums/song-kono-1.png
+ルカットココット,ペ・ジェイン,kono,song,2,song-kono-2,Rendez-vous,ready,assets/art/dandol/song-kono-2.webp,output/dandol-albums/song-kono-2.png
+ルカットココット,ペ・ジェイン,kono,song,3,song-kono-3,客先のシンデレラ,ready,assets/art/dandol/song-kono-3.webp,output/dandol-albums/song-kono-3.png
+ルカットココット,ペ・ジェイン,kono,event,,event-kono,Midnight Romance,ready,assets/art/dandol/event-kono.webp,output/dandol-albums/event-kono.png
+ルカットココット,第地英凪,chie,song,1,song-chie-1,一番星へ,ready,assets/art/dandol/song-chie-1.webp,output/dandol-albums/song-chie-1.png
+ルカットココット,第地英凪,chie,song,2,song-chie-2,ペンライト銀河,ready,assets/art/dandol/song-chie-2.webp,output/dandol-albums/song-chie-2.png
+ルカットココット,第地英凪,chie,song,3,song-chie-3,客席発ステージ行,ready,assets/art/dandol/song-chie-3.webp,output/dandol-albums/song-chie-3.png
+ルカットココット,第地英凪,chie,event,,event-chie,追憶の煌めき,ready,assets/art/dandol/event-chie.webp,output/dandol-albums/event-chie.png
+ベルセルク,氷上真,hakka,song,1,song-hakka-1,暴食圏,ready,assets/art/dandol/song-hakka-1.webp,output/dandol-albums/song-hakka-1.png
+ベルセルク,氷上真,hakka,song,2,song-hakka-2,弱肉強食コース,ready,assets/art/dandol/song-hakka-2.webp,output/dandol-albums/song-hakka-2.png
+ベルセルク,氷上真,hakka,song,3,song-hakka-3,牙剥くワイルドサイド,ready,assets/art/dandol/song-hakka-3.webp,output/dandol-albums/song-hakka-3.png
+ベルセルク,氷上真,hakka,event,,event-hakka,万物捕食Behemoth,ready,assets/art/dandol/event-hakka.webp,output/dandol-albums/event-hakka.png
+ベルセルク,乃木日向,mitsuha,song,1,song-mitsuha-1,喧嘩上等,ready,assets/art/dandol/song-mitsuha-1.webp,output/dandol-albums/song-mitsuha-1.png
+ベルセルク,乃木日向,mitsuha,song,2,song-mitsuha-2,チェイン・ギャング,ready,assets/art/dandol/song-mitsuha-2.webp,output/dandol-albums/song-mitsuha-2.png
+ベルセルク,乃木日向,mitsuha,song,3,song-mitsuha-3,RIDE OR DIE,ready,assets/art/dandol/song-mitsuha-3.webp,output/dandol-albums/song-mitsuha-3.png
+ベルセルク,乃木日向,mitsuha,event,,event-mitsuha,無頼派ロックンロール,ready,assets/art/dandol/event-mitsuha.webp,output/dandol-albums/event-mitsuha.png
+ベルセルク,時雨かける,tenko,song,1,song-tenko-1,黒冠Majesty,ready,assets/art/dandol/song-tenko-1.webp,output/dandol-albums/song-tenko-1-review-v2.png
+ベルセルク,時雨かける,tenko,song,2,song-tenko-2,禁忌のグリモワール,ready,assets/art/dandol/song-tenko-2.webp,output/dandol-albums/song-tenko-2-review-v2.png
+ベルセルク,時雨かける,tenko,song,3,song-tenko-3,創生滅亡カタストロフィ,ready,assets/art/dandol/song-tenko-3.webp,output/dandol-albums/song-tenko-3-review-v2.png
+ベルセルク,時雨かける,tenko,event,,event-tenko,魔王降臨・最終楽章,ready,assets/art/dandol/event-tenko.webp,output/dandol-albums/event-tenko-review-v2.png
+ベルセルク,フェニックス味噌煮,mitama,song,1,song-mitama-1,常夜灯,ready,assets/art/dandol/song-mitama-1.webp,output/dandol-albums/song-mitama-1.png
+ベルセルク,フェニックス味噌煮,mitama,song,2,song-mitama-2,竈の守護者,ready,assets/art/dandol/song-mitama-2.webp,output/dandol-albums/song-mitama-2.png
+ベルセルク,フェニックス味噌煮,mitama,song,3,song-mitama-3,輪廻転生の晩餐,ready,assets/art/dandol/song-mitama-3.webp,output/dandol-albums/song-mitama-3.png
+ベルセルク,フェニックス味噌煮,mitama,event,,event-mitama,天地再燃グランドキッチン,ready,assets/art/dandol/event-mitama.webp,output/dandol-albums/event-mitama.png
+ベルセルク,入間叶,kana,song,1,song-kana-1,おばけごっこ,ready,assets/art/dandol/song-kana-1.webp,output/dandol-albums/song-kana-1.png
+ベルセルク,入間叶,kana,song,2,song-kana-2,ごーすとすてっぷ,ready,assets/art/dandol/song-kana-2.webp,output/dandol-albums/song-kana-2.png
+ベルセルク,入間叶,kana,song,3,song-kana-3,まよなかかくれんぼ,ready,assets/art/dandol/song-kana-3.webp,output/dandol-albums/song-kana-3.png
+ベルセルク,入間叶,kana,event,,event-kana,みんなでうらめしや！,ready,assets/art/dandol/event-kana.webp,output/dandol-albums/event-kana.png
+DARKMESIA,不知火ぬい,chitose,song,1,song-chitose-1,指切り,ready,assets/art/dandol/song-chitose-1.webp,output/dandol-albums/song-chitose-1-review-v2.png
+DARKMESIA,不知火ぬい,chitose,song,2,song-chitose-2,紫の悪戯,ready,assets/art/dandol/song-chitose-2.webp,output/dandol-albums/song-chitose-2-review-v2.png
+DARKMESIA,不知火ぬい,chitose,song,3,song-chitose-3,救世メリーゴーランド,ready,assets/art/dandol/song-chitose-3.webp,output/dandol-albums/song-chitose-3-review-v2.png
+DARKMESIA,不知火ぬい,chitose,event,,event-chitose,0の復讐者,ready,assets/art/dandol/event-chitose.webp,output/dandol-albums/event-chitose-review-v2.png
+DARKMESIA,暁烏渚左,kokone,song,1,song-kokone-1,仮面回廊,ready,assets/art/dandol/song-kokone-1.webp,output/dandol-albums/song-kokone-1.png
+DARKMESIA,暁烏渚左,kokone,song,2,song-kokone-2,漆黒アーカイブ,ready,assets/art/dandol/song-kokone-2.webp,output/dandol-albums/song-kokone-2.png
+DARKMESIA,暁烏渚左,kokone,song,3,song-kokone-3,シンソウノウラガワ,ready,assets/art/dandol/song-kokone-3.webp,output/dandol-albums/song-kokone-3.png
+DARKMESIA,暁烏渚左,kokone,event,,event-kokone,極秘開示「NEVERMORE」,ready,assets/art/dandol/event-kokone.webp,output/dandol-albums/event-kokone.png
+DARKMESIA,右京李櫻,riri,song,1,song-riri-1,プラセボ,ready,assets/art/dandol/song-riri-1.webp,output/dandol-albums/song-riri-1.png
+DARKMESIA,右京李櫻,riri,song,2,song-riri-2,幸福中毒作用,ready,assets/art/dandol/song-riri-2.webp,output/dandol-albums/song-riri-2.png
+DARKMESIA,右京李櫻,riri,song,3,song-riri-3,パラノイア・ポーション,ready,assets/art/dandol/song-riri-3.webp,output/dandol-albums/song-riri-3.png
+DARKMESIA,右京李櫻,riri,event,,event-riri,楽園ラボラトリ,ready,assets/art/dandol/event-riri.webp,output/dandol-albums/event-riri.png
+DARKMESIA,不死川大斗,rai,song,1,song-rai-1,契り,ready,assets/art/dandol/song-rai-1.webp,output/dandol-albums/song-rai-1.png
+DARKMESIA,不死川大斗,rai,song,2,song-rai-2,背負い牡丹,ready,assets/art/dandol/song-rai-2.webp,output/dandol-albums/song-rai-2.png
+DARKMESIA,不死川大斗,rai,song,3,song-rai-3,堕天修羅道花吹雪,ready,assets/art/dandol/song-rai-3.webp,output/dandol-albums/song-rai-3.png
+DARKMESIA,不死川大斗,rai,event,,event-rai,仁義不滅の大看板,ready,assets/art/dandol/event-rai.webp,output/dandol-albums/event-rai.png
+Innocent Angel,二階堂葉月,kazuna,song,1,song-kazuna-1,天の礼節,ready,assets/art/dandol/song-kazuna-1.webp,output/dandol-albums/song-kazuna-1.png
+Innocent Angel,二階堂葉月,kazuna,song,2,song-kazuna-2,シエル・クチュール,ready,assets/art/dandol/song-kazuna-2.webp,output/dandol-albums/song-kazuna-2.png
+Innocent Angel,二階堂葉月,kazuna,song,3,song-kazuna-3,白翼セラフィック・エレガンス,ready,assets/art/dandol/song-kazuna-3.webp,output/dandol-albums/song-kazuna-3.png
+Innocent Angel,二階堂葉月,kazuna,event,,event-kazuna,GRACE,ready,assets/art/dandol/event-kazuna.webp,output/dandol-albums/event-kazuna.png
+Innocent Angel,兎見レナ,hana,song,1,song-hana-1,らぶりぃ降臨,ready,assets/art/dandol/song-hana-1.webp,output/dandol-albums/song-hana-1.png
+Innocent Angel,兎見レナ,hana,song,2,song-hana-2,純情シュガートラップ,ready,assets/art/dandol/song-hana-2.webp,output/dandol-albums/song-hana-2.png
+Innocent Angel,兎見レナ,hana,song,3,song-hana-3,ピンク・スイート・キューピッド,ready,assets/art/dandol/song-hana-3.webp,output/dandol-albums/song-hana-3.png
+Innocent Angel,兎見レナ,hana,event,,event-hana,天使的寵愛！！,ready,assets/art/dandol/event-hana.webp,output/dandol-albums/event-hana.png
+Innocent Angel,剣城結,yuu,song,1,song-yuu-1,ひだまりの羽,ready,assets/art/dandol/song-yuu-1.webp,output/dandol-albums/song-yuu-1.png
+Innocent Angel,剣城結,yuu,song,2,song-yuu-2,はればれハレルヤ,ready,assets/art/dandol/song-yuu-2.webp,output/dandol-albums/song-yuu-2.png
+Innocent Angel,剣城結,yuu,song,3,song-yuu-3,天まで届けサンシャイン,ready,assets/art/dandol/song-yuu-3.webp,output/dandol-albums/song-yuu-3.png
+Innocent Angel,剣城結,yuu,event,,event-yuu,虹空スマイルアーチ,ready,assets/art/dandol/event-yuu.webp,output/dandol-albums/event-yuu.png
+Innocent Angel,美月真夜,mio,song,1,song-mio-1,月明かりのベル,ready,assets/art/dandol/song-mio-1.webp,output/dandol-albums/song-mio-1.png
+Innocent Angel,美月真夜,mio,song,2,song-mio-2,星屑Sanctuary,ready,assets/art/dandol/song-mio-2.webp,output/dandol-albums/song-mio-2.png
+Innocent Angel,美月真夜,mio,song,3,song-mio-3,小夜曲エンジェルケージ,ready,assets/art/dandol/song-mio-3.webp,output/dandol-albums/song-mio-3.png
+Innocent Angel,美月真夜,mio,event,,event-mio,真夜中の奇跡,ready,assets/art/dandol/event-mio.webp,output/dandol-albums/event-mio.png
+Innocent Angel,篝梗,chris,song,1,song-chris-1,特権,ready,assets/art/dandol/song-chris-1.webp,output/dandol-albums/song-chris-1.png
+Innocent Angel,篝梗,chris,song,2,song-chris-2,無罪のウインク,ready,assets/art/dandol/song-chris-2.webp,output/dandol-albums/song-chris-2.png
+Innocent Angel,篝梗,chris,song,3,song-chris-3,天真爛漫トリックスター,ready,assets/art/dandol/song-chris-3.webp,output/dandol-albums/song-chris-3.png
+Innocent Angel,篝梗,chris,event,,event-chris,極楽いたずらユートピア,ready,assets/art/dandol/event-chris.webp,output/dandol-albums/event-chris.png
+はにぃ笑タイム,極海,nitro,song,1,song-nitro-1,板前ビート,ready,assets/art/dandol/song-nitro-1.webp,output/dandol-albums/song-nitro-1.png
+はにぃ笑タイム,極海,nitro,song,2,song-nitro-2,切れ味上々,ready,assets/art/dandol/song-nitro-2.webp,output/dandol-albums/song-nitro-2.png
+はにぃ笑タイム,極海,nitro,song,3,song-nitro-3,至高の一皿、一枚上手,ready,assets/art/dandol/song-nitro-3.webp,output/dandol-albums/song-nitro-3.png
+はにぃ笑タイム,極海,nitro,event,,event-nitro,料理長の独壇場,ready,assets/art/dandol/event-nitro.webp,output/dandol-albums/event-nitro.png
+はにぃ笑タイム,天鬼笑琉,homura,song,1,song-homura-1,爆笑未遂,ready,assets/art/dandol/song-homura-1.webp,output/dandol-albums/song-homura-1.png
+はにぃ笑タイム,天鬼笑琉,homura,song,2,song-homura-2,笑撃ダイブ,ready,assets/art/dandol/song-homura-2.webp,output/dandol-albums/song-homura-2.png
+はにぃ笑タイム,天鬼笑琉,homura,song,3,song-homura-3,七転八倒笑タイム,ready,assets/art/dandol/song-homura-3.webp,output/dandol-albums/song-homura-3.png
+はにぃ笑タイム,天鬼笑琉,homura,event,,event-homura,笑門来福バラエティ王,ready,assets/art/dandol/event-homura.webp,output/dandol-albums/event-homura.png
+はにぃ笑タイム,四季薗雨,kagami,song,1,song-kagami-1,ログイン,ready,assets/art/dandol/song-kagami-1.webp,output/dandol-albums/song-kagami-1.png
+はにぃ笑タイム,四季薗雨,kagami,song,2,song-kagami-2,匿名オーバーレイ,ready,assets/art/dandol/song-kagami-2.webp,output/dandol-albums/song-kagami-2.png
+はにぃ笑タイム,四季薗雨,kagami,song,3,song-kagami-3,BLACKOUT・GG,ready,assets/art/dandol/song-kagami-3.webp,output/dandol-albums/song-kagami-3.png
+はにぃ笑タイム,四季薗雨,kagami,event,,event-kagami,電脳隠遁アンダーグラウンド,ready,assets/art/dandol/event-kagami.webp,output/dandol-albums/event-kagami.png
+BOUQUET,五六九十九,sickle,song,1,song-sickle-1,夢見心地,ready,assets/art/dandol/song-sickle-1.webp,output/dandol-albums/song-sickle-1.png
+BOUQUET,五六九十九,sickle,song,2,song-sickle-2,百年先の花束,ready,assets/art/dandol/song-sickle-2.webp,output/dandol-albums/song-sickle-2.png
+BOUQUET,五六九十九,sickle,song,3,song-sickle-3,麗しき紳士の舞踏会,ready,assets/art/dandol/song-sickle-3.webp,output/dandol-albums/song-sickle-3.png
+BOUQUET,五六九十九,sickle,event,,event-sickle,青薔薇宮殿ロイヤルウェディング,ready,assets/art/dandol/event-sickle.webp,output/dandol-albums/event-sickle.png
+BOUQUET,上杉たづな,maimai,song,1,song-maimai-1,若草の抱擁,ready,assets/art/dandol/song-maimai-1.webp,output/dandol-albums/song-maimai-1.png
+BOUQUET,上杉たづな,maimai,song,2,song-maimai-2,分かち合う和らぎ,ready,assets/art/dandol/song-maimai-2.webp,output/dandol-albums/song-maimai-2.png
+BOUQUET,上杉たづな,maimai,song,3,song-maimai-3,実りのグリーンガーデン,ready,assets/art/dandol/song-maimai-3.webp,output/dandol-albums/song-maimai-3.png
+BOUQUET,上杉たづな,maimai,event,,event-maimai,世界をいただきます,ready,assets/art/dandol/event-maimai.webp,output/dandol-albums/event-maimai.png
+BOUQUET,篝薊,ichiru,song,1,song-ichiru-1,NoBorder,ready,assets/art/dandol/song-ichiru-1.webp,output/dandol-albums/song-ichiru-1.png
+BOUQUET,篝薊,ichiru,song,2,song-ichiru-2,気儘な交遊録,ready,assets/art/dandol/song-ichiru-2.webp,output/dandol-albums/song-ichiru-2.png
+BOUQUET,篝薊,ichiru,song,3,song-ichiru-3,十人十色の花束,ready,assets/art/dandol/song-ichiru-3.webp,output/dandol-albums/song-ichiru-3.png
+BOUQUET,篝薊,ichiru,event,,event-ichiru,世界を繋ぐブーケトス,ready,assets/art/dandol/event-ichiru.webp,output/dandol-albums/event-ichiru.png
+BOUQUET,五十嵐灯濃,hataori,song,1,song-hataori-1,盤上の花嫁,ready,assets/art/dandol/song-hataori-1.webp,output/dandol-albums/song-hataori-1.png
+BOUQUET,五十嵐灯濃,hataori,song,2,song-hataori-2,クラウン・ギャンビット,ready,assets/art/dandol/song-hataori-2.webp,output/dandol-albums/song-hataori-2.png
+BOUQUET,五十嵐灯濃,hataori,song,3,song-hataori-3,掌握ロイヤルゲーム,ready,assets/art/dandol/song-hataori-3.webp,output/dandol-albums/song-hataori-3.png
+BOUQUET,五十嵐灯濃,hataori,event,,event-hataori,咲き誇るグランドデザイン,ready,assets/art/dandol/event-hataori.webp,output/dandol-albums/event-hataori.png
+BOUQUET,甘露寺卯月,mimino,song,1,song-mimino-1,はにかみ,ready,assets/art/dandol/song-mimino-1.webp,output/dandol-albums/song-mimino-1.png
+BOUQUET,甘露寺卯月,mimino,song,2,song-mimino-2,月兎ティータイム,ready,assets/art/dandol/song-mimino-2.webp,output/dandol-albums/song-mimino-2.png
+BOUQUET,甘露寺卯月,mimino,song,3,song-mimino-3,Cottontail Waltz,ready,assets/art/dandol/song-mimino-3.webp,output/dandol-albums/song-mimino-3.png
+BOUQUET,甘露寺卯月,mimino,event,,event-mimino,紅薔薇の贈り物,ready,assets/art/dandol/event-mimino.webp,output/dandol-albums/event-mimino.png
+BOUQUET,西園寺巳凪,ageha,song,1,song-ageha-1,Holiday!,ready,assets/art/dandol/song-ageha-1.webp,output/dandol-albums/song-ageha-1.png
+BOUQUET,西園寺巳凪,ageha,song,2,song-ageha-2,遊興Wonderland,ready,assets/art/dandol/song-ageha-2.webp,output/dandol-albums/song-ageha-2.png
+BOUQUET,西園寺巳凪,ageha,song,3,song-ageha-3,人生謳歌Bon Voyage,ready,assets/art/dandol/song-ageha-3.webp,output/dandol-albums/song-ageha-3.png
+BOUQUET,西園寺巳凪,ageha,event,,event-ageha,世界丸ごと貸切日和,ready,assets/art/dandol/event-ageha.webp,output/dandol-albums/event-ageha.png
+BOUQUET,東条輝樹,queen,song,1,song-queen-1,託された花束,ready,assets/art/dandol/song-queen-1.webp,output/dandol-albums/song-queen-1.png
+BOUQUET,東条輝樹,queen,song,2,song-queen-2,内緒のドールハウス,ready,assets/art/dandol/song-queen-2.webp,output/dandol-albums/song-queen-2.png
+BOUQUET,東条輝樹,queen,song,3,song-queen-3,小さな勇気の仕立て屋さん,ready,assets/art/dandol/song-queen-3.webp,output/dandol-albums/song-queen-3.png
+BOUQUET,東条輝樹,queen,event,,event-queen,黄色いリボンの約束,ready,assets/art/dandol/event-queen.webp,output/dandol-albums/event-queen.png
+BOUQUET,夜桜雨竜,nanaho,song,1,song-nanaho-1,悪戯エスコート,ready,assets/art/dandol/song-nanaho-1.webp,output/dandol-albums/song-nanaho-1.png
+BOUQUET,夜桜雨竜,nanaho,song,2,song-nanaho-2,ブルーローズ・ジョーカー,ready,assets/art/dandol/song-nanaho-2.webp,output/dandol-albums/song-nanaho-2.png
+BOUQUET,夜桜雨竜,nanaho,song,3,song-nanaho-3,主役横取りサプライズ,ready,assets/art/dandol/song-nanaho-3.webp,output/dandol-albums/song-nanaho-3.png
+BOUQUET,夜桜雨竜,nanaho,event,,event-nanaho,アオバラ・イタズラ・カーニバル,ready,assets/art/dandol/event-nanaho.webp,output/dandol-albums/event-nanaho.png
+BOUQUET,綿貫心,dragon,song,1,song-dragon-1,侵入-インベイジョン-,ready,assets/art/dandol/song-dragon-1.webp,output/dandol-albums/song-dragon-1.png
+BOUQUET,綿貫心,dragon,song,2,song-dragon-2,ブーケに潜むトゲ,ready,assets/art/dandol/song-dragon-2.webp,output/dandol-albums/song-dragon-2.png
+BOUQUET,綿貫心,dragon,song,3,song-dragon-3,永遠幸福のくちふうじ,ready,assets/art/dandol/song-dragon-3.webp,output/dandol-albums/song-dragon-3.png
+BOUQUET,綿貫心,dragon,event,,event-dragon,花嫁未満,ready,assets/art/dandol/event-dragon.webp,output/dandol-albums/event-dragon.png
+BOUQUET,柏木雫夢,iehime,song,1,song-iehime-1,タメイキ,ready,assets/art/dandol/song-iehime-1.webp,output/dandol-albums/song-iehime-1.png
+BOUQUET,柏木雫夢,iehime,song,2,song-iehime-2,宵待ラベンダー,ready,assets/art/dandol/song-iehime-2.webp,output/dandol-albums/song-iehime-2.png
+BOUQUET,柏木雫夢,iehime,song,3,song-iehime-3,紫苑、雫となり墜ちる夢,ready,assets/art/dandol/song-iehime-3.webp,output/dandol-albums/song-iehime-3.png
+BOUQUET,柏木雫夢,iehime,event,,event-iehime,不承不承ESCORT,ready,assets/art/dandol/event-iehime.webp,output/dandol-albums/event-iehime.png
+BOUQUET,紅羽玲苑,hotaru,song,1,song-hotaru-1,最大級の愛,ready,assets/art/dandol/song-hotaru-1.webp,output/dandol-albums/song-hotaru-1.png
+BOUQUET,紅羽玲苑,hotaru,song,2,song-hotaru-2,夢次元ロマンス,ready,assets/art/dandol/song-hotaru-2.webp,output/dandol-albums/song-hotaru-2.png
+BOUQUET,紅羽玲苑,hotaru,song,3,song-hotaru-3,一世一代純情Bouquet,ready,assets/art/dandol/song-hotaru-3.webp,output/dandol-albums/song-hotaru-3.png
+BOUQUET,紅羽玲苑,hotaru,event,,event-hotaru,Tokimeki!!,ready,assets/art/dandol/event-hotaru.webp,output/dandol-albums/event-hotaru.png
+Slay,西園寺彩花,shion,song,1,song-shion-1,Vanité,ready,assets/art/dandol/song-shion-1.webp,output/dandol-albums/song-shion-1.png
+Slay,西園寺彩花,shion,song,2,song-shion-2,Beauté Absolue,ready,assets/art/dandol/song-shion-2.webp,output/dandol-albums/song-shion-2.png
+Slay,西園寺彩花,shion,song,3,song-shion-3,Le Beau Idéal,generated-unrecovered,,
+Slay,西園寺彩花,shion,event,,event-shion,美術館,generated-unrecovered,,
+Slay,柿日翡翠,madoka,song,1,song-madoka-1,WARNING,generated-unrecovered,,
+Slay,柿日翡翠,madoka,song,2,song-madoka-2,UNCHAIN,generated-unrecovered,,
+Slay,柿日翡翠,madoka,song,3,song-madoka-3,BAD BOY’S ORDER,generated-unrecovered,,
+Slay,柿日翡翠,madoka,event,,event-madoka,監獄番長ROCK'N'ROLL,generated-unrecovered,,
+Slay,二階堂玖音,urumi,song,1,song-urumi-1,蒐集室,generated-unrecovered,,
+Slay,二階堂玖音,urumi,song,2,song-urumi-2,極秘保護対象,generated-unrecovered,,
+Slay,二階堂玖音,urumi,song,3,song-urumi-3,硝子越しのユートピア,generated-unrecovered,,
+Slay,二階堂玖音,urumi,event,,event-urumi,理性陥落キュリオケース,generated-unrecovered,,
+Precious Stone,月音渉,juliet,song,1,song-juliet-1,トルマリン,ready,assets/art/dandol/song-juliet-1.webp,output/dandol-albums/song-juliet-1.png
+Precious Stone,月音渉,juliet,song,2,song-juliet-2,淡青の約束,ready,assets/art/dandol/song-juliet-2.webp,output/dandol-albums/song-juliet-2.png
+Precious Stone,月音渉,juliet,song,3,song-juliet-3,蒼明RESONANCE,ready,assets/art/dandol/song-juliet-3.webp,output/dandol-albums/song-juliet-3.png
+Precious Stone,月音渉,juliet,event,,event-juliet,勇気のカケラ,ready,assets/art/dandol/event-juliet.webp,output/dandol-albums/event-juliet.png
+Precious Stone,茜,mizuchi,song,1,song-mizuchi-1,ダイヤモンド,ready,assets/art/dandol/song-mizuchi-1.webp,output/dandol-albums/song-mizuchi-1.png
+Precious Stone,茜,mizuchi,song,2,song-mizuchi-2,クリア・ヴィジョン,ready,assets/art/dandol/song-mizuchi-2.webp,output/dandol-albums/song-mizuchi-2.png
+Precious Stone,茜,mizuchi,song,3,song-mizuchi-3,君を照らす最適解,ready,assets/art/dandol/song-mizuchi-3.webp,output/dandol-albums/song-mizuchi-3.png
+Precious Stone,茜,mizuchi,event,,event-mizuchi,無限スペクトラム,ready,assets/art/dandol/event-mizuchi.webp,output/dandol-albums/event-mizuchi.png
+Precious Stone,東雲旭,minerva,song,1,song-minerva-1,シトリン,ready,assets/art/dandol/song-minerva-1.webp,output/dandol-albums/song-minerva-1.png
+Precious Stone,東雲旭,minerva,song,2,song-minerva-2,永遠のスターダム,ready,assets/art/dandol/song-minerva-2.webp,output/dandol-albums/song-minerva-2.png
+Precious Stone,東雲旭,minerva,song,3,song-minerva-3,黄金不滅オーヴァーチュア,ready,assets/art/dandol/song-minerva-3.webp,output/dandol-albums/song-minerva-3.png
+Precious Stone,東雲旭,minerva,event,,event-minerva,ETERNAL IDOL 0,ready,assets/art/dandol/event-minerva.webp,output/dandol-albums/event-minerva.png
