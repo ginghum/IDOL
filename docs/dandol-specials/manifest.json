@@ -273,27 +273,10 @@
       "published": false
     },
     {
-      "key": "fan-believer",
-      "title": "ガチ勢",
-      "references": [
-        "/workspace/scratch/2d41c98fc8c3/IDOL/assets/art/fan-believer.webp"
-      ],
-      "transparent": false,
-      "path": "assets/art/dandol/fan-believer.webp",
-      "source_file": "output/dandol-specials/fan-believer.png",
-      "dimensions": [
-        800,
-        800
-      ],
-      "sha256": "2f4ec1fe72e5387d696edb076713584114bc72353c62c409977ab3c95667c2f8",
-      "status": "ready",
-      "published": false
-    },
-    {
       "key": "fan-anti",
       "title": "嫉妬民",
       "references": [
-        "/workspace/scratch/2d41c98fc8c3/IDOL/assets/art/fan-anti.webp"
+        "/workspace/scratch/2d41c98fc8c3/IDOL/assets/art/dandol/fan-dream.webp"
       ],
       "transparent": false,
       "path": "assets/art/dandol/fan-anti.webp",
@@ -302,7 +285,24 @@
         800,
         800
       ],
-      "sha256": "0da66c740218bb4cb33b8902fcf0612a0fc45318a20322f0acf58a3c0f0c5580",
+      "sha256": "3be930a2c3bc24c0dab41925cee7aa8f97b1cadc4905d3b51bfd7436f0a391e9",
+      "status": "ready",
+      "published": false
+    },
+    {
+      "key": "fan-believer",
+      "title": "ガチ勢",
+      "references": [
+        "/workspace/scratch/2d41c98fc8c3/IDOL/assets/art/dandol/fan-dream.webp"
+      ],
+      "transparent": false,
+      "path": "assets/art/dandol/fan-believer.webp",
+      "source_file": "output/dandol-specials/fan-believer.png",
+      "dimensions": [
+        800,
+        800
+      ],
+      "sha256": "243f8aabefb71c1052e12b1ccdc9e1b3677b34ab7ddee9fd6313b87877a6461d",
       "status": "ready",
       "published": false
     },
@@ -310,7 +310,7 @@
       "key": "fan-local",
       "title": "従属者",
       "references": [
-        "/workspace/scratch/2d41c98fc8c3/IDOL/assets/art/fan-local.webp"
+        "/workspace/scratch/2d41c98fc8c3/IDOL/assets/art/dandol/fan-dream.webp"
       ],
       "transparent": false,
       "path": "assets/art/dandol/fan-local.webp",
@@ -319,7 +319,7 @@
         800,
         800
       ],
-      "sha256": "c46e0feacb832f082af7e32dea67eb6018d272ad79e731f10f901e31b2da5e30",
+      "sha256": "c3acc49d022dbe55e93b69f7cfefffec5287bd15331eb79fc84d902f12d3f442",
       "status": "ready",
       "published": false
     }

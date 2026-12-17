@@ -66,13 +66,13 @@
       "title": "奥様ファン",
       "path": "assets/art/dandol/fan-dream.webp"
     },
-    "fan-believer": {
-      "title": "ガチ勢",
-      "path": "assets/art/dandol/fan-believer.webp"
-    },
     "fan-anti": {
       "title": "嫉妬民",
       "path": "assets/art/dandol/fan-anti.webp"
+    },
+    "fan-believer": {
+      "title": "ガチ勢",
+      "path": "assets/art/dandol/fan-believer.webp"
     },
     "fan-local": {
       "title": "従属者",
