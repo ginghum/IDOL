@@ -12,8 +12,8 @@
     "crop": false
   },
   "counts": {
-    "ready": 158,
-    "not-created": 48,
+    "ready": 162,
+    "not-created": 44,
     "generated-unrecovered": 10
   },
   "portraits": [
@@ -5893,11 +5893,23 @@
       "slot": 1,
       "artwork_key": "song-minerva-1",
       "title": "シトリン",
-      "path": null,
+      "path": "assets/art/dandol/song-minerva-1.webp",
       "planned_path": "assets/art/dandol/song-minerva-1.webp",
-      "status": "not-created",
+      "status": "ready",
       "implemented": false,
-      "published": false
+      "published": false,
+      "source_file": "output/dandol-albums/song-minerva-1.png",
+      "source_sha256": "34fe9efc4cf3917827dfe1c88af34ff6bb9faf10bf79421300a79e9980b50dec",
+      "original_dimensions": [
+        1254,
+        1254
+      ],
+      "sha256": "56aa6bb6cf2d0795054afe00c3f3ed219b1e26defd981457d3d82b278fe6c6e6",
+      "dimensions": [
+        800,
+        800
+      ],
+      "bytes": 194634
     },
     {
       "owner": "minerva",
@@ -5907,11 +5919,23 @@
       "slot": 2,
       "artwork_key": "song-minerva-2",
       "title": "永遠のスターダム",
-      "path": null,
+      "path": "assets/art/dandol/song-minerva-2.webp",
       "planned_path": "assets/art/dandol/song-minerva-2.webp",
-      "status": "not-created",
+      "status": "ready",
       "implemented": false,
-      "published": false
+      "published": false,
+      "source_file": "output/dandol-albums/song-minerva-2.png",
+      "source_sha256": "d75480bbf35262d2ca9874a46993374bcd91e7793b8ee506aff647e70d45f56e",
+      "original_dimensions": [
+        1254,
+        1254
+      ],
+      "sha256": "9d6480401f6a0a979a3747fcb2e2d52b6b453f78211eb84851a92c03ecc0491e",
+      "dimensions": [
+        800,
+        800
+      ],
+      "bytes": 201210
     },
     {
       "owner": "minerva",
@@ -5921,11 +5945,23 @@
       "slot": 3,
       "artwork_key": "song-minerva-3",
       "title": "黄金不滅オーヴァーチュア",
-      "path": null,
+      "path": "assets/art/dandol/song-minerva-3.webp",
       "planned_path": "assets/art/dandol/song-minerva-3.webp",
-      "status": "not-created",
+      "status": "ready",
       "implemented": false,
-      "published": false
+      "published": false,
+      "source_file": "output/dandol-albums/song-minerva-3.png",
+      "source_sha256": "15e3d7eafc187521b98776fac28a1340d746335399e18620857918541d6dce7a",
+      "original_dimensions": [
+        1254,
+        1254
+      ],
+      "sha256": "e094f74774ed4d1551ad4c9dcf0840344df63f27132b5d45d24c3a12bbbd352a",
+      "dimensions": [
+        800,
+        800
+      ],
+      "bytes": 262764
     },
     {
       "owner": "minerva",
@@ -5935,11 +5971,23 @@
       "slot": null,
       "artwork_key": "event-minerva",
       "title": "ETERNAL IDOL 0",
-      "path": null,
+      "path": "assets/art/dandol/event-minerva.webp",
       "planned_path": "assets/art/dandol/event-minerva.webp",
-      "status": "not-created",
+      "status": "ready",
       "implemented": false,
-      "published": false
+      "published": false,
+      "source_file": "output/dandol-albums/event-minerva.png",
+      "source_sha256": "8f1028145a3feaa8d39009e5c8f27ba87707b0ef388dcf9b15be2e609f87edad",
+      "original_dimensions": [
+        1254,
+        1254
+      ],
+      "sha256": "29f15494b2dc10dd76db5ed3dbaff2e372f235be893d06b6d18bb9dee2380be3",
+      "dimensions": [
+        800,
+        800
+      ],
+      "bytes": 280606
     }
   ]
 }
