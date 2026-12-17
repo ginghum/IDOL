@@ -12,8 +12,8 @@
     "crop": false
   },
   "counts": {
-    "ready": 178,
-    "not-created": 28,
+    "ready": 182,
+    "not-created": 24,
     "generated-unrecovered": 10
   },
   "portraits": [
@@ -5289,11 +5289,23 @@
       "slot": 1,
       "artwork_key": "song-mimino-1",
       "title": "はにかみ",
-      "path": null,
+      "path": "assets/art/dandol/song-mimino-1.webp",
       "planned_path": "assets/art/dandol/song-mimino-1.webp",
-      "status": "not-created",
+      "status": "ready",
       "implemented": false,
-      "published": false
+      "published": false,
+      "source_file": "output/dandol-albums/song-mimino-1.png",
+      "source_sha256": "d4a82821a6492fcaccb0a84f367814f06258876d1e628f42c2dc606cb3452834",
+      "original_dimensions": [
+        1254,
+        1254
+      ],
+      "sha256": "fb45b7314f08af0eeb586891f81538530988c9184e0b1f54e9e744e0e3c1cd29",
+      "dimensions": [
+        800,
+        800
+      ],
+      "bytes": 148540
     },
     {
       "owner": "mimino",
@@ -5303,11 +5315,23 @@
       "slot": 2,
       "artwork_key": "song-mimino-2",
       "title": "月兎ティータイム",
-      "path": null,
+      "path": "assets/art/dandol/song-mimino-2.webp",
       "planned_path": "assets/art/dandol/song-mimino-2.webp",
-      "status": "not-created",
+      "status": "ready",
       "implemented": false,
-      "published": false
+      "published": false,
+      "source_file": "output/dandol-albums/song-mimino-2.png",
+      "source_sha256": "37d958582adbb48d8509b2921d838999b33e6155d53c1f9ca1fc154b95009103",
+      "original_dimensions": [
+        1254,
+        1254
+      ],
+      "sha256": "e756a9e4048eb5ddf46aaa411891abe9fd1b89f2e98423c5cd51a05aec5022d4",
+      "dimensions": [
+        800,
+        800
+      ],
+      "bytes": 226966
     },
     {
       "owner": "mimino",
@@ -5317,11 +5341,23 @@
       "slot": 3,
       "artwork_key": "song-mimino-3",
       "title": "Cottontail Waltz",
-      "path": null,
+      "path": "assets/art/dandol/song-mimino-3.webp",
       "planned_path": "assets/art/dandol/song-mimino-3.webp",
-      "status": "not-created",
+      "status": "ready",
       "implemented": false,
-      "published": false
+      "published": false,
+      "source_file": "output/dandol-albums/song-mimino-3.png",
+      "source_sha256": "3e0cb56d12a662f796a602b0fd371efa0c11b092c2409c89ea4e8ab347fef468",
+      "original_dimensions": [
+        1254,
+        1254
+      ],
+      "sha256": "baeb1a3d01e321216106991ed7b1c2a4463d7f2d683527b7d62d8e1f37c47bae",
+      "dimensions": [
+        800,
+        800
+      ],
+      "bytes": 217722
     },
     {
       "owner": "mimino",
@@ -5331,11 +5367,23 @@
       "slot": null,
       "artwork_key": "event-mimino",
       "title": "紅薔薇の贈り物",
-      "path": null,
+      "path": "assets/art/dandol/event-mimino.webp",
       "planned_path": "assets/art/dandol/event-mimino.webp",
-      "status": "not-created",
+      "status": "ready",
       "implemented": false,
-      "published": false
+      "published": false,
+      "source_file": "output/dandol-albums/event-mimino.png",
+      "source_sha256": "66cdf648e5caf5fc3ba9ab6df790946fafd87b3f67d50734d5eba3000275a796",
+      "original_dimensions": [
+        1254,
+        1254
+      ],
+      "sha256": "93aec374e167dff0b05c84884bf446a7a10548b9b8ea793f198ed10d0d076219",
+      "dimensions": [
+        800,
+        800
+      ],
+      "bytes": 264858
     },
     {
       "owner": "ageha",
