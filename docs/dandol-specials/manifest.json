@@ -188,6 +188,72 @@
       "sha256": "507bbe1e495eaea6dffeb4248fa1c390bbb9bc596f1246a9aba90ff5203cbfb6",
       "status": "ready",
       "published": false
+    },
+    {
+      "key": "special-painted",
+      "title": "汚れたカード",
+      "references": [
+        "/workspace/scratch/2d41c98fc8c3/IDOL/assets/art/special-painted.webp"
+      ],
+      "path": "assets/art/dandol/special-painted.webp",
+      "source_file": "output/dandol-specials/special-painted.png",
+      "dimensions": [
+        800,
+        800
+      ],
+      "sha256": "5d551069eead98e5ac15d4fce59c085b5084ad3b28e0e499942e0b2926c2118a",
+      "status": "ready",
+      "published": false
+    },
+    {
+      "key": "special-world",
+      "title": "今日と言う日を生きる者",
+      "references": [
+        "/workspace/scratch/2d41c98fc8c3/IDOL/assets/art/special-world.webp",
+        "/workspace/scratch/2d41c98fc8c3/IDOL/assets/art/dandol/idol-shiro.webp"
+      ],
+      "path": "assets/art/dandol/special-world.webp",
+      "source_file": "output/dandol-specials/special-world.png",
+      "dimensions": [
+        800,
+        800
+      ],
+      "sha256": "ceea13d434307f3057c758c7921891e29b973463a0295661d0442591dd1d71a3",
+      "status": "ready",
+      "published": false
+    },
+    {
+      "key": "special-curtain",
+      "title": "完遂",
+      "references": [
+        "/workspace/scratch/2d41c98fc8c3/IDOL/assets/art/special-curtain.webp"
+      ],
+      "path": "assets/art/dandol/special-curtain.webp",
+      "source_file": "output/dandol-specials/special-curtain.png",
+      "dimensions": [
+        800,
+        800
+      ],
+      "sha256": "57d53bef740dfcd1a75ec553e39346c25685c74000e66a2c8b2e0dcef1ea70fb",
+      "status": "ready",
+      "published": false
+    },
+    {
+      "key": "special-future",
+      "title": "夢時代",
+      "references": [
+        "/workspace/scratch/2d41c98fc8c3/IDOL/assets/art/special-future-ageha-20261212.webp",
+        "/workspace/scratch/2d41c98fc8c3/IDOL/output/dandol-albums/song-ageha-2.png"
+      ],
+      "path": "assets/art/dandol/special-future.webp",
+      "source_file": "output/dandol-specials/special-future.png",
+      "dimensions": [
+        800,
+        800
+      ],
+      "sha256": "7a94842559a23270dec5645818dda5419b58d8c2df5d3b8b20001bf78b371e58",
+      "status": "ready",
+      "published": false
     }
   ],
   "deferred": [
