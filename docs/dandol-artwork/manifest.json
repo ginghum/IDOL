@@ -12,8 +12,8 @@
     "crop": false
   },
   "counts": {
-    "ready": 198,
-    "not-created": 8,
+    "ready": 202,
+    "not-created": 4,
     "generated-unrecovered": 10
   },
   "portraits": [
@@ -5811,11 +5811,23 @@
       "slot": 1,
       "artwork_key": "song-iehime-1",
       "title": "タメイキ",
-      "path": null,
+      "path": "assets/art/dandol/song-iehime-1.webp",
       "planned_path": "assets/art/dandol/song-iehime-1.webp",
-      "status": "not-created",
+      "status": "ready",
       "implemented": false,
-      "published": false
+      "published": false,
+      "source_file": "output/dandol-albums/song-iehime-1.png",
+      "source_sha256": "2ad4a55c6860d97656f345c8ad24debe1f86bcc05793a270a14a5022cb9ba9be",
+      "original_dimensions": [
+        1254,
+        1254
+      ],
+      "sha256": "830ec54f8e29d3e4a5dba1a358ebfcddb2c917007287ea8fa7f2f8587ac08571",
+      "dimensions": [
+        800,
+        800
+      ],
+      "bytes": 154188
     },
     {
       "owner": "iehime",
@@ -5825,11 +5837,23 @@
       "slot": 2,
       "artwork_key": "song-iehime-2",
       "title": "宵待ラベンダー",
-      "path": null,
+      "path": "assets/art/dandol/song-iehime-2.webp",
       "planned_path": "assets/art/dandol/song-iehime-2.webp",
-      "status": "not-created",
+      "status": "ready",
       "implemented": false,
-      "published": false
+      "published": false,
+      "source_file": "output/dandol-albums/song-iehime-2.png",
+      "source_sha256": "7097c49d22fa2639575a0146ae9210979bddd1dacae74bbce4c1a28749a3d305",
+      "original_dimensions": [
+        1254,
+        1254
+      ],
+      "sha256": "caf828acaf62d404b1c4cd55ec8021de2101286e975cbc272c0ffa5693b90311",
+      "dimensions": [
+        800,
+        800
+      ],
+      "bytes": 221078
     },
     {
       "owner": "iehime",
@@ -5839,11 +5863,23 @@
       "slot": 3,
       "artwork_key": "song-iehime-3",
       "title": "紫苑、雫となり墜ちる夢",
-      "path": null,
+      "path": "assets/art/dandol/song-iehime-3.webp",
       "planned_path": "assets/art/dandol/song-iehime-3.webp",
-      "status": "not-created",
+      "status": "ready",
       "implemented": false,
-      "published": false
+      "published": false,
+      "source_file": "output/dandol-albums/song-iehime-3.png",
+      "source_sha256": "aeebb26aa1ae9705a4647ca11da4e29bd21fbd15523b97814ff2d300bd27877a",
+      "original_dimensions": [
+        1254,
+        1254
+      ],
+      "sha256": "69010258e70157f7617b6ac1aa109f9117f08690651783805079d02a70841dfa",
+      "dimensions": [
+        800,
+        800
+      ],
+      "bytes": 202472
     },
     {
       "owner": "iehime",
@@ -5853,11 +5889,23 @@
       "slot": null,
       "artwork_key": "event-iehime",
       "title": "不承不承ESCORT",
-      "path": null,
+      "path": "assets/art/dandol/event-iehime.webp",
       "planned_path": "assets/art/dandol/event-iehime.webp",
-      "status": "not-created",
+      "status": "ready",
       "implemented": false,
-      "published": false
+      "published": false,
+      "source_file": "output/dandol-albums/event-iehime.png",
+      "source_sha256": "34b66bec67496dbb4bd2605eef81418b735d05da49756f3d90f9fa34774d44ee",
+      "original_dimensions": [
+        1254,
+        1254
+      ],
+      "sha256": "f0074117a4a802444c94c17a2cfed1ff1d4aa134a3ac1cebaca127c420d84010",
+      "dimensions": [
+        800,
+        800
+      ],
+      "bytes": 209088
     },
     {
       "owner": "hotaru",
