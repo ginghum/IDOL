@@ -17,6 +17,6 @@ for(const seat of [0,1]){
 }
 assert.equal(JSON.stringify(state),before);
 modal={kind:'rules',section:'characters',character:'mio'};renderModal();assert.match(content(),/最大8枚/);assert(!content().includes('最大12枚'));
-modal={kind:'rules',section:'characters',character:'chris'};renderModal();assert.match(content(),/声援に戻せるのは専用イベントのみ/);
+modal={kind:'rules',section:'characters',character:'chris'};renderModal();assert.match(content(),/例：愛情5枚なら声援5枚とファン2枚/);
 `)(document,{getItem:()=>null,setItem(){}},()=>0,()=>{},assert,listeners);
 console.log('FunkFanfare UI: goal pile buttons for both seats, separate goal details/empty state, concise rules, stacked experience/love cards and no ordinary wealth withdrawal passed');
