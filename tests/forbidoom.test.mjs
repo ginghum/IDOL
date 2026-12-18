@@ -80,7 +80,7 @@ for (const G of [browser, server]) {
       const s=setup('shion',seat),p=s.players[seat],q=s.players[1-seat];p.vol=100;p.songSeal=sealed;p.chips=0;
       q.fans=Array.from({length:spectators},(_,j)=>fan('light','enemy-'+j));s.row=[0,1,2].map(j=>fan('light','row-'+j));
       play(s,'shion',n,mode);assert.equal(s.pending,null);
-      assert.equal(p.chips,mode==='fan'&&!sealed&&spectators<=6?(n===3?2:1):0,'Only FAN rewards one/one/two after the <=6 spectator condition');
+      assert.equal(p.chips,mode==='fan'&&!sealed&&spectators<=6?(n>=2?2:1):0,'Only FAN rewards one/two/two after the <=6 spectator condition');
       assert.equal(G.familyLimit(p),1);
     }
     {
