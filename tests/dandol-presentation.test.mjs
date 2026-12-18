@@ -11,6 +11,20 @@ vm.runInContext(html.match(/<script>([\s\S]*?)<\/script>/)[1],context);
 for(const path of Object.values(data.artwork))assert(existsSync(new URL('../'+path,import.meta.url)),path);
 vm.runInContext(String.raw`
 const originalRules=JSON.stringify(IDOL.CHAR),originalFans=JSON.stringify(IDOL.FAN),originalArt=JSON.stringify(ARTWORK);
+const groupOrder=IDOL_GROUPS.flatMap(g=>g.members);
+for(const mode of ['jodol','dandol']){
+ idolMode=mode;rosterQuery='';rosterFilter='all';rosterGroup='all';rosterPage=0;
+ assert.deepEqual(modeCharacterIDs(),groupOrder,'Shared corresponding positions: '+mode);
+ assert.deepEqual(rosterIDs(),groupOrder);
+ const normal=[...rosterResultsHTML().matchAll(/data-action="team" data-id="([^"]+)"/g)].map(m=>m[1]);
+ const compact=[...compactRosterHTML().matchAll(/data-action="team" data-id="([^"]+)"/g)].map(m=>m[1]);
+ assert.deepEqual(normal,groupOrder.slice(0,normal.length));assert.deepEqual(compact,groupOrder.slice(0,compact.length));
+ modal={kind:'rules',section:'characters',character:'kayo'};renderModalContent();
+ assert(!$('#modal').innerHTML.includes('あなたにとってアイドルとは'));assert(!$('#modal').innerHTML.includes('guide-theme'));
+ assert(FAN.dream.text.includes(mode==='jodol'?'春またはイエヒメ':'触出または雫夢'));
+}
+modal=null;
+
 idolMode='dandol';
 assert.equal(Object.keys(DANDOL).length,54);
 assert.equal(Object.keys(DANDOL_ARTWORK).length,239);
@@ -40,6 +54,10 @@ assert.match(safe,/data-id="家族"/);assert.match(safe,/src="家族.webp"/);ass
 // Actual rendered CPU/mixed boards and opponent detail dialogs resolve per holder.
 state=IDOL.create(['shion','urumi','nitro'],'shion',['shion','urumi','nitro'],'urumi',0,123);
 screen='match';state.players.forEach(p=>{p.stimulus=2;p.familyCapacity=3;});
+const dream={uid:'dream-copy',type:'dream',lock:null};
+for(const mode of ['jodol','dandol']){idolMode=mode;net=null;const label=mode==='jodol'?'春またはイエヒメ':'触出または雫夢';assert(presentationHTML(tableFan(dream,0)).includes(label));assert(fanHTML(dream,null,state.players[0]).includes(label));}
+assert.equal(IDOL.fanPoints({team:['iehime']},dream),1);assert.equal(IDOL.fanPoints({team:['kayo']},dream),0);
+
 net={mode:'room',presentationModes:['dandol','jodol']};modal=null;render();
 let board=$('#app').innerHTML;
 let opponent=board.split('<section class="unit-zone opponent-zone"')[1].split('</section>')[0];
@@ -54,7 +72,7 @@ modal={kind:'mod-info',p:1};renderModalContent();assert.match($('#modal').innerH
 // Both CPU players, the guide, special victory cards and roster search use accepted titles.
 net=null;modal=null;render();assert(!$('#app').innerHTML.includes('刺激 2'));
 screen='setup';rosterQuery=DANDOL.kayo.songs[0];rosterGroup='all';rosterFilter='all';assert.deepEqual(rosterIDs(),['kayo']);
-modal={kind:'rules',section:'characters',character:'mizuchi'};renderModalContent();assert.match($('#modal').innerHTML,/茜/);assert.match($('#modal').innerHTML,/一途/);assert(!$('#modal').innerHTML.includes('鳳紅'));
+modal={kind:'rules',section:'characters',character:'mizuchi'};renderModalContent();assert.match($('#modal').innerHTML,/茜/);assert(!$('#modal').innerHTML.includes('あなたにとってアイドルとは'));assert(!$('#modal').innerHTML.includes('guide-theme'));assert(!$('#modal').innerHTML.includes('鳳紅'));
 assert.equal(artworkSource('special-future'),DANDOL_ARTWORK['special-future']);
 assert.equal(displaySong({owner:'ageha',n:1,special:'future'}).name,'夢時代');
 assert.equal(displaySong({owner:'mizuchi',n:0,special:'curtain'}).name,'完遂');
