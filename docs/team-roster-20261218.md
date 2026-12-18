@@ -7,4 +7,4 @@
 
 検証: `node --test tests/*.test.mjs room-server/rooms.test.mjs` 全144件、エンジン一致preflight、`git diff --check` 成功。通常/固定一覧のチーム順・モード間の対応位置・テーマ欄非表示・両モードのファン説明・イエヒメ単独の得点を検証。スマホ実機・公開2席実対戦は未確認。
 
-公開: 作業ブランチ `fix/team-roster-and-fan-copy`。完了時に公開結果を追記。
+公開: [PR #82](https://github.com/ginghum/IDOL/pull/82) をmainへマージ（27bccccbef1e5720571e697d896ec6d0e80f1cc0）。PR Game rules 50197178056、main Game rules 50197398015、Pages 50197396450が成功。公開ブラウザーで両モードのチーム順・対応位置とDANDOLのテーマ欄削除を確認。公開 https://ginghum.github.io/IDOL/?v=team-roster-20261218-27bcccc 。
