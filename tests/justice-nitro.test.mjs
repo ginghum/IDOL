@@ -13,11 +13,35 @@ for(const G of [browser,server])for(const seat of [0,1]){
  const pay=(s,id)=>{const p=s.players[seat];for(const z of ['deck','hand'])while(p.memory.filter(c=>c.owner===id).length<2){const at=p[z].findIndex(c=>c.owner===id);if(at<0)break;p.memory.push(p[z].splice(at,1)[0]);}while(p.memory.length<5)p.memory.push(p.deck.shift());G.dispatch(s,{type:'event',id,memory:G.autoPay(p,id)});};
  for(const id of ['kagami','nitro']){const s=make(id);assert.equal(s.players[seat].vol,id==='nitro'?40:30);assert.equal(s.players[seat].hand.length,5);for(const n of [1,2,3])for(const mode of ['vol','fan']){s.players[seat].vol=100;play(s,give(s,id,n),mode);settle(s);} }
  {const s=make(),p=s.players[seat];assert.equal(p.modDeck.length,12);for(const id in G.MODS)assert.equal(p.modDeck.filter(x=>x===id).length,3);const own=G.publicView(s,seat),other=G.publicView(s,1-seat);assert(own.players[0].modDeck.every(x=>x===null));assert(other.players[1].modDeck.every(x=>x===null));assert(other.players[1].hand.every(c=>!c.owner&&!c.mod));}
- for(const mode of ['vol','fan'])for(const n of [1,2,3]){const s=make(),p=s.players[seat];p.vol=100;const c=give(s,'nitro',n),snapshot=JSON.stringify(s);if(mode==='vol'&&n<3){assert.throws(()=>G.peerAction(s,{type:'play',card:c.uid,mode,actors:G.actors(p,c),modify:true},seat));assert.equal(JSON.stringify(s),snapshot);continue;}play(s,c,mode,{modify:true});assert.notEqual(s.pending?.kind,'nitroMod');const old=p.vol,h=p.hand.length;assert.equal(p.vol,old);assert.equal(p.hand.length,h);assert(p.hand.some(c=>c.mod));assert.equal(p.modDeck.length,11);assert.equal(G.publicView(s,1-seat).players[1].hand.some(c=>c.mod),false);}
- {const s=make(),p=s.players[seat];p.vol=100;play(s,give(s,'nitro',1),'fan',{modify:false});const old=p.vol;assert.equal(p.vol,old);assert.equal(p.modDeck.length,12);}
+ // Mandatory for eligible modes, even when an old client omits or explicitly disables the flag.
+ for(const modify of [undefined,false,true])for(const mode of ['vol','fan'])for(const n of [1,2,3]){
+  const s=make(),p=s.players[seat];p.vol=100;const c=give(s,'nitro',n),eligible=G.canModify(c,mode),snapshot=JSON.stringify(s);
+  if(!eligible&&modify===true){assert.throws(()=>G.peerAction(s,{type:'play',card:c.uid,mode,actors:G.actors(p,c),modify},seat));assert.equal(JSON.stringify(s),snapshot);continue;}
+  play(s,c,mode,modify===undefined?{}:{modify});assert.notEqual(s.pending?.kind,'nitroMod');assert.equal(p.modDeck.length,eligible?11:12);assert.equal(p.hand.some(c=>c.mod),eligible);assert.equal(G.publicView(s,1-seat).players[1].hand.some(c=>c.mod),false);
+ }
+ // Sealing, no target, or no deck suppresses the effect without introducing a yes/no choice.
+ for(const reason of ['sealed','empty-hand','all-modified','empty-deck']){
+  const s=make(),p=s.players[seat],c=give(s,'nitro',1);p.vol=100;
+  if(reason==='sealed')p.songSeal=true;
+  if(reason==='empty-hand'){p.hand=[c];p.deck=[];}
+  if(reason==='all-modified')for(const target of p.hand.filter(x=>x!==c)){target.mod=p.modDeck.shift();}
+  if(reason==='empty-deck')p.modDeck=[];
+  const left=p.modDeck.length;play(s,c,'fan');assert.equal(p.modDeck.length,left);assert.notEqual(s.pending?.kind,'nitroMod');
+ }
+ // The dedicated event must consume as many of its two applications as possible.
+ for(const targets of [0,1,3])for(const available of [0,1,2]){
+  const s=make(),p=s.players[seat];p.deck=[];p.hand=Array.from({length:targets},(_,j)=>({uid:'forced-target-'+j,owner:'hana',n:1}));p.modDeck=['power','cheer'].slice(0,available);
+  p.memory=Array.from({length:5},(_,j)=>({uid:'forced-pay-'+j,owner:j<2?'nitro':'hana',n:1}));const before=p.vol;
+  G.dispatch(s,{type:'event',id:'nitro',memory:G.autoPay(p,'nitro')});assert.equal(p.hand.filter(c=>c.mod).length,Math.min(2,targets,available));assert.equal(p.modDeck.length,Math.max(0,available-targets));assert.notEqual(s.pending?.kind,'nitroMod');assert.equal(p.vol,before);
+ }
+ // Three-person repeat and borrowed effects retain their mandatory nature.
+ {const s=make('nitro','juliet','juliet'),p=s.players[seat];p.vol=0;play(s,give(s,'nitro',3),'vol');settle(s);assert.equal(p.modDeck.length,10);assert.equal(p.hand.filter(c=>c.mod).length,2);assert.equal(p.vol,30);}
+ {const s=make('kana','kana','nitro'),p=s.players[seat],source={uid:'forced-drift',owner:'nitro',n:1};p.vol=100;s.players[1-seat].memory.push(source);play(s,give(s,'kana',1),'fan');assert.equal(s.pending.kind,'kanaDrift');G.dispatch(s,{type:'choose',value:source.uid});assert.notEqual(s.pending?.kind,'kanaDriftOption');assert.notEqual(s.pending?.kind,'nitroMod');assert.equal(p.modDeck.length,11);}
+ // An already-saved former prompt cannot be used to skip mandatory attachment.
+ for(const value of ['skip','use']){const s=make(),p=s.players[seat];s.pending={kind:'nitroMod',p:seat,options:['skip','use'],left:2,free:true};G.dispatch(s,{type:'choose',value});assert.equal(p.modDeck.length,10);assert.equal(p.hand.filter(c=>c.mod).length,2);assert.notEqual(s.pending?.kind,'nitroMod');}
  for(const mod of Object.keys(G.MODS)){const s=make(),p=s.players[seat];p.vol=100;const c=give(s,'hana',1);c.mod=mod;p.modDeck.splice(p.modDeck.indexOf(mod),1);const old=p.vol,count=p.fans.length;play(s,c,mod==='power'?'vol':'fan');if(mod==='encore'){assert.equal(s.pending.kind,'modEncore');G.dispatch(s,{type:'choose',value:String(p.team.indexOf('hana'))});assert(p.ready[p.team.indexOf('hana')]);}settle(s);if(mod==='power')assert.equal(p.vol,old+30);if(mod==='cheer')assert.equal(p.fans.length-count,2);assert.equal(c.mod,undefined);assert(p.modDiscard.includes(mod));}
  {const s=make(),p=s.players[seat];const c=give(s,'hana',1);c.mod='shortcut';p.modDeck.splice(p.modDeck.indexOf('shortcut'),1);p.vol=40;assert.equal(G.requiredVoltage(p,c),40);play(s,c,'fan');settle(s);}
- {const s=make(),p=s.players[seat];pay(s,'nitro');const before=p.vol;assert.equal(s.pending.kind,'nitroMod');G.dispatch(s,{type:'choose',value:'use'});assert.equal(s.pending.kind,'nitroMod');G.dispatch(s,{type:'choose',value:'use'});assert.equal(p.vol,before);assert.equal(p.modDeck.length,10);assert.equal(p.hand.filter(c=>c.mod).length,2);assert.equal(p.nitroDrawTurn,undefined);assert.throws(()=>pay(s,'nitro'));}
+ {const s=make(),p=s.players[seat];pay(s,'nitro');const before=p.vol;assert.notEqual(s.pending?.kind,'nitroMod');assert.equal(p.vol,before);assert.equal(p.modDeck.length,10);assert.equal(p.hand.filter(c=>c.mod).length,2);assert.equal(p.nitroDrawTurn,undefined);assert.throws(()=>pay(s,'nitro'));}
  {const s=make(),p=s.players[seat];p.vol=100;play(s,give(s,'nitro',1),'fan',{modify:true});const before=JSON.stringify(s);assert.throws(()=>G.peerAction(s,{type:'choose',value:'bogus'},seat));assert.equal(JSON.stringify(s),before);G.timeout(s);assert.equal(p.modDeck.length,11);assert.notEqual(s.active,seat);}
  {const s=make('kagami'),p=s.players[seat],q=s.players[1-seat];pay(s,'kagami');assert(q.kagamiChipSealUntil);q.fanChips=4;G.dispatch(s,{type:'end',skipEndSkill:true});settle(s);q.chips=6;q.memory.push(...q.deck.splice(0,5));q.events.push({id:'lastOrder',used:false});G.dispatch(s,{type:'event',id:'lastOrder',memory:G.autoPay(q,'lastOrder'),amount:3});settle(s);assert.equal(q.fanChips,4);assert.equal(q.chips,3);G.dispatch(s,{type:'end',skipEndSkill:true});settle(s);assert(!q.kagamiChipSealUntil);}
 
