@@ -11,4 +11,4 @@ JODOLの改造とDANDOLの調理について、実行するかどうかの選択
 
 検証: `node --test tests/*.test.mjs room-server/rooms.test.mjs` 全144件成功。ブラウザー/サーバーのエンジン一致、git diff --check成功。既存テストに両エンジン・両席・旧フラグ・封印・不足・2回処理・漂流・反復・旧保留状態の再開を追加し、トリオの拒否不可/時間切れとルームAPIを確認。CPU200対戦、保存則・秘匿も成功。スマホ実機と公開2席の実対戦は未確認。
 
-公開: `feat/mandatory-modification`。Sitesルームサーバー版115、ソース `f06b546536bf212c5907ad1000b4b16588c61873`、デプロイ `appgdep_6b24a885940c819188d2375af0ec705c` が公開成功。既存public公開とBUCKETを維持。Sitesのルーム/番号テスト2件とビルド成功。フロントの結果は完了後に追記。
+公開: `feat/mandatory-modification`。Sitesルームサーバー版115、ソース `f06b546536bf212c5907ad1000b4b16588c61873`、デプロイ `appgdep_6b24a885940c819188d2375af0ec705c` が公開成功。既存public公開とBUCKETを維持。Sitesのルーム/番号テスト2件とビルド成功。[PR #83](https://github.com/ginghum/IDOL/pull/83) をmainへマージ（`e92c03efae0045f223185706db400f9540cc025f`）。PR Game rules 50217702693、main Game rules 50218178555、Pages 50218176631が成功。公開ブラウザーでDANDOLの海とJODOLのにとろの楽曲・イベント・ガイドが強制表記になったことを確認。チェックボックス削除は両表示モードのUIテストで確認。公開 https://ginghum.github.io/IDOL/?v=mandatory-mod-20261218-e92c03e-published 。

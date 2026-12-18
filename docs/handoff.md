@@ -6,7 +6,7 @@
 - 旧クライアントのmodify未指定/falseでも回避不可。古い保存状態のnitroModのskip/use、trioModifyのdoneは必要な改造を実行して再開する。漂流で借りた効果と3人用の追加効果反復も強制。
 - 追加効果封印、対象なし、改造デッキ切れは従来どおり何も起きない。VOL消費なし、対象のランダム性、秘匿、改造12枚の保存則を維持。チェックボックスと実行確認を削除し、本文・ガイドを更新。[仕様と確認](mandatory-modification-20261218.md)。
 - 全144テストと両エンジン一致、git diff --check成功。両席/両エンジンで旧フラグ・封印・対象/デッキ不足・専用イベント2回・漂流・反復・古い選択の再開、トリオの強制/時間切れ、CPU200対戦とルーム実対戦テストを確認。
-- 作業ブランチ `feat/mandatory-modification`。Sites版115（ソースf06b546536bf212c5907ad1000b4b16588c61873、デプロイappgdep_6b24a885940c819188d2375af0ec705c）の公開成功。既存project_id・public公開範囲・BUCKETを維持。Sitesルーム/番号テスト2件とビルド成功。フロントの公開結果は仕様記録へ追記。
+- 作業ブランチ `feat/mandatory-modification`。Sites版115（ソースf06b546536bf212c5907ad1000b4b16588c61873、デプロイappgdep_6b24a885940c819188d2375af0ec705c）の公開成功。既存project_id・public公開範囲・BUCKETを維持。Sitesルーム/番号テスト2件とビルド成功。[PR #83](https://github.com/ginghum/IDOL/pull/83) をmainへマージ（e92c03efae0045f223185706db400f9540cc025f）。PR/mainのGame rulesとPagesが成功。公開ブラウザーで両モードの強制表記を確認。詳しい公開記録は仕様記録に保存。
 
 ## 2026-12-18 キャラ選択のチーム順・テーマ非表示・ゆめかわファン本文
 
