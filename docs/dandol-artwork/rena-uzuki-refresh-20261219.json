@@ -1,0 +1,179 @@
+{
+  "updated_at": "2026-12-19",
+  "scope": "レナ・卯月の採用済み立ち絵と楽曲イベント計10枚",
+  "source_storage": "ChatGPT生成画像の原画は会話とLibraryに保存。source_generation_filenameとSHA256で識別。",
+  "crop": false,
+  "quality": 92,
+  "entries": [
+    {
+      "artwork_key": "idol-hana",
+      "path": "assets/art/dandol/idol-hana-v2.webp",
+      "previous_path": "assets/art/dandol/idol-hana.webp",
+      "source_generation_filename": "exec-da1e8395-78e7-475a-a473-3f281b7ba60e.png",
+      "source_sha256": "53e0c47177107161ba4457a8ed89a4e0359b2ba6462ca875d34ef463e8b7b27d",
+      "original_dimensions": [
+        1024,
+        1536
+      ],
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "sha256": "3a7e85d50e94a4dd8e44e050ddacbd86c4731d99a5bed988ccbe6592bac0ddb7",
+      "bytes": 123532
+    },
+    {
+      "artwork_key": "song-hana-1",
+      "path": "assets/art/dandol/song-hana-1-v2.webp",
+      "previous_path": "assets/art/dandol/song-hana-1.webp",
+      "source_generation_filename": "exec-0e9e1e39-8b99-4bb5-a426-d1f57140673b.png",
+      "source_sha256": "99826e5f4c9abf1874ae5163949f2ee53a1a4ebea9717dc1e0cf14488047a114",
+      "original_dimensions": [
+        1254,
+        1254
+      ],
+      "dimensions": [
+        800,
+        800
+      ],
+      "sha256": "30f58d0cf3fa4e21194e55b9c39206b8624e3f15026380ad18cefeff39a5358e",
+      "bytes": 207618
+    },
+    {
+      "artwork_key": "song-hana-2",
+      "path": "assets/art/dandol/song-hana-2-v2.webp",
+      "previous_path": "assets/art/dandol/song-hana-2.webp",
+      "source_generation_filename": "exec-25ceec12-cd15-41eb-b6b9-72467acecf34.png",
+      "source_sha256": "b22e7a055df28b3beb3f700d21b2e988de6c475491de2dd1772b7a780bbc0864",
+      "original_dimensions": [
+        1254,
+        1254
+      ],
+      "dimensions": [
+        800,
+        800
+      ],
+      "sha256": "6a4f2e0871664498f89b2ab11f6d9806d97877bf5f7d839017e6f9bf43e03611",
+      "bytes": 233588
+    },
+    {
+      "artwork_key": "song-hana-3",
+      "path": "assets/art/dandol/song-hana-3-v2.webp",
+      "previous_path": "assets/art/dandol/song-hana-3.webp",
+      "source_generation_filename": "exec-6f8856c0-5b32-4312-a1c3-439d4044ab6b.png",
+      "source_sha256": "4f74df6765bf977ccf413d5db669e61be3ddb4b5a88634fd3c8f382d8260c47b",
+      "original_dimensions": [
+        1254,
+        1254
+      ],
+      "dimensions": [
+        800,
+        800
+      ],
+      "sha256": "f9f07ee2ebe3ba22e417937d3e7f09b5e0a9bee7fa270ff0736870ff8924af42",
+      "bytes": 240082
+    },
+    {
+      "artwork_key": "event-hana",
+      "path": "assets/art/dandol/event-hana-v2.webp",
+      "previous_path": "assets/art/dandol/event-hana.webp",
+      "source_generation_filename": "exec-1259c5f2-107c-4650-9f65-5a478343c546.png",
+      "source_sha256": "4c0c75054263427eb39f177c0f40390805652577a3763e78a7f942a65b24adcc",
+      "original_dimensions": [
+        1254,
+        1254
+      ],
+      "dimensions": [
+        800,
+        800
+      ],
+      "sha256": "1f604ed34057dc26d8f737ab3419f090f6854d7ff82ac43f2b33458c35b8dd10",
+      "bytes": 197406
+    },
+    {
+      "artwork_key": "idol-mimino",
+      "path": "assets/art/dandol/idol-mimino-v2.webp",
+      "previous_path": "assets/art/dandol/idol-mimino.webp",
+      "source_generation_filename": "exec-c48cebf6-c990-4b89-86ee-1327aa31110b.png",
+      "source_sha256": "7d6e847444630654e2de1210fcf7629c9a0507469f3ea0e75e65ec2e7f055eb5",
+      "original_dimensions": [
+        1024,
+        1536
+      ],
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "sha256": "eb336ba42014cb919188441d0b6024a616e84db47b95e8db5cac635aeb288adc",
+      "bytes": 110640
+    },
+    {
+      "artwork_key": "song-mimino-1",
+      "path": "assets/art/dandol/song-mimino-1-v2.webp",
+      "previous_path": "assets/art/dandol/song-mimino-1.webp",
+      "source_generation_filename": "exec-654f9638-0c38-4688-bf70-3aa63128c891.png",
+      "source_sha256": "be4b131fa4d825558bd57d642f3d3a26e302aff0368c96e8ddda8827db2f9ea4",
+      "original_dimensions": [
+        1254,
+        1254
+      ],
+      "dimensions": [
+        800,
+        800
+      ],
+      "sha256": "e7de1f5ee4cd46ad6c5050d0a27fc097b279111f6f982ff0df704d1987dbd31b",
+      "bytes": 158558
+    },
+    {
+      "artwork_key": "song-mimino-2",
+      "path": "assets/art/dandol/song-mimino-2-v2.webp",
+      "previous_path": "assets/art/dandol/song-mimino-2.webp",
+      "source_generation_filename": "exec-bc11af36-3649-4f10-9a41-c54f402c6966.png",
+      "source_sha256": "006f20a89086b75d6850d5a66fb1e871922e32b8e93a404ad264045831c8b020",
+      "original_dimensions": [
+        1254,
+        1254
+      ],
+      "dimensions": [
+        800,
+        800
+      ],
+      "sha256": "a2dea3c5dd07d67a204a7b5d30258aec1223049fe1ef6d8a42c0bc74ca7ee78d",
+      "bytes": 233458
+    },
+    {
+      "artwork_key": "song-mimino-3",
+      "path": "assets/art/dandol/song-mimino-3-v2.webp",
+      "previous_path": "assets/art/dandol/song-mimino-3.webp",
+      "source_generation_filename": "exec-50b0d3a2-d5cf-4dd1-b280-e92b029da06e.png",
+      "source_sha256": "49cdb8f1550fa6bb3582dbdd071ea43fed65938b22313498f26832f44030a53f",
+      "original_dimensions": [
+        1254,
+        1254
+      ],
+      "dimensions": [
+        800,
+        800
+      ],
+      "sha256": "2625fe50f3dd3ec6dfabb95cc22f5c4708264dc9f97fa3559a53e0a5143af9c0",
+      "bytes": 247444
+    },
+    {
+      "artwork_key": "event-mimino",
+      "path": "assets/art/dandol/event-mimino-v2.webp",
+      "previous_path": "assets/art/dandol/event-mimino.webp",
+      "source_generation_filename": "exec-40fe47dc-0787-4d09-85f1-0c11428efbb0.png",
+      "source_sha256": "b3ac67f4ca878fc9a8b64a2a808821e3f3a4acb193083fac033b5f7326d13c05",
+      "original_dimensions": [
+        1254,
+        1254
+      ],
+      "dimensions": [
+        800,
+        800
+      ],
+      "sha256": "0bfb7277e88d22f254eb734d5fd2d57ea49ca236340b82ff7898b7185aa6cd29",
+      "bytes": 256684
+    }
+  ]
+}
