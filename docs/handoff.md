@@ -5,7 +5,7 @@
 - 利用者の採用指示により2人×立ち絵/技1/技2/技3/専用イベントの計10枚を差し替え。日嘉は最後に採用した「左右に軽くセットした赤髪」、枝暮は丸いマッシュ・長めの前髪・緑の瞳。構図/衣装/正式タイトルを保持。[採用画像・原画SHA256・配信画像SHA256](dandol-artwork/hika-shigure-refresh-20261219.json)。
 - 立ち絵1024×1536、楽曲イベント800×800のWebP（品質92）。比率維持・切り抜きなし。10枚の-v2ファイルを表示マップへ登録し、古い画像キャッシュを回避。キャラ選択/手札/イベント/ガイド/ギャラリーで同じ参照を使用。素材manifest・portrait-overrides・catalog・一覧も同期。旧画像は履歴参照用に保持。
 - `node --test tests/*.test.mjs room-server/rooms.test.mjs` 全150件成功。画像10枚のデコード/寸法/SHA256、エンジン無変更・git diff --checkを確認。JODOLの画像、効果/数値、対人戦サーバーのルールは変更なし。Sites版118の再公開は不要。
-- 作業ブランチ `assets/hika-shigure-refresh`。公開結果は完了後に追記。スマホ実機・公開2席の手動対戦は未確認。
+- 作業ブランチ `assets/hika-shigure-refresh`。[PR #88](https://github.com/ginghum/IDOL/pull/88) をmainへマージ（c4435caa3d78c1d30a67f69ef42cafd669125ea9）。PR Game rules 50490756477、main Game rules 50490880425、Pages 50490878811が成功。GitHubへ保存した全20ファイルのGit blob SHAがローカルと一致。公開ブラウザーでキャラ選択と日嘉/枝暮のガイドを開き、全10枚の-v2画像が正しい寸法で読み込まれることと立ち絵の表示を確認。公開 https://ginghum.github.io/IDOL/?v=hika-shigure-c4435ca 。スマホ実機・公開2席の手動対戦は未確認。
 
 ## 2026-12-19 ジュリエット・クイーンの声援供給調整
 
