@@ -1,12 +1,13 @@
 {
   "mimino": {
     "character": "甘露寺卯月",
-    "approved_at": "2026-12-17",
-    "path": "assets/art/dandol/idol-mimino.webp",
-    "source_library_file_id": "libfile_b6e1187ff3448191a61495477ab4839c",
-    "sha256": "979ec8a0ce8e1ab8f633347628d3b4a4fa3ec68f817dc5d416447f424a4c3f87",
+    "approved_at": "2026-12-19",
+    "path": "assets/art/dandol/idol-mimino-v2.webp",
+    "source_generation_filename": "exec-c48cebf6-c990-4b89-86ee-1327aa31110b.png",
+    "source_sha256": "7d6e847444630654e2de1210fcf7629c9a0507469f3ea0e75e65ec2e7f055eb5",
+    "sha256": "eb336ba42014cb919188441d0b6024a616e84db47b95e8db5cac635aeb288adc",
     "required_for_implementation": true,
-    "notes": "2026-12-17 ユーザー添付を正式立ち絵として採用。実装時このファイルを使用。卯月の楽曲3枚とイベントもこの髪型・毛量を基準に再作成。"
+    "notes": "レナは少し長めの桃色ボブ、卯月は耳を覆い襟足まで届く銀髪の横髪。採用済み立ち絵と楽曲イベントを統一。"
   },
   "ageha": {
     "character": "西園寺巳凪",
@@ -36,5 +37,15 @@
     "sha256": "8d7594e1284bfee2737a4f97f313fc038ac269a54bbe621772c2f272f399c4e1",
     "required_for_implementation": true,
     "notes": "最新採用。日嘉は左右に軽くセットした赤髪、枝暮は丸いマッシュと緑目。対応する技イベントも同時更新。"
+  },
+  "hana": {
+    "character": "兎見レナ",
+    "approved_at": "2026-12-19",
+    "path": "assets/art/dandol/idol-hana-v2.webp",
+    "source_generation_filename": "exec-da1e8395-78e7-475a-a473-3f281b7ba60e.png",
+    "source_sha256": "53e0c47177107161ba4457a8ed89a4e0359b2ba6462ca875d34ef463e8b7b27d",
+    "sha256": "3a7e85d50e94a4dd8e44e050ddacbd86c4731d99a5bed988ccbe6592bac0ddb7",
+    "required_for_implementation": true,
+    "notes": "レナは少し長めの桃色ボブ、卯月は耳を覆い襟足まで届く銀髪の横髪。採用済み立ち絵と楽曲イベントを統一。"
   }
 }

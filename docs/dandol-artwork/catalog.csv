@@ -119,10 +119,10 @@ Innocent Angel,二階堂葉月,kazuna,song,1,song-kazuna-1,天の礼節,ready,as
 Innocent Angel,二階堂葉月,kazuna,song,2,song-kazuna-2,シエル・クチュール,ready,assets/art/dandol/song-kazuna-2.webp,output/dandol-albums/song-kazuna-2.png
 Innocent Angel,二階堂葉月,kazuna,song,3,song-kazuna-3,白翼セラフィック・エレガンス,ready,assets/art/dandol/song-kazuna-3.webp,output/dandol-albums/song-kazuna-3.png
 Innocent Angel,二階堂葉月,kazuna,event,,event-kazuna,GRACE,ready,assets/art/dandol/event-kazuna.webp,output/dandol-albums/event-kazuna.png
-Innocent Angel,兎見レナ,hana,song,1,song-hana-1,らぶりぃ降臨,ready,assets/art/dandol/song-hana-1.webp,output/dandol-albums/song-hana-1.png
-Innocent Angel,兎見レナ,hana,song,2,song-hana-2,純情シュガートラップ,ready,assets/art/dandol/song-hana-2.webp,output/dandol-albums/song-hana-2.png
-Innocent Angel,兎見レナ,hana,song,3,song-hana-3,ピンク・スイート・キューピッド,ready,assets/art/dandol/song-hana-3.webp,output/dandol-albums/song-hana-3.png
-Innocent Angel,兎見レナ,hana,event,,event-hana,天使的寵愛！！,ready,assets/art/dandol/event-hana.webp,output/dandol-albums/event-hana.png
+Innocent Angel,兎見レナ,hana,song,1,song-hana-1,らぶりぃ降臨,ready,assets/art/dandol/song-hana-1-v2.webp,ChatGPT生成原画:exec-0e9e1e39-8b99-4bb5-a426-d1f57140673b.png
+Innocent Angel,兎見レナ,hana,song,2,song-hana-2,純情シュガートラップ,ready,assets/art/dandol/song-hana-2-v2.webp,ChatGPT生成原画:exec-25ceec12-cd15-41eb-b6b9-72467acecf34.png
+Innocent Angel,兎見レナ,hana,song,3,song-hana-3,ピンク・スイート・キューピッド,ready,assets/art/dandol/song-hana-3-v2.webp,ChatGPT生成原画:exec-6f8856c0-5b32-4312-a1c3-439d4044ab6b.png
+Innocent Angel,兎見レナ,hana,event,,event-hana,天使的寵愛！！,ready,assets/art/dandol/event-hana-v2.webp,ChatGPT生成原画:exec-1259c5f2-107c-4650-9f65-5a478343c546.png
 Innocent Angel,剣城結,yuu,song,1,song-yuu-1,ひだまりの羽,ready,assets/art/dandol/song-yuu-1.webp,output/dandol-albums/song-yuu-1.png
 Innocent Angel,剣城結,yuu,song,2,song-yuu-2,はればれハレルヤ,ready,assets/art/dandol/song-yuu-2.webp,output/dandol-albums/song-yuu-2.png
 Innocent Angel,剣城結,yuu,song,3,song-yuu-3,天まで届けサンシャイン,ready,assets/art/dandol/song-yuu-3.webp,output/dandol-albums/song-yuu-3.png
@@ -163,10 +163,10 @@ BOUQUET,五十嵐灯濃,hataori,song,1,song-hataori-1,盤上の花嫁,ready,asse
 BOUQUET,五十嵐灯濃,hataori,song,2,song-hataori-2,クラウン・ギャンビット,ready,assets/art/dandol/song-hataori-2.webp,output/dandol-albums/song-hataori-2.png
 BOUQUET,五十嵐灯濃,hataori,song,3,song-hataori-3,掌握ロイヤルゲーム,ready,assets/art/dandol/song-hataori-3.webp,output/dandol-albums/song-hataori-3.png
 BOUQUET,五十嵐灯濃,hataori,event,,event-hataori,咲き誇るグランドデザイン,ready,assets/art/dandol/event-hataori.webp,output/dandol-albums/event-hataori.png
-BOUQUET,甘露寺卯月,mimino,song,1,song-mimino-1,はにかみ,ready,assets/art/dandol/song-mimino-1.webp,output/dandol-albums/song-mimino-1.png
-BOUQUET,甘露寺卯月,mimino,song,2,song-mimino-2,月兎ティータイム,ready,assets/art/dandol/song-mimino-2.webp,output/dandol-albums/song-mimino-2.png
-BOUQUET,甘露寺卯月,mimino,song,3,song-mimino-3,Cottontail Waltz,ready,assets/art/dandol/song-mimino-3.webp,output/dandol-albums/song-mimino-3.png
-BOUQUET,甘露寺卯月,mimino,event,,event-mimino,紅薔薇の贈り物,ready,assets/art/dandol/event-mimino.webp,output/dandol-albums/event-mimino.png
+BOUQUET,甘露寺卯月,mimino,song,1,song-mimino-1,はにかみ,ready,assets/art/dandol/song-mimino-1-v2.webp,ChatGPT生成原画:exec-654f9638-0c38-4688-bf70-3aa63128c891.png
+BOUQUET,甘露寺卯月,mimino,song,2,song-mimino-2,月兎ティータイム,ready,assets/art/dandol/song-mimino-2-v2.webp,ChatGPT生成原画:exec-bc11af36-3649-4f10-9a41-c54f402c6966.png
+BOUQUET,甘露寺卯月,mimino,song,3,song-mimino-3,Cottontail Waltz,ready,assets/art/dandol/song-mimino-3-v2.webp,ChatGPT生成原画:exec-50b0d3a2-d5cf-4dd1-b280-e92b029da06e.png
+BOUQUET,甘露寺卯月,mimino,event,,event-mimino,紅薔薇の贈り物,ready,assets/art/dandol/event-mimino-v2.webp,ChatGPT生成原画:exec-40fe47dc-0787-4d09-85f1-0c11428efbb0.png
 BOUQUET,西園寺巳凪,ageha,song,1,song-ageha-1,Holiday!,ready,assets/art/dandol/song-ageha-1.webp,output/dandol-albums/song-ageha-1.png
 BOUQUET,西園寺巳凪,ageha,song,2,song-ageha-2,遊興Wonderland,ready,assets/art/dandol/song-ageha-2.webp,output/dandol-albums/song-ageha-2.png
 BOUQUET,西園寺巳凪,ageha,song,3,song-ageha-3,人生謳歌Bon Voyage,ready,assets/art/dandol/song-ageha-3.webp,output/dandol-albums/song-ageha-3.png

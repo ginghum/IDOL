@@ -265,9 +265,9 @@
     "jodolName": "入間華",
     "name": "兎見レナ",
     "short": "レナ",
-    "portrait": "assets/art/dandol/idol-hana.webp",
-    "source": "exec-d4e4cf50-2ae0-4df5-95a5-c891472cb10c.png",
-    "sourceSha256": "a97c72fa8d293f192b4476014e64da0be38fb55cf956a0b31ff2c9bc4f76bf0d"
+    "portrait": "assets/art/dandol/idol-hana-v2.webp",
+    "source": "exec-da1e8395-78e7-475a-a473-3f281b7ba60e.png",
+    "sourceSha256": "53e0c47177107161ba4457a8ed89a4e0359b2ba6462ca875d34ef463e8b7b27d"
   },
   {
     "id": "mio",
@@ -427,9 +427,9 @@
     "jodolName": "雲居巳実",
     "name": "甘露寺卯月",
     "short": "卯月",
-    "portrait": "assets/art/dandol/idol-mimino.webp",
-    "source": "exec-d4b29760-685f-4d55-89a1-7b2d7612fe19.png",
-    "sourceSha256": "80d4d5060dc729a37347d24c8aa1646977e8abbadbf8015b73ec4364cc7f5116"
+    "portrait": "assets/art/dandol/idol-mimino-v2.webp",
+    "source": "exec-c48cebf6-c990-4b89-86ee-1327aa31110b.png",
+    "sourceSha256": "7d6e847444630654e2de1210fcf7629c9a0507469f3ea0e75e65ec2e7f055eb5"
   },
   {
     "id": "mizuchi",
