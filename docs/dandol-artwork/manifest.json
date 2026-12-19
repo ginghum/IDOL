@@ -20,14 +20,24 @@
       "character": "昇日嘉",
       "team": "MNEN",
       "artwork_key": "idol-kayo",
-      "path": "assets/art/dandol/idol-kayo.webp",
+      "path": "assets/art/dandol/idol-kayo-v2.webp",
       "dimensions": [
         1024,
         1536
       ],
-      "sha256": "51c309474d94a0009490436cf3a727d03e72e53022dc2238850f895bebdc19fd",
+      "sha256": "ce51a9ce4d38c053602baec6268438a3b6f05b23ffc8cb0a7dc73911f75fbc02",
       "status": "implemented",
-      "published": true
+      "published": true,
+      "previous_path": "assets/art/dandol/idol-kayo.webp",
+      "source_generation_filename": "exec-4e6754c2-d3c7-4b2a-90e5-e5f5017179dc.png",
+      "source_sha256": "c0d1a9e1f5c86c3fa115b9aecc958682e6ca99cdd18c82653220cdd31803668a",
+      "original_dimensions": [
+        1024,
+        1536
+      ],
+      "bytes": 155556,
+      "updated_at": "2026-12-19",
+      "review_note": "採用済み髪型へ統一。日嘉は左右の軽いセット、枝暮は丸いマッシュと緑目。"
     },
     {
       "owner": "hikari",
@@ -48,14 +58,24 @@
       "character": "烏間枝暮",
       "team": "MNEN",
       "artwork_key": "idol-aya",
-      "path": "assets/art/dandol/idol-aya.webp",
+      "path": "assets/art/dandol/idol-aya-v2.webp",
       "dimensions": [
         1024,
         1536
       ],
-      "sha256": "ee0018d580212b4d8bedeb33e3d8f26071caffc2c751e0718e0b35e423027b4c",
+      "sha256": "8d7594e1284bfee2737a4f97f313fc038ac269a54bbe621772c2f272f399c4e1",
       "status": "implemented",
-      "published": true
+      "published": true,
+      "previous_path": "assets/art/dandol/idol-aya.webp",
+      "source_generation_filename": "exec-46934840-589a-4f96-aec7-9401996276b9.png",
+      "source_sha256": "15ade0c1a166171b88a8dea33735aa32c8d88376cc8b5740f688c94edf6f0b74",
+      "original_dimensions": [
+        1024,
+        1536
+      ],
+      "bytes": 170238,
+      "updated_at": "2026-12-19",
+      "review_note": "採用済み髪型へ統一。日嘉は左右の軽いセット、枝暮は丸いマッシュと緑目。"
     },
     {
       "owner": "emi",
@@ -784,25 +804,27 @@
       "slot": 1,
       "artwork_key": "song-kayo-1",
       "title": "アオハル前線",
-      "path": "assets/art/dandol/song-kayo-1.webp",
-      "planned_path": "assets/art/dandol/song-kayo-1.webp",
+      "path": "assets/art/dandol/song-kayo-1-v2.webp",
+      "planned_path": "assets/art/dandol/song-kayo-1-v2.webp",
       "status": "ready",
       "implemented": true,
       "published": true,
-      "source_file": "output/dandol-albums/song-kayo-1.png",
-      "source_sha256": "4ae9bf82fb04c2234d0f472544e33c6b84355a88263442b687af57aaed3c8d97",
+      "source_sha256": "42f598cc1591ab75d440b2e2d4484f7f4f8bfb1260da24f348ef90cc9bb7f796",
       "original_dimensions": [
         1254,
         1254
       ],
-      "sha256": "a2c7c95f1111493dde8e4e2b66a9fbfce74c9777d648fdb945fe33dad98462ae",
+      "sha256": "012b7124bc2a8856cd1e5a31526a697961ec51888599d4a3fdeb1f86889fa5bd",
       "dimensions": [
         800,
         800
       ],
-      "bytes": 210900,
-      "review_note": "",
-      "previous_file": null
+      "bytes": 210216,
+      "review_note": "採用済み髪型へ統一。日嘉は左右の軽いセット、枝暮は丸いマッシュと緑目。",
+      "previous_file": null,
+      "previous_path": "assets/art/dandol/song-kayo-1.webp",
+      "source_generation_filename": "exec-37d7f732-c04a-4d5d-999e-9cf7fef3413a.png",
+      "updated_at": "2026-12-19"
     },
     {
       "owner": "kayo",
@@ -812,25 +834,27 @@
       "slot": 2,
       "artwork_key": "song-kayo-2",
       "title": "ポップ晴レーション",
-      "path": "assets/art/dandol/song-kayo-2.webp",
-      "planned_path": "assets/art/dandol/song-kayo-2.webp",
+      "path": "assets/art/dandol/song-kayo-2-v2.webp",
+      "planned_path": "assets/art/dandol/song-kayo-2-v2.webp",
       "status": "ready",
       "implemented": true,
       "published": true,
-      "source_file": "output/dandol-albums/song-kayo-2.png",
-      "source_sha256": "891518555f8d6fd58c0e206a0805dc839c4519a541c428e53b3857bb46eb8544",
+      "source_sha256": "ba84aeb71de490bdaf996f4589e5b95571758be29a77228552f8ba9bd03f5a24",
       "original_dimensions": [
         1254,
         1254
       ],
-      "sha256": "5a6c3fd9f8f79bb48d4b6716b713de62d35c462685147d58862a7ff5356354c2",
+      "sha256": "5bc26012813411f6495b733ba15bce7511ec95802150260f69226466f8871764",
       "dimensions": [
         800,
         800
       ],
-      "bytes": 204784,
-      "review_note": "",
-      "previous_file": null
+      "bytes": 216220,
+      "review_note": "採用済み髪型へ統一。日嘉は左右の軽いセット、枝暮は丸いマッシュと緑目。",
+      "previous_file": null,
+      "previous_path": "assets/art/dandol/song-kayo-2.webp",
+      "source_generation_filename": "exec-94cd70e3-d811-40b4-b6c7-d94ae150f7d7.png",
+      "updated_at": "2026-12-19"
     },
     {
       "owner": "kayo",
@@ -840,25 +864,27 @@
       "slot": 3,
       "artwork_key": "song-kayo-3",
       "title": "ブランニューデイズ！",
-      "path": "assets/art/dandol/song-kayo-3.webp",
-      "planned_path": "assets/art/dandol/song-kayo-3.webp",
+      "path": "assets/art/dandol/song-kayo-3-v2.webp",
+      "planned_path": "assets/art/dandol/song-kayo-3-v2.webp",
       "status": "ready",
       "implemented": true,
       "published": true,
-      "source_file": "output/dandol-albums/song-kayo-3.png",
-      "source_sha256": "63a84e8a909f708de0c44a0d5775180aad3fd1f4e0b89d1b002a1c0fd36912a3",
+      "source_sha256": "faef8d71e4a44f362e82dbc8c44cddd341b0605360bd3bedcdc5c23a4fd138c9",
       "original_dimensions": [
         1254,
         1254
       ],
-      "sha256": "2e0c18f292d3378271af5b348bd070c64e4495633e88d14f74ce039d24625b70",
+      "sha256": "75265e5410f292e6152f224957cf32f1d0627d4e6efc7933404c17e65e63de31",
       "dimensions": [
         800,
         800
       ],
-      "bytes": 245900,
-      "review_note": "",
-      "previous_file": null
+      "bytes": 239520,
+      "review_note": "採用済み髪型へ統一。日嘉は左右の軽いセット、枝暮は丸いマッシュと緑目。",
+      "previous_file": null,
+      "previous_path": "assets/art/dandol/song-kayo-3.webp",
+      "source_generation_filename": "exec-a6f72745-e8bf-401f-b440-ed625759dec9.png",
+      "updated_at": "2026-12-19"
     },
     {
       "owner": "kayo",
@@ -868,25 +894,27 @@
       "slot": null,
       "artwork_key": "event-kayo",
       "title": "黄金灼熱サンライズアワー",
-      "path": "assets/art/dandol/event-kayo.webp",
-      "planned_path": "assets/art/dandol/event-kayo.webp",
+      "path": "assets/art/dandol/event-kayo-v2.webp",
+      "planned_path": "assets/art/dandol/event-kayo-v2.webp",
       "status": "ready",
       "implemented": true,
       "published": true,
-      "source_file": "output/dandol-albums/event-kayo.png",
-      "source_sha256": "5f9824713efc49830296013ee5104b26098c93e9025a4b1834b564d792678e12",
+      "source_sha256": "45cb9c79b59af24c8b1c280cccc6fec64ffedd18f515c6e7a4bc05bb65d89132",
       "original_dimensions": [
         1254,
         1254
       ],
-      "sha256": "3ee6caf24145f55bbef0c89b03f5a4f6ec64bea4a5ac7c0e0941fc54457ccf0c",
+      "sha256": "8fc12114fb3944309e35c72aeaee3c62f65be6a4411d7e58840256741d3865f4",
       "dimensions": [
         800,
         800
       ],
-      "bytes": 250200,
-      "review_note": "",
-      "previous_file": null
+      "bytes": 256750,
+      "review_note": "採用済み髪型へ統一。日嘉は左右の軽いセット、枝暮は丸いマッシュと緑目。",
+      "previous_file": null,
+      "previous_path": "assets/art/dandol/event-kayo.webp",
+      "source_generation_filename": "exec-37846c61-4f56-4471-aae8-4d03bf742a0a.png",
+      "updated_at": "2026-12-19"
     },
     {
       "owner": "hikari",
@@ -1008,25 +1036,27 @@
       "slot": 1,
       "artwork_key": "song-aya-1",
       "title": "木漏れ日和",
-      "path": "assets/art/dandol/song-aya-1.webp",
-      "planned_path": "assets/art/dandol/song-aya-1.webp",
+      "path": "assets/art/dandol/song-aya-1-v2.webp",
+      "planned_path": "assets/art/dandol/song-aya-1-v2.webp",
       "status": "ready",
       "implemented": true,
       "published": true,
-      "source_file": "output/dandol-albums/song-aya-1.png",
-      "source_sha256": "1350e335190924050b220f5e5ee73290b7e3941231cc5121891a97be9542ec27",
+      "source_sha256": "299fca96b4b59a555f6b94be6cb17402872120708f6b132be57d1d1fb45e31fc",
       "original_dimensions": [
         1254,
         1254
       ],
-      "sha256": "d4489d44d7ae4f9ff25f1152b095a2c84a852e58fc70d75f0c97604cd8554c4c",
+      "sha256": "a0ecc96620230156c55d31be2f86a9f7f4fab792f3b822e7652a3705db92b219",
       "dimensions": [
         800,
         800
       ],
-      "bytes": 216582,
-      "review_note": "",
-      "previous_file": null
+      "bytes": 209244,
+      "review_note": "採用済み髪型へ統一。日嘉は左右の軽いセット、枝暮は丸いマッシュと緑目。",
+      "previous_file": null,
+      "previous_path": "assets/art/dandol/song-aya-1.webp",
+      "source_generation_filename": "exec-831b0372-b07a-47c5-bf23-23725900da1b.png",
+      "updated_at": "2026-12-19"
     },
     {
       "owner": "aya",
@@ -1036,25 +1066,27 @@
       "slot": 2,
       "artwork_key": "song-aya-2",
       "title": "琥珀の余韻",
-      "path": "assets/art/dandol/song-aya-2.webp",
-      "planned_path": "assets/art/dandol/song-aya-2.webp",
+      "path": "assets/art/dandol/song-aya-2-v2.webp",
+      "planned_path": "assets/art/dandol/song-aya-2-v2.webp",
       "status": "ready",
       "implemented": true,
       "published": true,
-      "source_file": "output/dandol-albums/song-aya-2.png",
-      "source_sha256": "da62c719668d2735694d14afc7377901ee86a6f972758d33aad28b31b7fe2d4e",
+      "source_sha256": "747e70f8f6b547ab55385c69ad28c3ad0a179ccca332c4c9e910bb714d398d10",
       "original_dimensions": [
         1254,
         1254
       ],
-      "sha256": "6b69eb68e92de6c0f8a84b5d89dfe148b4aeaa6feb12ee894c5f85f4a0c06383",
+      "sha256": "52b5000f00a97ddb30068ec71e3d9f7cc62391de6676856a6942f8b23b032b26",
       "dimensions": [
         800,
         800
       ],
-      "bytes": 154644,
-      "review_note": "",
-      "previous_file": null
+      "bytes": 146124,
+      "review_note": "採用済み髪型へ統一。日嘉は左右の軽いセット、枝暮は丸いマッシュと緑目。",
+      "previous_file": null,
+      "previous_path": "assets/art/dandol/song-aya-2.webp",
+      "source_generation_filename": "exec-39818daf-7895-484d-b1e3-162007fa4fdf.png",
+      "updated_at": "2026-12-19"
     },
     {
       "owner": "aya",
@@ -1064,25 +1096,27 @@
       "slot": 3,
       "artwork_key": "song-aya-3",
       "title": "黄昏セッション",
-      "path": "assets/art/dandol/song-aya-3.webp",
-      "planned_path": "assets/art/dandol/song-aya-3.webp",
+      "path": "assets/art/dandol/song-aya-3-v2.webp",
+      "planned_path": "assets/art/dandol/song-aya-3-v2.webp",
       "status": "ready",
       "implemented": true,
       "published": true,
-      "source_file": "output/dandol-albums/song-aya-3.png",
-      "source_sha256": "ba5b63361dc5f7a9ab14795b372dac1540d1fa1ddf73c720aa130acad3229314",
+      "source_sha256": "de279420d54e4b2721ef930420b27bb56dbf1ccee0f850d0e10c1662ea5840c5",
       "original_dimensions": [
         1254,
         1254
       ],
-      "sha256": "cdf0d8f24844d87ff4607b0623e46eb8fff70b6e0bd337172c90772fe2821d46",
+      "sha256": "6110f72c3870e43e94726f4dc90a1263dace39673e6055080a1b9ab82e4132e6",
       "dimensions": [
         800,
         800
       ],
-      "bytes": 250088,
-      "review_note": "",
-      "previous_file": null
+      "bytes": 250760,
+      "review_note": "採用済み髪型へ統一。日嘉は左右の軽いセット、枝暮は丸いマッシュと緑目。",
+      "previous_file": null,
+      "previous_path": "assets/art/dandol/song-aya-3.webp",
+      "source_generation_filename": "exec-7545e826-a0fa-404c-a8f3-d35b1f884b14.png",
+      "updated_at": "2026-12-19"
     },
     {
       "owner": "aya",
@@ -1092,25 +1126,27 @@
       "slot": null,
       "artwork_key": "event-aya",
       "title": "夕凪協奏曲",
-      "path": "assets/art/dandol/event-aya.webp",
-      "planned_path": "assets/art/dandol/event-aya.webp",
+      "path": "assets/art/dandol/event-aya-v2.webp",
+      "planned_path": "assets/art/dandol/event-aya-v2.webp",
       "status": "ready",
       "implemented": true,
       "published": true,
-      "source_file": "output/dandol-albums/event-aya.png",
-      "source_sha256": "4831117272998354020d3da93fa92479642afc9c7cd0a23ee729a4a5ef3d3403",
+      "source_sha256": "87d75a21b6fc171bdf74e8817296f0db283a99ae6134011329a4077736aa1de0",
       "original_dimensions": [
         1254,
         1254
       ],
-      "sha256": "317b4f8d30caef70718ed00fd2ff93f7e1a30af63f2397a9a15070c4e729aff6",
+      "sha256": "63d814615e8f9181c11430710e3bfdb9383b1ef54c7cdc40d877ac8afa04eacc",
       "dimensions": [
         800,
         800
       ],
-      "bytes": 227988,
-      "review_note": "",
-      "previous_file": null
+      "bytes": 221402,
+      "review_note": "採用済み髪型へ統一。日嘉は左右の軽いセット、枝暮は丸いマッシュと緑目。",
+      "previous_file": null,
+      "previous_path": "assets/art/dandol/event-aya.webp",
+      "source_generation_filename": "exec-4014d636-5322-482c-a766-51b5c8d627a8.png",
+      "updated_at": "2026-12-19"
     },
     {
       "owner": "emi",

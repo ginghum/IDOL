@@ -16,5 +16,25 @@
     "sha256": "f7976f67948841da4b8365cd2bea9e3c96d655fa4e17c9d4bb5d6a04f6906157",
     "required_for_implementation": true,
     "notes": "眼鏡のみ除去。白銀髪・灰色の目・白花の新郎服・全身ポーズ維持。目元を拡大してレンズ縁・ブリッジ・つるが残っていないことを確認。"
+  },
+  "kayo": {
+    "character": "昇日嘉",
+    "approved_at": "2026-12-19",
+    "path": "assets/art/dandol/idol-kayo-v2.webp",
+    "source_generation_filename": "exec-4e6754c2-d3c7-4b2a-90e5-e5f5017179dc.png",
+    "source_sha256": "c0d1a9e1f5c86c3fa115b9aecc958682e6ca99cdd18c82653220cdd31803668a",
+    "sha256": "ce51a9ce4d38c053602baec6268438a3b6f05b23ffc8cb0a7dc73911f75fbc02",
+    "required_for_implementation": true,
+    "notes": "最新採用。日嘉は左右に軽くセットした赤髪、枝暮は丸いマッシュと緑目。対応する技イベントも同時更新。"
+  },
+  "aya": {
+    "character": "烏間枝暮",
+    "approved_at": "2026-12-19",
+    "path": "assets/art/dandol/idol-aya-v2.webp",
+    "source_generation_filename": "exec-46934840-589a-4f96-aec7-9401996276b9.png",
+    "source_sha256": "15ade0c1a166171b88a8dea33735aa32c8d88376cc8b5740f688c94edf6f0b74",
+    "sha256": "8d7594e1284bfee2737a4f97f313fc038ac269a54bbe621772c2f272f399c4e1",
+    "required_for_implementation": true,
+    "notes": "最新採用。日嘉は左右に軽くセットした赤髪、枝暮は丸いマッシュと緑目。対応する技イベントも同時更新。"
   }
 }
