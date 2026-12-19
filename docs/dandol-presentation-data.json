@@ -3,7 +3,7 @@
     "kayo": {
       "name": "昇日嘉",
       "short": "日嘉",
-      "portrait": "assets/art/dandol/idol-kayo.webp",
+      "portrait": "assets/art/dandol/idol-kayo-v2.webp",
       "skillName": "キラキラは待ってくれない！",
       "songs": [
         "アオハル前線",
@@ -29,7 +29,7 @@
     "aya": {
       "name": "烏間枝暮",
       "short": "枝暮",
-      "portrait": "assets/art/dandol/idol-aya.webp",
+      "portrait": "assets/art/dandol/idol-aya-v2.webp",
       "skillName": "君の歩幅で帰ろう",
       "songs": [
         "木漏れ日和",
@@ -704,18 +704,18 @@
     }
   },
   "artwork": {
-    "song-kayo-1": "assets/art/dandol/song-kayo-1.webp",
-    "song-kayo-2": "assets/art/dandol/song-kayo-2.webp",
-    "song-kayo-3": "assets/art/dandol/song-kayo-3.webp",
-    "event-kayo": "assets/art/dandol/event-kayo.webp",
+    "song-kayo-1": "assets/art/dandol/song-kayo-1-v2.webp",
+    "song-kayo-2": "assets/art/dandol/song-kayo-2-v2.webp",
+    "song-kayo-3": "assets/art/dandol/song-kayo-3-v2.webp",
+    "event-kayo": "assets/art/dandol/event-kayo-v2.webp",
     "song-hikari-1": "assets/art/dandol/song-hikari-1.webp",
     "song-hikari-2": "assets/art/dandol/song-hikari-2.webp",
     "song-hikari-3": "assets/art/dandol/song-hikari-3.webp",
     "event-hikari": "assets/art/dandol/event-hikari.webp",
-    "song-aya-1": "assets/art/dandol/song-aya-1.webp",
-    "song-aya-2": "assets/art/dandol/song-aya-2.webp",
-    "song-aya-3": "assets/art/dandol/song-aya-3.webp",
-    "event-aya": "assets/art/dandol/event-aya.webp",
+    "song-aya-1": "assets/art/dandol/song-aya-1-v2.webp",
+    "song-aya-2": "assets/art/dandol/song-aya-2-v2.webp",
+    "song-aya-3": "assets/art/dandol/song-aya-3-v2.webp",
+    "event-aya": "assets/art/dandol/event-aya-v2.webp",
     "song-emi-1": "assets/art/dandol/song-emi-1.webp",
     "song-emi-2": "assets/art/dandol/song-emi-2.webp",
     "song-emi-3": "assets/art/dandol/song-emi-3.webp",

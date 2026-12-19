@@ -4,9 +4,9 @@
     "jodolName": "小鳥遊佳代",
     "name": "昇日嘉",
     "short": "日嘉",
-    "portrait": "assets/art/dandol/idol-kayo.webp",
-    "source": "exec-6f496559-8335-4c4a-8f54-d4e2d69f9d28.png",
-    "sourceSha256": "fd711f4edb65045f5c2b4f18d6159e1729d828f8076ca8e1b4dc3ebbdc520857"
+    "portrait": "assets/art/dandol/idol-kayo-v2.webp",
+    "source": "exec-4e6754c2-d3c7-4b2a-90e5-e5f5017179dc.png",
+    "sourceSha256": "c0d1a9e1f5c86c3fa115b9aecc958682e6ca99cdd18c82653220cdd31803668a"
   },
   {
     "id": "hikari",
@@ -22,9 +22,9 @@
     "jodolName": "宝槻彩",
     "name": "烏間枝暮",
     "short": "枝暮",
-    "portrait": "assets/art/dandol/idol-aya.webp",
-    "source": "exec-fff380de-08c8-41a1-9a8d-8c5b7135f6db.png",
-    "sourceSha256": "eca288f7273525d688b03e7a34bc823dedd37fe3a2a771b9fbbf17c90b85f379"
+    "portrait": "assets/art/dandol/idol-aya-v2.webp",
+    "source": "exec-46934840-589a-4f96-aec7-9401996276b9.png",
+    "sourceSha256": "15ade0c1a166171b88a8dea33735aa32c8d88376cc8b5740f688c94edf6f0b74"
   },
   {
     "id": "emi",

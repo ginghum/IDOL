@@ -1,0 +1,179 @@
+{
+  "updated_at": "2026-12-19",
+  "scope": "日嘉・枝暮の採用済み立ち絵と楽曲イベント計10枚",
+  "source_storage": "ChatGPT生成画像の原画は会話とLibraryに保存。source_generation_filenameとSHA256で識別。",
+  "crop": false,
+  "quality": 92,
+  "entries": [
+    {
+      "artwork_key": "idol-kayo",
+      "path": "assets/art/dandol/idol-kayo-v2.webp",
+      "previous_path": "assets/art/dandol/idol-kayo.webp",
+      "source_generation_filename": "exec-4e6754c2-d3c7-4b2a-90e5-e5f5017179dc.png",
+      "source_sha256": "c0d1a9e1f5c86c3fa115b9aecc958682e6ca99cdd18c82653220cdd31803668a",
+      "original_dimensions": [
+        1024,
+        1536
+      ],
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "sha256": "ce51a9ce4d38c053602baec6268438a3b6f05b23ffc8cb0a7dc73911f75fbc02",
+      "bytes": 155556
+    },
+    {
+      "artwork_key": "song-kayo-1",
+      "path": "assets/art/dandol/song-kayo-1-v2.webp",
+      "previous_path": "assets/art/dandol/song-kayo-1.webp",
+      "source_generation_filename": "exec-37d7f732-c04a-4d5d-999e-9cf7fef3413a.png",
+      "source_sha256": "42f598cc1591ab75d440b2e2d4484f7f4f8bfb1260da24f348ef90cc9bb7f796",
+      "original_dimensions": [
+        1254,
+        1254
+      ],
+      "dimensions": [
+        800,
+        800
+      ],
+      "sha256": "012b7124bc2a8856cd1e5a31526a697961ec51888599d4a3fdeb1f86889fa5bd",
+      "bytes": 210216
+    },
+    {
+      "artwork_key": "song-kayo-2",
+      "path": "assets/art/dandol/song-kayo-2-v2.webp",
+      "previous_path": "assets/art/dandol/song-kayo-2.webp",
+      "source_generation_filename": "exec-94cd70e3-d811-40b4-b6c7-d94ae150f7d7.png",
+      "source_sha256": "ba84aeb71de490bdaf996f4589e5b95571758be29a77228552f8ba9bd03f5a24",
+      "original_dimensions": [
+        1254,
+        1254
+      ],
+      "dimensions": [
+        800,
+        800
+      ],
+      "sha256": "5bc26012813411f6495b733ba15bce7511ec95802150260f69226466f8871764",
+      "bytes": 216220
+    },
+    {
+      "artwork_key": "song-kayo-3",
+      "path": "assets/art/dandol/song-kayo-3-v2.webp",
+      "previous_path": "assets/art/dandol/song-kayo-3.webp",
+      "source_generation_filename": "exec-a6f72745-e8bf-401f-b440-ed625759dec9.png",
+      "source_sha256": "faef8d71e4a44f362e82dbc8c44cddd341b0605360bd3bedcdc5c23a4fd138c9",
+      "original_dimensions": [
+        1254,
+        1254
+      ],
+      "dimensions": [
+        800,
+        800
+      ],
+      "sha256": "75265e5410f292e6152f224957cf32f1d0627d4e6efc7933404c17e65e63de31",
+      "bytes": 239520
+    },
+    {
+      "artwork_key": "event-kayo",
+      "path": "assets/art/dandol/event-kayo-v2.webp",
+      "previous_path": "assets/art/dandol/event-kayo.webp",
+      "source_generation_filename": "exec-37846c61-4f56-4471-aae8-4d03bf742a0a.png",
+      "source_sha256": "45cb9c79b59af24c8b1c280cccc6fec64ffedd18f515c6e7a4bc05bb65d89132",
+      "original_dimensions": [
+        1254,
+        1254
+      ],
+      "dimensions": [
+        800,
+        800
+      ],
+      "sha256": "8fc12114fb3944309e35c72aeaee3c62f65be6a4411d7e58840256741d3865f4",
+      "bytes": 256750
+    },
+    {
+      "artwork_key": "idol-aya",
+      "path": "assets/art/dandol/idol-aya-v2.webp",
+      "previous_path": "assets/art/dandol/idol-aya.webp",
+      "source_generation_filename": "exec-46934840-589a-4f96-aec7-9401996276b9.png",
+      "source_sha256": "15ade0c1a166171b88a8dea33735aa32c8d88376cc8b5740f688c94edf6f0b74",
+      "original_dimensions": [
+        1024,
+        1536
+      ],
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "sha256": "8d7594e1284bfee2737a4f97f313fc038ac269a54bbe621772c2f272f399c4e1",
+      "bytes": 170238
+    },
+    {
+      "artwork_key": "song-aya-1",
+      "path": "assets/art/dandol/song-aya-1-v2.webp",
+      "previous_path": "assets/art/dandol/song-aya-1.webp",
+      "source_generation_filename": "exec-831b0372-b07a-47c5-bf23-23725900da1b.png",
+      "source_sha256": "299fca96b4b59a555f6b94be6cb17402872120708f6b132be57d1d1fb45e31fc",
+      "original_dimensions": [
+        1254,
+        1254
+      ],
+      "dimensions": [
+        800,
+        800
+      ],
+      "sha256": "a0ecc96620230156c55d31be2f86a9f7f4fab792f3b822e7652a3705db92b219",
+      "bytes": 209244
+    },
+    {
+      "artwork_key": "song-aya-2",
+      "path": "assets/art/dandol/song-aya-2-v2.webp",
+      "previous_path": "assets/art/dandol/song-aya-2.webp",
+      "source_generation_filename": "exec-39818daf-7895-484d-b1e3-162007fa4fdf.png",
+      "source_sha256": "747e70f8f6b547ab55385c69ad28c3ad0a179ccca332c4c9e910bb714d398d10",
+      "original_dimensions": [
+        1254,
+        1254
+      ],
+      "dimensions": [
+        800,
+        800
+      ],
+      "sha256": "52b5000f00a97ddb30068ec71e3d9f7cc62391de6676856a6942f8b23b032b26",
+      "bytes": 146124
+    },
+    {
+      "artwork_key": "song-aya-3",
+      "path": "assets/art/dandol/song-aya-3-v2.webp",
+      "previous_path": "assets/art/dandol/song-aya-3.webp",
+      "source_generation_filename": "exec-7545e826-a0fa-404c-a8f3-d35b1f884b14.png",
+      "source_sha256": "de279420d54e4b2721ef930420b27bb56dbf1ccee0f850d0e10c1662ea5840c5",
+      "original_dimensions": [
+        1254,
+        1254
+      ],
+      "dimensions": [
+        800,
+        800
+      ],
+      "sha256": "6110f72c3870e43e94726f4dc90a1263dace39673e6055080a1b9ab82e4132e6",
+      "bytes": 250760
+    },
+    {
+      "artwork_key": "event-aya",
+      "path": "assets/art/dandol/event-aya-v2.webp",
+      "previous_path": "assets/art/dandol/event-aya.webp",
+      "source_generation_filename": "exec-4014d636-5322-482c-a766-51b5c8d627a8.png",
+      "source_sha256": "87d75a21b6fc171bdf74e8817296f0db283a99ae6134011329a4077736aa1de0",
+      "original_dimensions": [
+        1254,
+        1254
+      ],
+      "dimensions": [
+        800,
+        800
+      ],
+      "sha256": "63d814615e8f9181c11430710e3bfdb9383b1ef54c7cdc40d877ac8afa04eacc",
+      "bytes": 221402
+    }
+  ]
+}
