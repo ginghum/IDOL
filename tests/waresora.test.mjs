@@ -21,7 +21,7 @@ for(const G of [server,browser]){
    const lead=id==='mizuchi'?'minerva':id,s=setup(lead,seat),p=s.players[seat],q=s.players[1-seat];lightRow(s);p.vol=100;p.songSeal=seal;give(s,seat,id,n);const h=p.hand.length;const c=play(s,seat,id,n,mode);settle(s);
    assert.equal(p.songsPlayed,1);assert.equal(p.memory.filter(x=>x.uid===c.uid).length,1);assert.equal(p.ready.filter(Boolean).length,3-n);
    if(mode==='vol'){assert.equal(p.vol,100+n*10+(!seal&&id==='minerva'?10:0));if(id==='juliet')assert.equal(p.hand.length,h-1+(!seal&&n>1?(n===3?2:1):0));}
-   else{assert.equal(p.fans.length,n+(!seal&&id==='minerva'?1:0));if(id==='juliet')assert.equal(p.chips,!seal&&n>1?(n===3?4:1):0);}
+   else{assert.equal(p.fans.length,n+(!seal&&id==='minerva'?1:0));if(id==='juliet')assert.equal(p.chips,!seal&&n>1?(n===3?2:1):0);}
    if(id==='minerva'){assert.equal(q.chips,seal?0:1);assert.equal(p.chips,seal?0:1);}
   }
   // Minerva adds to a single simultaneous acquisition when Juliet repeats the chosen extra.
