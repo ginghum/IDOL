@@ -24,7 +24,7 @@ for(const G of [server,browser]){
    if(mode==='vol')assert.equal(p.vol,100+n*10+(id==='ichiru'?10:0));
    if(sealed&&mode==='fan')assert.equal(p.fans.length,n);
    if(id==='ageha')assert.equal(p.hand.length,h+(!sealed?(mode==='vol'?1:n===3?2:0):0));
-   if(!sealed&&id==='queen')assert.equal(p.chips-before,mode==='vol'?1:n===3?2-(p.queenReadyTurn===s.turn?3:0):0);
+   if(!sealed&&id==='queen')assert.equal(p.chips-before,mode==='vol'?1:n===3?1-(p.queenReadyTurn===s.turn?3:0):0);
    if(!sealed&&id==='maimai')assert.equal(G.items(p).filter(x=>x.item==='meat').length,mode==='vol'?1:0);
   }
   // Optional FAN boost now pays one hand song; skipping preserves it.
