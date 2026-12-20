@@ -13,7 +13,7 @@ click('choose',c.uid);assert.equal(state.players[0].rehearsal.uid,c.uid);assert.
 state.row[0].plusOne=2;assert.match(tableFan(state.row[0],0),/＋1チップ ×2/);assert.match(tableFan(state.row[0],0),new RegExp('>'+IDOL.fanPoints(state.players[0],state.row[0])+'<small>PT'));
 // Both optional and mandatory choices render working controls rather than an empty generic fan picker.
 state.active=0;state.pending={kind:'kokoneUse',p:0,options:['skip','0','0,1'],text:'リハーサル'};renderModal();assert.match($('#modal').innerHTML,/data-id="0,1"/);assert.match($('#modal').innerHTML,/使用せずリハーサルに残す/);assert(!$('#modal').innerHTML.includes('data-id="NaN"'));assert(guideBasicHTML().includes(REHEARSAL_RULE));
-state.pending={kind:'kokoneExtra',p:0,options:['skip','use'],text:'追加効果',optionText:'追加で声援1枚'};renderModal();assert.match($('#modal').innerHTML,/追加で声援1枚/);assert.match($('#modal').innerHTML,/data-id="use"/);
+state.pending={kind:'kokoneExtra',p:0,options:['skip','use'],text:'追加効果',optionText:'追加で声援1枚'};renderModal();assert.match($('#modal').innerHTML,/追加で声援1枚/);assert.match($('#modal').innerHTML,/extra-decision-confirm/);
 state.pending={kind:'ririPass',p:0,options:['skip','pass'],text:'梨里',cards:[state.row[0]]};renderModal();assert.match($('#modal').innerHTML,/data-id="pass"/);
 state.pending=null;delete state.ending;modal={kind:'event',id:'chitose'};selection={memory:[],discard:[],targets:[],target:null,actor:null};renderModal();const markup=$('#modal').innerHTML;assert.match(markup,/data-action="event-target" data-id="hana"/);assert(!markup.includes('data-action="event-target" data-id="kayo"'));
 `)(document,{getItem:()=>null,setItem(){}},()=>0,()=>{},assert,p=>existsSync(new URL('../'+p,import.meta.url)),listeners);

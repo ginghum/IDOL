@@ -60,7 +60,7 @@ export async function handle(request,env){
  }else if(parts[1]==='unprepare'){
  if(typeof b.requestId!=='string'||!ticket(b.requestId))throw new Problem('操作番号を確認してください');
  if(r.cancelSeen?.includes(b.requestId))return {changed,response:json(view(r,seat,now))};
- if(!['selecting','opening','ended'].includes(r.phase))return {changed:false,response:json({...view(r,seat,now),error:'対戦開始後は編成を変更できません'},409)};
+ if(!['selecting','ended'].includes(r.phase))return {changed:false,response:json({...view(r,seat,now),error:'戦闘開始画面が表示された後は編成を変更できません'},409)};
  if(b.preparation!==undefined&&b.preparation!==(r.preparation||0))return {changed:false,response:json({...view(r,seat,now),error:'編成の状態が変わりました'},409)};
  if(r.departed?.some(Boolean))throw new Problem('相手が退出しています',409);
  const hadState=!!r.state;r.state=null;r.phase='selecting';r.ready=[false,false];r.rematchReady=[false,false];r.preparation=(r.preparation||0)+1;r.cancelSeen=[...(r.cancelSeen||[]),b.requestId].slice(-128);r.move=null;r.deadline=0;r.clockMode='turn';r.turnRemaining=TURN;r.seen=[];if(hadState)r.round=(r.round||1)+1;bump(r,now);changed=true;
@@ -87,6 +87,12 @@ export async function handle(request,env){
  const move=notice(r.state,clean,seat),turn=r.state.turn;
  try{r.state=IDOL.peerAction(r.state,clean,seat);}catch(e){throw new Problem(e.message);}
  if(clean.type==='ticket'){move.title='くじ：'+IDOL.LOTTERY[r.state.lotteryLast.result].name;move.art='lottery-'+r.state.lotteryLast.result;move.detail=r.state.lotteryLast.detail;}r.move=move;r.seen.push(seat+':'+b.requestId);r.seen=r.seen.slice(-128);syncClock(r,now,turn);bump(r,now);changed=true;
+ }else if(parts[1]==='resign'){
+ if(!ticket(b.requestId))throw new Problem('操作番号を確認してください');
+ if(b.round!==(r.round||1))return {changed,response:json({...view(r,seat,now),error:'対戦が切り替わりました'},409)};
+ if(r.phase==='ended')return {changed,response:json(view(r,seat,now))};
+ if(!['opening','playing'].includes(r.phase)||!r.state)return {changed,response:json({...view(r,seat,now),error:'対戦中に投了してください'},409)};
+ r.state.winner=1-seat;r.state.endReason='resign';r.state.pending=null;r.state.queue=[];r.phase='ended';r.deadline=0;r.clockMode='ended';r.move={actor:seat,title:'投了',art:null,detail:'接続を保持して再戦できます'};bump(r,now);changed=true;
  }else if(parts[1]==='leave'){
  r.departed??=[false,false];r.departed[seat]=true;if(r.state&&r.state.winner===null){r.state.winner=1-seat;r.state.endReason='resign';r.phase='ended';r.deadline=0;r.clockMode='ended';r.move={actor:seat,title:'投了',art:null,detail:''};}else if(r.phase==='waiting'||r.phase==='selecting')r.phase='closed';bump(r,now);changed=true;
  }else throw new Problem('操作が見つかりません',404);
