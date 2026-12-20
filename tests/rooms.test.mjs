@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import vm from 'node:vm';
-import {webcrypto} from 'node:crypto';
+import {webcrypto,createHash} from 'node:crypto';
 const saved=new Map(),session=new Map(),view={textContent:'',classList:{toggle(){}}};
 const storage=map=>({getItem:k=>map.get(k),setItem:(k,v)=>map.set(k,v),removeItem:k=>map.delete(k)});
 let timer=0,requests=[],replaced=null;
@@ -72,3 +72,5 @@ c.fetch=async(url,options)=>{requests.push({url,options});throw Error('lost resi
 await vm.runInContext('leaveOnline()',c);await new Promise(r=>setImmediate(r));const resignRequest=JSON.parse(session.get('idol-room-session-v1')).resignPending;assert(resignRequest);assert.equal(resignRequest.round,12);assert.equal(c.net.token,token);assert.equal(c.net.code,'0123');assert(requests.at(-1).url.endsWith('/resign'));
 response={...response,phase:'ended',round:12,state:{winner:1,players:[]},rev:20,opponentLeft:false};c.fetch=async(url,options)=>{requests.push({url,options});return {ok:true,json:async()=>response};};await vm.runInContext('roomSync(net)',c);assert.equal(c.net.resignPending,null);assert.equal(c.net.phase,'ended');assert.equal(c.net.token,token);assert.equal(c.modal.kind,'result');assert.equal(c.net.opponentLeft,false);assert.equal(JSON.parse(requests.at(-1).options.body).requestId,resignRequest.requestId);assert(requests.at(-1).url.endsWith('/resign'));
 console.log('Connected resignation client: durable/retried request, unchanged token/code, result screen and no leave passed');
+
+const deployedHTML=fs.readFileSync(new URL('../index.html',import.meta.url),'utf8'),roomAssetHash=createHash('sha256').update(fs.readFileSync(new URL('../rooms.js',import.meta.url))).digest('hex').slice(0,12);assert(deployedHTML.includes('src="rooms.js?v='+roomAssetHash+'"'),'room script URL must change whenever the client changes');
