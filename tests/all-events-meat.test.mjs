@@ -8,7 +8,7 @@ for(const G of [server,browser])for(const seat of [0,1])for(const id of Object.k
  if(id==='minerva'){s.pending={kind:'minervaCounter',p:seat,options:['skip',...G.counterOptions(p)],selected:[]};for(const uid of paid)G.dispatch(s,{type:'choose',value:uid});}
  else{
   assert(G.eventOK(s,seat,id),id+' event offered with meat when non-payment conditions are satisfied');
-  const a={type:'event',id,memory:paid,discard:[p.hand[0].uid],targets:[],target:id==='chitose'?q.team[1]:id==='emi'?q.fans[0].uid:id==='rai'?s.row[0].uid:id==='duo'?team[1]:team[0],actor:0,hand:p.hand[0].uid,leader:team[1],amount:3};
+  const a={type:'event',id,memory:paid,discard:[p.hand[0].uid],targets:[],target:id==='chitose'?q.team[1]:id==='emi'?q.fans[0].uid:id==='rai'?s.row[0].uid:id==='duo'?team[1]:team[0],actor:id==='chitose'?1:0,hand:p.hand[0].uid,leader:team[1],amount:3};
   G.dispatch(s,a);
  }
  for(const uid of paid)assert(!G.items(p).some(c=>c.uid===uid),id+' paid meat consumed');assert(!p.discard.some(c=>c.item),'meat never becomes song memory/discard');checked++;

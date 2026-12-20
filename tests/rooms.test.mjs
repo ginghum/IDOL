@@ -59,9 +59,16 @@ vm.runInContext('roomAccept(net,'+JSON.stringify(response)+')',c);assert.match(v
 console.log('Room results: loser dialog, poll stability, rematch reset and separate decision clock passed');
 
 // Cancelling a confirmation survives a lost response and keeps the original request ID / seat.
-c.applyModeSelection=()=>{};c.net.phase='opening';c.net.round=2;c.net.preparation=3;c.net.busy=false;c.net.polling=false;c.net.opponentLeft=false;c.net.config={team:['kayo','machi','natsume'],leader:'kayo',events:['kayo','machi','natsume'],first:0};
+c.applyModeSelection=()=>{};c.net.phase='selecting';c.net.round=2;c.net.preparation=3;c.net.busy=false;c.net.polling=false;c.net.opponentLeft=false;c.net.config={team:['kayo','machi','natsume'],leader:'kayo',events:['kayo','machi','natsume'],first:0};
 c.fetch=async(url,options)=>{requests.push({url,options});throw Error('lost cancellation response');};
 await vm.runInContext("onlineAction('online-unprepare')",c);await new Promise(r=>setImmediate(r));const cancelRequest=JSON.parse(session.get('idol-room-session-v1')).cancelPending;assert(cancelRequest);assert.equal(cancelRequest.preparation,3);assert.equal(c.net.token,token);
 response={...response,phase:'selecting',state:null,rev:9,preparation:4,ready:[false,false],readyLocal:false,rematchLocal:false,rematchOther:false,configLocal:c.net.config};
 c.fetch=async(url,options)=>{requests.push({url,options});return {ok:true,json:async()=>response};};await vm.runInContext('roomSync(net)',c);assert.equal(c.net.cancelPending,null);assert.equal(c.net.phase,'selecting');assert.equal(c.screen,'setup');assert.equal(c.state,null);assert.equal(c.net.token,token);assert.equal(c.net.code,'0123');const retried=JSON.parse(requests.at(-1).options.body);assert.equal(retried.requestId,cancelRequest.requestId);assert(requests.at(-1).url.endsWith('/unprepare'));
 console.log('Room cancellation client: queued/retried durable request, generation, original seat/connection, null-state selection and editor restore passed');
+
+// A resignation survives response loss and keeps this tab's original authenticated seat.
+c.net.phase='playing';c.net.round=12;c.net.busy=false;c.net.polling=false;c.net.resignPending=null;c.net.outbox=null;c.state={winner:null};
+c.fetch=async(url,options)=>{requests.push({url,options});throw Error('lost resignation response');};
+await vm.runInContext('leaveOnline()',c);await new Promise(r=>setImmediate(r));const resignRequest=JSON.parse(session.get('idol-room-session-v1')).resignPending;assert(resignRequest);assert.equal(resignRequest.round,12);assert.equal(c.net.token,token);assert.equal(c.net.code,'0123');assert(requests.at(-1).url.endsWith('/resign'));
+response={...response,phase:'ended',round:12,state:{winner:1,players:[]},rev:20,opponentLeft:false};c.fetch=async(url,options)=>{requests.push({url,options});return {ok:true,json:async()=>response};};await vm.runInContext('roomSync(net)',c);assert.equal(c.net.resignPending,null);assert.equal(c.net.phase,'ended');assert.equal(c.net.token,token);assert.equal(c.modal.kind,'result');assert.equal(c.net.opponentLeft,false);assert.equal(JSON.parse(requests.at(-1).options.body).requestId,resignRequest.requestId);assert(requests.at(-1).url.endsWith('/resign'));
+console.log('Connected resignation client: durable/retried request, unchanged token/code, result screen and no leave passed');

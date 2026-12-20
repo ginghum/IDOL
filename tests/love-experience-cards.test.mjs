@@ -20,8 +20,8 @@ for(const mode of ['jodol','dandol']){
  for(const seat of [0,1])for(const count of [0,2,3,5,6,11]){
   state.players[seat].wealth=count;
   const before=JSON.stringify(state);modal={kind:'resource',id:'love-cards',p:seat};renderModal();const view=$('#modal').innerHTML;
-  assert.match(view,/3枚以上あれば声援チップを1枚/);assert(view.includes((mode==='dandol'?'積立':'愛情')+'チップは減りません'));
-  assert.match(view,/6枚以上でも得る声援は1枚/);assert(view.includes('声援チップ'+count+'枚＋ファンチップ'+Math.floor(count/2)+'枚'));
+  assert.match(view,/チップ2枚につき声援チップを1枚/);assert(view.includes((mode==='dandol'?'積立':'愛情')+'チップは減りません'));
+  assert.match(view,/最大3枚/);assert(view.includes('声援チップ'+count+'枚＋ファンチップ'+Math.floor(count/2)+'枚'));
   assert(!view.includes('data-action="resource-info"'));assert(!/取り崩し|声援に戻す/.test(view));assert.equal(JSON.stringify(state),before);
  }
  modal={kind:'rules',section:'characters',character:'chris'};renderModal();assert.match($('#modal').innerHTML,/すべて消費し、同じ枚数の声援チップ/);

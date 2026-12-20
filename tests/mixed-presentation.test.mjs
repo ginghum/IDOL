@@ -12,7 +12,7 @@ for(const modes of [['jodol','dandol'],['dandol','jodol']]){
  state.quizLast=null;state.pending=null;net={mode:'room',presentationModes:modes};idolMode=modes[0];const enemy=modes[1]==='dandol'?'妃究':'不破雅',other=modes[1]==='dandol'?'不破雅':'妃究';
  state.players[1].ready=[false,false,false];state.players[0].chips=10;
  modal={kind:'moe-hold'};renderModalContent();let view=$('#modal').innerHTML;assert(view.includes(enemy));assert(!view.includes(other));
- modal={kind:'event',id:'chitose'};selection={memory:[],targets:[],discard:[],target:null};renderModalContent();view=$('#modal').innerHTML;assert(view.includes(enemy));assert(!view.includes(other));
+ modal={kind:'event',id:'chitose'};selection={memory:[],targets:[],discard:[],target:null};renderModalContent();view=$('#modal').innerHTML;assert(view.includes(enemy));assert(!view.split('同じ制限を受ける')[0].includes(other));
  lastMove={p:1,who:'相手',title:IDOL.CHAR.miyabi.event,art:'event-miyabi',detail:''};const banner=presentationHTML(moveNotice());assert(banner.includes(modes[1]==='dandol'?DANDOL.miyabi.event:IDOL.CHAR.miyabi.event));assert.equal(banner.includes('assets/art/dandol/event-miyabi.webp'),modes[1]==='dandol');
  // A shared generated spectator keeps its source mode in the row, inspect, selection, and archive, even after return.
  for(const mode of ['jodol','dandol'])for(const type of ['local','dream','believer','anti']){

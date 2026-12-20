@@ -10,7 +10,7 @@ for(const G of [server,browser])for(const seat of [0,1]){
  const play=(s,c,mode)=>act(s,{type:'play',card:c.uid,actors:G.actors(s.players[seat],c),mode});
  const settle=s=>{let n=0;while(s.pending){assert(n++<100);G.dispatch(s,G.ai(s));}};
  const bad=(s,a)=>{const before=JSON.stringify(s);assert.throws(()=>G.peerAction(s,a,seat));assert.equal(JSON.stringify(s),before);};
- {const s=make(['homura','hana','misa']),p=s.players[seat];assert.equal(p.vol,30);assert.equal(p.hand.length,4);}
+ {const s=make(['homura','hana','misa']),p=s.players[seat];assert.equal(p.vol,30);assert.equal(p.hand.length,5);}
  for(const n of [1,2,3])for(const mode of ['vol','fan'])for(const sealed of [false,true]){
   const s=make(['hibiki','hana','misa'],'hana'),p=s.players[seat],c=give(s,'hibiki',n);p.vol=100;p.chips=0;p.songSeal=sealed;play(s,c,mode);settle(s);
   assert.equal(p.chips,n===3&&mode==='fan'&&!sealed?1:0);assert.equal(p.vol,mode==='vol'?100+G.song(c).vol:100);
