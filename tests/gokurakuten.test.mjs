@@ -15,7 +15,7 @@ for(const G of [server,browser])for(const i of [0,1]){
    const s=make(id),p=s.players[i],c=give(s,id,n);p.vol=G.requiredVoltage(p,c);p.chips=1;const v=p.vol,deck=s.audience.length;
    if(mode==='fan'){p.vol--;bad(s,{type:'play',card:c.uid,actors:G.actors(p,c),mode});p.vol++;}
    G.dispatch(s,{type:'play',card:c.uid,actors:G.actors(p,c),mode});settle(s);
-   assert.equal(p.vol,v+(mode==='vol'?10*n:id==='mitama'?-20:0));assert.equal(p.memory.length,1);
+   assert.equal(p.vol,v+(mode==='vol'?10*n:0));assert.equal(p.memory.length,1);
    assert.equal(p.fans.length,mode==='fan'?n+(id==='mitama'&&n>1?1:0):0);
    assert.equal(p.chips,id==='tenko'?1+(n>1?1:0)+(n===2?1:0):1);
    if(id==='mitsuha'&&mode==='vol'){assert.equal(s.audience.length,deck+1);assert.equal(s.audience[0].type,'local');}
@@ -33,7 +33,7 @@ for(const G of [server,browser])for(const i of [0,1]){
  {const s=make('mitsuha'),p=s.players[i];p.fans.push({uid:'local1',type:'local',lock:null},{uid:'local2',type:'local',lock:null});p.leader='tenko';G.dispatch(s,{type:'end',skipEndSkill:true});G.dispatch(s,{type:'end',skipEndSkill:true});assert.equal(p.chips,2);p.leader='mitama';G.dispatch(s,{type:'end',skipEndSkill:true});G.dispatch(s,{type:'end',skipEndSkill:true});assert.equal(p.chips,2);}
  {const s=make('mitsuha');G.dispatch(s,{type:'end',skipEndSkill:true});G.dispatch(s,{type:'end',skipEndSkill:true});assert.equal(s.pending.kind,'mitsuhaStart');const top=s.audience[0].uid,old=s.row[0].uid;const v=G.publicView(s,i);assert.equal(v.audience[0].type,null);assert(!JSON.stringify(v.pending).includes(top));G.dispatch(s,{type:'choose',value:'swap'});assert.equal(s.row[0].uid,top);assert.equal(s.audience[0].uid,old);}
  // Immunity includes reporter, positive chips, VOL loss and troublesome returns.
- {const s=make('mitama'),p=s.players[i],c=give(s,'mitama',3);p.vol=100;p.chips=0;['reporter','heavy','trouble'].forEach((type,j)=>s.row[j].type=type);s.audience[0].type='cheer';const count=s.audience.length;G.dispatch(s,{type:'play',card:c.uid,actors:G.actors(p,c),mode:'fan'});assert.equal(p.fans.length,4);assert.equal(p.vol,80);assert.equal(p.chips,0);assert.equal(s.audience.filter(f=>f.type==='influencer').length,0);assert.equal(s.audience.length,count-4);}
+ {const s=make('mitama'),p=s.players[i],c=give(s,'mitama',3);p.vol=100;p.chips=0;['reporter','heavy','trouble'].forEach((type,j)=>s.row[j].type=type);s.audience[0].type='cheer';const count=s.audience.length;G.dispatch(s,{type:'play',card:c.uid,actors:G.actors(p,c),mode:'fan'});assert.equal(p.fans.length,4);assert.equal(p.vol,100);assert.equal(p.chips,0);assert.equal(s.audience.filter(f=>f.type==='influencer').length,0);assert.equal(s.audience.length,count-4);}
  {const s=make('mitama'),p=s.players[i];p.vol=0;p.ready=[false,false,false];G.dispatch(s,{type:'event',id:'mitama',memory:pay(s,'mitama')});assert.equal(p.fans.length,2);assert.equal(p.vol,0);assert.deepEqual(p.ready,[false,false,false]);}
  {const s=make('tenko'),p=s.players[i];G.dispatch(s,{type:'event',id:'tenko',memory:pay(s,'tenko')});assert.equal(s.active,i);assert.equal(p.extraTurns,1);p.ready=[false,false,false];p.temp=3;p.buff=2;const hand=p.hand.length,turn=s.turn;G.dispatch(s,{type:'end',skipEndSkill:true});assert.equal(s.active,i);assert.equal(s.turn,turn+1);assert.equal(p.hand.length,hand+1);assert(p.ready.every(Boolean));assert.equal(p.temp,0);assert.equal(p.buff,0);assert.equal(p.extraTurns,0);G.dispatch(s,{type:'end',skipEndSkill:true});assert.equal(s.active,1-i);}
 }
