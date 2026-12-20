@@ -28,9 +28,9 @@ for(const G of [server,browser])for(const seat of [0,1]){
  {const s=make('tenko'),p=s.players[seat],b=source(s,'hana');p.chips=0;play(s,give(s));assert.equal(s.pending,null);p.ready=[true,true,true];p.chips=1;play(s,give(s));assert.equal(s.pending.free,false);choose(s,b.uid);assert.equal(p.chips,1);}
  // An ordinary, paid copy consumes exactly one chip and leaves the opponent's memory untouched.
  {const s=make('tenko'),p=s.players[seat],b=source(s,'kayo');p.chips=1;const count=p.hand.length+p.deck.length;play(s,give(s));choose(s,b.uid);assert.equal(p.chips,0);assert.equal(p.hand.length+p.deck.length,count-1);assert(s.players[1-seat].memory.includes(b));}
- // Copy only the chosen mode: Kayo FAN has no draw; Mitama base FAN is never copied, but its penalty is.
+ // Copy only the chosen mode: Kayo FAN has no draw; Mitama base FAN is never copied, but its printed VOL bonus is.
  {const s=make(),p=s.players[seat];source(s,'kayo');const c=give(s);const before=p.hand.length;play(s,c,'fan');assert.equal(s.pending,null);assert.equal(p.hand.length,before-1);assert.equal(p.fans.length,1);}
- {const s=make(),p=s.players[seat],b=source(s,'mitama',2);p.chips=2;play(s,give(s,2),'fan');assert.equal(s.pending,null);assert.equal(p.fans.length,2);assert.equal(p.chips,2);}
+ {const s=make(),p=s.players[seat],b=source(s,'mitama',2);p.chips=2;p.vol=80;play(s,give(s,2),'fan');assert.equal(s.pending.kind,'kanaDrift');choose(s,b.uid);assert.equal(p.fans.length,2);assert.equal(p.chips,2);assert.equal(p.vol,100);}
  // Optional source costs and effects are preserved, independently from Drift's own payment.
  {const s=make('tenko'),p=s.players[seat],b=source(s,'miyabi',3);p.chips=3;const enemyVol=s.players[1-seat].vol;play(s,give(s,3));choose(s,b.uid);assert.equal(p.chips,3);assert.equal(s.pending.kind,'kanaDriftOption');choose(s,'use');assert.equal(p.chips,2);assert.equal(s.players[1-seat].vol,enemyVol-20);assert.equal(p.vol,130);}
  {const s=make(),p=s.players[seat],b=source(s,'natsume');p.vol=60;play(s,give(s),'fan');choose(s,b.uid);choose(s,'use');assert.equal(p.vol,50);assert.equal(p.fans.length,2);}

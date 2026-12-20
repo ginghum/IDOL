@@ -136,7 +136,7 @@ if(c.owner==='mitsuha')d.volText='地元ファン1枚を観客山札の一番上
 if(c.owner==='riri'&&c.n>1)d.fanText='この使用で最初に獲得する厄介なファン1枚を、自分の代わりに相手に渡してもよい。そうしたらファンチップを1枚得る。';
 if(c.owner==='chitose'&&c.n>1)d.fanText='相手の獲得済みの、現在1ポイントの観客1枚をランダムに観客山札の下に戻す。';
 if(c.owner==='kokone')d.fanText='楽曲カードを1枚引く。';
-if(c.owner==='mitama')d.fanText='';
+if(c.owner==='mitama')d.fanText='使用時、VOLが必要VOLと同じなら、VOLを20％上げる。';
 if(c.owner==='shiro')d.volText='相手の山札に「塗りつぶされたカード」'+(c.n===1?1:2)+'枚を加え、シャッフルする。';
 if(c.owner==='shio'&&c.n===3)d.fanText='自分のVOLを10％上げる。';
 if(c.owner==='kono'){d.volText='アイテム「現金」を1個得る。';if(c.n===3)d.fanText='アイテム「現金」を2個得る。';}
@@ -271,7 +271,7 @@ function checkStars(s){for(let i=0;i<2;i++){const p=s.players[i];if(hasLeader(p,
 function growth(p){return [hasLeader(p,'mizuchi'),false,false];}
 function forecastBonus(s,i,c){return 0;}
 function resetForecast(s,p){if(p.forecastStreak)log(s,'アゲハ：連続予告成功を0に戻した');p.forecastStreak=0;}
-function prepareRoleSong(s,i,c,a){const p=s.players[i];s.roleSong={card:c.uid,fan:0,vol:0,draw:false,startVol:p.vol};if(c.special)return;
+function prepareRoleSong(s,i,c,a){const p=s.players[i];s.roleSong={card:c.uid,fan:0,vol:0,draw:false,startVol:p.vol,startNeed:requiredVoltage(p,c)};if(c.special)return;
  if(s.active===i&&p.firstNormalTurn!==s.turn){p.firstNormalTurn=s.turn;const f=p.forecast;if(f&&s.turn>f.turn&&!f.used){f.used=true;if(hasLeader(p,'ageha')&&c.owner==='ageha'&&a.mode==='fan'&&f.n===c.n){p.forecastStreak=(p.forecastStreak||0)+1;log(s,'アゲハ：予告連続成功 '+p.forecastStreak+'/4');if(p.forecastStreak>=4&&!p.futureGranted){p.futureGranted=true;p.futureCompleted=true;p.hand.push({uid:uid(s),owner:'ageha',n:0,special:'future'});log(s,'4回連続予告成功：「未来」を手札へ');}}else resetForecast(s,p);}}
 }
 function counterOptions(p,selected=[]){const cs=paymentCards(p).filter(c=>!selected.includes(c.uid)),chosen=paymentCards(p).filter(c=>selected.includes(c.uid)),need=Math.max(0,2-chosen.filter(c=>c.owner==='minerva'||c.item==='meat').length),left=5-selected.length;return cs.filter(c=>{const n=need-Number(c.owner==='minerva'||c.item==='meat');return n<=left-1&&cs.filter(x=>x!==c&&(x.owner==='minerva'||x.item==='meat')).length>=n;}).map(c=>c.uid);}
@@ -866,9 +866,9 @@ function chooseDrift(s,z,value){
  if(value==='use'){a[z.flag]=true;if(z.flag==='debuff')p.chips-=1;}
  s.pending=null;return resolveSong(s,z.p,c,a,source);
 }
-function driftValue(s,i,c,mode,cost=0){const p={...s.players[i],chips:s.players[i].chips-cost},q=s.players[1-i];if(driftExtraCost(c,mode)>p.chips)return 0;if(c.owner==='chitose')return c.n>1&&!fansProtected(s,1-i,i)&&q.fans.some(f=>fanPoints(q,f)===1)?1:0;if(c.owner==='mitama')return 0;if(c.owner==='kayo')return mode==='vol'?Math.min(p.deck.length,c.n===3?2:1):0;if(c.owner==='tenko'||c.owner==='hana')return .7;if(c.owner==='fukurou')return items(q).length+(q.fanChips||0)>0?1:mode==='vol'?.7:0;if(c.owner==='ayame')return .9;if(c.owner==='shiro')return 1;if(c.owner==='chie')return p.deck.length?.8:0;if(c.owner==='akina')return mode==='fan'?.7:0;if(c.owner==='machi')return q.fans.length?1:0;if(c.owner==='hikari')return p.hand.length>0?.6:0;if(c.owner==='miyabi')return p.chips>=1&&q.vol>=40?.8:0;if(c.owner==='natsume')return mode==='fan'?.8:0;if(c.owner==='rai')return .7;if(c.owner==='aya')return p.vol>=100?1:0;if(c.owner==='moe')return 1;if(c.owner==='misa')return p.chips>=(c.n===3?1:2)?.8:0;if(c.owner==='kono'||c.owner==='hakka'||c.owner==='nina')return .8;if(c.owner==='haru')return .4;if(c.owner==='mitsuha')return p.team.includes('mitsuha')?.6:.1;return .3;}
+function driftValue(s,i,c,mode,cost=0){const p={...s.players[i],chips:s.players[i].chips-cost},q=s.players[1-i];if(driftExtraCost(c,mode)>p.chips)return 0;if(c.owner==='chitose')return c.n>1&&!fansProtected(s,1-i,i)&&q.fans.some(f=>fanPoints(q,f)===1)?1:0;if(c.owner==='mitama')return mode==='fan'&&p.vol===requiredVoltage(p,c)?.7:0;if(c.owner==='kayo')return mode==='vol'?Math.min(p.deck.length,c.n===3?2:1):0;if(c.owner==='tenko'||c.owner==='hana')return .7;if(c.owner==='fukurou')return items(q).length+(q.fanChips||0)>0?1:mode==='vol'?.7:0;if(c.owner==='ayame')return .9;if(c.owner==='shiro')return 1;if(c.owner==='chie')return p.deck.length?.8:0;if(c.owner==='akina')return mode==='fan'?.7:0;if(c.owner==='machi')return q.fans.length?1:0;if(c.owner==='hikari')return p.hand.length>0?.6:0;if(c.owner==='miyabi')return p.chips>=1&&q.vol>=40?.8:0;if(c.owner==='natsume')return mode==='fan'?.8:0;if(c.owner==='rai')return .7;if(c.owner==='aya')return p.vol>=100?1:0;if(c.owner==='moe')return 1;if(c.owner==='misa')return p.chips>=(c.n===3?1:2)?.8:0;if(c.owner==='kono'||c.owner==='hakka'||c.owner==='nina')return .8;if(c.owner==='haru')return .4;if(c.owner==='mitsuha')return p.team.includes('mitsuha')?.6:.1;return .3;}
 function resolveSong(s,i,c,a,ec=c,extraOnly=false){
- const queueStart=s.queue.length;const p=s.players[i],d=song(c),effects=!p.songSeal,role=!extraOnly&&s.roleSong?.card===c.uid?s.roleSong:{fan:0,vol:0,draw:false},minervaBase=a.mode==='fan'?fanCount(p,{...c},true)+role.fan:0;if(!extraOnly)delete s.roleSong;const low=false;const mod=extraOnly?null:c.mod;if(mod){p.modDiscard.push(mod);delete c.mod;nitroDraw(s,i);}const actorsUsed=a.actors||c.usedActors||[];if(mod==='power')d.vol=song({...c,mod}).vol;
+ const queueStart=s.queue.length;const p=s.players[i],d=song(c),effects=!p.songSeal,role=!extraOnly&&s.roleSong?.card===c.uid?s.roleSong:{fan:0,vol:0,draw:false},minervaBase=a.mode==='fan'?fanCount(p,{...c},true)+role.fan:0;if(!extraOnly){a.mitamaExactVoltage=(role.startVol??p.vol)===(role.startNeed??requiredVoltage(p,c));delete s.roleSong;}const low=false;const mod=extraOnly?null:c.mod;if(mod){p.modDiscard.push(mod);delete c.mod;nitroDraw(s,i);}const actorsUsed=a.actors||c.usedActors||[];if(mod==='power')d.vol=song({...c,mod}).vol;
  const prismFanRepeat=effects&&!extraOnly&&!c.special&&c.n===3&&hasLeader(p,'juliet')&&a.mode==='fan'&&['mimino','hataori','iehime','sickle','ichiru'].includes(ec.owner);
 
  if(effects&&PRISM[ec.owner]&&!ec.special)for(let j=0;j<(prismFanRepeat?2:1);j++)s.queue.push({kind:'prism',op:'song',p:i,card:{...ec},mode:a.mode,repeatIndex:j,remembered:remembered(p,c)});
@@ -891,6 +891,7 @@ function resolveSong(s,i,c,a,ec=c,extraOnly=false){
  if(!extraOnly)s.queue.push({kind:'vol',p:i,n:d.vol+role.vol});if(effects&&ec.owner==='urumi')s.queue.push({kind:'urumiVol',p:i,n:ec.n});if(a.debuff)s.queue.push({kind:'miyabiLower',p:i});if(effects&&ec.owner==='misa')s.queue.push({kind:'misaPurple',p:i,cost:2});
  }else{
  let n=(extraOnly?0:fanCount(p,{...c,mod},true)+role.fan)+(a.prismMemoBonus||0);if(!extraOnly&&effects&&ec.owner==='haru'&&ec.n===3&&p.fans.filter(f=>f.type==='dream').length>=2)n+=(c.owner==='kana'?1:0)+(c.n===3&&!c.special&&hasLeader(p,'juliet')?1:0);if(!extraOnly)p.buff=0;
+ if(effects&&ec.owner==='mitama'&&!ec.special&&a.mitamaExactVoltage)s.queue.push({kind:'vol',p:i,n:20});
  if(effects&&ec.owner==='shio'&&ec.n===3)s.queue.push({kind:'vol',p:i,n:10});
  if(a.debuff)s.queue.push({kind:'miyabiLower',p:i});
  if(a.boost){if(p.vol<130)selfLower(s,i,10);n++;}
@@ -1148,6 +1149,7 @@ function ai(s){
  const n=fanCount(p,c)+(!p.songSeal&&c.owner==='mimino'&&s.players[1-i].fans.length>=6&&p.chips>=(c.n===3?2:1)?(c.n===3?2:1):0)+forecastBonus(s,i,c)+(c.owner===p.star&&growth(p)[1]?1:0)+(!p.songSeal&&c.owner==='ichiru'&&c.n===3&&p.vol>=60?2:0)+(!p.songSeal&&c.owner==='maimai'&&c.n===3?Math.min(3,items(p).filter(c=>c.item==='meat').length):0)+(!p.songSeal&&c.owner==='hataori'&&c.n===3&&p.hand.filter(x=>!x.special&&x.uid!==c.uid).length>=2?2:0)+(!p.songSeal&&c.owner==='iehime'&&c.n===3&&p.smallSongTurn===s.turn?2:0)+(!p.songSeal&&c.owner==='sickle'&&c.n===3&&remembered(p,c)?2:0)+(!p.songSeal&&c.owner==='urumi'?Math.floor(p.stimulus||0):0),boost=!p.songSeal&&c.owner==='natsume'&&c.n<3&&p.vol>=d.need+10;
  let value=(!p.songSeal&&c.owner==='kokone'&&p.deck.length?.8/d.n:0)+(!p.songSeal&&c.owner==='chitose'&&c.n>1&&!fansProtected(s,1-i,i)&&s.players[1-i].fans.some(f=>fanPoints(s.players[1-i],f)===1)?.9/d.n:0)+(c.owner==='mimizuku'&&s.row[0]&&fanPoints(p,s.row[0])===1?(c.n===3?2:1)*.3/d.n:0)+(!p.songSeal&&c.owner==='fukurou'&&(items(s.players[1-i]).length+(s.players[1-i].fanChips||0))>0?.6/d.n:0)+(!p.songSeal&&c.owner==='akina'?.6/d.n:0)+estimate(s,i,n+(boost?1:0))/d.n+(c.owner==='ayame'&&c.n===3?1/d.n:0)+(c.owner==='machi'&&c.n>1&&s.players[1-i].fans.length?.8/d.n:0)+(c.owner==='hana'&&c.n===3?.2:0)+(c.owner==='moe'&&(c.n===3||!p.moeDouble&&p.service<2)?.4:0);
  if(hasLeader(p,'mitama'))value-=Math.min(20,p.vol)*.02/d.n;
+ if(!p.songSeal&&c.owner==='mitama'&&!c.special&&p.vol===requiredVoltage(p,c))value+=Math.min(20,maxVoltage(p)-p.vol)*.02/d.n;
  if(!p.songSeal&&c.owner==='kono'&&c.n===3)value+=.8/d.n;
  if(!p.songSeal&&c.owner==='chris'&&(p.wealth||0)<6)value+=.4/d.n;
  if(!p.songSeal&&c.owner==='homura'){const mute=f=>f.type==='trouble'?{...f,muted:true}:f;value+=(estimate({...s,row:s.row.map(mute),audience:s.audience.map(mute)},i,n)-estimate(s,i,n))/d.n;}
