@@ -13,7 +13,7 @@ for(const modes of [['jodol','dandol'],['dandol','jodol']]){
  state.players[1].ready=[false,false,false];state.players[0].chips=10;
  modal={kind:'moe-hold'};renderModalContent();let view=$('#modal').innerHTML;assert(view.includes(enemy));assert(!view.includes(other));
  modal={kind:'event',id:'chitose'};selection={memory:[],targets:[],discard:[],target:null};renderModalContent();view=$('#modal').innerHTML;assert(view.includes(enemy));assert(!view.split('同じ制限を受ける')[0].includes(other));
- lastMove={p:1,who:'相手',title:IDOL.CHAR.miyabi.event,art:'event-miyabi',detail:''};const banner=presentationHTML(moveNotice());assert(banner.includes(modes[1]==='dandol'?DANDOL.miyabi.event:IDOL.CHAR.miyabi.event));assert.equal(banner.includes('assets/art/dandol/event-miyabi.webp'),modes[1]==='dandol');
+ lastMove={p:1,who:'相手',title:IDOL.CHAR.miyabi.event,art:'event-miyabi',detail:''};const banner=presentationHTML(moveNotice());assert(banner.includes(modes[1]==='dandol'?DANDOL.miyabi.event:IDOL.CHAR.miyabi.event));assert.equal(banner.includes('assets/art/dandol/event-miyabi-v2.webp'),modes[1]==='dandol');
  // A shared generated spectator keeps its source mode in the row, inspect, selection, and archive, even after return.
  for(const mode of ['jodol','dandol'])for(const type of ['local','dream','believer','anti']){
   const f={uid:'provenance-'+type,type,lock:null,presentationMode:mode};state.row=[f];const snapshot=JSON.stringify(state),name=mode==='dandol'?DANDOL_TERMS[IDOL.FAN[type].name]:IDOL.FAN[type].name;
@@ -23,7 +23,7 @@ for(const modes of [['jodol','dandol'],['dandol','jodol']]){
  // Opponent choice must not change the local guide / gallery mode.
  state.pending={kind:'madokaQuiz',p:1,options:['1','2','3']};modal={kind:'rules',section:'characters',character:'miyabi'};renderModalContent();assert($('#modal').innerHTML.includes(modes[0]==='dandol'?'妃究':'不破雅'));
  state.pending=null;state.quizLast={id:'quiz-'+modes[0],p:1,guess:2,event:false,cards:[{name:IDOL.CHAR.miyabi.songs[0],art:'song-miyabi-1',n:1}]};lastMove={p:0,who:'YOU',title:'回答',detail:''};lastQuizShown=null;
- const quiz=presentationHTML(moveNotice());assert(quiz.includes(modes[1]==='dandol'?DANDOL.miyabi.songs[0]:IDOL.CHAR.miyabi.songs[0]));assert.equal(quiz.includes('assets/art/dandol/song-miyabi-1.webp'),modes[1]==='dandol');
+ const quiz=presentationHTML(moveNotice());assert(quiz.includes(modes[1]==='dandol'?DANDOL.miyabi.songs[0]:IDOL.CHAR.miyabi.songs[0]));assert.equal(quiz.includes('assets/art/dandol/song-miyabi-1-v2.webp'),modes[1]==='dandol');
  state.log=['あなた：地元ファンを獲得'];state.logSeats=[0];state.logRefs=[[{type:'local',mode:'dandol'}]];modal={kind:'table-log'};renderModalContent();assert($('#modal').innerHTML.includes('従属者を獲得'));
 }
 `,context);

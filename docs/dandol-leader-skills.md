@@ -56,5 +56,5 @@
 | Slay | 柿日翡翠 | お行儀よくなんて無理だろ |
 | Slay | 二階堂玖音 | 私的保護の必要性 |
 | Precious Stone | 月音渉 | 震えていても離さない |
-| Precious Stone | 茜 | 君が望むなら、それが正解 |
+| Precious Stone | 鳳紅 | 君が望むなら、それが正解 |
 | Precious Stone | 東雲旭 | 憧れを過去にはさせない |

@@ -157,9 +157,9 @@
     "jodolName": "不破雅",
     "name": "妃究",
     "short": "究",
-    "portrait": "assets/art/dandol/idol-miyabi.webp",
-    "source": "exec-158c561b-1b09-4cb8-954e-e973894d13ee.png",
-    "sourceSha256": "b54920de0240543f316e4b80778a7687c1609d836a7a2b483af9ae6d6e4757e3"
+    "portrait": "assets/art/dandol/idol-miyabi-v2.webp",
+    "source": "exec-1e1a1c9e-5631-416d-aa05-c85d89c093fe.png",
+    "sourceSha256": "21652d44d655c489fc7b30eb6178c7b44cc125c304fabd48c97059558f22b3ce"
   },
   {
     "id": "kono",
@@ -211,9 +211,9 @@
     "jodolName": "法師三葉",
     "name": "乃木日向",
     "short": "日向",
-    "portrait": "assets/art/dandol/idol-mitsuha.webp",
-    "source": "exec-41485cc4-a0dd-42e8-bb37-e89a2df8cb4f.png",
-    "sourceSha256": "9847f4aaafaa70dab8b9a9cc6e1f849e034945f10a2232e0cdbef7da4a27e2c4"
+    "portrait": "assets/art/dandol/idol-mitsuha-v2.webp",
+    "source": "exec-745356b6-9e4b-433e-a2e2-456b86f75525.png",
+    "sourceSha256": "5f3bf85830475cc34dc243aa679e72bcebd65aea1d68ab67900d62772685b6bf"
   },
   {
     "id": "mitama",
@@ -434,8 +434,8 @@
   {
     "id": "mizuchi",
     "jodolName": "青瀧蛟",
-    "name": "茜",
-    "short": "茜",
+    "name": "鳳紅",
+    "short": "紅",
     "portrait": "assets/art/dandol/idol-mizuchi-v2.webp",
     "source": "exec-3ebfb29a-4ee1-4720-9cba-ccce4bad9c2d.png",
     "sourceSha256": "d25d9645195e18a4c1d8acc8f6e0eff2b607d804f4e9efe53b8644710c950df5"
