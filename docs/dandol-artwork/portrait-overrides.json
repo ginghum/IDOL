@@ -47,5 +47,25 @@
     "sha256": "3a7e85d50e94a4dd8e44e050ddacbd86c4731d99a5bed988ccbe6592bac0ddb7",
     "required_for_implementation": true,
     "notes": "レナは少し長めの桃色ボブ、卯月は耳を覆い襟足まで届く銀髪の横髪。採用済み立ち絵と楽曲イベントを統一。"
+  },
+  "juliet": {
+    "character": "月音渉",
+    "approved_at": "2026-12-21",
+    "path": "assets/art/dandol/idol-juliet-v2.webp",
+    "source_generation_filename": "exec-db088157-5eb5-4d7b-bd01-3d7406ac4f1d.png",
+    "source_sha256": "42acef9e32c69aa9a11693d6a54a9af0a3f2661fa8b652e3fa72e4a9ea4ea81c",
+    "sha256": "b47122006404a0fdf9e1ec6395ca8feeadeae31e8552ae779d824807418e92e1",
+    "required_for_implementation": true,
+    "notes": "平均的な体格。最終修正で脚を少し短くし、過度な長身感を抑えた採用版。"
+  },
+  "mizuchi": {
+    "character": "茜",
+    "approved_at": "2026-12-21",
+    "path": "assets/art/dandol/idol-mizuchi-v2.webp",
+    "source_generation_filename": "exec-3ebfb29a-4ee1-4720-9cba-ccce4bad9c2d.png",
+    "source_sha256": "d25d9645195e18a4c1d8acc8f6e0eff2b607d804f4e9efe53b8644710c950df5",
+    "sha256": "bcb346b59aa3e39259bc4f2c73253b756729988c662e1b3042044577edec723f",
+    "required_for_implementation": true,
+    "notes": "少し背が高めの体格。小さすぎた頭を再調整した採用版。"
   }
 }

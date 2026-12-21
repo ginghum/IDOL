@@ -777,12 +777,12 @@
       "character": "月音渉",
       "team": "Precious Stone",
       "artwork_key": "idol-juliet",
-      "path": "assets/art/dandol/idol-juliet.webp",
+      "path": "assets/art/dandol/idol-juliet-v2.webp",
       "dimensions": [
         1024,
         1536
       ],
-      "sha256": "95cf5ae7c3c2bad442e71435a07d6121ec8b43402bcb5c5e2a682f043c71e854",
+      "sha256": "b47122006404a0fdf9e1ec6395ca8feeadeae31e8552ae779d824807418e92e1",
       "status": "implemented",
       "published": true
     },
@@ -791,12 +791,12 @@
       "character": "茜",
       "team": "Precious Stone",
       "artwork_key": "idol-mizuchi",
-      "path": "assets/art/dandol/idol-mizuchi.webp",
+      "path": "assets/art/dandol/idol-mizuchi-v2.webp",
       "dimensions": [
         1024,
         1536
       ],
-      "sha256": "232fa56659673d45c8c3fa15b0212f4c8a9df8f80c285c0194397ee47d8b7a1b",
+      "sha256": "bcb346b59aa3e39259bc4f2c73253b756729988c662e1b3042044577edec723f",
       "status": "implemented",
       "published": true
     },
