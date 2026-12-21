@@ -264,12 +264,12 @@
       "character": "妃究",
       "team": "ルカットココット",
       "artwork_key": "idol-miyabi",
-      "path": "assets/art/dandol/idol-miyabi.webp",
+      "path": "assets/art/dandol/idol-miyabi-v2.webp",
       "dimensions": [
         1024,
         1536
       ],
-      "sha256": "fddba8117f0d9c108d15f5eb2de3ca55d55ce45fa94d15e4d4436c028cccec2a",
+      "sha256": "4d94b1b33bf3a9682ef08fc8b4a89710eec817bea15dcb2332875b97c80f66c1",
       "status": "implemented",
       "published": true
     },
@@ -334,12 +334,12 @@
       "character": "乃木日向",
       "team": "ベルセルク",
       "artwork_key": "idol-mitsuha",
-      "path": "assets/art/dandol/idol-mitsuha.webp",
+      "path": "assets/art/dandol/idol-mitsuha-v2.webp",
       "dimensions": [
         1024,
         1536
       ],
-      "sha256": "5f63fd983423866d81c1cd557c1ed314fb358996a351e412308ea3466006e03a",
+      "sha256": "840474fc6a9f9d240fa41b327b31012fd1270bfe051b068ef322ede8e8f8758b",
       "status": "implemented",
       "published": true
     },
@@ -788,7 +788,7 @@
     },
     {
       "owner": "mizuchi",
-      "character": "茜",
+      "character": "鳳紅",
       "team": "Precious Stone",
       "artwork_key": "idol-mizuchi",
       "path": "assets/art/dandol/idol-mizuchi-v2.webp",
@@ -2632,25 +2632,28 @@
       "slot": 1,
       "artwork_key": "song-miyabi-1",
       "title": "一分の隙",
-      "path": "assets/art/dandol/song-miyabi-1.webp",
-      "planned_path": "assets/art/dandol/song-miyabi-1.webp",
+      "path": "assets/art/dandol/song-miyabi-1-v2.webp",
+      "planned_path": "assets/art/dandol/song-miyabi-1-v2.webp",
       "status": "ready",
       "implemented": true,
       "published": true,
       "source_file": "output/dandol-albums/song-miyabi-1.png",
-      "source_sha256": "2fc31b82c06699adff6d9854c452063f9d96258e7bd9bb7e3ebd2d6e7f5f161d",
+      "source_sha256": "5bae584aadaefd8768e2529573db93c551b2114fe6063eaa6b18f1caa5ec9b74",
       "original_dimensions": [
         1254,
         1254
       ],
-      "sha256": "ec8c10891a509ba7b02ed16c639c49b39ad2097ab9547e3fd5d17ec1df8ad244",
+      "sha256": "fe04b171110201a7362b10bd23adf5fd9e3ba70c877bf01a573a1fbb765b7815",
       "dimensions": [
         800,
         800
       ],
-      "bytes": 163994,
-      "review_note": "",
-      "previous_file": null
+      "bytes": 157792,
+      "review_note": "ファンの前では穏やかな人物。目元と口元を和らげる。",
+      "previous_file": null,
+      "source_generation_filename": "exec-d1a6a6c6-a4ff-4201-9aed-be03644e91a7.png",
+      "previous_path": "assets/art/dandol/song-miyabi-1.webp",
+      "updated_at": "2026-12-22"
     },
     {
       "owner": "miyabi",
@@ -2660,25 +2663,28 @@
       "slot": 2,
       "artwork_key": "song-miyabi-2",
       "title": "不撓不屈",
-      "path": "assets/art/dandol/song-miyabi-2.webp",
-      "planned_path": "assets/art/dandol/song-miyabi-2.webp",
+      "path": "assets/art/dandol/song-miyabi-2-v2.webp",
+      "planned_path": "assets/art/dandol/song-miyabi-2-v2.webp",
       "status": "ready",
       "implemented": true,
       "published": true,
       "source_file": "output/dandol-albums/song-miyabi-2.png",
-      "source_sha256": "15b6ee35b12dda97dc648dda658ac8399df214482fd01cebaa971095ee689d0d",
+      "source_sha256": "ee4d8094f4b350956c69e0c73d95cf243fafe4320bb3df2b73d0d70851a3ef0a",
       "original_dimensions": [
         1254,
         1254
       ],
-      "sha256": "df8de78a6284941848c8545fcc927d826f5948932dd444f81219f9c3d4ff0f6b",
+      "sha256": "85e250b561801f95f8a61fb5bb21701250f267550206b2bdf3f6217bbfdbab25",
       "dimensions": [
         800,
         800
       ],
-      "bytes": 253372,
-      "review_note": "",
-      "previous_file": null
+      "bytes": 255086,
+      "review_note": "ファンの前では穏やかな人物。目元と口元を和らげる。",
+      "previous_file": null,
+      "source_generation_filename": "exec-7911837a-ecaf-4ea2-8315-0a6a9b47c224.png",
+      "previous_path": "assets/art/dandol/song-miyabi-2.webp",
+      "updated_at": "2026-12-22"
     },
     {
       "owner": "miyabi",
@@ -2688,25 +2694,28 @@
       "slot": 3,
       "artwork_key": "song-miyabi-3",
       "title": "誓いのアイアンコード",
-      "path": "assets/art/dandol/song-miyabi-3.webp",
-      "planned_path": "assets/art/dandol/song-miyabi-3.webp",
+      "path": "assets/art/dandol/song-miyabi-3-v2.webp",
+      "planned_path": "assets/art/dandol/song-miyabi-3-v2.webp",
       "status": "ready",
       "implemented": true,
       "published": true,
       "source_file": "output/dandol-albums/song-miyabi-3.png",
-      "source_sha256": "410d4e28e812e40a0c6024633447abced71f91c58cecf1f00c2d5b615d427a9e",
+      "source_sha256": "af74e70c3d8279546ad0f0c6ffa9497691a8b1e8b682b214651830c8ba9984af",
       "original_dimensions": [
         1254,
         1254
       ],
-      "sha256": "89cfbccacaaa5f4107192ca1f3e0bded01014903b2e03b348c744503dc6ec3b7",
+      "sha256": "b0fb953af5042007026dbe086cd084a27c7d5e12d8e05b019dc273e7286ec51e",
       "dimensions": [
         800,
         800
       ],
-      "bytes": 168704,
-      "review_note": "",
-      "previous_file": null
+      "bytes": 166458,
+      "review_note": "ファンの前では穏やかな人物。目元と口元を和らげる。",
+      "previous_file": null,
+      "source_generation_filename": "exec-d71a36c2-d792-4ba3-9ad4-34ce1fbb1fa2.png",
+      "previous_path": "assets/art/dandol/song-miyabi-3.webp",
+      "updated_at": "2026-12-22"
     },
     {
       "owner": "miyabi",
@@ -2716,25 +2725,28 @@
       "slot": null,
       "artwork_key": "event-miyabi",
       "title": "揺るぎなき北極星",
-      "path": "assets/art/dandol/event-miyabi.webp",
-      "planned_path": "assets/art/dandol/event-miyabi.webp",
+      "path": "assets/art/dandol/event-miyabi-v2.webp",
+      "planned_path": "assets/art/dandol/event-miyabi-v2.webp",
       "status": "ready",
       "implemented": true,
       "published": true,
       "source_file": "output/dandol-albums/event-miyabi.png",
-      "source_sha256": "51aa01ab8410b27afc230fb80a8c0cd607551f709976176db9e64be694363846",
+      "source_sha256": "e155e5d54a778c156772d4dd91b6bbd21a6cd509b6496049b8d1b6d67fd4e6a2",
       "original_dimensions": [
         1254,
         1254
       ],
-      "sha256": "9e72944881bba7aeb94e241a093afd3fd673204188071555e84c8b8d31e4d2ab",
+      "sha256": "1dd27941538e75ac3cf43323aa1eedc3a129592ec8c0d342fdab85268251388c",
       "dimensions": [
         800,
         800
       ],
-      "bytes": 204184,
-      "review_note": "",
-      "previous_file": null
+      "bytes": 203620,
+      "review_note": "ファンの前では穏やかな人物。目元と口元を和らげる。",
+      "previous_file": null,
+      "source_generation_filename": "exec-1a5b1275-2c0d-48a1-8db4-cf0321e2566c.png",
+      "previous_path": "assets/art/dandol/event-miyabi.webp",
+      "updated_at": "2026-12-22"
     },
     {
       "owner": "shio",
@@ -3192,25 +3204,28 @@
       "slot": 1,
       "artwork_key": "song-mitsuha-1",
       "title": "喧嘩上等",
-      "path": "assets/art/dandol/song-mitsuha-1.webp",
-      "planned_path": "assets/art/dandol/song-mitsuha-1.webp",
+      "path": "assets/art/dandol/song-mitsuha-1-v2.webp",
+      "planned_path": "assets/art/dandol/song-mitsuha-1-v2.webp",
       "status": "ready",
       "implemented": true,
       "published": true,
       "source_file": "output/dandol-albums/song-mitsuha-1.png",
-      "source_sha256": "f12203e0bbbc04a3406de962c69b9a9315e4645767bd90de8701994356a62e1c",
+      "source_sha256": "7567d151dfb5cda935a6503b6a6c83979b7fa7fb3d1dcfcc028d17c3a44e5325",
       "original_dimensions": [
         1254,
         1254
       ],
-      "sha256": "c8a4738fe601f9bbeee663ac8dc8411634c7ea22171083e1476de112d80a4f3b",
+      "sha256": "d76d8eeff638cb4d136a2dec38b51b227ed4327f1c61097e7737ed70181c381b",
       "dimensions": [
         800,
         800
       ],
-      "bytes": 268926,
-      "review_note": "",
-      "previous_file": null
+      "bytes": 250540,
+      "review_note": "緑部分は刈り上げではなく、目の横から耳元へ下りる長さのあるメッシュ。",
+      "previous_file": null,
+      "source_generation_filename": "exec-bb838744-2d29-4513-9a5b-7b757c73e99d.png",
+      "previous_path": "assets/art/dandol/song-mitsuha-1.webp",
+      "updated_at": "2026-12-22"
     },
     {
       "owner": "mitsuha",
@@ -3220,25 +3235,28 @@
       "slot": 2,
       "artwork_key": "song-mitsuha-2",
       "title": "チェイン・ギャング",
-      "path": "assets/art/dandol/song-mitsuha-2.webp",
-      "planned_path": "assets/art/dandol/song-mitsuha-2.webp",
+      "path": "assets/art/dandol/song-mitsuha-2-v2.webp",
+      "planned_path": "assets/art/dandol/song-mitsuha-2-v2.webp",
       "status": "ready",
       "implemented": true,
       "published": true,
       "source_file": "output/dandol-albums/song-mitsuha-2.png",
-      "source_sha256": "583bf448ef155b45f94e79af2ffc6735184668d1868ef18ac0639df2222de0ca",
+      "source_sha256": "d5e8a8fbaa2fe54f81c2e925c7af2199af0231cca572922cf5841a30a3553248",
       "original_dimensions": [
         1254,
         1254
       ],
-      "sha256": "78f7332729fb3fa8fd5bbe27221b6eb1afd614cbf4a6e53c5e084476f768697a",
+      "sha256": "696d99a37ab7773d9628800736e714804cc75ac0aa318dd1d01bed0b3f76394b",
       "dimensions": [
         800,
         800
       ],
-      "bytes": 291752,
-      "review_note": "",
-      "previous_file": null
+      "bytes": 259088,
+      "review_note": "緑部分は刈り上げではなく、目の横から耳元へ下りる長さのあるメッシュ。",
+      "previous_file": null,
+      "source_generation_filename": "exec-8e5c6be8-2fe9-460d-8579-c8ee28bd99e9.png",
+      "previous_path": "assets/art/dandol/song-mitsuha-2.webp",
+      "updated_at": "2026-12-22"
     },
     {
       "owner": "mitsuha",
@@ -3248,25 +3266,28 @@
       "slot": 3,
       "artwork_key": "song-mitsuha-3",
       "title": "RIDE OR DIE",
-      "path": "assets/art/dandol/song-mitsuha-3.webp",
-      "planned_path": "assets/art/dandol/song-mitsuha-3.webp",
+      "path": "assets/art/dandol/song-mitsuha-3-v2.webp",
+      "planned_path": "assets/art/dandol/song-mitsuha-3-v2.webp",
       "status": "ready",
       "implemented": true,
       "published": true,
       "source_file": "output/dandol-albums/song-mitsuha-3.png",
-      "source_sha256": "e4505d3880bac176f2b6e2933ac66ae1532d368949e3f13786e08b56570e3f98",
+      "source_sha256": "d2f63de2c1c34a64e722263c58051f4492141d6173960177761841084ee75612",
       "original_dimensions": [
         1254,
         1254
       ],
-      "sha256": "c23fe52c5a0ec88eae9cbb146caca5534c041d1ff042ad08cedefb79a1212951",
+      "sha256": "8186ad4d9430c457ba3b84b65ee8766738952d71915779280401d2f0f37cfc57",
       "dimensions": [
         800,
         800
       ],
-      "bytes": 300984,
-      "review_note": "",
-      "previous_file": null
+      "bytes": 292980,
+      "review_note": "緑部分は刈り上げではなく、目の横から耳元へ下りる長さのあるメッシュ。",
+      "previous_file": null,
+      "source_generation_filename": "exec-2da83f1a-8354-4fd8-971a-00a45010f805.png",
+      "previous_path": "assets/art/dandol/song-mitsuha-3.webp",
+      "updated_at": "2026-12-22"
     },
     {
       "owner": "mitsuha",
@@ -3276,25 +3297,28 @@
       "slot": null,
       "artwork_key": "event-mitsuha",
       "title": "無頼派ロックンロール",
-      "path": "assets/art/dandol/event-mitsuha.webp",
-      "planned_path": "assets/art/dandol/event-mitsuha.webp",
+      "path": "assets/art/dandol/event-mitsuha-v2.webp",
+      "planned_path": "assets/art/dandol/event-mitsuha-v2.webp",
       "status": "ready",
       "implemented": true,
       "published": true,
       "source_file": "output/dandol-albums/event-mitsuha.png",
-      "source_sha256": "a8fd41e9e79232d1a8499a2e742b6d62b4c2248f33b0c82be1ccd39a9e88ded0",
+      "source_sha256": "7edd51490c5c050be0f9d87bdd8b1cbf20875075b4254b0e362318f386e35504",
       "original_dimensions": [
         1254,
         1254
       ],
-      "sha256": "5b27551411911c7f96c5dbfe7410be726c0e6e43bbc3fecd0c4a71bd42660825",
+      "sha256": "3da16ac3da1ad7dac499a5b75cb4ab65c175ed21a191d484548ee3945c500aa2",
       "dimensions": [
         800,
         800
       ],
-      "bytes": 239088,
-      "review_note": "",
-      "previous_file": null
+      "bytes": 240254,
+      "review_note": "緑部分は刈り上げではなく、目の横から耳元へ下りる長さのあるメッシュ。",
+      "previous_file": null,
+      "source_generation_filename": "exec-a27c12b8-0c9f-4513-86e1-3b2f9fec0557.png",
+      "previous_path": "assets/art/dandol/event-mitsuha.webp",
+      "updated_at": "2026-12-22"
     },
     {
       "owner": "tenko",
@@ -6582,7 +6606,7 @@
     },
     {
       "owner": "mizuchi",
-      "character": "茜",
+      "character": "鳳紅",
       "team": "Precious Stone",
       "kind": "song",
       "slot": 1,
@@ -6608,7 +6632,7 @@
     },
     {
       "owner": "mizuchi",
-      "character": "茜",
+      "character": "鳳紅",
       "team": "Precious Stone",
       "kind": "song",
       "slot": 2,
@@ -6634,7 +6658,7 @@
     },
     {
       "owner": "mizuchi",
-      "character": "茜",
+      "character": "鳳紅",
       "team": "Precious Stone",
       "kind": "song",
       "slot": 3,
@@ -6660,7 +6684,7 @@
     },
     {
       "owner": "mizuchi",
-      "character": "茜",
+      "character": "鳳紅",
       "team": "Precious Stone",
       "kind": "event",
       "slot": null,

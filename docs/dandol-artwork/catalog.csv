@@ -63,10 +63,10 @@ CarpeDiem,一ノ瀬良,misa,song,1,song-misa-1,砂糖ひとさじ,ready,assets/a
 CarpeDiem,一ノ瀬良,misa,song,2,song-misa-2,スイートマリアージュ,ready,assets/art/dandol/song-misa-2.webp,output/dandol-albums/song-misa-2.png
 CarpeDiem,一ノ瀬良,misa,song,3,song-misa-3,幸福の焼加減,ready,assets/art/dandol/song-misa-3.webp,output/dandol-albums/song-misa-3.png
 CarpeDiem,一ノ瀬良,misa,event,,event-misa,ヒミツのかくし味,ready,assets/art/dandol/event-misa.webp,output/dandol-albums/event-misa.png
-ルカットココット,妃究,miyabi,song,1,song-miyabi-1,一分の隙,ready,assets/art/dandol/song-miyabi-1.webp,output/dandol-albums/song-miyabi-1.png
-ルカットココット,妃究,miyabi,song,2,song-miyabi-2,不撓不屈,ready,assets/art/dandol/song-miyabi-2.webp,output/dandol-albums/song-miyabi-2.png
-ルカットココット,妃究,miyabi,song,3,song-miyabi-3,誓いのアイアンコード,ready,assets/art/dandol/song-miyabi-3.webp,output/dandol-albums/song-miyabi-3.png
-ルカットココット,妃究,miyabi,event,,event-miyabi,揺るぎなき北極星,ready,assets/art/dandol/event-miyabi.webp,output/dandol-albums/event-miyabi.png
+ルカットココット,妃究,miyabi,song,1,song-miyabi-1,一分の隙,ready,assets/art/dandol/song-miyabi-1-v2.webp,ChatGPT生成原画:exec-d1a6a6c6-a4ff-4201-9aed-be03644e91a7.png
+ルカットココット,妃究,miyabi,song,2,song-miyabi-2,不撓不屈,ready,assets/art/dandol/song-miyabi-2-v2.webp,ChatGPT生成原画:exec-7911837a-ecaf-4ea2-8315-0a6a9b47c224.png
+ルカットココット,妃究,miyabi,song,3,song-miyabi-3,誓いのアイアンコード,ready,assets/art/dandol/song-miyabi-3-v2.webp,ChatGPT生成原画:exec-d71a36c2-d792-4ba3-9ad4-34ce1fbb1fa2.png
+ルカットココット,妃究,miyabi,event,,event-miyabi,揺るぎなき北極星,ready,assets/art/dandol/event-miyabi-v2.webp,ChatGPT生成原画:exec-1a5b1275-2c0d-48a1-8db4-cf0321e2566c.png
 ルカットココット,天王寺慶吾,shio,song,1,song-shio-1,妖精の剣,ready,assets/art/dandol/song-shio-1.webp,output/dandol-albums/song-shio-1.png
 ルカットココット,天王寺慶吾,shio,song,2,song-shio-2,ノーブルエッジ,ready,assets/art/dandol/song-shio-2.webp,output/dandol-albums/song-shio-2.png
 ルカットココット,天王寺慶吾,shio,song,3,song-shio-3,極彩Excalibur,ready,assets/art/dandol/song-shio-3.webp,output/dandol-albums/song-shio-3.png
@@ -83,10 +83,10 @@ CarpeDiem,一ノ瀬良,misa,event,,event-misa,ヒミツのかくし味,ready,ass
 ベルセルク,氷上真,hakka,song,2,song-hakka-2,弱肉強食コース,ready,assets/art/dandol/song-hakka-2.webp,output/dandol-albums/song-hakka-2.png
 ベルセルク,氷上真,hakka,song,3,song-hakka-3,牙剥くワイルドサイド,ready,assets/art/dandol/song-hakka-3.webp,output/dandol-albums/song-hakka-3.png
 ベルセルク,氷上真,hakka,event,,event-hakka,万物捕食Behemoth,ready,assets/art/dandol/event-hakka.webp,output/dandol-albums/event-hakka.png
-ベルセルク,乃木日向,mitsuha,song,1,song-mitsuha-1,喧嘩上等,ready,assets/art/dandol/song-mitsuha-1.webp,output/dandol-albums/song-mitsuha-1.png
-ベルセルク,乃木日向,mitsuha,song,2,song-mitsuha-2,チェイン・ギャング,ready,assets/art/dandol/song-mitsuha-2.webp,output/dandol-albums/song-mitsuha-2.png
-ベルセルク,乃木日向,mitsuha,song,3,song-mitsuha-3,RIDE OR DIE,ready,assets/art/dandol/song-mitsuha-3.webp,output/dandol-albums/song-mitsuha-3.png
-ベルセルク,乃木日向,mitsuha,event,,event-mitsuha,無頼派ロックンロール,ready,assets/art/dandol/event-mitsuha.webp,output/dandol-albums/event-mitsuha.png
+ベルセルク,乃木日向,mitsuha,song,1,song-mitsuha-1,喧嘩上等,ready,assets/art/dandol/song-mitsuha-1-v2.webp,ChatGPT生成原画:exec-bb838744-2d29-4513-9a5b-7b757c73e99d.png
+ベルセルク,乃木日向,mitsuha,song,2,song-mitsuha-2,チェイン・ギャング,ready,assets/art/dandol/song-mitsuha-2-v2.webp,ChatGPT生成原画:exec-8e5c6be8-2fe9-460d-8579-c8ee28bd99e9.png
+ベルセルク,乃木日向,mitsuha,song,3,song-mitsuha-3,RIDE OR DIE,ready,assets/art/dandol/song-mitsuha-3-v2.webp,ChatGPT生成原画:exec-2da83f1a-8354-4fd8-971a-00a45010f805.png
+ベルセルク,乃木日向,mitsuha,event,,event-mitsuha,無頼派ロックンロール,ready,assets/art/dandol/event-mitsuha-v2.webp,ChatGPT生成原画:exec-a27c12b8-0c9f-4513-86e1-3b2f9fec0557.png
 ベルセルク,時雨かける,tenko,song,1,song-tenko-1,黒冠Majesty,ready,assets/art/dandol/song-tenko-1.webp,output/dandol-albums/song-tenko-1-review-v2.png
 ベルセルク,時雨かける,tenko,song,2,song-tenko-2,禁忌のグリモワール,ready,assets/art/dandol/song-tenko-2.webp,output/dandol-albums/song-tenko-2-review-v2.png
 ベルセルク,時雨かける,tenko,song,3,song-tenko-3,創生滅亡カタストロフィ,ready,assets/art/dandol/song-tenko-3.webp,output/dandol-albums/song-tenko-3-review-v2.png
@@ -207,10 +207,10 @@ Precious Stone,月音渉,juliet,song,1,song-juliet-1,トルマリン,ready,asset
 Precious Stone,月音渉,juliet,song,2,song-juliet-2,淡青の約束,ready,assets/art/dandol/song-juliet-2.webp,output/dandol-albums/song-juliet-2.png
 Precious Stone,月音渉,juliet,song,3,song-juliet-3,蒼明RESONANCE,ready,assets/art/dandol/song-juliet-3.webp,output/dandol-albums/song-juliet-3.png
 Precious Stone,月音渉,juliet,event,,event-juliet,勇気のカケラ,ready,assets/art/dandol/event-juliet.webp,output/dandol-albums/event-juliet.png
-Precious Stone,茜,mizuchi,song,1,song-mizuchi-1,ダイヤモンド,ready,assets/art/dandol/song-mizuchi-1.webp,output/dandol-albums/song-mizuchi-1.png
-Precious Stone,茜,mizuchi,song,2,song-mizuchi-2,クリア・ヴィジョン,ready,assets/art/dandol/song-mizuchi-2.webp,output/dandol-albums/song-mizuchi-2.png
-Precious Stone,茜,mizuchi,song,3,song-mizuchi-3,君を照らす最適解,ready,assets/art/dandol/song-mizuchi-3.webp,output/dandol-albums/song-mizuchi-3.png
-Precious Stone,茜,mizuchi,event,,event-mizuchi,無限スペクトラム,ready,assets/art/dandol/event-mizuchi.webp,output/dandol-albums/event-mizuchi.png
+Precious Stone,鳳紅,mizuchi,song,1,song-mizuchi-1,ダイヤモンド,ready,assets/art/dandol/song-mizuchi-1.webp,output/dandol-albums/song-mizuchi-1.png
+Precious Stone,鳳紅,mizuchi,song,2,song-mizuchi-2,クリア・ヴィジョン,ready,assets/art/dandol/song-mizuchi-2.webp,output/dandol-albums/song-mizuchi-2.png
+Precious Stone,鳳紅,mizuchi,song,3,song-mizuchi-3,君を照らす最適解,ready,assets/art/dandol/song-mizuchi-3.webp,output/dandol-albums/song-mizuchi-3.png
+Precious Stone,鳳紅,mizuchi,event,,event-mizuchi,無限スペクトラム,ready,assets/art/dandol/event-mizuchi.webp,output/dandol-albums/event-mizuchi.png
 Precious Stone,東雲旭,minerva,song,1,song-minerva-1,シトリン,ready,assets/art/dandol/song-minerva-1.webp,output/dandol-albums/song-minerva-1.png
 Precious Stone,東雲旭,minerva,song,2,song-minerva-2,永遠のスターダム,ready,assets/art/dandol/song-minerva-2.webp,output/dandol-albums/song-minerva-2.png
 Precious Stone,東雲旭,minerva,song,3,song-minerva-3,黄金不滅オーヴァーチュア,ready,assets/art/dandol/song-minerva-3.webp,output/dandol-albums/song-minerva-3.png

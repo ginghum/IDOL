@@ -224,7 +224,7 @@
     "miyabi": {
       "name": "妃究",
       "short": "究",
-      "portrait": "assets/art/dandol/idol-miyabi.webp",
+      "portrait": "assets/art/dandol/idol-miyabi-v2.webp",
       "skillName": "妥協は君のためにならない",
       "songs": [
         "一分の隙",
@@ -302,7 +302,7 @@
     "mitsuha": {
       "name": "乃木日向",
       "short": "日向",
-      "portrait": "assets/art/dandol/idol-mitsuha.webp",
+      "portrait": "assets/art/dandol/idol-mitsuha-v2.webp",
       "skillName": "兄貴に任せとけ",
       "songs": [
         "喧嘩上等",
@@ -625,9 +625,9 @@
       "theme": "慈愛"
     },
     "mizuchi": {
-      "name": "茜",
-      "short": "茜",
-      "portrait": "assets/art/dandol/idol-mizuchi.webp",
+      "name": "鳳紅",
+      "short": "紅",
+      "portrait": "assets/art/dandol/idol-mizuchi-v2.webp",
       "skillName": "君が望むなら、それが正解",
       "songs": [
         "ダイヤモンド",
@@ -635,7 +635,14 @@
         "君を照らす最適解"
       ],
       "event": "無限スペクトラム",
-      "theme": "一途"
+      "theme": "一途",
+      "reading": "おおとりあかね",
+      "searchAliases": [
+        "おおとり あかね",
+        "オオトリアカネ",
+        "あかね",
+        "茜"
+      ]
     },
     "juliet": {
       "name": "月音渉",
@@ -768,10 +775,10 @@
     "song-misa-2": "assets/art/dandol/song-misa-2.webp",
     "song-misa-3": "assets/art/dandol/song-misa-3.webp",
     "event-misa": "assets/art/dandol/event-misa.webp",
-    "song-miyabi-1": "assets/art/dandol/song-miyabi-1.webp",
-    "song-miyabi-2": "assets/art/dandol/song-miyabi-2.webp",
-    "song-miyabi-3": "assets/art/dandol/song-miyabi-3.webp",
-    "event-miyabi": "assets/art/dandol/event-miyabi.webp",
+    "song-miyabi-1": "assets/art/dandol/song-miyabi-1-v2.webp",
+    "song-miyabi-2": "assets/art/dandol/song-miyabi-2-v2.webp",
+    "song-miyabi-3": "assets/art/dandol/song-miyabi-3-v2.webp",
+    "event-miyabi": "assets/art/dandol/event-miyabi-v2.webp",
     "song-shio-1": "assets/art/dandol/song-shio-1.webp",
     "song-shio-2": "assets/art/dandol/song-shio-2.webp",
     "song-shio-3": "assets/art/dandol/song-shio-3.webp",
@@ -788,10 +795,10 @@
     "song-hakka-2": "assets/art/dandol/song-hakka-2.webp",
     "song-hakka-3": "assets/art/dandol/song-hakka-3.webp",
     "event-hakka": "assets/art/dandol/event-hakka.webp",
-    "song-mitsuha-1": "assets/art/dandol/song-mitsuha-1.webp",
-    "song-mitsuha-2": "assets/art/dandol/song-mitsuha-2.webp",
-    "song-mitsuha-3": "assets/art/dandol/song-mitsuha-3.webp",
-    "event-mitsuha": "assets/art/dandol/event-mitsuha.webp",
+    "song-mitsuha-1": "assets/art/dandol/song-mitsuha-1-v2.webp",
+    "song-mitsuha-2": "assets/art/dandol/song-mitsuha-2-v2.webp",
+    "song-mitsuha-3": "assets/art/dandol/song-mitsuha-3-v2.webp",
+    "event-mitsuha": "assets/art/dandol/event-mitsuha-v2.webp",
     "song-tenko-1": "assets/art/dandol/song-tenko-1.webp",
     "song-tenko-2": "assets/art/dandol/song-tenko-2.webp",
     "song-tenko-3": "assets/art/dandol/song-tenko-3.webp",

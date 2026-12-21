@@ -72,7 +72,7 @@ modal={kind:'mod-info',p:1};renderModalContent();assert.match($('#modal').innerH
 // Both CPU players, the guide, special victory cards and roster search use accepted titles.
 net=null;modal=null;render();assert(!$('#app').innerHTML.includes('刺激 2'));
 screen='setup';rosterQuery=DANDOL.kayo.songs[0];rosterGroup='all';rosterFilter='all';assert.deepEqual(rosterIDs(),['kayo']);
-modal={kind:'rules',section:'characters',character:'mizuchi'};renderModalContent();assert.match($('#modal').innerHTML,/茜/);assert(!$('#modal').innerHTML.includes('あなたにとってアイドルとは'));assert(!$('#modal').innerHTML.includes('guide-theme'));assert(!$('#modal').innerHTML.includes('鳳紅'));
+modal={kind:'rules',section:'characters',character:'mizuchi'};renderModalContent();assert.match($('#modal').innerHTML,/鳳紅/);assert(!$('#modal').innerHTML.includes('あなたにとってアイドルとは'));assert(!$('#modal').innerHTML.includes('guide-theme'));assert.equal(CHAR.mizuchi.name,'鳳紅');assert.equal(CHAR.mizuchi.short,'紅');assert.equal(CHAR.mizuchi.reading,'おおとりあかね');for(const query of ['鳳紅','おおとり','あかね','茜']){rosterQuery=query;assert(rosterIDs().includes('mizuchi'));}rosterQuery='';
 assert.equal(artworkSource('special-future'),DANDOL_ARTWORK['special-future']);
 assert.equal(displaySong({owner:'ageha',n:1,special:'future'}).name,'夢時代');
 assert.equal(displaySong({owner:'mizuchi',n:0,special:'curtain'}).name,'完遂');

@@ -1,0 +1,208 @@
+{
+  "updated_at": "2026-12-22",
+  "scope": "妃究・乃木日向の立ち絵/技3種/イベント計10枚",
+  "crop": false,
+  "quality": 92,
+  "entries": [
+    {
+      "owner": "miyabi",
+      "character": "妃究",
+      "artwork_key": "idol-miyabi",
+      "path": "assets/art/dandol/idol-miyabi-v2.webp",
+      "previous_path": "assets/art/dandol/idol-miyabi.webp",
+      "source_generation_filename": "exec-1e1a1c9e-5631-416d-aa05-c85d89c093fe.png",
+      "source_sha256": "21652d44d655c489fc7b30eb6178c7b44cc125c304fabd48c97059558f22b3ce",
+      "original_dimensions": [
+        1024,
+        1536
+      ],
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "sha256": "4d94b1b33bf3a9682ef08fc8b4a89710eec817bea15dcb2332875b97c80f66c1",
+      "bytes": 122620,
+      "notes": "ファンの前では穏やかな人物。目元と口元を和らげる。"
+    },
+    {
+      "owner": "miyabi",
+      "character": "妃究",
+      "artwork_key": "song-miyabi-1",
+      "path": "assets/art/dandol/song-miyabi-1-v2.webp",
+      "previous_path": "assets/art/dandol/song-miyabi-1.webp",
+      "source_generation_filename": "exec-d1a6a6c6-a4ff-4201-9aed-be03644e91a7.png",
+      "source_sha256": "5bae584aadaefd8768e2529573db93c551b2114fe6063eaa6b18f1caa5ec9b74",
+      "original_dimensions": [
+        1254,
+        1254
+      ],
+      "dimensions": [
+        800,
+        800
+      ],
+      "sha256": "fe04b171110201a7362b10bd23adf5fd9e3ba70c877bf01a573a1fbb765b7815",
+      "bytes": 157792,
+      "notes": "ファンの前では穏やかな人物。目元と口元を和らげる。"
+    },
+    {
+      "owner": "miyabi",
+      "character": "妃究",
+      "artwork_key": "song-miyabi-2",
+      "path": "assets/art/dandol/song-miyabi-2-v2.webp",
+      "previous_path": "assets/art/dandol/song-miyabi-2.webp",
+      "source_generation_filename": "exec-7911837a-ecaf-4ea2-8315-0a6a9b47c224.png",
+      "source_sha256": "ee4d8094f4b350956c69e0c73d95cf243fafe4320bb3df2b73d0d70851a3ef0a",
+      "original_dimensions": [
+        1254,
+        1254
+      ],
+      "dimensions": [
+        800,
+        800
+      ],
+      "sha256": "85e250b561801f95f8a61fb5bb21701250f267550206b2bdf3f6217bbfdbab25",
+      "bytes": 255086,
+      "notes": "ファンの前では穏やかな人物。目元と口元を和らげる。"
+    },
+    {
+      "owner": "miyabi",
+      "character": "妃究",
+      "artwork_key": "song-miyabi-3",
+      "path": "assets/art/dandol/song-miyabi-3-v2.webp",
+      "previous_path": "assets/art/dandol/song-miyabi-3.webp",
+      "source_generation_filename": "exec-d71a36c2-d792-4ba3-9ad4-34ce1fbb1fa2.png",
+      "source_sha256": "af74e70c3d8279546ad0f0c6ffa9497691a8b1e8b682b214651830c8ba9984af",
+      "original_dimensions": [
+        1254,
+        1254
+      ],
+      "dimensions": [
+        800,
+        800
+      ],
+      "sha256": "b0fb953af5042007026dbe086cd084a27c7d5e12d8e05b019dc273e7286ec51e",
+      "bytes": 166458,
+      "notes": "ファンの前では穏やかな人物。目元と口元を和らげる。"
+    },
+    {
+      "owner": "miyabi",
+      "character": "妃究",
+      "artwork_key": "event-miyabi",
+      "path": "assets/art/dandol/event-miyabi-v2.webp",
+      "previous_path": "assets/art/dandol/event-miyabi.webp",
+      "source_generation_filename": "exec-1a5b1275-2c0d-48a1-8db4-cf0321e2566c.png",
+      "source_sha256": "e155e5d54a778c156772d4dd91b6bbd21a6cd509b6496049b8d1b6d67fd4e6a2",
+      "original_dimensions": [
+        1254,
+        1254
+      ],
+      "dimensions": [
+        800,
+        800
+      ],
+      "sha256": "1dd27941538e75ac3cf43323aa1eedc3a129592ec8c0d342fdab85268251388c",
+      "bytes": 203620,
+      "notes": "ファンの前では穏やかな人物。目元と口元を和らげる。"
+    },
+    {
+      "owner": "mitsuha",
+      "character": "乃木日向",
+      "artwork_key": "idol-mitsuha",
+      "path": "assets/art/dandol/idol-mitsuha-v2.webp",
+      "previous_path": "assets/art/dandol/idol-mitsuha.webp",
+      "source_generation_filename": "exec-745356b6-9e4b-433e-a2e2-456b86f75525.png",
+      "source_sha256": "5f3bf85830475cc34dc243aa679e72bcebd65aea1d68ab67900d62772685b6bf",
+      "original_dimensions": [
+        1024,
+        1536
+      ],
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "sha256": "840474fc6a9f9d240fa41b327b31012fd1270bfe051b068ef322ede8e8f8758b",
+      "bytes": 107632,
+      "notes": "緑部分は刈り上げではなく、目の横から耳元へ下りる長さのあるメッシュ。"
+    },
+    {
+      "owner": "mitsuha",
+      "character": "乃木日向",
+      "artwork_key": "song-mitsuha-1",
+      "path": "assets/art/dandol/song-mitsuha-1-v2.webp",
+      "previous_path": "assets/art/dandol/song-mitsuha-1.webp",
+      "source_generation_filename": "exec-bb838744-2d29-4513-9a5b-7b757c73e99d.png",
+      "source_sha256": "7567d151dfb5cda935a6503b6a6c83979b7fa7fb3d1dcfcc028d17c3a44e5325",
+      "original_dimensions": [
+        1254,
+        1254
+      ],
+      "dimensions": [
+        800,
+        800
+      ],
+      "sha256": "d76d8eeff638cb4d136a2dec38b51b227ed4327f1c61097e7737ed70181c381b",
+      "bytes": 250540,
+      "notes": "緑部分は刈り上げではなく、目の横から耳元へ下りる長さのあるメッシュ。"
+    },
+    {
+      "owner": "mitsuha",
+      "character": "乃木日向",
+      "artwork_key": "song-mitsuha-2",
+      "path": "assets/art/dandol/song-mitsuha-2-v2.webp",
+      "previous_path": "assets/art/dandol/song-mitsuha-2.webp",
+      "source_generation_filename": "exec-8e5c6be8-2fe9-460d-8579-c8ee28bd99e9.png",
+      "source_sha256": "d5e8a8fbaa2fe54f81c2e925c7af2199af0231cca572922cf5841a30a3553248",
+      "original_dimensions": [
+        1254,
+        1254
+      ],
+      "dimensions": [
+        800,
+        800
+      ],
+      "sha256": "696d99a37ab7773d9628800736e714804cc75ac0aa318dd1d01bed0b3f76394b",
+      "bytes": 259088,
+      "notes": "緑部分は刈り上げではなく、目の横から耳元へ下りる長さのあるメッシュ。"
+    },
+    {
+      "owner": "mitsuha",
+      "character": "乃木日向",
+      "artwork_key": "song-mitsuha-3",
+      "path": "assets/art/dandol/song-mitsuha-3-v2.webp",
+      "previous_path": "assets/art/dandol/song-mitsuha-3.webp",
+      "source_generation_filename": "exec-2da83f1a-8354-4fd8-971a-00a45010f805.png",
+      "source_sha256": "d2f63de2c1c34a64e722263c58051f4492141d6173960177761841084ee75612",
+      "original_dimensions": [
+        1254,
+        1254
+      ],
+      "dimensions": [
+        800,
+        800
+      ],
+      "sha256": "8186ad4d9430c457ba3b84b65ee8766738952d71915779280401d2f0f37cfc57",
+      "bytes": 292980,
+      "notes": "緑部分は刈り上げではなく、目の横から耳元へ下りる長さのあるメッシュ。"
+    },
+    {
+      "owner": "mitsuha",
+      "character": "乃木日向",
+      "artwork_key": "event-mitsuha",
+      "path": "assets/art/dandol/event-mitsuha-v2.webp",
+      "previous_path": "assets/art/dandol/event-mitsuha.webp",
+      "source_generation_filename": "exec-a27c12b8-0c9f-4513-86e1-3b2f9fec0557.png",
+      "source_sha256": "7edd51490c5c050be0f9d87bdd8b1cbf20875075b4254b0e362318f386e35504",
+      "original_dimensions": [
+        1254,
+        1254
+      ],
+      "dimensions": [
+        800,
+        800
+      ],
+      "sha256": "3da16ac3da1ad7dac499a5b75cb4ab65c175ed21a191d484548ee3945c500aa2",
+      "bytes": 240254,
+      "notes": "緑部分は刈り上げではなく、目の横から耳元へ下りる長さのあるメッシュ。"
+    }
+  ]
+}

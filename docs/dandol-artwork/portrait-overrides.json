@@ -59,7 +59,7 @@
     "notes": "平均的な体格。最終修正で脚を少し短くし、過度な長身感を抑えた採用版。"
   },
   "mizuchi": {
-    "character": "茜",
+    "character": "鳳紅",
     "approved_at": "2026-12-21",
     "path": "assets/art/dandol/idol-mizuchi-v2.webp",
     "source_generation_filename": "exec-3ebfb29a-4ee1-4720-9cba-ccce4bad9c2d.png",
@@ -67,5 +67,25 @@
     "sha256": "bcb346b59aa3e39259bc4f2c73253b756729988c662e1b3042044577edec723f",
     "required_for_implementation": true,
     "notes": "少し背が高めの体格。小さすぎた頭を再調整した採用版。"
+  },
+  "miyabi": {
+    "character": "妃究",
+    "approved_at": "2026-12-22",
+    "path": "assets/art/dandol/idol-miyabi-v2.webp",
+    "source_generation_filename": "exec-1e1a1c9e-5631-416d-aa05-c85d89c093fe.png",
+    "source_sha256": "21652d44d655c489fc7b30eb6178c7b44cc125c304fabd48c97059558f22b3ce",
+    "sha256": "4d94b1b33bf3a9682ef08fc8b4a89710eec817bea15dcb2332875b97c80f66c1",
+    "required_for_implementation": true,
+    "notes": "ファンの前では穏やかな人物。目元と口元を和らげる。"
+  },
+  "mitsuha": {
+    "character": "乃木日向",
+    "approved_at": "2026-12-22",
+    "path": "assets/art/dandol/idol-mitsuha-v2.webp",
+    "source_generation_filename": "exec-745356b6-9e4b-433e-a2e2-456b86f75525.png",
+    "source_sha256": "5f3bf85830475cc34dc243aa679e72bcebd65aea1d68ab67900d62772685b6bf",
+    "sha256": "840474fc6a9f9d240fa41b327b31012fd1270bfe051b068ef322ede8e8f8758b",
+    "required_for_implementation": true,
+    "notes": "緑部分は刈り上げではなく、目の横から耳元へ下りる長さのあるメッシュ。"
   }
 }
