@@ -436,18 +436,18 @@
     "jodolName": "青瀧蛟",
     "name": "茜",
     "short": "茜",
-    "portrait": "assets/art/dandol/idol-mizuchi.webp",
-    "source": "exec-011f4955-971c-4886-93ac-e5d6eabbe0a9.png",
-    "sourceSha256": "7d6dfa114030d08bfb85db441c98cd971cd7319a8e562c832f444712f42caea3"
+    "portrait": "assets/art/dandol/idol-mizuchi-v2.webp",
+    "source": "exec-3ebfb29a-4ee1-4720-9cba-ccce4bad9c2d.png",
+    "sourceSha256": "d25d9645195e18a4c1d8acc8f6e0eff2b607d804f4e9efe53b8644710c950df5"
   },
   {
     "id": "juliet",
     "jodolName": "有部友里恵",
     "name": "月音渉",
     "short": "渉",
-    "portrait": "assets/art/dandol/idol-juliet.webp",
-    "source": "exec-765ada7b-2815-4b94-b5c0-3de7c0704799.png",
-    "sourceSha256": "997b064962a2eae385f5bfcebbddc703b65a549cba1beb6a3e1259e486230ec6"
+    "portrait": "assets/art/dandol/idol-juliet-v2.webp",
+    "source": "exec-db088157-5eb5-4d7b-bd01-3d7406ac4f1d.png",
+    "sourceSha256": "42acef9e32c69aa9a11693d6a54a9af0a3f2661fa8b652e3fa72e4a9ea4ea81c"
   },
   {
     "id": "minerva",
