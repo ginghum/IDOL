@@ -1,0 +1,58 @@
+{
+  "date": "2026-12-22",
+  "description": "利用者提供の私服デザインに合わせたLapisLazuliのメイン立ち絵4枚。画像生成ツールで制作。全身・暗い無地背景・文字なし。比率維持、切り抜きなし。",
+  "assets": [
+    {
+      "character": "kayo",
+      "artwork_key": "idol-kayo",
+      "path": "assets/art/idol-kayo-casual-20261222.webp",
+      "size": [
+        1024,
+        1536
+      ],
+      "encoding": "WebP quality 92",
+      "source_png_sha256": "fa7b35d26708943aed1c350a1a40e1467b4ab9fa2f74d1aab0b86d8358509243",
+      "sha256": "4e80816eafaff043db47d8541affdd506044b5653fe297102ae695daf7035f88",
+      "supersedes": "assets/art/idol-kayo.webp"
+    },
+    {
+      "character": "hikari",
+      "artwork_key": "idol-hikari",
+      "path": "assets/art/idol-hikari-casual-20261222.webp",
+      "size": [
+        1024,
+        1536
+      ],
+      "encoding": "WebP quality 92",
+      "source_png_sha256": "8dd5e29ff73f7932ebc054f4b9931758f401094540820cce5264471fecb6247e",
+      "sha256": "dad7e733e6f0309a3042008d59d63cea917aa92642d872cbd3db6d124e08656d",
+      "supersedes": "assets/art/idol-hikari.webp"
+    },
+    {
+      "character": "aya",
+      "artwork_key": "idol-aya",
+      "path": "assets/art/idol-aya-casual-20261222.webp",
+      "size": [
+        1024,
+        1536
+      ],
+      "encoding": "WebP quality 92",
+      "source_png_sha256": "712987f4fdabff02df851e302197a7b9ad7cc7a6bcadcbf3208574dcc1552c9f",
+      "sha256": "776860366a29fcd3c82131a36fab29a76fbaad3d7d9fd9cd95c14ca89f383246",
+      "supersedes": "assets/art/idol-aya.webp"
+    },
+    {
+      "character": "emi",
+      "artwork_key": "idol-emi",
+      "path": "assets/art/idol-emi-casual-20261222.webp",
+      "size": [
+        1024,
+        1536
+      ],
+      "encoding": "WebP quality 92",
+      "source_png_sha256": "7615233d0f1924ca8f5d851988544a2d83ef5090f239312de5fbe5288b7df94a",
+      "sha256": "30f547e70d344d6812c5b23fdd4da077f1f4eee5b7671d07ecfa2fc74eb41dd5",
+      "supersedes": "assets/art/idol-emi.webp"
+    }
+  ]
+}
