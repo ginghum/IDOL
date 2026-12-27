@@ -8,6 +8,14 @@ const document={createElement:()=>({setAttribute(){},remove(){}}),body:{append()
 const storage=new Map();
 const context=vm.createContext({document,localStorage:{getItem:k=>storage.get(k)||null,setItem:(k,v)=>storage.set(k,v)},setTimeout:()=>0,clearTimeout(){},assert});
 vm.runInContext(html.match(/<script>([\s\S]*?)<\/script>/)[1],context);
+// The 3:4 forbidoom compensation must not enlarge the 2:3 Slay portraits.
+const portraitScaleRules=[...html.matchAll(/([^{}]+)\{width:112\.5%;left:-6\.25%;right:auto\}/g)];
+assert.equal(portraitScaleRules.length,1);
+assert.match(portraitScaleRules[0][1],/\[data-presentation-mode="jodol"\]/);
+for(const id of ['shion','madoka','urumi']){
+ assert(portraitScaleRules[0][1].includes('data-art="idol-'+id+'"'));
+ vm.runInContext(`for(const mode of ['jodol','dandol']){assert.match(withPresentationMode(mode,()=>art('idol-'+${JSON.stringify(id)})),new RegExp('data-presentation-mode="'+mode+'"'));}`,context);
+}
 assert.equal(manifest.length,54);assert.equal(new Set(manifest.map(r=>r.id)).size,54);
 for(const r of manifest){
  assert(existsSync(new URL('../'+r.portrait,import.meta.url)));
