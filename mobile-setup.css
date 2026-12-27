@@ -97,7 +97,7 @@ body.in-setup.compact-setup .shell{max-width:900px;padding:7px 8px max(7px,env(s
 .five-duel .member-line .member-card {min-width:0;flex:0 1 88px;width:clamp(36px,7vw,88px);}
 .five-duel .audience-line {flex:1;max-width:900px;}
 .five-duel .audience-line .audience-card {flex:1 1 0;min-width:0;width:auto;max-width:160px;}
-.five-duel .table-events>div {flex-wrap:wrap;justify-content:center;gap:3px;}
+.five-duel .table-events>div {flex-wrap:nowrap;justify-content:center;gap:3px;min-width:0;}
 .five-duel .opening-unit .opening-portrait {min-width:0;}
 @media(max-width:720px){
   .five-duel .unit-members {min-width:0;}
@@ -111,4 +111,21 @@ body.in-setup.compact-setup .shell{max-width:900px;padding:7px 8px max(7px,env(s
 }
 @media(max-height:450px){
   .compact-setup .cs-dialog .cs-detail>p {font-size:14px;line-height:1.5;}
+}
+
+/* A five-card event row must stay inside its own unit zone. */
+@media(min-width:721px){
+  .five-duel .unit-zone .unit-members{align-self:stretch;display:flex;flex-direction:column;justify-content:center;min-height:0;}
+  .five-duel .unit-members .member-line{flex:0 1 auto;min-height:0;align-items:center;}
+  .five-duel .unit-members .member-card{height:clamp(46px,9dvh,88px);max-height:100%;}
+  .five-duel .unit-members .member-card .art.has-art.portrait{height:calc(100% - 22px);}
+  .five-duel .table-events{min-width:0;max-width:100%;align-self:center;}
+  .five-duel .table-events>div{width:100%;flex-wrap:nowrap;}
+  .five-duel .table-events .event-pocket{flex:1 1 0;min-width:0;width:auto;max-width:40px;height:clamp(35px,7dvh,64px);}
+  .five-duel .opponent-hand{flex:none;max-height:20px;margin-bottom:3px;}
+  .five-duel .unit-hint{flex:none;margin-top:2px;}
+}
+@media(min-width:721px) and (max-width:1050px){
+  .five-duel .table-events>div,.five-duel .table-events>small{display:none;}
+  .five-duel .table-events>.mobile-events{display:block;width:100%;max-width:100px;min-height:32px;background:#4a384e;color:#fff2f8;}
 }
