@@ -26,9 +26,9 @@ for(const G of [browser,server]){
  // Not enough cards to pay: no prompt. Short draws never recycle discarded cards.
  {const s=make(),p=s.players[0],c=give(s,3);p.deck.push(...p.hand.filter(x=>x!==c));p.hand=[c];G.dispatch(s,{type:'play',card:c.uid,actors:[0,1,2],mode:'vol'});assert.equal(s.pending,null);}
  {const s=make(),p=s.players[0],c=give(s,3);p.discard.push(...p.deck.splice(1));G.dispatch(s,{type:'play',card:c.uid,actors:[0,1,2],mode:'vol'});G.dispatch(s,{type:'choose',value:'accept'});const ids=p.hand.slice(0,2).map(c=>c.uid),h=p.hand.length;ids.forEach(value=>G.dispatch(s,{type:'choose',value}));assert.equal(p.hand.length,h-1);assert.equal(p.deck.length,0);}
- // WHITEOUT counts before six paid cards move into discard, floors odds, expires after turn.
- for(const count of [0,5,6,9]){const s=make(),p=s.players[0];const pool=[...p.hand,...p.deck];p.hand=[];p.deck=[];p.memory=[];for(let j=0;j<3;j++){const at=pool.findIndex(c=>c.owner==='hikari');p.memory.push(pool.splice(at,1)[0]);}p.memory.push(...pool.splice(0,3));p.discard=pool.splice(0,count);p.hand=pool;
- G.dispatch(s,{type:'event',id:'hikari',memory:G.autoPay(p,'hikari')});assert.equal(p.temp,Math.floor(count/3));assert.equal(p.discard.length,count+6);assert(p.events[0].used);G.dispatch(s,{type:'end'});assert.equal(p.temp,0);}
+ // WHITEOUT counts actual discard after five paid cards, capped at six; temporary points expire.
+ for(const count of [0,5,6,9,17]){const s=make(),p=s.players[0];const pool=[...p.hand,...p.deck];p.hand=[];p.deck=[];p.memory=[];for(let j=0;j<3;j++){const at=pool.findIndex(c=>c.owner==='hikari');p.memory.push(pool.splice(at,1)[0]);}p.memory.push(...pool.splice(0,2));p.discard=pool.splice(0,count);p.hand=pool;
+ G.dispatch(s,{type:'event',id:'hikari',memory:G.autoPay(p,'hikari')});assert.equal(p.temp,Math.min(6,Math.floor((count+5)/3)));assert.equal(p.discard.length,count+5);assert(p.events[0].used);G.dispatch(s,{type:'end'});assert.equal(p.temp,0);}
  {const s=make(),p=s.players[0];p.memory.push(...p.deck.splice(0,6));while(p.memory.filter(c=>c.owner==='hikari').length<3){const c=give(s,1);p.hand=p.hand.filter(x=>x!==c);p.memory.push(c);}p.discard.push(...p.deck.splice(0,4));p.fanChips=19;G.dispatch(s,{type:'event',id:'hikari',memory:G.autoPay(p,'hikari')});assert.equal(s.winner,0);}
  {const s=make(),c=give(s,3);G.dispatch(s,{type:'play',card:c.uid,actors:[0,1,2],mode:'vol'});G.dispatch(s,{type:'choose',value:'accept'});G.timeout(s);assert.equal(s.turn,2);assert.equal(s.pending,null);assert.equal(s.players[0].discard.length,2);}
  // CPU plays Hikari and resolves all new choices with legal actions.
@@ -48,4 +48,4 @@ state.pending={p:0,kind:'hikariDiscard',count:2,selected:[],options:state.player
 state.players[0].vol=100;state.pending=null;modal={kind:'hikari-skill'};selection={discard:state.players[0].hand.slice(0,3).map(c=>c.uid)};renderModal();assert.match($('#modal').innerHTML,/3枚捨てて声援＋6/);assert.match($('#modal').innerHTML,/キャンセル/);
 assert.match(matchHTML(),/光 · 手札3枚→声援6/);assert.match($('#modal').innerHTML,/VOL100％以上/);state.players[0].vol=99;assert.match(matchHTML(),/光 · VOL100%以上で解禁/);renderModal();assert.match($('#modal').innerHTML,/data-action="hikari-skill-confirm" disabled/);
 `)(document,{getItem:()=>null,setItem(){}},()=>0,()=>{},assert);
-console.log('Hikari: both engines, exact/optional discard, privacy, skill reuse/switch, WHITEOUT pre-payment count, timeout, UI and 200 CPU matches passed');
+console.log('Hikari: both engines, exact/optional discard, privacy, skill reuse/switch, WHITEOUT post-payment cap, timeout, UI and 200 CPU matches passed');
