@@ -4,7 +4,7 @@ import {IDOL as server} from '../room-server/idol-engine.mjs';
 const html=readFileSync(new URL('../index.html',import.meta.url),'utf8'),source=html.match(/const IDOL = \(\(\) => \{[\s\S]*?\n\}\)\(\);/)[0];
 assert(readFileSync(new URL('../room-server/idol-engine.mjs',import.meta.url),'utf8').includes(source));
 const browser=new Function(source+';return IDOL')();
-const costs={kono:[3,7],kazuna:[0,6],mio:[2,6],mimizuku:[3,6],nina:[2,3]};
+const costs={kono:[3,7],kazuna:[0,6],mio:[2,6],mimizuku:[2,5],nina:[2,3]};
 for(const G of [server,browser])for(const seat of [0,1]){
  const make=(id,lead=id)=>{const t=[id,'hana','natsume'],r=['rai','machi','shio'];const s=seat?G.create(r,'rai',t,lead,seat,73,r,t):G.create(t,lead,r,'rai',seat,73,t,r);s.pending=null;s.queue=[];for(const f of [...s.row,...s.audience])f.type='light';return s;};
  const give=(p,id,n)=>{for(const z of ['hand','deck']){const j=p[z].findIndex(c=>c.owner===id&&c.n===n);if(j>=0){const c=p[z].splice(j,1)[0];p.hand.push(c);return c;}}throw Error('missing song');};
@@ -37,6 +37,6 @@ console.log('Kayo and five events: both engines/seats, draw modes/seal/exhaustio
 const nodes=new Map(),document={querySelector(k){if(!nodes.has(k))nodes.set(k,{innerHTML:'',querySelector:()=>null});return nodes.get(k);},addEventListener(){}};
 new Function('document','localStorage','setTimeout','clearTimeout','assert',html.match(/<script>([\s\S]*?)<\/script>/)[1]+String.raw`
 assert(guideCharacterHTML('kayo').includes('カードを2枚引く。'));
-for(const [id,pattern] of [['kono',/合計ちょうど7メモリー/],['kazuna',/合計ちょうど6メモリー/],['nina',/合計ちょうど3メモリー/],['mimizuku',/ミミズク 3枚.*合計ちょうど6メモリー/]])assert.match(costLabel(CHAR[id]),pattern);
+for(const [id,pattern] of [['kono',/合計ちょうど7メモリー/],['kazuna',/合計ちょうど6メモリー/],['nina',/合計ちょうど3メモリー/],['mimizuku',/ミミズク 2枚.*合計ちょうど5メモリー/]])assert.match(costLabel(CHAR[id]),pattern);
 assert(guideCharacterHTML('mio').includes('経験チップを4枚得る'));
 `)(document,{getItem:()=>null,setItem(){}},()=>0,()=>{},assert);

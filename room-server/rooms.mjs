@@ -1,19 +1,20 @@
 import { IDOL } from './idol-engine.mjs';
 export const PROTOCOL='idol-rooms-1';
-const TURN=99000,CHOICE=30000,TTL=6*60*60*1000,LOBBY=30*60*1000;
+const CHOICE=30000,TTL=6*60*60*1000,LOBBY=30*60*1000;
 const json=(data,status=200)=>new Response(JSON.stringify(data),{status,headers:{'content-type':'application/json; charset=utf-8','cache-control':'no-store','access-control-allow-origin':'*','access-control-allow-methods':'GET,POST,OPTIONS','access-control-allow-headers':'content-type,authorization','access-control-max-age':'600'}});
 class Problem extends Error{constructor(message,status=400){super(message);this.status=status;}}
 const ticket=x=>typeof x==='string'&&/^[a-zA-Z0-9_-]{24,80}$/.test(x);
-function config(c){if(c?.presentationMode!==undefined&&!['jodol','dandol'].includes(c.presentationMode))throw new Problem('表示モードを確認してください');if(c?.timeLimit!==undefined&&typeof c.timeLimit!=='boolean')throw new Problem('時間制限はONかOFFで指定してください');if(!c||!Array.isArray(c.team)||c.team.length!==3||new Set(c.team).size!==3||c.team.some(x=>!Object.hasOwn(IDOL.CHAR,x))||!c.team.includes(c.leader)||!Array.isArray(c.events)||c.events.length!==3||new Set(c.events).size!==3||c.events.some(x=>!Object.hasOwn(IDOL.EVENTS,x)))throw new Problem('編成を確認してください');return {presentationMode:c.presentationMode==='dandol'?'dandol':'jodol',team:[...c.team],leader:c.leader,events:[...c.events],timeLimit:c.timeLimit!==false,first:['0','1'].includes(String(c.first))?Number(c.first):null};}
+function turnDuration(r){return r.state?IDOL.turnSeconds(r.state)*1000:(r.seats[0].config.team.length===5?150000:99000);}
+function config(c){if(c?.presentationMode!==undefined&&!['jodol','dandol'].includes(c.presentationMode))throw new Problem('表示モードを確認してください');if(c?.timeLimit!==undefined&&typeof c.timeLimit!=='boolean')throw new Problem('時間制限はONかOFFで指定してください');if(!c||!Array.isArray(c.team)||![3,5].includes(c.team.length)||new Set(c.team).size!==c.team.length||c.team.some(x=>!Object.hasOwn(IDOL.CHAR,x))||!c.team.includes(c.leader)||!Array.isArray(c.events)||c.events.length!==c.team.length||new Set(c.events).size!==c.team.length||c.events.some(x=>!Object.hasOwn(IDOL.EVENTS,x)))throw new Problem('編成を確認してください');return {presentationMode:c.presentationMode==='dandol'?'dandol':'jodol',team:[...c.team],leader:c.leader,events:[...c.events],timeLimit:c.timeLimit!==false,first:['0','1'].includes(String(c.first))?Number(c.first):null};}
 function bump(r,now){r.rev++;r.updated=now;r.expires=now+(r.phase==='waiting'?LOBBY:TTL);}
 function syncClock(r,now,previousTurn){
  if(r.state.winner!==null){r.phase='ended';r.deadline=0;r.clockMode='ended';return;}
  if(r.timeLimit===false){r.deadline=0;r.clockMode='disabled';r.turnRemaining=0;return;}
- if(r.state.turn!==previousTurn){r.clockMode='turn';r.turnRemaining=TURN;r.deadline=now+TURN;}
+ if(r.state.turn!==previousTurn){r.clockMode='turn';r.turnRemaining=turnDuration(r);r.deadline=now+turnDuration(r);}
  if(r.state.pending&&r.state.pending.p!==r.state.active){
   if(r.clockMode!=='choice')r.turnRemaining=Math.max(0,r.deadline-now);
   r.clockMode='choice';r.deadline=now+CHOICE;
- }else if(r.clockMode==='choice'){r.clockMode='turn';r.deadline=now+Math.max(0,r.turnRemaining??TURN);}
+ }else if(r.clockMode==='choice'){r.clockMode='turn';r.deadline=now+Math.max(0,r.turnRemaining??turnDuration(r));}
 }
 function expireTurn(r,now){
  if(r.timeLimit===false||r.phase!=='playing'||now<r.deadline)return false;
@@ -23,7 +24,7 @@ function expireTurn(r,now){
   let guard=0;
   while(r.state.pending&&r.state.turn===turn&&r.state.pending.p===r.state.active&&r.state.winner===null){if(++guard>512)throw Error('選択処理の上限');const z=r.state.pending;r.state=IDOL.peerAction(r.state,{type:'choose',value:z.options[0]},z.p);}
   if(r.state.pending&&r.state.pending.p!==r.state.active){r.turnRemaining=0;r.clockMode='choice';r.deadline=now+CHOICE;}
-  else if(r.state.winner===null&&r.state.turn===turn){const actor=r.state.active;r.state=IDOL.peerAction(r.state,{type:'end',skipEndSkill:true},actor);syncClock(r,now,turn);r.move={actor,title:'時間切れ · ターン終了',detail:'99秒経過',art:null};}
+  else if(r.state.winner===null&&r.state.turn===turn){const actor=r.state.active;r.state=IDOL.peerAction(r.state,{type:'end',skipEndSkill:true},actor);syncClock(r,now,turn);r.move={actor,title:'時間切れ · ターン終了',detail:IDOL.turnSeconds(r.state)+'秒経過',art:null};}
   else syncClock(r,now,turn);
  }
  bump(r,now);return true;
@@ -45,7 +46,7 @@ export async function handle(request,env){
  const b=request.method==='POST'?await body(request):{},token=request.headers.get('authorization')?.replace(/^Bearer /,'')||'';
  if(request.method==='POST'&&parts[1]==='join'){
  if(b.protocol!==PROTOCOL)throw new Problem('ゲームを再読み込みしてください',426);if(!ticket(b.ticket))throw new Problem('参加情報がありません');const c=config(b.config);
- return await transaction(env.BUCKET,num,r=>{const existing=r.seats.findIndex(s=>s?.token===b.ticket);if(existing>=0)return {changed:false,response:json(view(r,existing,now))};if(r.phase!=='waiting'||r.seats[1])throw new Problem('この部屋は満員、または対戦済みです',409);r.seats[1]={token:b.ticket,config:c};if(r.selectBeforeStart){r.phase='selecting';bump(r,now);return {changed:true,response:json(view(r,1,now))};}const a=r.seats[0].config,first=a.first??(crypto.getRandomValues(new Uint32Array(1))[0]%2);r.state=IDOL.create(a.team,a.leader,c.team,c.leader,first,crypto.getRandomValues(new Uint32Array(1))[0],a.events,c.events);r.phase='opening';bump(r,now);return {changed:true,response:json(view(r,1,now))};},now);}
+ return await transaction(env.BUCKET,num,r=>{const existing=r.seats.findIndex(s=>s?.token===b.ticket);if(existing>=0)return {changed:false,response:json(view(r,existing,now))};if(r.phase!=='waiting'||r.seats[1])throw new Problem('この部屋は満員、または対戦済みです',409);if(c.team.length!==r.seats[0].config.team.length)throw new Problem("この部屋は"+r.seats[0].config.team.length+"vs"+r.seats[0].config.team.length+"です。編成人数を揃えてください",409);r.seats[1]={token:b.ticket,config:c};if(r.selectBeforeStart){r.phase='selecting';bump(r,now);return {changed:true,response:json(view(r,1,now))};}const a=r.seats[0].config,first=a.first??(crypto.getRandomValues(new Uint32Array(1))[0]%2);r.state=IDOL.create(a.team,a.leader,c.team,c.leader,first,crypto.getRandomValues(new Uint32Array(1))[0],a.events,c.events);r.phase='opening';bump(r,now);return {changed:true,response:json(view(r,1,now))};},now);}
  if(!ticket(token))throw new Problem('この端末の参加情報がありません',401);
  return await transaction(env.BUCKET,num,r=>{
  const seat=r.seats.findIndex(s=>s?.token===token);if(seat<0)throw new Problem('この部屋の参加情報がありません',403);
@@ -63,7 +64,7 @@ export async function handle(request,env){
  if(!['selecting','ended'].includes(r.phase))return {changed:false,response:json({...view(r,seat,now),error:'戦闘開始画面が表示された後は編成を変更できません'},409)};
  if(b.preparation!==undefined&&b.preparation!==(r.preparation||0))return {changed:false,response:json({...view(r,seat,now),error:'編成の状態が変わりました'},409)};
  if(r.departed?.some(Boolean))throw new Problem('相手が退出しています',409);
- const hadState=!!r.state;r.state=null;r.phase='selecting';r.ready=[false,false];r.rematchReady=[false,false];r.preparation=(r.preparation||0)+1;r.cancelSeen=[...(r.cancelSeen||[]),b.requestId].slice(-128);r.move=null;r.deadline=0;r.clockMode='turn';r.turnRemaining=TURN;r.seen=[];if(hadState)r.round=(r.round||1)+1;bump(r,now);changed=true;
+ const hadState=!!r.state;r.state=null;r.phase='selecting';r.ready=[false,false];r.rematchReady=[false,false];r.preparation=(r.preparation||0)+1;r.cancelSeen=[...(r.cancelSeen||[]),b.requestId].slice(-128);r.move=null;r.deadline=0;r.clockMode='turn';r.turnRemaining=turnDuration(r);r.seen=[];if(hadState)r.round=(r.round||1)+1;bump(r,now);changed=true;
  }else if(parts[1]==='rematch'||parts[1]==='prepare'){
  if(b.preparation!==undefined&&b.preparation!==(r.preparation||0))return {changed:false,response:json({...view(r,seat,now),error:'編成の状態が変わりました'},409)};
  if(b.round!==undefined&&b.round!==(r.round||1))return {changed,response:json(view(r,seat,now))};
@@ -72,11 +73,11 @@ export async function handle(request,env){
  r.rematchReady??=[false,false];
  // A confirmed lineup is immutable for this round, including lost-response retries.
  if(r.rematchReady[seat])return {changed,response:json(view(r,seat,now))};
- const next=config(b.config??r.seats[seat].config);next.timeLimit=r.timeLimit!==false;
+ const next=config(b.config??r.seats[seat].config);if(next.team.length!==r.seats[0].config.team.length)throw new Problem("部屋の編成人数は変更できません",409);next.timeLimit=r.timeLimit!==false;
  r.seats[seat].config=next;r.rematchReady[seat]=true;
- if(r.rematchReady.every(Boolean)){const a=r.seats[0].config,c=r.seats[1].config,first=initial?(a.first??(crypto.getRandomValues(new Uint32Array(1))[0]%2)):1-r.state.first;r.state=IDOL.create(a.team,a.leader,c.team,c.leader,first,crypto.getRandomValues(new Uint32Array(1))[0],a.events,c.events);r.round=initial?(r.round||1):(r.round||1)+1;r.phase='opening';r.ready=[false,false];r.rematchReady=[false,false];r.seen=[];r.move=null;r.deadline=0;r.clockMode='turn';r.turnRemaining=TURN;}
+ if(r.rematchReady.every(Boolean)){const a=r.seats[0].config,c=r.seats[1].config,first=initial?(a.first??(crypto.getRandomValues(new Uint32Array(1))[0]%2)):1-r.state.first;r.state=IDOL.create(a.team,a.leader,c.team,c.leader,first,crypto.getRandomValues(new Uint32Array(1))[0],a.events,c.events);r.round=initial?(r.round||1):(r.round||1)+1;r.phase='opening';r.ready=[false,false];r.rematchReady=[false,false];r.seen=[];r.move=null;r.deadline=0;r.clockMode='turn';r.turnRemaining=turnDuration(r);}
  bump(r,now);changed=true;
- }else if(parts[1]==='ready'){if((b.preparation!==undefined&&b.preparation!==(r.preparation||0))||(b.round!==undefined&&b.round!==(r.round||1)))return {changed:false,response:json({...view(r,seat,now),error:'編成の状態が変わりました'},409)};if(r.phase==='opening'&&!r.ready[seat]){r.ready[seat]=true;if(r.ready.every(Boolean)){r.phase='playing';r.clockMode='turn';r.turnRemaining=TURN;r.deadline=now+TURN;syncClock(r,now,r.state.turn);}bump(r,now);changed=true;}}
+ }else if(parts[1]==='ready'){if((b.preparation!==undefined&&b.preparation!==(r.preparation||0))||(b.round!==undefined&&b.round!==(r.round||1)))return {changed:false,response:json({...view(r,seat,now),error:'編成の状態が変わりました'},409)};if(r.phase==='opening'&&!r.ready[seat]){r.ready[seat]=true;if(r.ready.every(Boolean)){r.phase='playing';r.clockMode='turn';r.turnRemaining=turnDuration(r);r.deadline=now+turnDuration(r);syncClock(r,now,r.state.turn);}bump(r,now);changed=true;}}
  else if(parts[1]==='action'){
  if(typeof b.requestId!=='string'||!/^[a-zA-Z0-9_-]{12,80}$/.test(b.requestId))throw new Problem('操作番号がありません');
  if(r.seen.includes(seat+':'+b.requestId))return {changed,response:json(view(r,seat,now))};
