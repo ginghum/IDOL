@@ -4,7 +4,7 @@
 
 - 利用者の5vs5ランダム編成確認画面の画像報告に対応。Slayの彩花・翡翠・玖音の配信画像は他のDANDOL立ち絵と同じ1024×1536だが、JODOL forbidoom!の3:4画像用に設定した112.5%の拡大が内部ID共通のためDANDOLにも適用されていた。
 - `index.html` の拡大対象を描画要素ごとの `data-presentation-mode="jodol"` に限定。Slayは等倍表示、JODOL原画への補正は維持し、混合対戦でも席ごとに正しく表示。画像素材・ルール・保存済み編成は変更なし。対人サーバー版121の再公開は不要。
-- `tests/dandol-portraits.test.mjs` に3人の拡大CSSのモード限定と生成HTML属性の回帰確認を追加。`node --test tests/*.test.mjs room-server/rooms.test.mjs` 全154件成功、`git diff --check` 成功。作業ブランチ `fix/slay-portrait-size`。ローカルブラウザー実行ファイルがないため実描画の確認は公開後。スマートフォン実機は未確認。
+- `tests/dandol-portraits.test.mjs` に3人の拡大CSSのモード限定と生成HTML属性の回帰確認を追加。`node --test tests/*.test.mjs room-server/rooms.test.mjs` 全154件成功、`git diff --check` 成功。作業ブランチ `fix/slay-portrait-size`。ローカルブラウザー実行ファイルは未配置。[PR #98](https://github.com/ginghum/IDOL/pull/98) をmainへマージ（51551417d66ae336f113f8c4d89ee376da7d2e75）。PR CI 52057410440・main CI 52057614759成功。公開HTMLのSHA256がローカルと一致。公開ブラウザーの5vs5ランダム編成確認で翡翠・玖音と他3人の原寸1024×1536、描画高165px、画像幅と枠幅一致を確認。彩花にも同じCSSが適用される。スマートフォン実機は未確認。公開 https://ginghum.github.io/IDOL/?v=5155141 。
 
 ## 2026-12-27 イベント再調整・雨竜誤表示・画面固定・5vs5
 
